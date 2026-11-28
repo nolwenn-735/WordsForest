@@ -1033,6 +1033,164 @@
     "pos": "noun"
   },
 
+  {
+    "word": "requirement",
+    "meaning": "必要条件／要件",
+    "pos": "noun"
+  },
+  {
+    "word": "requirement",
+    "meaning": "必要なもの／必要量",
+    "pos": "noun"
+  },
+  {
+    "word": "approval",
+    "meaning": "承認／許可",
+    "pos": "noun"
+  },
+  {
+    "word": "approval",
+    "meaning": "賛同／好意的な評価",
+    "pos": "noun"
+  },
+  {
+    "word": "procedure",
+    "meaning": "手順／手続き",
+    "pos": "noun"
+  },
+  {
+    "word": "procedure",
+    "meaning": "医療処置／施術",
+    "pos": "noun"
+  },
+  {
+    "word": "priority",
+    "meaning": "優先事項／優先順位",
+    "pos": "noun"
+  },
+  {
+    "word": "arrangement",
+    "meaning": "手配／取り決め",
+    "pos": "noun"
+  },
+  {
+    "word": "arrangement",
+    "meaning": "配置／並べ方",
+    "pos": "noun"
+  },
+  {
+    "word": "inconvenience",
+    "meaning": "不便",
+    "pos": "noun"
+  },
+  {
+    "word": "inconvenience",
+    "meaning": "迷惑",
+    "pos": "noun"
+  },
+  {
+    "word": "inspection",
+    "meaning": "点検／検査",
+    "pos": "noun"
+  },
+  {
+    "word": "repair",
+    "meaning": "修理／修繕",
+    "pos": "noun"
+  },
+  {
+    "word": "utility",
+    "meaning": "公共サービス／電気・ガス・水道",
+    "pos": "noun"
+  },
+  {
+    "word": "utility",
+    "meaning": "実用性／有用性",
+    "pos": "noun"
+  },
+  {
+    "word": "landlord",
+    "meaning": "大家／家主",
+    "pos": "noun"
+  },
+  {
+    "word": "privacy",
+    "meaning": "プライバシー／私生活",
+    "pos": "noun"
+  },
+  {
+    "word": "restriction",
+    "meaning": "制限／規制",
+    "pos": "noun"
+  },
+  {
+    "word": "verification",
+    "meaning": "確認／検証／認証",
+    "pos": "noun"
+  },
+  {
+    "word": "backup",
+    "meaning": "バックアップ／予備のデータ",
+    "pos": "noun"
+  },
+  {
+    "word": "backup",
+    "meaning": "予備／代わりとなるもの・人",
+    "pos": "noun"
+  },
+  {
+    "word": "storage",
+    "meaning": "保管／収納",
+    "pos": "noun"
+  },
+  {
+    "word": "storage",
+    "meaning": "保存容量／ストレージ",
+    "pos": "noun"
+  },
+  {
+    "word": "assumption",
+    "meaning": "憶測／思い込み",
+    "pos": "noun"
+  },
+  {
+    "word": "assumption",
+    "meaning": "仮定／前提",
+    "pos": "noun"
+  },
+  {
+    "word": "evidence",
+    "meaning": "証拠／根拠",
+    "pos": "noun"
+  },
+  {
+    "word": "explanation",
+    "meaning": "説明／理由の説明",
+    "pos": "noun"
+  },
+  {
+    "word": "improvement",
+    "meaning": "改善／向上",
+    "pos": "noun"
+  },
+  {
+    "word": "improvement",
+    "meaning": "改良点／改善されたもの",
+    "pos": "noun"
+  },
+  {
+    "word": "limitation",
+    "meaning": "限界／制約",
+    "pos": "noun"
+  },
+  {
+    "word": "limitation",
+    "meaning": "能力の限界／不得意なこと",
+    "pos": "noun"
+  },
+
+  
+  
   
   
   
