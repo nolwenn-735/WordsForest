@@ -1215,6 +1215,16 @@
     "pos": "verb"
   },
   {
+    "word": "close",
+    "meaning": "閉める",
+    "pos": "verb"
+  },
+  {
+    "word": "close",
+    "meaning": "閉まる／閉店する",
+    "pos": "verb"
+  },
+  {
     "word": "find",
     "meaning": "分かる",
     "pos": "verb"
@@ -1306,6 +1316,22 @@
     "pos": "verb"
   },
   {
+    "word": "draw",
+    "meaning": "線を引く",
+    "pos": "verb"
+  },
+  {
+    "word": "draw",
+    "meaning": "引きつける／集める",
+    "pos": "verb"
+  },
+  {
+    "word": "draw",
+    "meaning": "導き出す",
+    "pos": "verb"
+  },
+  
+  {
     "word": "build",
     "meaning": "作る",
     "pos": "verb"
@@ -1336,8 +1362,8 @@
     "pos": "verb"
   },
   {
-    "word": "close",
-    "meaning": "閉める",
+    "word": "open",
+    "meaning": "開く／開店する",
     "pos": "verb"
   },
   {
@@ -1348,6 +1374,11 @@
   {
     "word": "cook",
     "meaning": "料理する",
+    "pos": "verb"
+  },
+  {
+    "word": "cook",
+    "meaning": "加熱調理する／火を通す",
     "pos": "verb"
   },
   {
@@ -1441,6 +1472,11 @@
     "pos": "verb"
   },
   {
+    "word": "clean",
+    "meaning": "きれいにする／汚れを落とす",
+    "pos": "verb"
+  },
+  {
     "word": "talk",
     "meaning": "話す",
     "pos": "verb"
@@ -1458,6 +1494,11 @@
   {
     "word": "study",
     "meaning": "勉強する",
+    "pos": "verb"
+  },
+  {
+    "word": "study",
+    "meaning": "詳しく調べる／研究する"
     "pos": "verb"
   },
   {
@@ -1909,6 +1950,11 @@
     "pos": "verb"
   },
   {
+    "word": "bake",
+    "meaning": "焼ける／焼いている途中である",
+    "pos": "verb"
+  },
+  {
     "word": "arrive",
     "meaning": "到着する",
     "pos": "verb"
@@ -1936,6 +1982,11 @@
   {
     "word": "prepare",
     "meaning": "準備する",
+    "pos": "verb"
+  },
+  {
+    "word": "prepare",
+    "meaning": "用意する／整える",
     "pos": "verb"
   },
   {
@@ -2069,6 +2120,11 @@
     "pos": "verb"
   },
   {
+    "word": "discuss",
+    "meaning": "検討する／議論する",
+    "pos": "verb"
+  },
+  {
     "word": "explain",
     "meaning": "説明する",
     "pos": "verb"
@@ -2104,6 +2160,11 @@
     "pos": "verb"
   },
   {
+    "word": "review",
+    "meaning": "見直す／検討する",
+    "pos": "verb"
+  },
+  {
     "word": "solve",
     "meaning": "解く",
     "pos": "verb"
@@ -2119,6 +2180,12 @@
     "pos": "verb"
   },
   {
+    "word": "submit",
+    "meaning": "送信する／申請する",
+    "pos": "verb"
+  },
+  
+  {
     "word": "underline",
     "meaning": "下線を引く",
     "pos": "verb"
@@ -2126,6 +2193,16 @@
   {
     "word": "boil",
     "meaning": "ゆでる",
+    "pos": "verb"
+  },
+  {
+    "word": "boil",
+    "meaning": "沸かす／沸騰させる",
+    "pos": "verb"
+  },
+  {
+    "word": "boil",
+    "meaning": "沸騰する",
     "pos": "verb"
   },
   {
@@ -2159,6 +2236,11 @@
     "pos": "verb"
   },
   {
+    "word": "dry",
+    "meaning": "乾く",
+    "pos": "verb"
+  },
+  {
     "word": "fold",
     "meaning": "たたむ",
     "pos": "verb"
@@ -2169,8 +2251,18 @@
     "pos": "verb"
   },
   {
+    "word": "heat",
+    "meaning": "温まる／熱くなる",
+    "pos": "verb"
+  },
+  {
     "word": "pack",
     "meaning": "荷造りする",
+    "pos": "verb"
+  },
+  {
+    "word": "pack",
+    "meaning": "詰める／梱包する",
     "pos": "verb"
   },
   {
@@ -3923,11 +4015,8 @@
     "meaning": "新鮮な",
     "pos": "adj"
   },
-  {
-    "word": "open",
-    "meaning": "営業している",
-    "pos": "adj"
-  },
+
+  
   {
     "word": "popular",
     "meaning": "人気のある",
@@ -4871,6 +4960,11 @@
   {
     "word": "open",
     "meaning": "受け入れる姿勢がある",
+    "pos": "adj"
+  },
+  {
+    "word": "open",
+    "meaning": "営業している",
     "pos": "adj"
   },
   {

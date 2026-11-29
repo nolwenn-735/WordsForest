@@ -13114,11 +13114,332 @@
         ],
         "wordNote": "block の中心には、「通り道をふさいで、先へ進めなくする」という感覚があります。\n\nまず、物理的に道や光などを遮るときに使います。\n\nblock the road\n→ 道をふさぐ\n\nblock the entrance\n→ 入口をふさぐ\n\nblock the light\n→ 光を遮る\n\nThat tree is blocking most of the sunlight.\n→ あの木が日差しのほとんどを遮っています。\n\nこの場合は、\n\n本来通るはずのもの\n→ 途中でふさぐ\n→ 先へ進めなくする\n\nという感覚です。\n\nblock は、動作や処理などを妨げるときにも使います。\n\nblock access\n→ アクセスを妨げる\n\nblock a connection\n→ 接続を遮断する\n\nblock a file\n→ ファイルの利用を阻止する\n\nYour security settings might be blocking it.\n→ セキュリティ設定が妨げているのかもしれません。\n\nここでは、\n\n物理的な道ではなく、\n\n処理や通信の通り道をふさぐ\n\nという感覚です。\n\nSNSやメッセージアプリなどで、人やアカウントをブロックするときにも使います。\n\nblock an account\n→ アカウントをブロックする\n\nblock someone\n→ 人をブロックする\n\nI blocked that account yesterday.\n→ 昨日そのアカウントをブロックしました。\n\nこの場合も、\n\n相手から自分への連絡やアクセスの経路をふさぐ\n\nという感覚です。\n\nblock は、\n\n道路をふさぐ\n→ 光を遮る\n→ 処理を妨げる\n→ 通信や連絡を遮断する\n\nと意味が広がります。\n\n中心にあるのは、\n\n「通り道をふさいで、先へ進めなくする」\n\nという感覚です。"
       },
-      
-      
-      
-      
-      
+      {
+        "pos": "verb",
+        "word": "visit",
+        "meanings": [
+          {
+            "meaning": "訪れる",
+            "en": "A: Are you visiting your aunt this weekend?\nB: Yeah. I haven’t seen her since New Year’s.",
+            "ja": "A：今週末、おばさんのところに行くの？\nB：うん。お正月以来会ってないんだ。"
+          }
+        ],
+        "wordNote": "visit の中心には、「人や場所のところへ行き、そこで時間を過ごす」という感覚があります。\n\n場所を訪れるときは、\n\nvisit a place\n→ 場所を訪れる\n\nという形で使います。\n\nWe visited Kyoto last spring.\n→ 去年の春、京都を訪れました。\n\nI’d like to visit that museum someday.\n→ いつかその博物館に行ってみたいです。\n\n人を訪ねる場合も、同じように直接目的語を取ります。\n\nvisit someone\n→ 人を訪ねる／会いに行く\n\nAre you visiting your aunt this weekend?\n→ 今週末、おばさんのところに行くの？\n\nI visited Emma while I was in London.\n→ ロンドンにいたとき、エマを訪ねました。\n\nここで大切なのは、\n\nvisit the museum\nvisit my friend\n\nのように、通常は visit の直後に人や場所を置くことです。\n\n「～を訪れる」という意味で、\n\nvisit to the museum\n\nとはしません。\n\nただし、\n\na visit to the museum\n→ 博物館への訪問\n\nのように、visit が名詞の場合は to を使います。\n\nvisit は、実際の場所だけでなく、ウェブサイトについても使えます。\n\nvisit a website\n→ ウェブサイトを見る／訪問する\n\nVisit our website for more information.\n→ 詳しくはウェブサイトをご覧ください。\n\nvisit の中心にあるのは、\n\n「人や場所のところへ行き、そこにしばらく身を置く」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "pack",
+        "meanings": [
+          {
+            "meaning": "荷造りする",
+            "en": "A: Have you packed for your trip yet?\nB: Almost. I just need to add a few things.",
+            "ja": "A：旅行の荷造り、もうした？\nB：だいたいね。あと少し入れるだけ。"
+          },
+          {
+            "meaning": "詰める／梱包する",
+            "en": "A: Should I pack these glasses with the plates?\nB: Better wrap them separately first.",
+            "ja": "A：このグラス、お皿と一緒に詰めてもいい？\nB：先に別々に包んだほうがいいよ。"
+          }
+        ],
+        "wordNote": "pack の中心には、「必要な物をまとめて、限られた場所の中へ入れる」という感覚があります。\n\n旅行の準備では、\n\npack\n→ 荷造りする\n\nという意味でよく使います。\n\nHave you packed for your trip yet?\n→ 旅行の荷造り、もうしましたか？\n\nI still need to pack.\n→ まだ荷造りしないといけません。\n\n何を荷造りするのかを表す場合は、\n\npack something\n→ ～を荷造りする／詰める\n\nという形になります。\n\nI packed my clothes last night.\n→ 昨日の夜、服を荷造りしました。\n\n箱やバッグなどに物を詰める場合にも使います。\n\npack something into a box\n→ ～を箱に詰める\n\npack a suitcase\n→ スーツケースに荷物を詰める\n\nShould I pack these glasses with the plates?\n→ このグラス、お皿と一緒に詰めてもいい？\n\nここでは、\n\n散らばっている物\n→ 限られた容器や空間の中へまとめて入れる\n\nという感覚があります。\n\npack は、「ぎっしり詰める」という意味にも広がります。\n\nThe train was packed.\n→ 電車は満員でした。\n\nThe room was packed with people.\n→ 部屋は人でいっぱいでした。\n\nこれは形容詞的な使い方ですが、\n\n限られた場所にたくさんのものが詰まっている\n\nという感覚は同じです。\n\npack の中心にあるのは、\n\n「必要な物をまとめて、限られた空間に収める」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "open",
+        "meanings": [
+          {
+            "meaning": "開ける",
+            "en": "A: Can you open this jar for me?\nB: Sure. The lid is really tight.",
+            "ja": "A：この瓶、開けてくれる？\nB：いいよ。ふた、かなり固いね。"
+          },
+          {
+            "meaning": "開く／開店する",
+            "en": "A: What time does the bakery open tomorrow?\nB: At seven, I think.",
+            "ja": "A：明日そのパン屋、何時に開く？\nB：たしか7時だよ。"
+          }
+        ],
+        "wordNote": "open の中心には、「閉じていたものを開き、使える・入れる・始められる状態にする」という感覚があります。\n\nまず、物を開けるときに使います。\n\nopen a door\n→ ドアを開ける\n\nopen a window\n→ 窓を開ける\n\nopen a jar\n→ 瓶を開ける\n\nCan you open this jar for me?\n→ この瓶、開けてくれる？\n\nデジタル上でも使います。\n\nopen a file\n→ ファイルを開く\n\nopen an app\n→ アプリを開く\n\nopen a link\n→ リンクを開く\n\n物理的なふたや扉がなくても、\n\n内容へアクセスできる状態にする\n\nという感覚です。\n\n店などが営業を始める場合には、自動詞として使えます。\n\nThe bakery opens at seven.\n→ そのパン屋は7時に開店します。\n\nWhat time does the store open?\n→ その店は何時に開きますか？\n\nさらに、\n\nopen an account\n→ 口座を開設する\n\nopen a meeting\n→ 会議を始める\n\nopen a conversation\n→ 話し合いを始める\n\nのようにも使います。\n\nopen は、\n\nドアを開ける\n→ ファイルを開く\n→ 店が開く\n→ 口座や会議を始める\n\nと意味が広がりますが、\n\n中心にあるのは、\n\n「閉じていた状態から、使える・入れる・始められる状態へ変える」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "close",
+        "meanings": [
+          {
+            "meaning": "閉じる",
+            "en": "A: Are you finished with that file?\nB: Yeah. You can close it now.",
+            "ja": "A：そのファイル、もう使い終わった？\nB：うん。もう閉じていいよ。"
+          },
+          {
+            "meaning": "閉める",
+            "en": "A: Could you close the window before we leave?\nB: Sure.",
+            "ja": "A：出る前に窓閉めてくれる？\nB：いいよ。"
+          },
+          {
+            "meaning": "閉まる／閉店する",
+            "en": "A: Is the pharmacy still open?\nB: No, it closes at eight.",
+            "ja": "A：薬局、まだ開いてる？\nB：ううん、8時に閉まるよ。"
+          }
+        ],
+        "wordNote": "close の中心には、「開いていたものや進行していたものを閉じ、終わった状態にする」という感覚があります。\n\nまず、ドアや窓などを閉めるときに使います。\n\nclose the door\n→ ドアを閉める\n\nclose the window\n→ 窓を閉める\n\nCould you close the window before we leave?\n→ 出る前に窓を閉めてくれる？\n\nファイルやアプリなどにも使います。\n\nclose a file\n→ ファイルを閉じる\n\nclose an app\n→ アプリを閉じる\n\nAre you finished with that file? You can close it now.\n→ そのファイル、もう使い終わった？ もう閉じていいよ。\n\n店などが営業を終える場合は、自動詞でも使えます。\n\nThe pharmacy closes at eight.\n→ その薬局は8時に閉まります。\n\nWhat time does the restaurant close?\n→ そのレストランは何時に閉店しますか？\n\nclose は、活動や契約などを終える意味にも使います。\n\nclose a meeting\n→ 会議を終える\n\nclose an account\n→ 口座を解約する／閉鎖する\n\nclose a deal\n→ 取引を成立させる\n\nここでも、\n\n開いていた状態\n→ 終了した状態へ移す\n\nという感覚があります。\n\nopen と close は、\n\nopen\n→ 使える・入れる・始められる状態にする\n\nclose\n→ その状態を終わらせる\n\nという対になっています。\n\nclose の中心にあるのは、\n\n「開いていたものや進行していたものを閉じ、区切りをつける」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "draw",
+        "meanings": [
+          {
+            "meaning": "描く",
+            "en": "A: Did you draw this map yourself?\nB: Yeah. I wanted to make the route easier to understand.",
+            "ja": "A：この地図、自分で描いたの？\nB：うん。道順を分かりやすくしたかったんだ。"
+          },
+          {
+            "meaning": "線を引く",
+            "en": "A: Where should I sign?\nB: Just draw a line under your name first.",
+            "ja": "A：どこに署名すればいい？\nB：まず名前の下に線を引いて。"
+          },
+          {
+            "meaning": "引きつける／集める",
+            "en": "A: Why is everyone looking at that display?\nB: The bright design really draws attention.",
+            "ja": "A：なんでみんなあの展示見てるの？\nB：鮮やかなデザインがすごく目を引くんだよ。"
+          },
+          {
+            "meaning": "導き出す",
+            "en": "A: What did you conclude from the survey?\nB: It’s too early to draw any conclusions yet.",
+            "ja": "A：その調査からどんな結論になった？\nB：まだ結論を出すには早すぎるよ。"
+          }
+        ],
+        "wordNote": "draw の中心には、「何かをこちら側へ引く／引き出す」という感覚があります。\n\n「絵を描く」という意味がよく知られていますが、draw には「引く」という感覚から広がったさまざまな使い方があります。\n\nまず、\n\ndraw a picture\n→ 絵を描く\n\ndraw a map\n→ 地図を描く\n\nのように使います。\n\nDid you draw this map yourself?\n→ この地図、自分で描いたの？\n\n線を引く場合にも使えます。\n\ndraw a line\n→ 線を引く\n\ndraw a circle\n→ 円を描く\n\nDraw a line under your name.\n→ 名前の下に線を引いてください。\n\nここでは、\n\nペンなどを表面に沿って引く\n\nという動きがあります。\n\ndraw は、人の注意や関心を引きつける場合にも使います。\n\ndraw attention\n→ 注意を引く\n\ndraw interest\n→ 関心を集める\n\ndraw a crowd\n→ 人を集める\n\nThe bright design really draws attention.\n→ その鮮やかなデザインはとても目を引きます。\n\nここでは、\n\n人の視線や関心をこちらへ引き寄せる\n\nという感覚です。\n\n考えや情報から結論を引き出す場合にも使います。\n\ndraw a conclusion\n→ 結論を導き出す\n\ndraw a distinction\n→ 区別する／違いを明確にする\n\nIt’s too early to draw any conclusions.\n→ まだ結論を出すには早すぎます。\n\nこれは、\n\n情報や証拠の中から、ある考えを引き出す\n\nという感覚です。\n\ndraw には、カードやくじなどを引く使い方もあります。\n\ndraw a card\n→ カードを引く\n\ndraw lots\n→ くじを引く\n\nさらに、\n\ndraw the curtains\n→ カーテンを引く\n\nのように、実際に何かを引いて動かす場合にも使います。\n\nお金についても、\n\ndraw money from an account\n→ 口座からお金を引き出す\n\nという使い方があります。\n\nShe drew some money from her savings account.\n→ 彼女は貯蓄口座からお金を引き出しました。\n\nこの draw は、口座にあるお金をそこから「引き出す」という感覚です。\n\n一方、ATMなどで当座の現金を下ろしたい日常会話では、\n\nwithdraw cash\n→ 現金を引き出す\n\ntake out some cash\n→ 現金を少し下ろす\n\nのような表現のほうが自然です。\n\nA: I need to withdraw some cash. Is there an ATM nearby?\nB: Yeah. There’s one inside the convenience store.\n\nA：現金を引き出したいんだけど、近くにATMある？\nB：うん。コンビニの中にあるよ。\n\nそのため、\n\ndraw money from an account\n→ 口座から資金を引き出す、というやや金融的な場面\n\nwithdraw cash / take out some cash\n→ ATMなどで日常的に現金を下ろす場面\n\nという感覚の違いがあります。\n\ndraw は、\n\n絵を描く\n→ 線を引く\n→ 注意を引く\n→ 結論を引き出す\n→ カードを引く\n→ お金を引き出す\n\nと非常に多くの意味を持っています。\n\nばらばらに見えますが、中心にあるのは、\n\n「何かを引く／あるところから何かを引き出す」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "clean",
+        "meanings": [
+          {
+            "meaning": "掃除する",
+            "en": "A: Did you clean the kitchen already?\nB: Yeah. I just need to take out the trash.",
+            "ja": "A：もうキッチン掃除した？\nB：うん。あとはゴミ出すだけ。"
+          },
+          {
+            "meaning": "きれいにする／汚れを落とす",
+            "en": "A: Your glasses are covered in fingerprints.\nB: I know. I need to clean them.",
+            "ja": "A：眼鏡、指紋だらけだよ。\nB：分かってる。きれいにしないと。"
+          }
+        ],
+        "wordNote": "clean の中心には、「汚れや不要なものを取り除いて、きれいな状態にする」という感覚があります。\n\n部屋や場所について使うと、\n\nclean a room\n→ 部屋を掃除する\n\nclean the kitchen\n→ キッチンを掃除する\n\nという意味になります。\n\nDid you clean the kitchen already?\n→ もうキッチン掃除した？\n\nここでは、ほこりやごみなどを取り除いて、場所全体をきれいにしています。\n\n一方、小さな物や表面などにも使えます。\n\nclean your glasses\n→ 眼鏡をきれいにする\n\nclean the screen\n→ 画面をきれいにする\n\nclean a table\n→ テーブルをきれいにする\n\nYour glasses are covered in fingerprints. You need to clean them.\n→ 眼鏡、指紋だらけだよ。きれいにしないと。\n\nこの場合、日本語では「掃除する」より「きれいにする」「汚れを落とす」のほうが自然です。\n\nclean は傷口などにも使えます。\n\nclean a wound\n→ 傷口をきれいにする\n\nつまり clean は、単に「部屋を掃除する」という意味ではなく、\n\n汚れている状態\n→ 汚れや不要なものを取り除く\n→ きれいな状態にする\n\nという変化を表します。\n\nwash との違いも大切です。\n\nclean\n→ 方法を限定せず、汚れを取り除いてきれいにする\n\nwash\n→ 水などを使って洗う\n\nという違いがあります。\n\nたとえば、\n\nclean the screen\n→ 画面をきれいにする\n\nwash your hands\n→ 手を洗う\n\nのように使います。\n\nclean の中心にあるのは、\n\n「汚れや不要なものを取り除いて、きれいな状態にする」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "wash",
+        "meanings": [
+          {
+            "meaning": "洗う",
+            "en": "A: Did you wash this sweater in the machine?\nB: No, I washed it by hand.",
+            "ja": "A：このセーター、洗濯機で洗ったの？\nB：ううん、手洗いしたよ。"
+          }
+        ],
+        "wordNote": "wash の中心には、「水などを使って、汚れを落とす」という感覚があります。\n\n手や顔を洗うときに使います。\n\nwash your hands\n→ 手を洗う\n\nwash your face\n→ 顔を洗う\n\nWash your hands before dinner.\n→ 夕食の前に手を洗ってください。\n\n髪にも使えます。\n\nwash your hair\n→ 髪を洗う\n\nI washed my hair this morning.\n→ 今朝、髪を洗いました。\n\n服を洗う場合にも使います。\n\nwash clothes\n→ 服を洗う\n\nwash a sweater\n→ セーターを洗う\n\nA: Did you wash this sweater in the machine?\nB: No, I washed it by hand.\n\nA：このセーター、洗濯機で洗ったの？\nB：ううん、手洗いしたよ。\n\n食器については、\n\nwash the dishes\n→ 食器を洗う\n\nという表現もよく使います。\n\nwash は、汚れそのものを洗い落とす場合にも使えます。\n\nwash something off\n→ ～を洗い落とす\n\nWash the mud off your shoes.\n→ 靴についた泥を洗い落として。\n\nこの場合、\n\nwash the shoes\n→ 靴を洗う\n\nwash the mud off the shoes\n→ 靴から泥を洗い落とす\n\nという違いがあります。\n\nclean と wash はどちらも「きれいにする」ことがありますが、\n\nclean\n→ きれいな状態にすることが中心\n\nwash\n→ 水などを使って洗う方法が中心\n\nです。\n\nwash の中心にあるのは、\n\n「水などを使って、表面についている汚れを落とす」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "dry",
+        "meanings": [
+          {
+            "meaning": "乾かす",
+            "en": "A: Your jacket is still wet.\nB: I’ll hang it by the heater to dry it.",
+            "ja": "A：ジャケット、まだ濡れてるよ。\nB：ヒーターのそばに掛けて乾かすよ。"
+          },
+          {
+            "meaning": "乾く",
+            "en": "A: Are the towels ready to put away?\nB: Not yet. They’re still drying.",
+            "ja": "A：タオル、もうしまえる？\nB：まだ。今乾いてる途中。"
+          }
+        ],
+        "wordNote": "dry の中心には、「水分がなくなって、乾いた状態になる／その状態にする」という感覚があります。\n\nまず、何かを乾かす場合に使います。\n\ndry something\n→ ～を乾かす\n\ndry your hair\n→ 髪を乾かす\n\ndry the dishes\n→ 食器を乾かす／拭いて乾かす\n\nI dried my hair before I left.\n→ 出かける前に髪を乾かしました。\n\nここでは、\n\n誰かが何かを乾いた状態にする\n\nので、dry は他動詞です。\n\n一方、物そのものが乾く場合にも、同じ dry を使えます。\n\nMy hair dried quickly.\n→ 髪がすぐ乾きました。\n\nThe towels are still drying.\n→ タオルはまだ乾いている途中です。\n\nここでは、\n\n何かが自分で乾いた状態になる\n\nので、dry は自動詞です。\n\n並べると違いがよく見えます。\n\nI dried my hair.\n→ 私が髪を乾かしました。\n\nMy hair dried quickly.\n→ 髪がすぐ乾きました。\n\n英語では同じ dry ですが、日本語では、\n\n乾かす\n乾く\n\nと別の形になります。\n\ndry は、衣類などを自然乾燥させる場合にも使います。\n\nLet the shirt dry outside.\n→ シャツを外で乾かしておいて。\n\nhang something out to dry\n→ ～を干して乾かす\n\nという表現もあります。\n\nA: Are the towels ready to put away?\nB: Not yet. They’re still drying.\n\nA：タオル、もうしまえる？\nB：まだ。今乾いてる途中。\n\ndry の中心にあるのは、\n\n「水分がなくなって乾いた状態になる／その状態にする」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "cook",
+        "meanings": [
+          {
+            "meaning": "料理する",
+            "en": "A: Are you cooking tonight?\nB: Yeah. I’m making pasta.",
+            "ja": "A：今夜料理するの？\nB：うん。パスタ作るよ。"
+          },
+          {
+            "meaning": "加熱調理する／火を通す",
+            "en": "A: Is the chicken ready yet?\nB: Not quite. It needs to cook for another five minutes.",
+            "ja": "A：鶏肉、もうできた？\nB：まだ。あと5分くらい火を通さないと。"
+          }
+        ],
+        "wordNote": "cook の中心には、「食べ物に熱を加えて、食べられる状態にする」という感覚があります。\n\n人が料理をするときは、\n\ncook\n→ 料理する\n\nという意味になります。\n\nI cook every day.\n→ 毎日料理します。\n\nAre you cooking tonight?\n→ 今夜料理するの？\n\n何を料理するかを表すこともできます。\n\ncook dinner\n→ 夕食を作る\n\ncook chicken\n→ 鶏肉を調理する\n\ncook rice\n→ ご飯を炊く\n\ncook は、食べ物そのものが加熱されている場合にも使えます。\n\nThe chicken is cooking.\n→ 鶏肉に火が通っているところです。\n\nThe rice is still cooking.\n→ ご飯はまだ炊いている途中です。\n\nここでは、鶏肉やご飯が料理をしているわけではありません。\n\n食べ物が、\n\n加熱される\n→ 火が通る\n→ 食べられる状態へ変化する\n\nという意味で cook が使われています。\n\n違いを並べると分かりやすくなります。\n\nI’m cooking the chicken.\n→ 私が鶏肉を調理しています。\n\nThe chicken is cooking.\n→ 鶏肉に火が通っているところです。\n\n最初は他動詞、後ろは自動詞です。\n\nA: Is the chicken ready yet?\nB: Not quite. It needs to cook for another five minutes.\n\nA：鶏肉、もうできた？\nB：まだ。あと5分くらい火を通さないと。\n\nmake と cook の違いもあります。\n\nmake dinner\n→ 夕食を作る\n\ncook dinner\n→ 加熱調理を含めて夕食を作る\n\nmake は「作る」という広い意味ですが、cook は特に「熱を使った調理」が中心です。\n\nそのため、\n\nmake a sandwich\n\nは自然ですが、加熱しないサンドイッチなら通常、\n\ncook a sandwich\n\nとは言いません。\n\ncook の中心にあるのは、\n\n「熱を加えて、食べ物を食べられる状態へ変える」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "heat",
+        "meanings": [
+          {
+            "meaning": "温める",
+            "en": "A: Is the soup still warm?\nB: Not really. I’ll heat it up.",
+            "ja": "A：スープ、まだ温かい？\nB：あんまり。温め直すよ。"
+          },
+          {
+            "meaning": "温まる／熱くなる",
+            "en": "A: Why isn’t the room warm yet?\nB: Give it a minute. The heater is still heating up.",
+            "ja": "A：なんでまだ部屋暖かくならないの？\nB：もうちょっと待って。ヒーター、まだ温まってる途中だから。"
+          }
+        ],
+        "wordNote": "heat の中心には、「熱を加えて、温度を上げる／温度が上がる」という感覚があります。\n\nまず、何かを温める場合に使います。\n\nheat something\n→ ～を温める\n\nheat the water\n→ 水を温める\n\nheat the soup\n→ スープを温める\n\nHeat the milk gently.\n→ 牛乳をゆっくり温めてください。\n\nここでは、\n\n何かが別のものに熱を加える\n→ その温度を上げる\n\nので、heat は他動詞です。\n\n日常会話では、\n\nheat something up\n→ ～を温める／温め直す\n\nもよく使います。\n\nA: Is the soup still warm?\nB: Not really. I’ll heat it up.\n\nA：スープ、まだ温かい？\nB：あんまり。温め直すよ。\n\n一方、物そのものの温度が上がる場合にも使えます。\n\nThe water is heating up.\n→ 水が温まってきています。\n\nThe engine heats up quickly.\n→ そのエンジンはすぐ熱くなります。\n\nここでは、\n\n物そのものの温度が上がる\n\nので、自動詞です。\n\n並べると違いがよく見えます。\n\nHeat the water.\n→ 水を温めてください。\n\nThe water is heating up.\n→ 水が温まってきています。\n\n日本語では、\n\n温める\n温まる\n\nと形が変わりますが、英語ではどちらも heat を使えます。\n\nheat と warm も似ています。\n\nwarm\n→ 心地よい程度に暖かくする／暖かくなる\n\nheat\n→ 熱を加えて温度を上げる\n\nという違いがあります。\n\nそのため、\n\nwarm your hands\n→ 手を温める\n\nheat the soup\n→ スープを加熱する\n\nのように使い分けることがあります。\n\nA: Why isn’t the room warm yet?\nB: Give it a minute. The heater is still heating up.\n\nA：なんでまだ部屋暖かくならないの？\nB：もうちょっと待って。ヒーター、まだ温まってる途中だから。\n\nheat の中心にあるのは、\n\n「熱を加えて温度を上げる／熱を受けて温度が上がる」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "boil",
+        "meanings": [
+          {
+            "meaning": "ゆでる",
+            "en": "A: How do you want the eggs?\nB: Just boil them for about seven minutes.",
+            "ja": "A：卵、どうする？\nB：7分くらいゆでてくれればいいよ。"
+          },
+          {
+            "meaning": "沸かす／沸騰させる",
+            "en": "A: Should I make some tea?\nB: Sure. I’ll boil some water.",
+            "ja": "A：お茶いれようか？\nB：うん。お湯沸かすよ。"
+          },
+          {
+            "meaning": "沸騰する",
+            "en": "A: Is the water ready yet?\nB: Almost. It’s starting to boil now.",
+            "ja": "A：お湯、もう沸いた？\nB：もう少し。今ちょうど沸き始めたところ。"
+          }
+        ],
+        "wordNote": "boil は、「液体が十分に熱くなって沸騰する／何かを沸騰した状態にする」という感覚を表します。\n\n食べ物をゆでるときによく使います。\n\nboil eggs\n→ 卵をゆでる\n\nboil potatoes\n→ じゃがいもをゆでる\n\nJust boil the eggs for about seven minutes.\n→ 卵を7分くらいゆでてください。\n\nここでは、\n\n水を沸騰させる\n→ その中で食材に火を通す\n\nという流れがあります。\n\n水などを沸かす場合にも使います。\n\nboil water\n→ 水を沸かす\n\nI’ll boil some water for tea.\n→ お茶用のお湯を沸かします。\n\nこの場合は、\n\n誰かが水を沸騰した状態にする\n\nので、boil は他動詞です。\n\n一方、水そのものが沸騰する場合にも、同じ boil を使います。\n\nThe water is starting to boil.\n→ 水が沸騰し始めています。\n\nWater boils at 100°C under standard conditions.\n→ 標準的な条件では、水は100℃で沸騰します。\n\nここでは、\n\n水そのものが沸騰した状態になる\n\nので、自動詞です。\n\n並べると違いが分かりやすくなります。\n\nBoil the water.\n→ 水を沸かしてください。\n\nThe water is boiling.\n→ 水が沸騰しています。\n\n日本語では、\n\n沸かす\n沸く\n\nと形が変わりますが、英語ではどちらも boil を使えます。\n\nboil の中心にあるのは、\n\n「液体が沸騰する／沸騰した状態にする」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "bake",
+        "meanings": [
+          {
+            "meaning": "焼く",
+            "en": "A: What are you making?\nB: I’m baking some cookies for tomorrow.",
+            "ja": "A：何作ってるの？\nB：明日のためにクッキー焼いてるよ。"
+          },
+          {
+            "meaning": "焼ける／焼いている途中である",
+            "en": "A: Is the bread ready?\nB: Not yet. It’s still baking.",
+            "ja": "A：パン、もう焼けた？\nB：まだ。今焼いてる途中。"
+          }
+        ],
+        "wordNote": "bake は、「オーブンなどの乾いた熱を使って、食べ物を焼く」という感覚を表します。\n\nパンやお菓子についてよく使います。\n\nbake bread\n→ パンを焼く\n\nbake cookies\n→ クッキーを焼く\n\nbake a cake\n→ ケーキを焼く\n\nI’m baking some cookies for tomorrow.\n→ 明日のためにクッキーを焼いています。\n\nここでは、\n\n人が食べ物に熱を加えて焼く\n\nので、bake は他動詞です。\n\n一方、食べ物そのものが焼けている途中の場合にも使えます。\n\nThe bread is baking.\n→ パンが焼けているところです。\n\nThe cake is still baking.\n→ ケーキはまだ焼いている途中です。\n\nここでは、\n\nパンやケーキそのものが熱を受けて焼けていく\n\nので、自動詞です。\n\n並べると違いがよく見えます。\n\nI’m baking the bread.\n→ 私がパンを焼いています。\n\nThe bread is baking.\n→ パンが焼けているところです。\n\n日本語では、\n\n焼く\n焼ける\n\nと形が変わりますが、英語ではどちらも bake を使えます。\n\ncook と bake の違いも大切です。\n\ncook\n→ 加熱調理すること全般\n\nbake\n→ オーブンなどの乾いた熱で焼くこと\n\nという違いがあります。\n\nそのため、\n\ncook chicken\n→ 鶏肉を調理する\n\nbake chicken\n→ 鶏肉をオーブンで焼く\n\nのように、bake のほうが調理方法を具体的に表します。\n\nパン、ケーキ、クッキーなどは bake と特に相性のよい食べ物です。\n\nbake の中心にあるのは、\n\n「乾いた熱で食べ物を焼く／食べ物が焼ける」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "prepare",
+        "meanings": [
+          {
+            "meaning": "準備する",
+            "en": "A: Are you ready for tomorrow’s meeting?\nB: Almost. I’m still preparing the slides.",
+            "ja": "A：明日の会議の準備できた？\nB：だいたいね。まだスライドを準備してるところ。"
+          },
+          {
+            "meaning": "用意する／整える",
+            "en": "A: Should we set the table now?\nB: Yeah. I’ll prepare everything while you finish cooking.",
+            "ja": "A：もうテーブルの準備する？\nB：うん。料理を仕上げてる間に全部用意するよ。"
+          }
+        ],
+        "wordNote": "prepare は、「あとで必要になることに備えて、あらかじめ整えておく」という感覚を表します。\n\n何かを直接準備するときは、\n\nprepare something\n→ ～を準備する／用意する\n\nという形を使います。\n\nprepare the slides\n→ スライドを準備する\n\nprepare dinner\n→ 食事を用意する\n\nprepare a report\n→ 報告書を準備する\n\nI’m still preparing the slides.\n→ まだスライドを準備しているところです。\n\n人や物を使える状態に整える場合にも使えます。\n\nprepare everything\n→ 必要なものをすべて用意する\n\nprepare the room\n→ 部屋を使えるように整える\n\nI’ll prepare everything while you finish cooking.\n→ 料理を仕上げている間に、必要なものを全部用意します。\n\n一方、ある出来事に備えるときは、\n\nprepare for something\n→ ～に備える\n\nという形を使います。\n\nprepare for an exam\n→ 試験に備える\n\nprepare for a meeting\n→ 会議の準備をする\n\nWe need to prepare for tomorrow’s presentation.\n→ 明日のプレゼンに備える必要があります。\n\n行動する準備を表す場合は、\n\nprepare to do something\n→ ～する準備をする\n\nという形もあります。\n\nThe team is preparing to launch the new service.\n→ チームは新しいサービスを開始する準備をしています。\n\nprepare は、\n\n物を準備する\n→ 場所を整える\n→ 出来事に備える\n→ 行動する準備をする\n\nと使われます。\n\n中心にあるのは、\n\n「あとで必要になることを見越して、先に整えておく」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "review",
+        "meanings": [
+          {
+            "meaning": "復習する",
+            "en": "A: Did you review the vocabulary before the quiz?\nB: Yeah. I went through it again this morning.",
+            "ja": "A：小テストの前に単語復習した？\nB：うん。今朝もう一回見直したよ。"
+          },
+          {
+            "meaning": "見直す／検討する",
+            "en": "A: Can you send this report today?\nB: Sure. I just want to review it one more time first.",
+            "ja": "A：この報告書、今日送れる？\nB：うん。その前にもう一度見直したいんだ。"
+          }
+        ],
+        "wordNote": "review は、「一度見た内容をもう一度見て、確認・検討する」という感覚を表します。\n\n学校では、\n\nreview vocabulary\n→ 単語を復習する\n\nreview a lesson\n→ 授業内容を復習する\n\nという意味でよく使います。\n\nDid you review the vocabulary before the quiz?\n→ 小テストの前に単語を復習しましたか？\n\nここでは、\n\nすでに学んだ内容をもう一度見る\n→ 記憶や理解を確認する\n\nという流れです。\n\n仕事では、「復習する」より「見直す／検討する」という意味で非常によく使います。\n\nreview a report\n→ 報告書を見直す\n\nreview a contract\n→ 契約書を検討する\n\nreview a plan\n→ 計画を見直す\n\nI want to review the report one more time before I send it.\n→ 送る前に、その報告書をもう一度見直したいです。\n\nここでは、\n\n内容を読み直す\n→ 間違いや問題がないか確認する\n→ 必要なら修正や判断をする\n\nという感覚です。\n\nreview は、商品や映画などを評価する意味でも使えます。\n\nreview a product\n→ 商品を評価する／レビューする\n\nreview a movie\n→ 映画を批評する／レビューする\n\nただし、\n\na review\n→ レビュー／評価記事\n\nのように、「レビューそのもの」を表す場合は名詞です。\n\nたとえば、\n\nI read a review of the restaurant.\n→ そのレストランのレビューを読みました。\n\nShe reviewed the restaurant online.\n→ 彼女はそのレストランをオンラインでレビューしました。\n\nのように、名詞と動詞で役割が変わります。\n\nreview の中心にあるのは、\n\n「一度ある内容を見たあと、もう一度見て確認・検討・評価する」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "submit",
+        "meanings": [
+          {
+            "meaning": "提出する",
+            "en": "A: Have you submitted the assignment yet?\nB: Not yet. I’m checking it one last time.",
+            "ja": "A：課題もう提出した？\nB：まだ。最後にもう一回確認してる。"
+          },
+          {
+            "meaning": "送信する／申請する",
+            "en": "A: Why can’t I finish the application?\nB: You need to fill in this field before you submit it.",
+            "ja": "A：なんで申請を完了できないんだろう？\nB：送信する前にこの欄を入力しないと。"
+          }
+        ],
+        "wordNote": "submit は、「書類・課題・申請などを、正式な相手やシステムへ差し出す」という感覚を表します。\n\n学校や仕事では、\n\nsubmit an assignment\n→ 課題を提出する\n\nsubmit a report\n→ 報告書を提出する\n\nsubmit a document\n→ 書類を提出する\n\nという形でよく使います。\n\nHave you submitted the assignment yet?\n→ 課題はもう提出しましたか？\n\n紙の書類だけでなく、オンライン上でも使います。\n\nsubmit a form\n→ フォームを送信する／提出する\n\nsubmit an application\n→ 申請書を提出する／申請する\n\nsubmit a request\n→ 申請・依頼を送る\n\nYou need to fill in this field before you submit the form.\n→ フォームを送信する前に、この欄を入力する必要があります。\n\nウェブサイトの\n\nSubmit\n\nというボタンも、この意味です。\n\n単に send と言う場合より、\n\n決められた相手・場所・システムへ正式に提出する\n\nという感覚があります。\n\nたとえば、\n\nsend an email\n→ メールを送る\n\nsubmit an application\n→ 正式に申請書を提出する\n\nという違いです。\n\nsubmit には、\n\nsubmit to something\n→ ～に従う／屈する\n\nという意味もありますが、日常の学校・仕事・オンライン手続きでは、\n\n「正式に提出する／送信する」\n\nという使い方が特に重要です。\n\nsubmit の中心にあるのは、\n\n「必要な相手や仕組みに、正式な形で差し出す」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "teach",
+        "meanings": [
+          {
+            "meaning": "教える",
+            "en": "A: Can you teach me how to use this camera?\nB: Sure. It’s easier than it looks.",
+            "ja": "A：このカメラの使い方、教えてくれる？\nB：もちろん。見た目より簡単だよ。"
+          }
+        ],
+        "wordNote": "teach は、「知識・技能・やり方などを、人ができるようになるよう伝える」という感覚を表します。\n\n基本は、\n\nteach someone something\n→ 人に何かを教える\n\nという形です。\n\nShe teaches English.\n→ 彼女は英語を教えています。\n\nShe taught me English.\n→ 彼女は私に英語を教えてくれました。\n\n人にやり方を教えるときは、\n\nteach someone how to do something\n→ 人に～のやり方を教える\n\nという形をよく使います。\n\nCan you teach me how to use this camera?\n→ このカメラの使い方を教えてくれる？\n\nMy father taught me how to cook.\n→ 父が料理の仕方を教えてくれました。\n\nまた、\n\nteach someone to do something\n→ 人に～することを教える\n\nという形もあります。\n\nShe taught her son to swim.\n→ 彼女は息子に泳ぎ方を教えました。\n\nhow to を使う形は「やり方」に注目し、to do を使う形は「その行動ができるように教える」という感覚になります。\n\nteach は、先生だけが使う動詞ではありません。\n\nExperience taught me to be careful.\n→ 経験から、慎重にすることを学びました。\n\nThat mistake taught me an important lesson.\n→ その失敗から大切なことを学びました。\n\nこのように、\n\n経験\n失敗\n出来事\n\nなどが、人に何かを学ばせる場合にも teach を使えます。\n\nteach の中心にあるのは、\n\n「知識や技能を相手に伝え、相手が分かる・できる状態へ導く」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "study",
+        "meanings": [
+          {
+            "meaning": "勉強する",
+            "en": "A: Are you studying for tomorrow’s test?\nB: Yeah. I still have two chapters to review.",
+            "ja": "A：明日のテストの勉強してる？\nB：うん。まだ2章復習しないと。"
+          },
+          {
+            "meaning": "詳しく調べる／研究する",
+            "en": "A: Why are they collecting water samples from the lake?\nB: They’re studying how pollution affects the ecosystem.",
+            "ja": "A：どうして湖から水のサンプルを集めてるの？\nB：汚染が生態系にどう影響するか調べてるんだよ。"
+          }
+        ],
+        "wordNote": "study は、「ある対象に注意を向けて、詳しく学ぶ／調べる」という感覚を表します。\n\n学校では、\n\nstudy English\n→ 英語を勉強する\n\nstudy math\n→ 数学を勉強する\n\nstudy for a test\n→ テスト勉強をする\n\nという意味でよく使います。\n\nA: Are you studying for tomorrow’s test?\nB: Yeah. I still have two chapters to review.\n\nA：明日のテストの勉強してる？\nB：うん。まだ2章復習しないと。\n\nここでは、\n\n知識を身につけるために学ぶ\n\nという感覚です。\n\nstudy は、対象を詳しく調べたり研究したりするときにも使います。\n\nstudy the data\n→ データを詳しく調べる\n\nstudy animal behavior\n→ 動物の行動を研究する\n\nstudy the effects of pollution\n→ 汚染の影響を調べる\n\nThey’re studying how pollution affects the ecosystem.\n→ 彼らは汚染が生態系にどう影響するか調べています。\n\nこの場合は、\n\n覚えるために勉強する\n\nというより、\n\n対象をよく見る\n→ 情報を集める\n→ 仕組みや傾向を理解する\n\nという流れです。\n\nstudy と learn は似ていますが、\n\nstudy\n→ 学ぶための行為・過程に注目する\n\nlearn\n→ その結果、知識や技能を身につける\n\nという違いがあります。\n\nたとえば、\n\nI studied French for three years.\n→ 3年間フランス語を勉強しました。\n\nI learned a lot of French.\n→ フランス語をたくさん身につけました。\n\nのように使い分けられます。\n\nstudy の中心にあるのは、\n\n「ある対象に注意を向けて、詳しく学ぶ／調べる」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "explain",
+        "meanings": [
+          {
+            "meaning": "説明する",
+            "en": "A: I don’t understand this part.\nB: I can explain it to you.",
+            "ja": "A：この部分が分からない。\nB：説明するよ。"
+          }
+        ],
+        "wordNote": "explain は、「分からないことや理由を、相手が理解できるように明らかにする」という感覚を表します。\n\n基本は、\n\nexplain something\n→ 何かを説明する\n\nです。\n\nCan you explain this rule?\n→ このルールを説明してくれる？\n\nI can explain it.\n→ 説明できます。\n\n人に説明するときは、\n\nexplain something to someone\n→ 人に何かを説明する\n\nという形を使います。\n\nI can explain it to you.\n→ あなたに説明するよ。\n\nShe explained the problem to us.\n→ 彼女は私たちにその問題を説明しました。\n\nここは特に大切です。\n\n英語では、\n\nexplain this to me\n→ これを私に説明する\n\nとは言えますが、\n\nexplain me this\n\nとは通常言いません。\n\nteach では、\n\nteach me English\n\nのように、人をすぐ後ろに置けます。\n\n一方、explain では、\n\nexplain English to me\n\nのように、\n\n説明する内容\n→ to\n→ 説明を受ける人\n\nという形になります。\n\nまた、explain は「理由が分かるようにする」という意味でも使います。\n\nThat explains it.\n→ なるほど、それで説明がつきます。\n\nThat might explain why she left early.\n→ それなら、彼女が早く帰った理由も説明できるかもしれません。\n\nCan you explain why this happened?\n→ どうしてこれが起きたのか説明できますか？\n\nこの場合は、\n\n原因や理由が分からない\n→ 情報によって筋道が見える\n→ 納得できる\n\nという流れです。\n\nexplain の中心にあるのは、\n\n「分からないものを、相手が理解できる形にほどいて明らかにする」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "discuss",
+        "meanings": [
+          {
+            "meaning": "話し合う",
+            "en": "A: Have you talked to Ken about the schedule?\nB: Not yet. We’re going to discuss it tomorrow.",
+            "ja": "A：スケジュールのこと、ケンと話した？\nB：まだ。明日話し合う予定だよ。"
+          },
+          {
+            "meaning": "検討する／議論する",
+            "en": "A: Have you decided which plan to use?\nB: Not yet. We’re still discussing the options.",
+            "ja": "A：どの案にするか決まった？\nB：まだ。今いくつかの案を検討してるところ。"
+          }
+        ],
+        "wordNote": "discuss は、「ある話題について、考えや情報を出し合って話す」という感覚を表します。\n\n基本は、\n\ndiscuss something\n→ ～について話し合う／議論する\n\nという形です。\n\ndiscuss the problem\n→ 問題について話し合う\n\ndiscuss the plan\n→ 計画について話し合う\n\ndiscuss the options\n→ 選択肢を検討する\n\nA: Have you talked to Ken about the schedule?\nB: Not yet. We’re going to discuss it tomorrow.\n\nA：スケジュールのこと、ケンと話した？\nB：まだ。明日話し合う予定だよ。\n\nここで大切なのは、discuss 自体に「～について話す」という意味が含まれていることです。\n\nそのため、\n\ndiscuss the problem\n→ 問題について話し合う\n\nと言い、\n\ndiscuss about the problem\n\nとは通常言いません。\n\n一方、\n\ntalk about the problem\n→ 問題について話す\n\nでは about が必要です。\n\n並べると違いがよく見えます。\n\ndiscuss the problem\n→ 問題について話し合う\n\ntalk about the problem\n→ 問題について話す\n\ndiscuss は、単に会話するというより、\n\n意見を出す\n→ 内容を検討する\n→ 判断や結論へ近づく\n\nという感覚を持つことがあります。\n\nそのため、仕事では、\n\ndiscuss the options\n→ 選択肢を検討する\n\ndiscuss the proposal\n→ 提案について検討する\n\ndiscuss what to do next\n→ 次に何をするか話し合う\n\nのようによく使われます。\n\nA: Have you decided which plan to use?\nB: Not yet. We’re still discussing the options.\n\nA：どの案にするか決まった？\nB：まだ。今いくつかの案を検討してるところ。\n\ndiscuss の中心にあるのは、\n\n「ある話題を取り上げ、考えや情報を出し合いながら検討する」\n\nという感覚です。"
+      },
+     
+     
+     
     ]
 
 
