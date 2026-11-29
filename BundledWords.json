@@ -1498,7 +1498,7 @@
   },
   {
     "word": "study",
-    "meaning": "詳しく調べる／研究する"
+    "meaning": "詳しく調べる／研究する",
     "pos": "verb"
   },
   {
@@ -8246,6 +8246,7 @@
   
  
  
+ 
   
   
   
@@ -8716,8 +8717,28 @@
     "pos": "adv"
   },
   {
+    "word": "just",
+    "meaning": "たった今／〜したばかり",
+    "pos": "adv"
+  },
+  {
+    "word": "just",
+    "meaning": "ただ／単に",
+    "pos": "adv"
+  },
+  {
+    "word": "just",
+    "meaning": "ほんの／わずか",
+    "pos": "adv"
+  },
+  {
     "word": "still",
     "meaning": "まだ",
+    "pos": "adv"
+  },
+  {
+    "word": "still",
+    "meaning": "それでも／それにもかかわらず",
     "pos": "adv"
   },
   {
@@ -8738,6 +8759,11 @@
   {
     "word": "yet",
     "meaning": "まだ",
+    "pos": "adv"
+  },
+  {
+    "word": "yet",
+    "meaning": "もう",
     "pos": "adv"
   },
   {
@@ -8977,6 +9003,31 @@
   {
     "word": "eventually",
     "meaning": "最終的には／結局は",
+    "pos": "adv"
+  },
+  {
+    "word": "simply",
+    "meaning": "単に／ただ",
+    "pos": "adv"
+  },
+  {
+    "word": "simply",
+    "meaning": "簡単に／分かりやすく",
+    "pos": "adv"
+  },
+  {
+    "word": "simply",
+    "meaning": "まったく／本当に",
+    "pos": "adv"
+  },
+  {
+    "word": "actually",
+    "meaning": "実は／実際は",
+    "pos": "adv"
+  },
+  {
+    "word": "actually",
+    "meaning": "実際に／本当に",
     "pos": "adv"
   },
   

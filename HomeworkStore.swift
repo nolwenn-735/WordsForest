@@ -455,13 +455,12 @@ final class HomeworkStore: ObservableObject {
 
         return true
     }
-    
+
     private func migrateIfNeeded() {
 
-        // ---------------------------------------------------------
-        // 1. 旧 is / are / was / were → 正式な be へ移行
-        // ---------------------------------------------------------
-
+            // ---------------------------------------------------------
+            // 1. 旧 is / are / was / were → 正式な be へ移行
+            // ---------------------------------------------------------
         migrateLegacyBeFormsToBaseVerbIfNeeded()
 
 
