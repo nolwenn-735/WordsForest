@@ -8461,6 +8461,11 @@
     "pos": "adv"
   },
   {
+    "word": "somewhere",
+    "meaning": "どこかに／どこかへ",
+    "pos": "adv"
+  },
+  {
     "word": "inside",
     "meaning": "中で",
     "pos": "adv"
@@ -8517,6 +8522,11 @@
     "pos": "adv"
   },
   {
+    "word": "anywhere",
+    "meaning": "どこかに／どこへも",
+    "pos": "adv"
+  },
+  {
     "word": "already",
     "meaning": "すでに",
     "pos": "adv"
@@ -8524,6 +8534,11 @@
   {
     "word": "certainly",
     "meaning": "確かに",
+    "pos": "adv"
+  },
+  {
+    "word": "certainly",
+    "meaning": "もちろん／承知しました",
     "pos": "adv"
   },
   {
@@ -8556,9 +8571,15 @@
     "meaning": "突然",
     "pos": "adv"
   },
+  
   {
     "word": "upstairs",
     "meaning": "上の階で",
+    "pos": "adv"
+  },
+  {
+    "word": "upstairs",
+    "meaning": "上の階へ",
     "pos": "adv"
   },
   {
@@ -8652,6 +8673,11 @@
     "pos": "adv"
   },
   {
+    "word": "directly",
+    "meaning": "まっすぐ／直接～へ",
+    "pos": "adv"
+  },
+  {
     "word": "especially",
     "meaning": "特に",
     "pos": "adv"
@@ -8684,6 +8710,11 @@
   {
     "word": "downstairs",
     "meaning": "下の階で",
+    "pos": "adv"
+  },
+  {
+    "word": "downstairs",
+    "meaning": "下の階へ",
     "pos": "adv"
   },
   {
@@ -8777,6 +8808,11 @@
     "pos": "adv"
   },
   {
+    "word": "downtown",
+    "meaning": "街中で／中心街で",
+    "pos": "adv"
+  },
+  {
     "word": "east",
     "meaning": "東へ",
     "pos": "adv"
@@ -8784,6 +8820,11 @@
   {
     "word": "home",
     "meaning": "家へ",
+    "pos": "adv"
+  },
+  {
+    "word": "home",
+    "meaning": "家に／家で",
     "pos": "adv"
   },
   {
@@ -8866,6 +8907,11 @@
     "pos": "adv"
   },
   {
+    "word": "overnight",
+    "meaning": "一晩／夜通し",
+    "pos": "adv"
+  },
+  {
     "word": "enough",
     "meaning": "十分に",
     "pos": "adv"
@@ -8905,6 +8951,7 @@
     "meaning": "もっと／さらに",
     "pos": "adv"
   },
+  
   {
     "word": "most",
     "meaning": "最も／いちばん",
