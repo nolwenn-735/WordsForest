@@ -885,6 +885,7 @@ private extension View {
 
 // MARK: - MyCollection / LearnedBox ルート
 private struct MyCollectionRootView: View {
+    @Environment(\.dismiss) private var dismiss
     @State private var refreshID = UUID()
 
     var body: some View {
@@ -900,17 +901,23 @@ private struct MyCollectionRootView: View {
                     accent: .pink,
                     background: Color(.systemBackground),
                     animalName: "mycol_flowers",
-                    perRowAccent: true   // 行ごとに品詞色
+                    onDataChanged: {
+                        refreshID = UUID()
+                    },
+                    onBack: {
+                        dismiss()
+                    },
+                    perRowAccent: true,
+                    alphabetJumpEnabled: true
                 )
                 .id(refreshID)
             }
         }
-        .navigationTitle("My Collection")
     }
 }
-
 // 覚えたBOX ルート
 private struct LearnedBoxRootView: View {
+    @Environment(\.dismiss) private var dismiss
     @State private var refreshID = UUID()
 
     var body: some View {
@@ -926,15 +933,20 @@ private struct LearnedBoxRootView: View {
                     accent: .green,
                     background: Color(.systemBackground),
                     animalName: "mycol_berry",
-                    perRowAccent: true
+                    onDataChanged: {
+                        refreshID = UUID()
+                    },
+                    onBack: {
+                        dismiss()
+                    },
+                    perRowAccent: true,
+                    alphabetJumpEnabled: true
                 )
                 .id(refreshID)
             }
         }
-        .navigationTitle("覚えたBOX")
     }
 }
-
 // MARK: - 検索ロジック
 
 func searchAllCards(query q: String) -> [WordCard] {

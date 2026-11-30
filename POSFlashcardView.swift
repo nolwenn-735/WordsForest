@@ -278,34 +278,53 @@ struct POSFlashcardView: View {
             .frame(height: 44)
             .accessibilityLabel("英語と日本語を反転")
 
-            // 品詞名は操作ではなく見出し。3文字分の席を必ず確保する。
-            Text(title)
-                .font(.system(size: 16, weight: .semibold))
-                .lineLimit(1)
-                .fixedSize(horizontal: true, vertical: false)
-                .layoutPriority(10)
-                .frame(minWidth: 46)
+            // My Collection / 覚えたBOX は、タイトルを少し大きくして
+            // A–Z を右側へ離して配置する。
+            if onAdd == nil && onHome == nil {
+                Text(title)
+                    .font(.system(size: 19, weight: .semibold))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.82)
+                    .layoutPriority(10)
+                    .frame(width: 150, alignment: .leading)
 
-            AlphabetJumpControl(
-                words: visibleCardsForJump.map { $0.word }
-            ) { letter in
-                jumpToInitial(letter, proxy: proxy)
-            }
-
-            Spacer(minLength: 0)
-
-            if let onHome {
-                Button {
-                    onHome()
-                } label: {
-                    Text("ホームへ🏠")
-                        .font(.system(size: 14, weight: .medium))
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.78)
+                AlphabetJumpControl(
+                    words: visibleCardsForJump.map { $0.word }
+                ) { letter in
+                    jumpToInitial(letter, proxy: proxy)
                 }
-                .modifier(CompactGlassCapsuleButton())
-                .frame(height: 44)
-                .accessibilityLabel("ホームへ")
+
+                Spacer(minLength: 0)
+            } else {
+                // 品詞ページは現在の配置を維持する。
+                Text(title)
+                    .font(.system(size: 16, weight: .semibold))
+                    .lineLimit(1)
+                    .fixedSize(horizontal: true, vertical: false)
+                    .layoutPriority(10)
+                    .frame(minWidth: 46)
+
+                AlphabetJumpControl(
+                    words: visibleCardsForJump.map { $0.word }
+                ) { letter in
+                    jumpToInitial(letter, proxy: proxy)
+                }
+
+                Spacer(minLength: 0)
+
+                if let onHome {
+                    Button {
+                        onHome()
+                    } label: {
+                        Text("ホームへ🏠")
+                            .font(.system(size: 14, weight: .medium))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.78)
+                    }
+                    .modifier(CompactGlassCapsuleButton())
+                    .frame(height: 44)
+                    .accessibilityLabel("ホームへ")
+                }
             }
         }
         .padding(.horizontal, 8)
