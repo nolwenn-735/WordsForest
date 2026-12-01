@@ -9315,7 +9315,725 @@
           ],
           "wordNote": "overnight は、「夜の間ずっと／一晩にわたって」という感覚を表します。\n\n一つめは、\n\novernight\n→ 一晩で\n\nという使い方です。\n\nThe temperature dropped overnight.\n→ 気温が一晩で下がりました。\n\nThe situation didn’t change overnight.\n→ 状況が一晩で変わったわけではありません。\n\n二つめは、\n\novernight\n→ 一晩／夜通し\n\nという使い方です。\n\nWe’re staying overnight in Osaka.\n→ 大阪に一泊します。\n\nLeave the clothes to dry overnight.\n→ 服を一晩そのまま乾かしておいてください。\n\nstay overnight は、\n\n→ 一泊する\n\nという非常によく使う表現です。\n\novernight は、文字どおり夜を越す場合だけでなく、\n\nan overnight success\n→ 一夜にして成功したもの\n\nのように、非常に短い期間で起こったことを表す場合もあります。\n\novernight の中心にあるのは、「一晩という時間を通して」という感覚です。"
         },
- 
+        {
+          "pos": "adverb",
+          "word": "slowly",
+          "meanings": [
+            {
+              "meaning": "ゆっくり",
+              "en": "A: Can you say that again?\nB: Sure. I’ll speak more slowly this time.",
+              "ja": "A：もう一回言ってくれる？\nB：もちろん。今度はもう少しゆっくり話すね。"
+            }
+          ],
+          "wordNote": "slowly は、「動作や変化が速くなく、ゆっくり進む」という意味を表します。\n\nspeak slowly\n→ ゆっくり話す\n\nwalk slowly\n→ ゆっくり歩く\n\nchange slowly\n→ ゆっくり変化する\n\nのように使います。\n\nPlease speak more slowly.\n→ もう少しゆっくり話してください。\n\nThe traffic was moving slowly.\n→ 車の流れはゆっくり進んでいました。\n\nslowly は、動作そのものの速さが遅いことを表します。\n\nslow と比べると、\n\na slow train\n→ 遅い電車\n\nの slow は形容詞ですが、\n\nThe train is moving slowly.\n→ 電車はゆっくり動いています。\n\nの slowly は副詞です。\n\nまた、\n\nslow down\n→ 速度を落とす／ゆっくりする\n\nという表現もよく使います。\n\nCould you slow down a little?\n→ もう少しゆっくりしてもらえますか？\n\nslowly の中心にあるのは、「物事が速く進まず、時間をかけて動く」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "quickly",
+          "meanings": [
+            {
+              "meaning": "素早く",
+              "en": "A: Can you check this before the meeting?\nB: Sure. I’ll look at it quickly.",
+              "ja": "A：会議の前にこれ確認できる？\nB：うん。さっと見ておくよ。"
+            }
+          ],
+          "wordNote": "quickly は、「短い時間で、素早く動作をする」という意味を表します。\n\nanswer quickly\n→ 素早く答える\n\nfinish quickly\n→ すぐに終える\n\nlook quickly\n→ さっと見る\n\nのように使います。\n\nI’ll look at it quickly.\n→ さっと見ておきます。\n\nShe quickly found the mistake.\n→ 彼女はすぐに間違いを見つけました。\n\nquickly は、動作にかかる時間が短いことに焦点があります。\n\nfast と意味が近いですが、\n\nfast\n→ 動きや速度そのものが速い\n\nquickly\n→ 動作を短い時間で行う\n\nという違いがあります。\n\nHe runs fast.\n→ 彼は速く走ります。\n\nHe quickly opened the door.\n→ 彼はすぐにドアを開けました。\n\nquickly の中心にあるのは、「時間をあまりかけずに動作を終える」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "fast",
+          "meanings": [
+            {
+              "meaning": "速く",
+              "en": "A: How fast does this train go?\nB: Pretty fast once it leaves the city.",
+              "ja": "A：この電車、どのくらい速く走るの？\nB：市街地を出るとかなり速いよ。"
+            }
+          ],
+          "wordNote": "fast は、副詞として「速く」という意味を表します。\n\nrun fast\n→ 速く走る\n\ndrive fast\n→ 速く運転する\n\nmove fast\n→ 速く動く\n\nのように使います。\n\nThis train goes very fast.\n→ この電車はとても速く走ります。\n\nDon’t drive too fast.\n→ あまり速く運転しないでください。\n\nfast は、形容詞としても副詞としても同じ形を使います。\n\na fast train\n→ 速い電車\n\nThe train goes fast.\n→ その電車は速く走ります。\n\nそのため、\n\nfastly\n\nとは通常言いません。\n\nquickly と比べると、\n\nfast\n→ 速度そのものが速い\n\nquickly\n→ 短い時間で動作をする\n\nという違いがあります。\n\nShe walks fast.\n→ 彼女は歩く速度が速いです。\n\nShe quickly packed her bag.\n→ 彼女は素早くバッグに荷物を詰めました。\n\nfast の中心にあるのは、「動きや進み方の速度が高い」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "carefully",
+          "meanings": [
+            {
+              "meaning": "注意深く",
+              "en": "A: This box has glasses in it.\nB: Okay. I’ll carry it carefully.",
+              "ja": "A：この箱、グラス入ってるよ。\nB：わかった。気をつけて運ぶね。"
+            }
+          ],
+          "wordNote": "carefully は、「注意を払いながら、慎重に行動する」という意味を表します。\n\nread carefully\n→ 注意深く読む\n\ncheck carefully\n→ よく確認する\n\ncarry something carefully\n→ 気をつけて運ぶ\n\nのように使います。\n\nI’ll carry the box carefully.\n→ 箱を気をつけて運びます。\n\nPlease read the instructions carefully.\n→ 説明をよく読んでください。\n\ncarefully は、日本語ではいつも「注意深く」と訳すとは限りません。\n\nDrive carefully.\n→ 気をつけて運転してね。\n\nHandle it carefully.\n→ 丁寧に扱ってください。\n\nのように、文脈によって「気をつけて」「慎重に」「丁寧に」などと訳すと自然です。\n\nsafely と比べると、\n\ncarefully\n→ 行動のしかたに注意する\n\nsafely\n→ 安全な状態や結果になる\n\nという違いがあります。\n\ncarefully の中心にあるのは、「失敗や問題が起きないように注意を向けながら行動する」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "safely",
+          "meanings": [
+            {
+              "meaning": "安全に",
+              "en": "A: Did everyone get home safely?\nB: Yeah, I just heard from the last person.",
+              "ja": "A：みんな無事に家に着いた？\nB：うん、最後の人から今連絡きたよ。"
+            }
+          ],
+          "wordNote": "safely は、「危険や問題なく、安全な状態で」という意味を表します。\n\narrive safely\n→ 無事に到着する\n\nget home safely\n→ 無事に家に着く\n\ntravel safely\n→ 安全に移動する\n\nのように使います。\n\nDid everyone get home safely?\n→ みんな無事に家に着きましたか？\n\nThe package arrived safely.\n→ 荷物は無事に届きました。\n\nsafely は、日本語では「安全に」だけでなく、「無事に」と訳すことも非常に多い語です。\n\ncarefully と意味が近い場面もありますが、役割は少し違います。\n\nDrive carefully.\n→ 気をつけて運転してください。\n\nGet home safely.\n→ 無事に家に帰ってください。\n\ncarefully は「どう行動するか」に注目し、safely は「安全な状態や結果」に注目します。\n\nそのため、\n\ncarefully\n→ 注意して行動する\n\nsafely\n→ 危険なく終える／無事である\n\nと考えると分かりやすくなります。\n\nsafely の中心にあるのは、「危険や損傷を避けて、安全な状態を保つ」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "aloud",
+          "meanings": [
+            {
+              "meaning": "声に出して",
+              "en": "A: Should I read this part silently?\nB: No, read it aloud so everyone can hear.",
+              "ja": "A：ここ、黙読するの？\nB：ううん、みんなに聞こえるように声に出して読んで。"
+            }
+          ],
+          "wordNote": "aloud は、「頭の中だけではなく、実際に声に出して」という意味を表します。\n\nread aloud\n→ 声に出して読む\n\nsay something aloud\n→ 何かを声に出して言う\n\nthink aloud\n→ 考えていることを声に出して言う\n\nのように使います。\n\nPlease read the sentence aloud.\n→ その文を声に出して読んでください。\n\nI didn’t mean to say that aloud.\n→ それを声に出して言うつもりはありませんでした。\n\naloud で大切なのは、「声の大きさ」ではなく、「実際に声を出すこと」です。\n\nloudly と比べると、\n\naloud\n→ 声に出して\n\nloudly\n→ 大きな声・大きな音で\n\nという違いがあります。\n\nRead it aloud.\n→ 声に出して読んで。\n\nRead it loudly.\n→ 大きな声で読んで。\n\nこの二つは似ていますが、意味は同じではありません。\n\nYou can read aloud without reading loudly.\n→ 大声でなくても、声に出して読むことはできます。\n\naloud の中心にあるのは、「心の中だけで終わらせず、音声として外に出す」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "loudly",
+          "meanings": [
+            {
+              "meaning": "大声で",
+              "en": "A: Why is Ethan speaking so loudly?\nB: The music is too loud for him to hear us.",
+              "ja": "A：イーサン、なんであんな大声で話してるの？\nB：音楽が大きすぎて、こっちの声が聞こえないんだよ。"
+            }
+          ],
+          "wordNote": "loudly は、「大きな声や大きな音で」という意味を表します。\n\nspeak loudly\n→ 大声で話す\n\nlaugh loudly\n→ 大きな声で笑う\n\nring loudly\n→ 大きな音で鳴る\n\nのように使います。\n\nWhy are you speaking so loudly?\n→ どうしてそんなに大声で話しているの？\n\nThe alarm rang loudly.\n→ アラームが大きな音で鳴りました。\n\nloudly は、音量が大きいことに注目する語です。\n\naloud と比べると、\n\naloud\n→ 声に出して\n\nloudly\n→ 大きな声で／大きな音で\n\nという違いがあります。\n\nYou can read aloud without reading loudly.\n→ 大声でなくても、声に出して読むことはできます。\n\nつまり、aloud は「声を出すかどうか」、loudly は「その音がどのくらい大きいか」を表します。\n\nloudly の中心にあるのは、「音量が大きく、周囲にはっきり聞こえる」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "quietly",
+          "meanings": [
+            {
+              "meaning": "静かに",
+              "en": "A: The baby finally fell asleep.\nB: Okay, I’ll close the door quietly.",
+              "ja": "A：赤ちゃん、やっと寝たよ。\nB：わかった。静かにドア閉めるね。"
+            }
+          ],
+          "wordNote": "quietly は、「音を抑えて、静かに行動する」という意味を表します。\n\nspeak quietly\n→ 静かな声で話す\n\nclose the door quietly\n→ 静かにドアを閉める\n\nwalk quietly\n→ 静かに歩く\n\nのように使います。\n\nI’ll close the door quietly.\n→ 静かにドアを閉めます。\n\nThey were talking quietly in the library.\n→ 彼らは図書館で静かに話していました。\n\nquietly は、必ずしも完全に音がないことを意味しません。\n\n「騒がしくしないようにする」「音量を抑える」という感覚です。\n\nsilently と比べると、\n\nquietly\n→ 音を抑えて静かに\n\nsilently\n→ 音を立てずに／無言で\n\nという違いがあります。\n\nShe spoke quietly.\n→ 彼女は小さな声で話しました。\n\nShe sat silently.\n→ 彼女は黙って座っていました。\n\nquietly の中心にあるのは、「周囲を乱さない程度に音や動きを抑える」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "silently",
+          "meanings": [
+            {
+              "meaning": "静かに",
+              "en": "A: Did anyone say anything during the announcement?\nB: No, everyone listened silently.",
+              "ja": "A：アナウンスの間、誰か何か話してた？\nB：ううん、みんな黙って聞いてたよ。"
+            }
+          ],
+          "wordNote": "silently は、「音を立てずに、または何も言わずに」という意味を表します。\n\nsit silently\n→ 黙って座る\n\nlisten silently\n→ 黙って聞く\n\nmove silently\n→ 音を立てずに動く\n\nのように使います。\n\nEveryone listened silently.\n→ みんな黙って聞いていました。\n\nShe walked silently into the room.\n→ 彼女は音を立てずに部屋へ入りました。\n\nsilently は、人について使うと「無言で」という意味になることがよくあります。\n\nquietly と比べると、\n\nquietly\n→ 音を小さくする／静かにする\n\nsilently\n→ 音を出さない／何も言わない\n\nという違いがあります。\n\nThey talked quietly.\n→ 彼らは小さな声で話しました。\n\nThey waited silently.\n→ 彼らは黙って待っていました。\n\nつまり quietly なら会話をしていることもありますが、silently では「声を出さない」という意味になることがあります。\n\nsilently の中心にあるのは、「音や言葉が表に出ない」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "clearly",
+          "meanings": [
+            {
+              "meaning": "はっきりと",
+              "en": "A: Could you explain that part again?\nB: Sure. I’ll explain it more clearly.",
+              "ja": "A：その部分、もう一度説明してくれる？\nB：もちろん。今度はもっと分かりやすく説明するね。"
+            }
+          ],
+          "wordNote": "clearly は、「ぼやけたり曖昧だったりせず、はっきりと」という意味を表します。\n\nspeak clearly\n→ はっきり話す\n\nexplain clearly\n→ 分かりやすく説明する\n\nsee clearly\n→ はっきり見える\n\nのように使います。\n\nPlease speak clearly.\n→ はっきり話してください。\n\nCould you explain that more clearly?\n→ それをもう少し分かりやすく説明してもらえますか？\n\nclearly は、声や見え方だけでなく、内容や考えが明確であることにも使えます。\n\nI can clearly see the mountains from here.\n→ ここから山がはっきり見えます。\n\nThe instructions clearly explain what to do.\n→ その説明には何をすればよいかが明確に書かれています。\n\nまた、\n\nClearly, something went wrong.\n→ 明らかに、何か問題が起きました。\n\nのように、「明らかに」という意味で文全体にかかることもあります。\n\nclearly の中心にあるのは、「見え方・聞こえ方・意味などに曖昧さがなく、理解しやすい」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "calmly",
+          "meanings": [
+            {
+              "meaning": "落ち着いて",
+              "en": "A: What did Mia do when the alarm went off?\nB: She calmly told everyone where to go.",
+              "ja": "A：警報が鳴ったとき、ミアどうしたの？\nB：落ち着いて、みんなにどこへ行けばいいか伝えてたよ。"
+            }
+          ],
+          "wordNote": "calmly は、「慌てたり感情的になったりせず、落ち着いた態度で」という意味を表します。\n\nspeak calmly\n→ 落ち着いて話す\n\nrespond calmly\n→ 冷静に答える\n\nhandle something calmly\n→ 落ち着いて対処する\n\nのように使います。\n\nShe calmly told everyone where to go.\n→ 彼女は落ち着いて、みんなにどこへ行けばよいか伝えました。\n\nHe calmly explained what had happened.\n→ 彼は何が起きたのかを落ち着いて説明しました。\n\ncalmly は、「音が静か」という意味ではなく、気持ちや態度が乱れていないことを表します。\n\nquietly と比べると、\n\nquietly\n→ 音を抑えて静かに\n\ncalmly\n→ 慌てず、感情を乱さず落ち着いて\n\nという違いがあります。\n\nYou can speak quietly without speaking calmly.\n→ 小さな声で話していても、落ち着いているとは限りません。\n\ncalmly の中心にあるのは、「状況に振り回されず、気持ちや態度を安定させて行動する」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "eagerly",
+          "meanings": [
+            {
+              "meaning": "熱心に",
+              "en": "A: Did the students like the new activity?\nB: Yeah, they eagerly volunteered to go first.",
+              "ja": "A：生徒たち、新しい活動気に入ってた？\nB：うん、我先にって感じで最初にやるって手を挙げてたよ。"
+            }
+          ],
+          "wordNote": "eagerly は、「何かをしたい、知りたい、手に入れたいという強い気持ちを表に出して」という意味を表します。\n\n日本語では「熱心に」と訳されることがありますが、それだけでは eager の持つ前向きな勢いが十分に伝わらないことがあります。\n\neagerly volunteer\n→ 我先にと進んで手を挙げる\n\nwait eagerly\n→ 待ちきれない気持ちで待つ\n\neagerly accept\n→ 喜んで受け入れる\n\nのように使います。\n\nThe students eagerly volunteered to go first.\n→ 生徒たちは我先にと最初にやることを申し出ました。\n\nShe eagerly opened the package.\n→ 彼女は待ちきれない様子で荷物を開けました。\n\neagerly には、単に「真面目に取り組む」というだけではなく、\n\nやりたい\n知りたい\n早く見たい\n参加したい\n\nという気持ちが前のめりになっている感覚があります。\n\nそのため、\n\nHe studied eagerly.\n\nのように「熱心に勉強した」と訳せる場合もありますが、文脈によっては「意欲いっぱいに」「強い関心を持って」のように考えると、eagerly らしさが分かりやすくなります。\n\neagerly の中心にあるのは、「何かを強く望み、その気持ちが行動や態度にはっきり表れている」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "gently",
+          "meanings": [
+            {
+              "meaning": "優しく",
+              "en": "A: The zipper is stuck.\nB: Try pulling it gently. Don’t force it.",
+              "ja": "A：ファスナー引っかかってる。\nB：そっと引いてみて。無理に引っ張らないで。"
+            }
+          ],
+          "wordNote": "gently は、「強い力を加えず、やわらかく穏やかに」という意味を表します。\n\ntouch gently\n→ そっと触れる\n\npull gently\n→ そっと引く\n\nspeak gently\n→ 優しく話す\n\nのように使います。\n\nTry pulling the zipper gently.\n→ ファスナーをそっと引いてみてください。\n\nShe gently placed the glass on the table.\n→ 彼女はグラスをそっとテーブルに置きました。\n\ngently は、人に対する「優しく」だけでなく、物の扱い方にもよく使います。\n\nそのため、日本語では文脈によって、\n\n優しく\nそっと\n穏やかに\n力を入れすぎずに\n\nなどと訳すと自然です。\n\nkindly と比べると、\n\ngently\n→ 力の加え方や態度がやわらかい\n\nkindly\n→ 相手に対して親切に行動する\n\nという違いがあります。\n\ngently の中心にあるのは、「強く押したり乱暴に扱ったりせず、やわらかく接する」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "kindly",
+          "meanings": [
+            {
+              "meaning": "親切に",
+              "en": "A: Who helped you find the platform?\nB: A station employee kindly showed me the way.",
+              "ja": "A：ホームまでどうやって分かったの？\nB：駅員さんが親切に道を教えてくれたよ。"
+            }
+          ],
+          "wordNote": "kindly は、「相手のためを思って、親切に」という意味を表します。\n\nkindly show someone the way\n→ 親切に道を教える\n\nkindly offer help\n→ 親切に助けを申し出る\n\nのように、相手への配慮を伴う行動について使われます。\n\nA station employee kindly showed me the way.\n→ 駅員さんが親切に道を教えてくれました。\n\nShe kindly offered to carry my bag.\n→ 彼女は親切にバッグを持とうかと申し出てくれました。\n\nkindly には、もう一つよく見かける使い方があります。\n\nKindly return the form by Friday.\n→ 金曜日までに書類をご返送ください。\n\nこの kindly は、「親切に返送してください」という意味ではなく、依頼を丁寧な形にする働きをしています。\n\nただし、この使い方は日常会話ではやや改まったり、事務的に響いたりすることがあります。\n\nそのため、\n\nCould you please ...?\nPlease ...\n\nなどのほうが、普通の会話では自然な場合もあります。\n\ngently と比べると、\n\ngently\n→ やわらかく、力を抑えて\n\nkindly\n→ 相手への親切心を持って\n\nという違いがあります。\n\nkindly の中心にあるのは、「相手に配慮し、親切な形で行動する」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "honestly",
+          "meanings": [
+            {
+              "meaning": "正直に",
+              "en": "A: Do you like the new design?\nB: Honestly, I prefer the old one.",
+              "ja": "A：新しいデザイン気に入った？\nB：正直、前のほうが好き。"
+            }
+          ],
+          "wordNote": "honestly は、「隠したり取りつくろったりせず、正直に」という意味を表します。\n\nanswer honestly\n→ 正直に答える\n\nspeak honestly\n→ 正直に話す\n\ntell someone honestly\n→ 正直に伝える\n\nのように使います。\n\nPlease answer honestly.\n→ 正直に答えてください。\n\nShe honestly told me what she thought.\n→ 彼女は自分がどう思ったかを正直に話してくれました。\n\nhonestly は、文全体にかかる使い方もよくあります。\n\nHonestly, I prefer the old one.\n→ 正直なところ、前のほうが好きです。\n\nHonestly, I didn’t expect that.\n→ 正直、そんなことは予想していませんでした。\n\nこの場合は、何か一つの動作を「正直に行う」というより、\n\nこれから率直に言うと\n本当のところを言えば\n\nという話し手の態度を表します。\n\nそのため、\n\nanswer honestly\n→ 動作のしかたとして「正直に」\n\nHonestly, ...\n→ 文全体にかかって「正直なところ」\n\nと分けて考えると分かりやすくなります。\n\nhonestly の中心にあるのは、「ごまかさず、本当の考えや事実をそのまま表す」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "happily",
+          "meanings": [
+            {
+              "meaning": "幸せそうに",
+              "en": "A: How’s Nellie doing at her new school?\nB: She’s happily chatting with everyone already.",
+              "ja": "A：ネリー、新しい学校どう？\nB：もうみんなと楽しそうに話してるよ。"
+            },
+            {
+              "meaning": "喜んで／快く",
+              "en": "A: Could you help me carry these books?\nB: Happily. Where should I put them?",
+              "ja": "A：この本運ぶの手伝ってくれる？\nB：喜んで。どこに置けばいい？"
+            }
+          ],
+          "wordNote": "happily は、「うれしい気持ちや満足した気持ちで」という感覚を表します。\n\n一つめは、\n\nhappily\n→ 幸せそうに／楽しそうに\n\nという使い方です。\n\nShe was happily chatting with her classmates.\n→ 彼女はクラスメートたちと楽しそうに話していました。\n\nThe children played happily in the park.\n→ 子どもたちは公園で楽しそうに遊んでいました。\n\nこの happily は、本人がうれしい、楽しい、満足しているという気持ちが行動に表れていることを示します。\n\n二つめは、\n\nhappily\n→ 喜んで／快く\n\nという使い方です。\n\nI’ll happily help you.\n→ 喜んで手伝います。\n\nShe happily agreed to join us.\n→ 彼女は喜んで私たちに加わることに同意しました。\n\nこの場合は、「幸せそうに」という見た目よりも、「それをすることを嫌がらず、むしろ喜んでする」という気持ちに重点があります。\n\nhappily の中心にあるのは、「うれしい気持ちを伴って行動する」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "sadly",
+          "meanings": [
+            {
+              "meaning": "悲しそうに",
+              "en": "A: Why is Leo looking at the empty shelf?\nB: His favorite book is gone, so he’s staring at it sadly.",
+              "ja": "A：レオ、なんで空の棚見てるの？\nB：お気に入りの本がなくなって、悲しそうに見てるんだよ。"
+            },
+            {
+              "meaning": "残念ながら",
+              "en": "A: Did you get tickets for Saturday?\nB: Sadly, they were already sold out.",
+              "ja": "A：土曜日のチケット取れた？\nB：残念ながら、もう売り切れてたよ。"
+            }
+          ],
+          "wordNote": "sadly は、「悲しい気持ちを伴って」という意味を表します。\n\n一つめは、\n\nsadly\n→ 悲しそうに\n\nという使い方です。\n\nHe looked sadly at the empty shelf.\n→ 彼は空になった棚を悲しそうに見ました。\n\nShe smiled sadly and shook her head.\n→ 彼女は悲しそうに微笑んで首を振りました。\n\nこの sadly は、人の表情や行動に悲しさが表れていることを示します。\n\n二つめは、文全体にかかる、\n\nSadly, ...\n→ 残念ながら\n\nという使い方です。\n\nSadly, the tickets were already sold out.\n→ 残念ながら、チケットはすでに売り切れていました。\n\nSadly, we won’t be able to join you.\n→ 残念ながら、私たちは参加できません。\n\nこの場合は、誰かが「悲しそうに」何かをしているのではなく、話し手がその状況を残念に思っていることを表します。\n\nつまり、\n\nHe looked sadly at the shelf.\n→ 彼が悲しそうに見ている\n\nSadly, the shop was closed.\n→ 店が閉まっていたことを話し手が残念に思っている\n\nという違いがあります。\n\nsadly の中心にあるのは、「その出来事や状況に悲しさ・残念さを感じている」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "bravely",
+          "meanings": [
+            {
+              "meaning": "勇気を出して／勇敢に",
+              "en": "A: Was Ava nervous about speaking in front of everyone?\nB: Yeah, but she bravely went up and gave her presentation.",
+              "ja": "A：アヴァ、みんなの前で話すの緊張してた？\nB：うん。でも勇気を出して前に出て発表したよ。"
+            }
+          ],
+          "wordNote": "bravely は、「怖さや不安があっても、それに負けず勇気を出して行動する」という意味を表します。\n\n日本語では「勇敢に」と訳されることがありますが、危険な場面だけに使う語ではありません。\n\nShe bravely gave her presentation in front of the whole class.\n→ 彼女は勇気を出してクラス全員の前で発表しました。\n\nHe bravely asked for help.\n→ 彼は勇気を出して助けを求めました。\n\nShe bravely faced the problem instead of avoiding it.\n→ 彼女は逃げずに、勇気を出してその問題に向き合いました。\n\nこのように、\n\n人前で話す\n助けを求める\n苦手なことに挑戦する\nつらい状況に向き合う\n\nといった日常的な場面でも使えます。\n\nbravely は、「怖くないから行動できる」というより、\n\n怖い\n不安だ\n難しそうだ\n\nという気持ちがあっても、それでも行動することを表す語です。\n\nもちろん、危険な場面で「勇敢に」という意味でも使えます。\n\nThe firefighter bravely entered the building.\n→ 消防士は勇敢に建物へ入りました。\n\nbravely の中心にあるのは、「恐れや不安があっても、それに負けず勇気を出して行動する」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "gracefully",
+          "meanings": [
+            {
+              "meaning": "優雅に",
+              "en": "A: Did you see Chloe on the ice?\nB: Yeah, she moved so gracefully.",
+              "ja": "A：クロエが氷の上にいるの見た？\nB：うん、すごく優雅に滑ってたね。"
+            }
+          ],
+          "wordNote": "gracefully は、「動きや態度が滑らかで、無理がなく、美しく見えるように」という意味を表します。\n\nmove gracefully\n→ 優雅に動く\n\ndance gracefully\n→ 優雅に踊る\n\nwalk gracefully\n→ 優雅に歩く\n\nのように使います。\n\nShe moved gracefully across the ice.\n→ 彼女は氷の上を優雅に滑りました。\n\nThe dancer turned gracefully.\n→ ダンサーは優雅に回りました。\n\ngracefully は、見た目の美しい動きだけでなく、人の態度についても使われます。\n\naccept defeat gracefully\n→ 負けを潔く受け入れる\n\nhandle criticism gracefully\n→ 批判にも落ち着いて品よく対応する\n\nのような使い方です。\n\nHe accepted the result gracefully.\n→ 彼はその結果を潔く受け入れました。\n\nこの場合は「優雅な動き」というより、「感情的にならず、品のある態度で」という意味になります。\n\ngracefully の中心にあるのは、「動きや態度にぎこちなさや荒々しさがなく、滑らかで品がある」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "brightly",
+          "meanings": [
+            {
+              "meaning": "明るく",
+              "en": "A: Did Maya seem tired this morning?\nB: Not at all. She smiled brightly and said good morning to everyone.",
+              "ja": "A：マヤ、今朝疲れてそうだった？\nB：全然。明るく笑って、みんなにおはようって言ってたよ。"
+            }
+          ],
+          "wordNote": "brightly は、「明るく、はっきりと光ったり、明るい印象を与えたりする」という意味を表します。\n\n光については、\n\nshine brightly\n→ 明るく輝く\n\nburn brightly\n→ 明るく燃える\n\nのように使います。\n\nThe stars were shining brightly.\n→ 星が明るく輝いていました。\n\nbrightly は、人の表情や声、態度にも使えます。\n\nsmile brightly\n→ 明るく微笑む\n\nspeak brightly\n→ 明るい調子で話す\n\nのような使い方です。\n\nShe smiled brightly and said good morning to everyone.\n→ 彼女は明るく微笑んで、みんなにおはようと言いました。\n\nこの場合の brightly は、光そのものではなく、人の表情や雰囲気が明るく、生き生きしていることを表します。\n\nそのため、日本語では文脈によって、\n\n明るく\nにこやかに\n元気な調子で\n\nなどと訳すと自然です。\n\nbrightly の中心にあるのは、「光や表情、声などが明るく、周囲にはっきり伝わる」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "deeply",
+          "meanings": [
+            {
+              "meaning": "深く",
+              "en": "A: Did the documentary affect you?\nB: Yeah, I was deeply moved by it.",
+              "ja": "A：あのドキュメンタリー、心に残った？\nB：うん、すごく心を動かされたよ。"
+            }
+          ],
+          "wordNote": "deeply は、「深く」という意味を表しますが、物理的な深さだけでなく、感情や影響の強さにもよく使われます。\n\nbe deeply moved\n→ 深く感動する\n\nbe deeply worried\n→ とても心配している\n\nbe deeply disappointed\n→ 深く失望している\n\nのように使います。\n\nI was deeply moved by the documentary.\n→ そのドキュメンタリーに深く感動しました。\n\nShe was deeply worried about her friend.\n→ 彼女は友達のことをとても心配していました。\n\nこの deeply は、「深い場所で」という意味ではなく、\n\n感情が表面だけではなく深いところまで届いている\n影響が強く及んでいる\n\nという感覚です。\n\nそのため、日本語では文脈によって、\n\n深く\nとても\n強く\n\nなどと訳すと自然です。\n\ndeeply の中心にあるのは、「表面的ではなく、深いところまで強く及んでいる」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "easily",
+          "meanings": [
+            {
+              "meaning": "簡単に",
+              "en": "A: Can this stain come off?\nB: Yeah, it should wash off easily.",
+              "ja": "A：この汚れ落ちるかな？\nB：うん、簡単に洗い落とせると思うよ。"
+            }
+          ],
+          "wordNote": "easily は、「難しくなく、あまり苦労せずに」という意味を表します。\n\nsolve something easily\n→ 簡単に解く\n\nopen easily\n→ 簡単に開く\n\nfind something easily\n→ 簡単に見つける\n\nのように使います。\n\nThis stain should wash off easily.\n→ この汚れは簡単に洗い落とせるはずです。\n\nShe easily finished the task before lunch.\n→ 彼女は昼食前にその作業を難なく終えました。\n\neasily は、「難易度が低い」「大きな努力を必要としない」ということに重点があります。\n\nsimply と比べると、\n\neasily\n→ 難しくなく、苦労せずに\n\nsimply\n→ 複雑にせず、単純に\n\nという違いがあります。\n\nI can easily fix this.\n→ これは簡単に直せます。\n\nLet me explain it simply.\n→ 分かりやすく簡単に説明します。\n\nまた、\n\nShe could easily win.\n\nのように、「十分にあり得る」「難なくできる」という感覚で使われることもあります。\n\neasily の中心にあるのは、「困難や大きな努力をほとんど必要としない」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "especially",
+          "meanings": [
+            {
+              "meaning": "特に",
+              "en": "A: Which season do you like best?\nB: I like autumn, especially October.",
+              "ja": "A：どの季節が一番好き？\nB：秋かな。特に10月が好き。"
+            }
+          ],
+          "wordNote": "especially は、「いくつかある中でも、特に」という意味を表します。\n\nespecially like\n→ 特に好きである\n\nespecially important\n→ 特に重要である\n\nespecially useful\n→ 特に役に立つ\n\nのように使います。\n\nI like autumn, especially October.\n→ 秋が好きです。特に10月が好きです。\n\nThis feature is especially useful on small screens.\n→ この機能は小さい画面で特に役に立ちます。\n\nespecially は、複数のものや状況の中から一つを取り出し、「その中でも特に」と強調するときによく使います。\n\nspecially と形が似ていますが、意味は少し違います。\n\nespecially\n→ 中でも特に\n\nspecially\n→ 特別な目的のために\n\nという違いがあります。\n\nI especially like this one.\n→ 私はこれが特に好きです。\n\nThis cake was specially made for you.\n→ このケーキはあなたのために特別に作られました。\n\nespecially の中心にあるのは、「いくつかある中で、その一つが特に目立つ」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "maybe",
+          "meanings": [
+            {
+              "meaning": "たぶん",
+              "en": "A: Are we going to need an umbrella?\nB: Maybe. The sky’s getting pretty dark.",
+              "ja": "A：傘いるかな？\nB：たぶんね。空かなり暗くなってきたよ。"
+            }
+          ],
+          "wordNote": "maybe は、「そうかもしれない」「たぶん」という可能性を表します。\n\nMaybe it’ll rain later.\n→ あとで雨が降るかもしれません。\n\nMaybe she’s still at work.\n→ 彼女はまだ仕事中なのかもしれません。\n\n日常会話で非常によく使われる、気軽な可能性表現です。\n\nperhaps と意味はよく似ています。\n\nmaybe\n→ 会話で非常によく使われる、自然で気軽な表現\n\nperhaps\n→ 少し控えめだったり、やや改まって聞こえたりすることがある\n\nという傾向があります。\n\nただし、この違いは厳密ではなく、多くの場面で入れ替えることができます。\n\nmaybe と probably には、可能性の捉え方にも違いがあります。\n\nMaybe he’ll come.\n→ 来るかもしれない。\n\nHe’ll probably come.\n→ たぶん来ると思う。\n\nmaybe は「そういう可能性もある」と可能性を開いておく感じが強く、probably は「そちらの可能性が高い」と話し手がもう一歩判断している感じがあります。\n\nまた、単独の\n\nMaybe.\n\nは、文脈や言い方によっては、\n\nそうかもね\nどうだろうね\n\nのように、判断を強く引き受けない返事として聞こえることがあります。\n\n一方で、\n\nMaybe we should leave now.\n→ そろそろ出たほうがいいかもしれません。\n\nのように、提案を柔らかくするために使われることもあります。\n\nmaybe の中心にあるのは、「断定せず、一つの可能性として示す」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "wrongly",
+          "meanings": [
+            {
+              "meaning": "まちがって",
+              "en": "A: Why did this message go to the wrong person?\nB: I must have entered the address wrongly.",
+              "ja": "A：なんでこのメッセージ、違う人に送られたの？\nB：アドレスを間違って入力したみたい。"
+            }
+          ],
+          "wordNote": "wrongly は、「正しくない方法で、または誤った判断によって」という意味を表します。\n\nwrongly assume\n→ 誤って思い込む\n\nwrongly accuse\n→ 誤って非難する／濡れ衣を着せる\n\nenter something wrongly\n→ 間違って入力する\n\nのように使います。\n\nI must have entered the address wrongly.\n→ アドレスを間違って入力したようです。\n\nHe was wrongly accused of breaking the equipment.\n→ 彼はその機器を壊したと誤って非難されました。\n\nwrongly は、「その判断や行動が正しくなかった」という意味を表します。\n\n一方、日常会話では wrong が副詞のように使われることも非常に一般的です。\n\nYou spelled it wrong.\n→ スペルを間違えました。\n\nI guessed wrong.\n→ 予想を外しました。\n\nそのため、\n\nwrongly だけが副詞として使える\n\nと考える必要はありません。\n\nwrongly は、\n\nwrongly accused\nwrongly assumed\nwrongly identified\n\nのように、少し改まった説明や文章でもよく使われます。\n\nwrongly の中心にあるのは、「正しいやり方や判断から外れて、誤った形で」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "together",
+          "meanings": [
+            {
+              "meaning": "いっしょに",
+              "en": "A: Should we work on these questions separately?\nB: Let’s do the first one together.",
+              "ja": "A：この問題、別々にやる？\nB：最初の一問はいっしょにやろう。"
+            }
+          ],
+          "wordNote": "together は、「人や物が一つのまとまりとして、いっしょに」という意味を表します。\n\nwork together\n→ いっしょに取り組む\n\ngo together\n→ いっしょに行く／組み合わせが合う\n\nput things together\n→ 物を組み合わせる\n\nのように使います。\n\nLet’s do the first question together.\n→ 最初の一問はいっしょにやりましょう。\n\nWe put the pieces together.\n→ 私たちは部品を組み合わせました。\n\ntogether は、人が一緒に行動する場合だけでなく、物を一つに集めたり、複数の部分を組み合わせたりするときにも使います。\n\nbring everyone together\n→ みんなを集める\n\nhold something together\n→ ばらばらにならないよう一つに保つ\n\nのような使い方もあります。\n\nseparately と比べると、\n\ntogether\n→ 一つにまとめて／いっしょに\n\nseparately\n→ 一緒にせず、分けて\n\nという対比になります。\n\ntogether の中心にあるのは、「複数の人や物がばらばらではなく、一つのまとまりになっている」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "separately",
+          "meanings": [
+            {
+              "meaning": "別々に",
+              "en": "A: Do these two forms go in the same envelope?\nB: No, please send them separately.",
+              "ja": "A：この2枚の書類、同じ封筒に入れるの？\nB：ううん、別々に送って。"
+            }
+          ],
+          "wordNote": "separately は、「一緒にせず、分けた状態で」という意味を表します。\n\nsend separately\n→ 別々に送る\n\npay separately\n→ 別々に支払う\n\npack separately\n→ 分けて包装する\n\nのように使います。\n\nPlease send the two forms separately.\n→ その2枚の書類は別々に送ってください。\n\nWe paid separately.\n→ 私たちは別々に支払いました。\n\nseparately は、複数のものを一つにまとめず、それぞれ分けて扱うことを表します。\n\nindividually と意味が近いこともありますが、焦点が少し違います。\n\nseparately\n→ 一緒にせず、分けて扱う\n\nindividually\n→ 一人一人／一つ一つを個別に扱う\n\nという違いがあります。\n\nFor example:\n\nThe items were packed separately.\n→ 品物は別々に包装されていました。\n\nEach item was checked individually.\n→ 品物は一つ一つ個別に確認されました。\n\nseparately の中心にあるのは、「一つにまとめず、互いに分けた状態にする」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "individually",
+          "meanings": [
+            {
+              "meaning": "各自で",
+              "en": "A: Are we presenting as a group?\nB: No, everyone will present individually.",
+              "ja": "A：グループで発表するの？\nB：ううん、一人ずつ発表するよ。"
+            }
+          ],
+          "wordNote": "individually は、「集団としてまとめてではなく、一人一人、一つ一つを個別に」という意味を表します。\n\nwork individually\n→ 各自で取り組む\n\ntalk to people individually\n→ 一人一人と個別に話す\n\nwrap things individually\n→ 一つずつ包装する\n\nのように使います。\n\nEveryone will present individually.\n→ 全員、一人ずつ発表します。\n\nThe cookies are individually wrapped.\n→ クッキーは一つずつ個包装されています。\n\nindividually は、人だけに使う語ではありません。\n\n一つ一つの商品\n一件一件のデータ\n一人一人の参加者\n\nのように、「集団の中の各要素を個別に扱う」というときに使えます。\n\nseparately と比べると、\n\nseparately\n→ 一緒にせず、分けて\n\nindividually\n→ それぞれを一つずつ個別に\n\nという違いがあります。\n\nindividually の中心にあるのは、「全体をひとまとめにせず、その中の一人一人・一つ一つに目を向ける」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "twice",
+          "meanings": [
+            {
+              "meaning": "2回",
+              "en": "A: Have you been to Melbourne before?\nB: Yeah, twice. Once for work and once on vacation.",
+              "ja": "A：メルボルン行ったことある？\nB：うん、2回。仕事で一度と、休暇で一度。"
+            }
+          ],
+          "wordNote": "twice は、「2回」という意味を表します。\n\ndo something twice\n→ 何かを2回する\n\ntwice a day\n→ 1日2回\n\ntwice a week\n→ 週2回\n\nのように使います。\n\nI’ve been to Melbourne twice.\n→ メルボルンには2回行ったことがあります。\n\nI check the schedule twice a day.\n→ 1日に2回、予定を確認します。\n\n英語では、\n\nonce\n→ 1回\n\ntwice\n→ 2回\n\nという専用の語があります。\n\n3回以上になると、\n\nthree times\n→ 3回\n\nfour times\n→ 4回\n\nのように times を使います。\n\ntwice には、回数以外にも「2倍」という意味になる使い方があります。\n\nThis room is twice as large as mine.\n→ この部屋は私の部屋の2倍の広さです。\n\nこの場合は、\n\ntwice as ... as ...\n\nという形で使われます。\n\ntwice の中心にあるのは、「同じことや量が二つ分ある」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "neatly",
+          "meanings": [
+            {
+              "meaning": "きちんと",
+              "en": "A: Where should I put these towels?\nB: Fold them neatly and put them on the top shelf.",
+              "ja": "A：このタオルどこに置けばいい？\nB：きれいにたたんで、一番上の棚に置いて。"
+            }
+          ],
+          "wordNote": "neatly は、「乱れず、見た目が整った状態で、きちんと」という意味を表します。\n\nwrite neatly\n→ きれいな字で書く\n\nfold neatly\n→ きれいにたたむ\n\narrange neatly\n→ きちんと整えて並べる\n\nのように使います。\n\nFold the towels neatly and put them on the shelf.\n→ タオルをきれいにたたんで棚に置いてください。\n\nThe books were neatly arranged by size.\n→ 本は大きさごとにきちんと並べられていました。\n\nneatly の「きちんと」は、正しいか間違っているかというより、見た目や配置が整っていることに重点があります。\n\ncorrectly と比べると、\n\nneatly\n→ 乱れなく、整った状態で\n\ncorrectly\n→ 間違いなく、正しい方法で\n\nという違いがあります。\n\nYou can write the answer correctly but not neatly.\n→ 答えが正しくても、字がきれいとは限りません。\n\n反対に、字がとてもきれいでも答え自体が間違っていることもあります。\n\nneatly の中心にあるのは、「物や文字、配置などが乱れず、整然としている」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "probably",
+          "meanings": [
+            {
+              "meaning": "たぶん／おそらく",
+              "en": "A: Do you think the store is still open?\nB: Probably. It doesn’t close until eight.",
+              "ja": "A：あのお店、まだ開いてると思う？\nB：たぶん。8時まで閉まらないから。"
+            }
+          ],
+          "wordNote": "probably は、「そうなる可能性が高いと話し手が判断している」という意味を表します。\n\n日本語では、\n\nたぶん\nおそらく\n\nと訳されます。\n\nHe’ll probably come later.\n→ 彼はたぶんあとで来ると思います。\n\nIt’ll probably rain tonight.\n→ 今夜はたぶん雨が降るでしょう。\n\nprobably は、単に「可能性がある」と言うだけでなく、\n\nいくつかの情報や状況から考えて、そちらの可能性が高そうだ\n\nという判断を含むことが多い語です。\n\nmaybe と比べると、\n\nmaybe\n→ そういう可能性もある\n\nprobably\n→ そちらの可能性が高いと思う\n\nという違いがあります。\n\nMaybe he’ll come.\n→ 来るかもしれない。\n\nHe’ll probably come.\n→ たぶん来ると思う。\n\nそのため probably は、「分からないけれど何となく言っている」というより、話し手がある程度考えたうえで予想している感じを出しやすい語です。\n\nprobably の中心にあるのは、「断定はしないが、そうなる可能性が高いと判断している」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "definitely",
+          "meanings": [
+            {
+              "meaning": "間違いなく／絶対に",
+              "en": "A: Are you coming to the concert on Saturday?\nB: Definitely. I already bought my ticket.",
+              "ja": "A：土曜日のコンサート来る？\nB：絶対行く。もうチケット買ったよ。"
+            }
+          ],
+          "wordNote": "definitely は、「ほぼ疑いなくそうだと強く確信して」という意味を表します。\n\n日本語では、\n\n間違いなく\n絶対に\n\nなどと訳されます。\n\nI’ll definitely be there.\n→ 絶対に行きます。\n\nShe definitely knows the answer.\n→ 彼女は間違いなく答えを知っています。\n\ndefinitely は、話し手の確信が非常に強いことを表します。\n\nまた、返事として単独で使うこともよくあります。\n\nA: Are you coming with us?\nB: Definitely.\n\nA：一緒に来る？\nB：もちろん。絶対行くよ。\n\nこの Definitely. は、単なる Yes. よりも強い肯定です。\n\nただし、definitely は「客観的に100％証明されている」という意味とは限りません。\n\n話し手が、\n\n間違いないと思っている\nかなり強く確信している\n\nということを表す語です。\n\nprobably と比べると、\n\nprobably\n→ 可能性が高いと思う\n\ndefinitely\n→ ほぼ疑いなくそうだと確信している\n\nという違いがあります。\n\ndefinitely の中心にあるのは、「迷いがほとんどなく、強くそうだと言える」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "possibly",
+          "meanings": [
+            {
+              "meaning": "もしかすると／ひょっとすると",
+              "en": "A: Why hasn’t the train arrived yet?\nB: It could possibly be delayed because of the snow.",
+              "ja": "A：電車、なんでまだ来ないんだろう？\nB：もしかすると雪で遅れてるのかも。"
+            }
+          ],
+          "wordNote": "possibly は、「そうである可能性がある」という意味を表します。\n\n日本語では、\n\nもしかすると\nひょっとすると\n\nなどと訳されます。\n\nThe train could possibly be delayed.\n→ 電車はもしかすると遅れているかもしれません。\n\nShe may possibly join us later.\n→ 彼女はひょっとするとあとで参加するかもしれません。\n\npossibly は、possible と同じく、「可能性があること」そのものに意識が向いている語です。\n\nmaybe と意味が近い場合もありますが、\n\nmaybe\n→ 日常会話で気軽に「かもしれない」と言う\n\npossibly\n→ 可能性としてあり得ることを少し意識して示す\n\nという違いが出ることがあります。\n\nまた、possibly は依頼を控えめにするときにもよく使われます。\n\nCould you possibly help me with this?\n→ もしよければ、これを手伝っていただけますか？\n\nこの場合の possibly は、「手伝う可能性がありますか」と直訳するより、\n\nお願いできますでしょうか\nもし可能でしたら\n\nという柔らかい依頼として考えると分かりやすくなります。\n\npossibly の中心にあるのは、「それが起こる余地や可能性がある」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "apparently",
+          "meanings": [
+            {
+              "meaning": "どうやら／見たところ",
+              "en": "A: Why is the café closed today?\nB: Apparently, they’re renovating the kitchen.",
+              "ja": "A：なんで今日カフェ閉まってるの？\nB：どうやら厨房を改装してるみたい。"
+            }
+          ],
+          "wordNote": "apparently は、「聞いた情報や見える状況から判断すると、どうやらそうらしい」という意味を表します。\n\n日本語では、\n\nどうやら\n見たところ\n～らしい\n\nなどと訳されます。\n\nApparently, they’re renovating the kitchen.\n→ どうやら厨房を改装しているらしいです。\n\nApparently, the meeting has been moved to Friday.\n→ どうやら会議は金曜日に変更されたようです。\n\napparently は、話し手がその事実を直接確認して断言しているとは限りません。\n\n人から聞いた\n状況からそう見える\n得られた情報ではそうらしい\n\nというときに使われます。\n\nprobably と比べると、\n\nprobably\n→ 自分の判断として、そうなる可能性が高い\n\napparently\n→ 得た情報や状況によれば、どうやらそうらしい\n\nという違いがあります。\n\nFor example:\n\nHe’ll probably be late.\n→ たぶん彼は遅れると思います。\n\nApparently, he missed his train.\n→ どうやら彼は電車に乗り遅れたらしいです。\n\n前者は予想、後者は得た情報にもとづく「らしい」という感覚です。\n\napparently の中心にあるのは、「自分が直接断言するのではなく、得られた情報からそう見える」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "obviously",
+          "meanings": [
+            {
+              "meaning": "明らかに／どう見ても",
+              "en": "A: Do you think Liam likes the new camera?\nB: Obviously. He hasn’t put it down all day.",
+              "ja": "A：リアム、新しいカメラ気に入ってると思う？\nB：どう見てもね。一日中ずっと手放してないよ。"
+            }
+          ],
+          "wordNote": "obviously は、「見れば分かるほど明らかに、どう考えても」という意味を表します。\n\n日本語では、\n\n明らかに\nどう見ても\n\nなどと訳されます。\n\nHe obviously likes the new camera.\n→ 彼はどう見ても新しいカメラを気に入っています。\n\nObviously, something went wrong.\n→ 明らかに何か問題が起きました。\n\nobviously は、「判断するための手がかりが十分あり、結論がはっきりしている」と話し手が考えているときに使われます。\n\napparently と比べると、\n\napparently\n→ 情報や状況から、どうやらそうらしい\n\nobviously\n→ 手がかりがはっきりしていて、どう見てもそうだ\n\nという違いがあります。\n\nただし obviously は、相手の知識や判断について使うときには注意が必要です。\n\nObviously, you were wrong.\n\nのように言うと、文脈によっては、\n\nそんなの明らかでしょ\n分かって当然でしょ\n\nという強い響きになることがあります。\n\nそのため、obviously は便利な語ですが、相手に向けて使うときは言い方や場面によって少しきつく聞こえることがあります。\n\nobviously の中心にあるのは、「判断材料が十分あり、結論が非常にはっきりしている」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "normally",
+          "meanings": [
+            {
+              "meaning": "通常は／普通は",
+              "en": "A: What time do you normally get home?\nB: Around seven, unless I have extra work.",
+              "ja": "A：普段は何時ごろ家に帰るの？\nB：追加の仕事がなければ7時ごろかな。"
+            }
+          ],
+          "wordNote": "normally は、「通常なら」「普段の状態では」という意味を表します。\n\n日本語では、\n\n通常は\n普通は\n\nなどと訳されます。\n\nWhat time do you normally get home?\n→ 普段は何時ごろ家に帰りますか？\n\nNormally, this door stays locked.\n→ 通常、このドアは施錠されています。\n\nnormally は、「いつものパターン」や「特別なことが起きていない通常の状態」を表すときによく使います。\n\nusually と意味が近いですが、焦点が少し違います。\n\nusually\n→ 多くの場合そうする、頻度としてたいてい\n\nnormally\n→ 普段の状態・通常のパターンならそうなる\n\nという違いがあります。\n\nI usually take the bus to work.\n→ たいていバスで仕事に行きます。\n\nNormally, the trip takes about thirty minutes.\n→ 通常なら、その移動には30分ほどかかります。\n\nnormally の中心にあるのは、「特別な事情がなければ、普段はこうである」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "generally",
+          "meanings": [
+            {
+              "meaning": "一般に／だいたい",
+              "en": "A: Do people need a reservation for this museum?\nB: Generally, no, but weekends can get busy.",
+              "ja": "A：この博物館って予約必要なの？\nB：基本的にはいらないよ。でも週末は混むことがある。"
+            }
+          ],
+          "wordNote": "generally は、「細かい例外はあっても、全体として見るとそうである」という意味を表します。\n\n日本語では、\n\n一般に\nだいたい\n全体として\n\nなどと訳されます。\n\nGenerally, you don’t need a reservation.\n→ 一般には予約は必要ありません。\n\nPeople are generally friendly here.\n→ ここの人たちは全体的に親切です。\n\ngenerally は、個々の例ではなく、全体の傾向をまとめて述べるときによく使います。\n\nまた、\n\nGenerally speaking, ...\n→ 一般的に言えば／概して言えば\n\nという表現もよく使われます。\n\nusually と比べると、\n\nusually\n→ ある人や物について「普段はどうするか」\n\ngenerally\n→ 多くの例をまとめて「全体としてどうか」\n\nという違いがあります。\n\nI usually eat breakfast at home.\n→ 私はたいてい家で朝食を食べます。\n\nGenerally, breakfast is served until ten.\n→ 一般に、朝食は10時まで提供されます。\n\ngenerally の中心にあるのは、「例外を含みながらも、全体を見ればそう言える」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "frequently",
+          "meanings": [
+            {
+              "meaning": "頻繁に／しばしば",
+              "en": "A: Does this app get updated often?\nB: Yeah, it’s updated pretty frequently.",
+              "ja": "A：このアプリ、よく更新される？\nB：うん、かなり頻繁に更新されるよ。"
+            }
+          ],
+          "wordNote": "frequently は、「何度も繰り返して、頻繁に」という意味を表します。\n\n日本語では、\n\n頻繁に\nしばしば\n\nなどと訳されます。\n\nThe app is updated frequently.\n→ そのアプリは頻繁に更新されます。\n\nThis road is frequently crowded in the evening.\n→ この道路は夕方によく混雑します。\n\nfrequently は often と意味が非常に近い語です。\n\noften\n→ 日常会話でも非常によく使う「よく／しばしば」\n\nfrequently\n→ 「頻繁に」という意味を少し明確に示し、説明文や案内でも使いやすい\n\nという傾向があります。\n\nFrequently asked questions\n→ よくある質問\n\nという表現も非常によく見かけます。\n\nfrequently は、「何度も起こる」「短くない間隔で繰り返される」という頻度の高さに注目する語です。\n\nfrequently の中心にあるのは、「同じことが繰り返し何度も起こる」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "occasionally",
+          "meanings": [
+            {
+              "meaning": "時々／たまに",
+              "en": "A: Do you eat out much?\nB: Occasionally. Maybe once or twice a month.",
+              "ja": "A：外食よくする？\nB：たまにね。月に1、2回くらい。"
+            }
+          ],
+          "wordNote": "occasionally は、「いつもではないが、ときどき起こる」という意味を表します。\n\n日本語では、\n\n時々\nたまに\n時折\n\nなどと訳されます。\n\nI occasionally eat out after work.\n→ 仕事のあと、たまに外食します。\n\nWe occasionally get snow in April.\n→ 4月でも時々雪が降ることがあります。\n\noccasionally は sometimes と意味が近いですが、少し頻度が低く感じられることがあります。\n\nsometimes\n→ 時々\n\noccasionally\n→ たまに／時折\n\nという違いです。\n\nただし、これは厳密な回数を表すものではありません。\n\nOccasionally.\n→ たまにね。\n\nのように、質問への短い返事として使うこともできます。\n\nA: Do you eat out much?\nB: Occasionally.\n\nA：外食よくする？\nB：たまにね。\n\noccasionally の中心にあるのは、「頻繁ではないが、ときどき起こる」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "mainly",
+          "meanings": [
+            {
+              "meaning": "主に／主として",
+              "en": "A: What do you use this tablet for?\nB: Mainly for reading and taking notes.",
+              "ja": "A：このタブレット、何に使ってるの？\nB：主に読書とメモかな。"
+            }
+          ],
+          "wordNote": "mainly は、「いくつかある中で、中心となるものが何か」を表します。\n\n日本語では、\n\n主に\n主として\n\nなどと訳されます。\n\nI use this tablet mainly for reading.\n→ このタブレットは主に読書に使っています。\n\nThe course is mainly for beginners.\n→ その講座は主に初心者向けです。\n\nmainly は、「主な目的・理由・対象は何か」を示すときによく使います。\n\nmostly と意味が近いですが、焦点が少し違います。\n\nmainly\n→ 何が中心・主なものなのか\n\nmostly\n→ 全体の大部分が何なのか\n\nという違いがあります。\n\nI use my laptop mainly for work.\n→ ノートパソコンの主な用途は仕事です。\n\nThe people at the event were mostly students.\n→ そのイベントの参加者は大部分が学生でした。\n\nつまり、\n\nmainly\n→ 中心となるものに注目\n\nmostly\n→ 全体に占める割合に注目\n\nと考えると分かりやすくなります。\n\nmainly の中心にあるのは、「複数ある中で、最も中心となるものを示す」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "immediately",
+          "meanings": [
+            {
+              "meaning": "すぐに／直ちに",
+              "en": "A: Do I need to reply to this email today?\nB: Yes, please reply immediately. It’s urgent.",
+              "ja": "A：このメール、今日中に返事した方がいい？\nB：うん、すぐに返事して。急ぎなんだ。"
+            }
+          ],
+          "wordNote": "immediately は、「時間を置かず、その場ですぐに」という意味を表します。\n\n日本語では、\n\nすぐに\n直ちに\n\nなどと訳されます。\n\nPlease reply immediately.\n→ すぐに返事をしてください。\n\nThe doctor came immediately.\n→ 医師はすぐに来ました。\n\nimmediately は、「あとで」「近いうちに」ではなく、間をほとんど置かずに行動することを表します。\n\nsoon と比べると、\n\nsoon\n→ もうすぐ／近いうちに\n\nimmediately\n→ 今すぐ／間を置かずに\n\nという違いがあります。\n\nI’ll call you soon.\n→ 近いうちに電話します。\n\nI’ll call you immediately.\n→ 今すぐ電話します。\n\nそのため、immediately は急ぎの連絡や指示にもよく使われます。\n\nLeave the building immediately.\n→ 直ちに建物から出てください。\n\nまた、\n\nimmediately after ...\n→ ～の直後に\n\nという形もよく使います。\n\nShe called me immediately after the meeting.\n→ 彼女は会議の直後に電話してきました。\n\nimmediately の中心にあるのは、「別の時間をはさまず、すぐ次に行動や出来事が起こる」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "currently",
+          "meanings": [
+            {
+              "meaning": "現在／現在は",
+              "en": "A: Is the café open now?\nB: No, it’s currently closed for renovation.",
+              "ja": "A：そのカフェ今開いてる？\nB：ううん、現在は改装のため休業中だよ。"
+            }
+          ],
+          "wordNote": "currently は、「今この時点では」という意味を表します。\n\n日本語では、\n\n現在\n現在は\n\nなどと訳されます。\n\nThe café is currently closed for renovation.\n→ そのカフェは現在、改装のため休業しています。\n\nI’m currently working on a new project.\n→ 現在、新しいプロジェクトに取り組んでいます。\n\ncurrently は、「今のところどのような状態なのか」を説明するときによく使われます。\n\nnow と意味が近いですが、currently は説明や案内、仕事などの文脈でも使いやすい語です。\n\nThe service is currently unavailable.\n→ そのサービスは現在利用できません。\n\nまた、actually と形や響きから混同されることがありますが、意味はまったく異なります。\n\ncurrently\n→ 現在\n\nactually\n→ 実は／実際には\n\nという違いがあります。\n\nI’m currently working in Osaka.\n→ 現在、大阪で働いています。\n\nActually, I work in Osaka.\n→ 実は、大阪で働いています。\n\n前者は「いつの話か」を示し、後者は「相手の予想や認識とは違って、実際はどうなのか」を示します。\n\ncurrently の中心にあるのは、「今この時点で続いている状態や活動を示す」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "previously",
+          "meanings": [
+            {
+              "meaning": "以前に／以前は",
+              "en": "A: Have you worked with this software before?\nB: Yes, I previously used it at my old job.",
+              "ja": "A：このソフト、前に使ったことある？\nB：うん、前の仕事で以前使ってたよ。"
+            }
+          ],
+          "wordNote": "previously は、「今より前の時点で」という意味を表します。\n\n日本語では、\n\n以前に\n以前は\n\nなどと訳されます。\n\nI previously used this software at my old job.\n→ 以前、前の仕事でこのソフトを使っていました。\n\nThe building was previously used as a library.\n→ その建物は以前、図書館として使われていました。\n\npreviously は、「現在より前にはどうだったか」を説明するときによく使われます。\n\nbefore と意味が近いですが、使われ方に少し違いがあります。\n\nbefore\n→ 日常会話でも広く使える「前に」\n\npreviously\n→ 以前の状態や出来事を説明・記録する感じがやや強い\n\nという傾向があります。\n\nI’ve seen this movie before.\n→ この映画、前に見たことがあります。\n\nThe store was previously located near the station.\n→ その店は以前、駅の近くにありました。\n\npreviously reported\n→ 以前報告された\n\npreviously owned\n→ 以前所有されていた\n\nのように、説明文や記録でもよく使われます。\n\npreviously の中心にあるのは、「現在より前の段階・状態を振り返って示す」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "gradually",
+          "meanings": [
+            {
+              "meaning": "徐々に／だんだん",
+              "en": "A: Is your shoulder getting better?\nB: Yeah, it’s gradually improving.",
+              "ja": "A：肩、よくなってきてる？\nB：うん、だんだん良くなってるよ。"
+            }
+          ],
+          "wordNote": "gradually は、「一度に大きく変わるのではなく、少しずつ変化していく」という意味を表します。\n\n日本語では、\n\n徐々に\nだんだん\n\nなどと訳されます。\n\nThe weather gradually became warmer.\n→ 天気は徐々に暖かくなりました。\n\nHer condition is gradually improving.\n→ 彼女の状態はだんだん良くなっています。\n\ngradually は、変化の途中に注目する語です。\n\n小さな変化が積み重なり、時間をかけて状態が変わっていくことを表します。\n\nsuddenly と比べると、\n\nsuddenly\n→ 急に、一気に\n\ngradually\n→ 徐々に、少しずつ\n\nという反対の感覚になります。\n\nThe sky suddenly became dark.\n→ 空が急に暗くなりました。\n\nThe sky gradually became darker.\n→ 空が徐々に暗くなりました。\n\neventually とも混同しやすいですが、注目している点が違います。\n\ngradually\n→ 変化がどのように進んだか\n\neventually\n→ 時間がかかった末に、最終的にどうなったか\n\nという違いがあります。\n\nThe weather gradually improved.\n→ 天気は徐々に良くなりました。\n\nThe weather eventually improved.\n→ 時間はかかりましたが、最終的には天気が良くなりました。\n\ngradually の中心にあるのは、「小さな変化を重ねながら、時間をかけて状態が変わっていく」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "completely",
+          "meanings": [
+            {
+              "meaning": "完全に／すっかり",
+              "en": "A: Can we use this road?\nB: No, it’s completely blocked.",
+              "ja": "A：この道通れる？\nB：ううん、完全に塞がってるよ。"
+            }
+          ],
+          "wordNote": "completely は、「一部分だけではなく、全体がその状態になること」を表します。\n\n日本語では、\n\n完全に\nすっかり\n\nなどと訳されます。\n\nThe road is completely blocked.\n→ その道路は完全に塞がれています。\n\nI completely forgot about the meeting.\n→ 会議のことをすっかり忘れていました。\n\ncompletely は、変化や状態が途中ではなく、全部に及んでいることを強調するときによく使います。\n\ncompletely different\n→ まったく違う\n\ncompletely empty\n→ 完全に空である\n\ncompletely destroyed\n→ 完全に破壊された\n\nのような組み合わせもよく見られます。\n\ntotally と意味が非常に近く、日常会話では置き換えられる場面も多くあります。\n\nただし、\n\ncompletely\n→ 「全部・完全」という意味を比較的そのまま表し、会話にも説明文にも使いやすい\n\ntotally\n→ 会話では強調として軽快に使われることが多い\n\nという傾向があります。\n\nThe two designs are completely different.\n→ その二つのデザインはまったく異なります。\n\nI totally forgot to call him.\n→ 電話するの、完全に忘れてた。\n\ncompletely の中心にあるのは、「一部ではなく、全体にわたってその状態である」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "totally",
+          "meanings": [
+            {
+              "meaning": "完全に／まったく",
+              "en": "A: Do you agree with the new plan?\nB: Totally. It makes much more sense.",
+              "ja": "A：新しい案に賛成？\nB：完全に賛成。こっちの方がずっと納得できるよ。"
+            }
+          ],
+          "wordNote": "totally は、「程度や状態が完全であること」を強く表します。\n\n日本語では、\n\n完全に\nまったく\n\nなどと訳されます。\n\nThat’s totally different.\n→ それはまったく違います。\n\nI totally forgot about it.\n→ そのことをすっかり忘れていました。\n\ntotally は completely と非常に意味が近い語ですが、特に日常会話では、強調する副詞としてよく使われます。\n\nI totally agree.\n→ 完全に同意します。\n\nThat makes total sense.\n→ それならすごく納得できます。\n\nまた、会話では、\n\nTotally.\n→ 本当にそう。／まったくその通り。\n\nのように、相手への強い同意を一語で表すこともあります。\n\ncompletely と比べると、\n\ncompletely\n→ 全体が完全にその状態であることを比較的中立的に表す\n\ntotally\n→ 会話では「本当に」「まったく」と気持ちを込めて強調しやすい\n\nという違いがあります。\n\nただし、この違いは厳密な境界ではなく、同じ文でどちらも自然に使える場合もあります。\n\ntotally の中心にあるのは、「程度を強く押し上げて、完全にそうだと示す」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "extremely",
+          "meanings": [
+            {
+              "meaning": "非常に／極めて",
+              "en": "A: Was the hiking trail difficult?\nB: Yeah, it was extremely steep near the top.",
+              "ja": "A：あの登山道、難しかった？\nB：うん、頂上近くがものすごく急だったよ。"
+            }
+          ],
+          "wordNote": "extremely は、「程度が非常に高いこと」を表します。\n\n日本語では、\n\n非常に\n極めて\n\nなどと訳されます。\n\nThe trail was extremely steep near the top.\n→ その登山道は頂上近くが非常に急でした。\n\nThis information is extremely important.\n→ この情報は極めて重要です。\n\nextremely は very と似ていますが、一般に very より強い程度を表したいときに使われます。\n\nvery cold\n→ とても寒い\n\nextremely cold\n→ 非常に寒い\n\nvery difficult\n→ とても難しい\n\nextremely difficult\n→ 極めて難しい\n\nというような違いです。\n\nまた、extremely は会話だけでなく、説明文や報告などでもよく使われます。\n\nextremely rare\n→ 極めて珍しい\n\nextremely useful\n→ 非常に役に立つ\n\nextremely dangerous\n→ 非常に危険な\n\nただし、extremely は単に very を機械的に強くした語として使うのではなく、「程度がかなり高い」と伝えたい場面で使います。\n\nextremely の中心にあるのは、「ある性質や状態の程度が、普通よりかなり高い」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "slightly",
+          "meanings": [
+            {
+              "meaning": "少し／わずかに",
+              "en": "A: Is this shelf level?\nB: Not quite. It’s slightly higher on the left.",
+              "ja": "A：この棚、水平？\nB：ちょっと違うね。左側がわずかに高いよ。"
+            }
+          ],
+          "wordNote": "slightly は、「違いや変化の程度が小さいこと」を表します。\n\n日本語では、\n\n少し\nわずかに\n\nなどと訳されます。\n\nThe shelf is slightly higher on the left.\n→ その棚は左側がわずかに高くなっています。\n\nThe new model is slightly lighter.\n→ 新しいモデルは少し軽くなっています。\n\nslightly は、大きな違いではなく、小さな差や変化を正確に表したいときによく使います。\n\nslightly different\n→ 少し違う\n\nslightly warmer\n→ わずかに暖かい\n\nslightly damaged\n→ 少し傷んでいる\n\nslightly more expensive\n→ 少し高い\n\nのような形でよく使われます。\n\na little と意味が近いですが、\n\na little\n→ 日常会話で広く使える「少し」\n\nslightly\n→ 程度の小ささをやや客観的・説明的に示しやすい\n\nという傾向があります。\n\nIt’s a little colder today.\n→ 今日はちょっと寒いね。\n\nTemperatures are slightly lower today.\n→ 今日の気温はわずかに低くなっています。\n\nslightly の中心にあるのは、「変化や差はあるが、その幅は小さい」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "absolutely",
+          "meanings": [
+            {
+              "meaning": "完全に／絶対に",
+              "en": "A: Are you sure this is the right platform?\nB: Absolutely. I checked it twice.",
+              "ja": "A：本当にこのホームで合ってる？\nB：絶対に合ってるよ。2回確認したから。"
+            }
+          ],
+          "wordNote": "absolutely は、「程度を非常に強くして、完全にそうであること」を表します。\n\n日本語では、\n\n完全に\n絶対に\n\nなどと訳されます。\n\nYou’re absolutely right.\n→ あなたの言う通りです。\n\nThat would be absolutely impossible.\n→ それは絶対に不可能でしょう。\n\nabsolutely は、right、certain、impossible、essential などのように、意味そのものが強い語と一緒によく使われます。\n\nabsolutely right\n→ 完全に正しい\n\nabsolutely certain\n→ 絶対に確信している\n\nabsolutely impossible\n→ 絶対に不可能な\n\nabsolutely essential\n→ 絶対に必要な\n\nという使い方です。\n\nまた、会話では一語だけで、\n\nAbsolutely!\n→ もちろん！／その通り！\n\nのように、強い肯定や同意を表すこともあります。\n\ndefinitely と意味が近く感じられる場合がありますが、焦点が少し違います。\n\ndefinitely\n→ 判断や予定について「間違いなく」「確実に」\n\nabsolutely\n→ 程度や同意を強くして「完全に」「絶対に」\n\nという違いがあります。\n\nI’ll definitely be there.\n→ 間違いなく行きます。\n\nI absolutely agree with you.\n→ 完全に同意します。\n\nどちらも強い表現ですが、definitely は確実性、absolutely は強い程度や全面的な肯定に焦点を置くことが多い語です。\n\nabsolutely の中心にあるのは、「中途半端ではなく、全面的にそうだと強く示す」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "also",
+          "meanings": [
+            {
+              "meaning": "～もまた／さらに",
+              "en": "A: Does this hotel have free Wi-Fi?\nB: Yes, and breakfast is also included.",
+              "ja": "A：このホテル、無料Wi-Fiある？\nB：うん、それに朝食も付いてるよ。"
+            }
+          ],
+          "wordNote": "also は、「すでに述べたことに、もう一つ情報を加える」ことを表します。\n\n日本語では、\n\n～もまた\nさらに\n\nなどと訳されます。\n\nShe also speaks French.\n→ 彼女はフランス語も話します。\n\nBreakfast is also included.\n→ 朝食も含まれています。\n\nalso は、「AだけでなくBも」というように、情報を追加するときによく使われます。\n\ntoo や as well と意味が近いですが、置かれる位置に違いがあります。\n\nalso\n→ 文の途中に置かれることが多い\n\ntoo / as well\n→ 文末に置かれることが多い\n\nという傾向があります。\n\nI also like jazz.\n→ 私はジャズも好きです。\n\nI like jazz, too.\n→ 私もジャズが好きです。\n\nalso は、一般動詞の前に置かれることが多く、\n\nShe also works on weekends.\n→ 彼女は週末も働きます。\n\nbe動詞の文では、be動詞の後に置かれることが多くなります。\n\nThe room is also available on Friday.\n→ その部屋は金曜日も利用できます。\n\nalso の中心にあるのは、「今ある情報に、もう一つ同じ方向の情報を足す」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "however",
+          "meanings": [
+            {
+              "meaning": "しかしながら／しかし",
+              "en": "A: Was the restaurant expensive?\nB: A little. However, the food was excellent.",
+              "ja": "A：そのレストラン高かった？\nB：少しね。でも、料理はすごくよかったよ。"
+            }
+          ],
+          "wordNote": "however は、「前に述べた内容とは反対のことや、予想とは違うことを続ける」ことを表します。\n\n日本語では、\n\nしかしながら\nしかし\nでも\n\nなどと訳されます。\n\nThe restaurant was expensive. However, the food was excellent.\n→ そのレストランは高かったです。しかし、料理はとてもおいしかったです。\n\nThe weather was cold. However, we still enjoyed the trip.\n→ 天気は寒かったです。でも、それでも旅行を楽しめました。\n\nhowever は but と意味が近いですが、文のつなぎ方が少し違います。\n\nbut\n→ 一つの文の中で自然に二つの内容をつなぐ\n\nhowever\n→ いったん述べた内容を受けて、流れを切り替える\n\nという違いがあります。\n\nIt was expensive, but I bought it.\n→ 高かったけれど、買いました。\n\nIt was expensive. However, I decided to buy it.\n→ 高かったです。しかし、買うことにしました。\n\nhowever は文章でよく見かけますが、会話でも使われます。特に、少し落ち着いて説明したり、前の発言に条件や反対意見を加えたりするときに自然です。\n\nA: The plan sounds good.\nB: However, we still need to check the cost.\n\nA：その案よさそうだね。\nB：でも、費用はまだ確認しないとね。\n\nhowever の中心にあるのは、「ここで話の向きを少し変えます」と示す感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "therefore",
+          "meanings": [
+            {
+              "meaning": "したがって／そのため",
+              "en": "A: The road is closed today.\nB: Therefore, we’ll need to take another route.",
+              "ja": "A：今日は道路が通行止めだよ。\nB：じゃあ、そのため別の道を通る必要があるね。"
+            }
+          ],
+          "wordNote": "therefore は、「前に述べた事実や理由から、次の結論が自然に導かれる」ことを表します。\n\n日本語では、\n\nしたがって\nそのため\n\nなどと訳されます。\n\nThe road is closed. Therefore, we need to take another route.\n→ 道路が通行止めです。そのため、別の道を通る必要があります。\n\nThe file was too large. Therefore, I couldn’t send it by email.\n→ ファイルが大きすぎました。そのため、メールでは送れませんでした。\n\ntherefore は so と似ていますが、therefore の方が「理由から結論へ進む」という論理的なつながりをはっきり示します。\n\nso\n→ 日常会話でよく使う「だから」\n\ntherefore\n→ 前の内容を理由として「したがって」\n\nという傾向があります。\n\nIt was raining, so we stayed home.\n→ 雨だったから家にいました。\n\nThe weather conditions were poor. Therefore, the event was canceled.\n→ 天候が悪かったため、そのイベントは中止されました。\n\ntherefore は文章や説明でよく使われますが、会話でも使えます。\n\nA: The last train has already left.\nB: Therefore, I guess we’re taking a taxi.\n\nA：終電もう行っちゃったよ。\nB：ってことは、タクシーで帰ることになりそうだね。\n\nこのように、少し論理的に結論をまとめたい場面では会話でも自然に使えます。\n\ntherefore の中心にあるのは、「この理由がある。だから、この結論になる」と道筋を示す感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "otherwise",
+          "meanings": [
+            {
+              "meaning": "そうでなければ／さもないと",
+              "en": "A: We should leave now.\nB: Yeah, otherwise we’ll miss the last train.",
+              "ja": "A：もう出た方がいいね。\nB：うん、そうしないと終電に間に合わないよ。"
+            }
+          ],
+          "wordNote": "otherwise は、「今述べたことがそうでない場合には、別の結果になる」ことを表します。\n\n日本語では、\n\nそうでなければ\nさもないと\n\nなどと訳されます。\n\nWe should leave now. Otherwise, we’ll miss the last train.\n→ もう出た方がいいです。そうしないと終電に間に合いません。\n\nSave the file before closing the app. Otherwise, you may lose your changes.\n→ アプリを閉じる前にファイルを保存してください。そうしないと変更内容を失うかもしれません。\n\notherwise は、前の内容を受けて、\n\n「それをしない場合は」\n「その状態でない場合は」\n\nという別の条件を示します。\n\nTake an umbrella. Otherwise, you’ll get wet.\n→ 傘を持っていきなさい。そうしないと濡れます。\n\nこの使い方は日常会話でも非常に実用的です。\n\nA: Should I charge my phone now?\nB: Yeah. Otherwise, it might die on the way home.\n\nA：今スマホ充電した方がいい？\nB：うん。そうしないと帰る途中で電池切れるかも。\n\nor を使って似た内容を表すこともできます。\n\nHurry up, or we’ll be late.\n→ 急いで。さもないと遅れるよ。\n\notherwise は、前の文全体を受けて「そうでない場合は」と続けられるのが特徴です。\n\notherwise の中心にあるのは、「今言った条件から外れた場合の結果を示す」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "particularly",
+          "meanings": [
+            {
+              "meaning": "特に／とりわけ",
+              "en": "A: What did you like about the exhibition?\nB: I particularly liked the photography section.",
+              "ja": "A：展示のどこがよかった？\nB：特に写真のコーナーがよかったよ。"
+            }
+          ],
+          "wordNote": "particularly は、「いくつかある中から、一つのものを取り上げて特に強調する」ことを表します。\n\n日本語では、\n\n特に\nとりわけ\n\nなどと訳されます。\n\nI particularly liked the photography section.\n→ 私は特に写真のコーナーが気に入りました。\n\nThis area is particularly beautiful in autumn.\n→ この地域は秋が特に美しいです。\n\nparticularly は especially と意味が非常に近い語です。\n\nespecially\n→ 日常会話でも広く使われる「特に」\n\nparticularly\n→ 複数あるものの中から、一つを選んで強く取り上げる感じがやや出やすい\n\nという傾向があります。\n\nI like fruit, especially strawberries.\n→ 果物が好きです。特にいちごが好きです。\n\nI particularly liked the final chapter.\n→ 私は特に最終章が気に入りました。\n\nparticularly は文章だけでなく、会話でも自然に使われます。\n\nA: Was there anything you liked about the hotel?\nB: I particularly liked the view from the room.\n\nA：そのホテルで何か気に入ったところあった？\nB：特に部屋からの景色がよかったよ。\n\nまた、\n\nnot particularly\n→ 特に～というわけではない\n\nという表現も非常によく使われます。\n\nA: Are you hungry?\nB: Not particularly.\n\nA：お腹すいてる？\nB：別にそれほどでもないよ。\n\nparticularly の中心にあるのは、「いくつかある中で、そこだけ少し強くスポットを当てる」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "properly",
+          "meanings": [
+            {
+              "meaning": "正しく／きちんと",
+              "en": "A: Is the printer working now?\nB: Yeah, but you need to install the driver properly.",
+              "ja": "A：プリンター、もう動く？\nB：うん。でもドライバをちゃんとインストールしないとだめだよ。"
+            }
+          ],
+          "wordNote": "properly は、「本来そうするべきやり方で、正しく・きちんと行うこと」を表します。\n\n日本語では、\n\n正しく\nきちんと\n\nなどと訳されます。\n\nYou need to install the driver properly.\n→ ドライバを正しくインストールする必要があります。\n\nThe machine isn’t working properly.\n→ その機械は正常に動いていません。\n\nproperly は、単に「間違っていない」というだけでなく、「必要な手順や状態がきちんと整っている」という感覚を持つ語です。\n\nproperly installed\n→ 正しくインストールされた\n\nproperly cleaned\n→ きちんと掃除された\n\nproperly prepared\n→ きちんと準備された\n\nのような組み合わせもよく使われます。\n\ncorrectly と意味が近いですが、少し焦点が違います。\n\ncorrectly\n→ 答えや方法などが「間違っていない」\n\nproperly\n→ 本来必要なやり方や状態が「きちんと整っている」\n\nという違いがあります。\n\nYou answered the question correctly.\n→ その問題に正しく答えました。\n\nThe equipment must be properly maintained.\n→ その機器はきちんと整備されなければなりません。\n\nproperly の中心にあるのは、「必要なことを省かず、本来あるべき状態や方法できちんと行う」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "successfully",
+          "meanings": [
+            {
+              "meaning": "うまく／無事に",
+              "en": "A: Did the file upload?\nB: Yes, it was successfully uploaded.",
+              "ja": "A：ファイル、アップロードできた？\nB：うん、無事にアップロードできたよ。"
+            }
+          ],
+          "wordNote": "successfully は、「しようとしていたことが、目的どおりうまく達成されたこと」を表します。\n\n日本語では、\n\nうまく\n無事に\n\nなどと訳されます。\n\nThe file was successfully uploaded.\n→ ファイルは無事にアップロードされました。\n\nThe team successfully completed the project.\n→ チームはプロジェクトを無事に完了しました。\n\nsuccessfully は、日本語の「成功して」とそのまま訳すより、「うまく」「無事に」とした方が自然な場面が多くあります。\n\nsuccessfully connected\n→ 正常に接続できた\n\nsuccessfully completed\n→ 無事に完了した\n\nsuccessfully recovered\n→ 無事に復旧した\n\nのように、アプリや機器の表示、仕事の報告などでもよく使われます。\n\nwell と似た場面もありますが、\n\nwell\n→ どのように上手に行ったか\n\nsuccessfully\n→ 目的そのものを達成できたか\n\nという違いがあります。\n\nShe performed well.\n→ 彼女は上手にやりました。\n\nShe successfully completed the training.\n→ 彼女は研修を無事に修了しました。\n\nsuccessfully の中心にあるのは、「試みたことが失敗せず、目的のところまで到達した」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "fortunately",
+          "meanings": [
+            {
+              "meaning": "幸いにも／幸いなことに",
+              "en": "A: Did you miss the train?\nB: Fortunately, it was running a few minutes late.",
+              "ja": "A：電車乗り遅れた？\nB：幸い、数分遅れてたんだ。"
+            }
+          ],
+          "wordNote": "fortunately は、「起きた出来事について、話し手が結果的によかったと感じていること」を表します。\n\n日本語では、\n\n幸いにも\n幸いなことに\n\nなどと訳されます。\n\nFortunately, the train was running a few minutes late.\n→ 幸い、電車は数分遅れていました。\n\nFortunately, nobody was hurt.\n→ 幸い、けがをした人はいませんでした。\n\nfortunately は、出来事そのものを説明しながら、「その結果でよかった」と話し手が評価していることを加える副詞です。\n\nFortunately, the problem was easy to fix.\n→ 幸い、その問題は簡単に直せました。\n\nfortunately は文全体にかかることが多く、文頭で使われることもよくあります。\n\nFortunately, we had enough time.\n→ 幸い、時間は十分にありました。\n\nfortunately の中心にあるのは、「この結果でよかった、と話し手が評価している」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "unfortunately",
+          "meanings": [
+            {
+              "meaning": "残念ながら／あいにく",
+              "en": "A: Can we get tickets at the door?\nB: Unfortunately, they’re already sold out.",
+              "ja": "A：当日券買える？\nB：残念ながら、もう売り切れてるよ。"
+            }
+          ],
+          "wordNote": "unfortunately は、「起きたことや、これから伝える内容について、話し手が残念な結果だと感じていること」を表します。\n\n日本語では、\n\n残念ながら\nあいにく\n\nなどと訳されます。\n\nUnfortunately, the tickets are already sold out.\n→ 残念ながら、チケットはすでに売り切れています。\n\nUnfortunately, I can’t join you tonight.\n→ 残念ですが、今夜は参加できません。\n\nunfortunately は、日常会話では、相手にとって好ましくない情報や、自分が断らなければならないことについて、「これは残念なことですが」と話し手の評価を添えるためによく使われます。\n\nUnfortunately, we’re closed today.\n→ あいにく、本日は休業です。\n\nUnfortunately, there aren’t any seats left.\n→ 残念ながら、空いている席はもうありません。\n\nこのように、「これから残念なことを伝えます」というクッションの働きもあります。\n\nfortunately とは反対の関係になります。\n\nFortunately, the flight was not canceled.\n→ 幸い、飛行機は欠航しませんでした。\n\nUnfortunately, the flight was canceled.\n→ 残念ながら、飛行機は欠航しました。\n\nunfortunately の中心にあるのは、「この結果は残念だ、と話し手が評価している」という感覚です。"
+        },
+        {
+          "pos": "adverb",
+          "word": "personally",
+          "meanings": [
+            {
+              "meaning": "個人的には／自分としては",
+              "en": "A: Which design do you prefer?\nB: Personally, I like the simpler one.",
+              "ja": "A：どっちのデザインが好き？\nB：個人的には、シンプルな方が好きかな。"
+            }
+          ],
+          "wordNote": "personally は、「一般的な意見ではなく、自分自身の考えや好みとして述べること」を表します。\n\n日本語では、\n\n個人的には\n自分としては\n\nなどと訳されます。\n\nPersonally, I like the simpler design.\n→ 個人的には、シンプルな方のデザインが好きです。\n\nPersonally, I’d choose the window seat.\n→ 自分なら窓側の席を選びます。\n\npersonally を使うと、「これは誰にでも当てはまる話ではなく、自分自身の意見です」と示すことができます。\n\nそのため、意見や好みを少しやわらかく述べたいときにも便利です。\n\nPersonally, I think the first option is better.\n→ 個人的には、最初の案の方がよいと思います。\n\nin my opinion と意味が近いですが、\n\nin my opinion\n→ 「自分の意見では」と明示する表現\n\npersonally\n→ 「自分としては」と、より話し手自身の好みや判断に焦点を置きやすい\n\nという傾向があります。\n\nIn my opinion, the rule should be changed.\n→ 私の意見では、その規則は変えるべきです。\n\nPersonally, I prefer the older version.\n→ 個人的には、以前のバージョンの方が好みです。\n\nまた、\n\nI personally checked it.\n→ 私自身がそれを確認しました。\n\nのように、「自分自身で」という意味になることもあります。\n\nこの場合は意見ではなく、「ほかの人ではなく自分が直接した」ということを強調しています。\n\npersonally の中心にあるのは、「一般論から少し離れて、自分自身に焦点を当てる」という感覚です。"
+        },
+        
  
  
  
@@ -13045,7 +13763,6 @@
         ],
         "wordNote": "avoid の中心には、「好ましくないものに近づかないようにする」という感覚があります。\n\nまず、\n\navoid something\n→ ～を避ける\n\nという形で使います。\n\nI’m trying to avoid traffic.\n→ 渋滞を避けようとしています。\n\nTry to avoid unnecessary expenses.\n→ 不必要な出費は避けましょう。\n\navoid trouble\n→ トラブルを避ける\n\navoid crowds\n→ 人混みを避ける\n\nという使い方もよくあります。\n\n動作を避ける場合は、\n\navoid doing\n→ ～するのを避ける\n\nという形になります。\n\nTry to avoid making the same mistake.\n→ 同じ間違いをしないようにしましょう。\n\nI avoid checking my phone while I’m working.\n→ 仕事中はスマホを確認しないようにしています。\n\nここは重要で、\n\navoid to do\n\nではなく、\n\navoid doing\n\nです。\n\navoid は、「やりたくない」だけではありません。\n\n何か問題が起きないように、\n\n「意識してそこから距離を取る」\n\nという感覚があります。\n\nたとえば、\n\nI avoided talking about the problem.\n→ その問題について話すのを避けました。\n\nでは、\n\n単に話さなかった\n\nのではなく、\n\n話題にしないよう意識的に避けた\n\nというニュアンスがあります。\n\nprevent と似ていますが、\n\navoid\n→ 自分が問題や危険に近づかない\n\nprevent\n→ 問題そのものが起こらないようにする\n\nという違いがあります。\n\navoid の中心は、\n\n「問題・危険・不要なものに近づかないようにする」\n\nという感覚です。"
       },
-
       {
         "pos": "verb",
         "word": "apply",

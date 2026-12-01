@@ -3257,13 +3257,11 @@
     "meaning": "～のものである／～に属する",
     "pos": "verb"
   },
-
   {
     "word": "avoid",
     "meaning": "避ける",
     "pos": "verb"
   },
-
   {
     "word": "apply",
     "meaning": "申し込む／応募する",
@@ -8276,8 +8274,18 @@
     "pos": "adv"
   },
   {
+    "word": "happily",
+    "meaning": "喜んで／快く",
+    "pos": "adv"
+  },
+  {
     "word": "sadly",
     "meaning": "悲しそうに",
+    "pos": "adv"
+  },
+  {
+    "word": "sadly",
+    "meaning": "残念ながら",
     "pos": "adv"
   },
   {
@@ -8307,7 +8315,7 @@
   },
   {
     "word": "bravely",
-    "meaning": "勇敢に",
+    "meaning": "勇気を出して／勇敢に",
     "pos": "adv"
   },
   {
@@ -9077,9 +9085,153 @@
     "meaning": "実際に／本当に",
     "pos": "adv"
   },
-  
-  
-  
+  {
+    "word": "probably",
+    "meaning": "たぶん／おそらく",
+    "pos": "adv"
+  },
+  {
+    "word": "definitely",
+    "meaning": "間違いなく／絶対に",
+    "pos": "adv"
+  },
+  {
+    "word": "possibly",
+    "meaning": "もしかすると／ひょっとすると",
+    "pos": "adv"
+  },
+  {
+    "word": "apparently",
+    "meaning": "どうやら／見たところ",
+    "pos": "adv"
+  },
+  {
+    "word": "obviously",
+    "meaning": "明らかに／どう見ても",
+    "pos": "adv"
+  },
+  {
+    "word": "normally",
+    "meaning": "通常は／普通は",
+    "pos": "adv"
+  },
+  {
+    "word": "generally",
+    "meaning": "一般に／だいたい",
+    "pos": "adv"
+  },
+  {
+    "word": "frequently",
+    "meaning": "頻繁に／しばしば",
+    "pos": "adv"
+  },
+  {
+    "word": "occasionally",
+    "meaning": "時々／たまに",
+    "pos": "adv"
+  },
+  {
+    "word": "mainly",
+    "meaning": "主に／主として",
+    "pos": "adv"
+  },
+  {
+    "word": "immediately",
+    "meaning": "すぐに／直ちに",
+    "pos": "adv"
+  },
+  {
+    "word": "currently",
+    "meaning": "現在／現在は",
+    "pos": "adv"
+  },
+  {
+    "word": "previously",
+    "meaning": "以前に／以前は",
+    "pos": "adv"
+  },
+  {
+    "word": "gradually",
+    "meaning": "徐々に／だんだん",
+    "pos": "adv"
+  },
+  {
+    "word": "completely",
+    "meaning": "完全に／すっかり",
+    "pos": "adv"
+  },
+  {
+    "word": "totally",
+    "meaning": "完全に／まったく",
+    "pos": "adv"
+  },
+  {
+    "word": "extremely",
+    "meaning": "非常に／極めて",
+    "pos": "adv"
+  },
+  {
+    "word": "slightly",
+    "meaning": "少し／わずかに",
+    "pos": "adv"
+  },
+  {
+    "word": "absolutely",
+    "meaning": "完全に／絶対に",
+    "pos": "adv"
+  },
+  {
+    "word": "also",
+    "meaning": "～もまた／さらに",
+    "pos": "adv"
+  },
+  {
+    "word": "however",
+    "meaning": "しかしながら／しかし",
+    "pos": "adv"
+  },
+  {
+    "word": "therefore",
+    "meaning": "したがって／そのため",
+    "pos": "adv"
+  },
+  {
+    "word": "otherwise",
+    "meaning": "そうでなければ／さもないと",
+    "pos": "adv"
+  },
+  {
+    "word": "particularly",
+    "meaning": "特に／とりわけ",
+    "pos": "adv"
+  },
+  {
+    "word": "properly",
+    "meaning": "正しく／きちんと",
+    "pos": "adv"
+  },
+  {
+    "word": "successfully",
+    "meaning": "うまく／無事に",
+    "pos": "adv"
+  },
+  {
+    "word": "fortunately",
+    "meaning": "幸いにも／幸いなことに",
+    "pos": "adv"
+  },
+  {
+    "word": "unfortunately",
+    "meaning": "残念ながら／あいにく",
+    "pos": "adv"
+  },
+  {
+    "word": "personally",
+    "meaning": "個人的には／自分としては",
+    "pos": "adv"
+  },
+ 
+ 
   
   
   

@@ -721,6 +721,15 @@ final class HomeworkStore: ObservableObject {
         ) {
             renamedCount += 1
         }
+
+        if migrateBundledMeaningRename(
+            word: "bravely",
+            pos: .adv,
+            from: "勇敢に",
+            to: "勇気を出して／勇敢に"
+        ) {
+            renamedCount += 1
+        }
         
         
         
