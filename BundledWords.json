@@ -9248,17 +9248,62 @@
   },
   {
     "word": "in",
-    "meaning": "前置詞　〜の中で",
+    "meaning": "前置詞 〜の中に／中で",
+    "pos": "others"
+  },
+  {
+    "word": "in",
+    "meaning": "前置詞 〜に／〜で〔場所・地域〕",
+    "pos": "others"
+  },
+  {
+    "word": "in",
+    "meaning": "前置詞 〜に〔月・年・季節〕",
+    "pos": "others"
+  },
+  {
+    "word": "in",
+    "meaning": "前置詞 〜後に／〜で〔時間〕",
     "pos": "others"
   },
   {
     "word": "on",
-    "meaning": "前置詞　〜の上に",
+    "meaning": "前置詞 〜の上に／上で",
+    "pos": "others"
+  },
+  {
+    "word": "on",
+    "meaning": "前置詞 〜に〔曜日・日付〕",
+    "pos": "others"
+  },
+  {
+    "word": "on",
+    "meaning": "前置詞 〜について",
+    "pos": "others"
+  },
+  {
+    "word": "on",
+    "meaning": "前置詞 〜で／〜上で〔機器・媒体〕",
     "pos": "others"
   },
   {
     "word": "to",
-    "meaning": "前置詞/不定詞　到達点を示す/〜すること",
+    "meaning": "前置詞 〜へ／〜に",
+    "pos": "others"
+  },
+  {
+    "word": "to",
+    "meaning": "不定詞 〜すること",
+    "pos": "others"
+  },
+  {
+    "word": "to",
+    "meaning": "不定詞 〜するために",
+    "pos": "others"
+  },
+  {
+    "word": "to",
+    "meaning": "不定詞 〜するための／〜すべき",
     "pos": "others"
   },
   {
@@ -9278,7 +9323,17 @@
   },
   {
     "word": "at",
-    "meaning": "前置詞　〜で",
+    "meaning": "前置詞 〜で／〜に〔地点〕",
+    "pos": "others"
+  },
+  {
+    "word": "at",
+    "meaning": "前置詞 〜に〔時刻〕",
+    "pos": "others"
+  },
+  {
+    "word": "at",
+    "meaning": "前置詞 〜を／〜に〔対象・方向〕",
     "pos": "others"
   },
   {
@@ -9303,22 +9358,47 @@
   },
   {
     "word": "if",
-    "meaning": "接続詞　もし〜なら",
+    "meaning": "接続詞 もし〜なら",
+    "pos": "others"
+  },
+  {
+    "word": "if",
+    "meaning": "接続詞 〜かどうか",
     "pos": "others"
   },
   {
     "word": "because",
-    "meaning": "接続詞　なぜなら/〜なので",
+    "meaning": "接続詞 〜なので／なぜなら",
     "pos": "others"
   },
   {
     "word": "with",
-    "meaning": "前置詞　〜と一緒に",
+    "meaning": "前置詞 〜と一緒に",
+    "pos": "others"
+  },
+  {
+    "word": "with",
+    "meaning": "前置詞 〜を使って",
+    "pos": "others"
+  },
+  {
+    "word": "with",
+    "meaning": "前置詞 〜を持った／〜のある",
+    "pos": "others"
+  },
+  {
+    "word": "with",
+    "meaning": "前置詞 〜に対して／〜について〔態度・関係〕",
     "pos": "others"
   },
   {
     "word": "without",
-    "meaning": "前置詞　〜なしで",
+    "meaning": "前置詞 〜なしで／〜を持たずに",
+    "pos": "others"
+  },
+  {
+    "word": "without",
+    "meaning": "前置詞 〜せずに",
     "pos": "others"
   },
   {
@@ -9328,7 +9408,22 @@
   },
   {
     "word": "as",
-    "meaning": "前置詞/接続詞/副詞 〜として/〜する時/同じくらい",
+    "meaning": "前置詞 〜として",
+    "pos": "others"
+  },
+  {
+    "word": "as",
+    "meaning": "副詞 〜と同じくらい",
+    "pos": "others"
+  },
+  {
+    "word": "as",
+    "meaning": "接続詞 〜するとき／〜するにつれて",
+    "pos": "others"
+  },
+  {
+    "word": "as",
+    "meaning": "接続詞 〜なので",
     "pos": "others"
   },
   {
@@ -9353,7 +9448,12 @@
   },
   {
     "word": "through",
-    "meaning": "前置詞 〜を通って",
+    "meaning": "前置詞 〜を通って／〜を通り抜けて",
+    "pos": "others"
+  },
+  {
+    "word": "through",
+    "meaning": "副詞 通り抜けて／通過して",
     "pos": "others"
   },
   {
@@ -9363,7 +9463,17 @@
   },
   {
     "word": "before",
-    "meaning": "前置詞/接続詞 〜の前に",
+    "meaning": "前置詞 〜の前に",
+    "pos": "others"
+  },
+  {
+    "word": "before",
+    "meaning": "接続詞 〜する前に",
+    "pos": "others"
+  },
+  {
+    "word": "before",
+    "meaning": "副詞 以前に／前に",
     "pos": "others"
   },
   {
@@ -9373,7 +9483,12 @@
   },
   {
     "word": "until",
-    "meaning": "前置詞/接続詞 〜まで",
+    "meaning": "前置詞 〜まで",
+    "pos": "others"
+  },
+  {
+    "word": "until",
+    "meaning": "接続詞 〜するまで",
     "pos": "others"
   },
   {
@@ -9383,7 +9498,17 @@
   },
   {
     "word": "when",
-    "meaning": "接続詞 〜するとき",
+    "meaning": "疑問副詞 いつ",
+    "pos": "others"
+  },
+  {
+    "word": "when",
+    "meaning": "接続詞 〜するとき／〜したら",
+    "pos": "others"
+  },
+  {
+    "word": "when",
+    "meaning": "関係副詞 〜する時",
     "pos": "others"
   },
   {
@@ -9398,12 +9523,17 @@
   },
   {
     "word": "around",
-    "meaning": "前置詞/副詞 〜のまわりに",
+    "meaning": "前置詞 〜のまわりに／〜のあたりに",
     "pos": "others"
   },
   {
-    "word": "because",
-    "meaning": "接続詞 なぜなら/〜なので",
+    "word": "around",
+    "meaning": "副詞 周囲に／あちこちに",
+    "pos": "others"
+  },
+  {
+    "word": "around",
+    "meaning": "副詞 約／およそ",
     "pos": "others"
   },
   {
@@ -9416,6 +9546,7 @@
     "meaning": "代名詞 みんな",
     "pos": "others"
   },
+  
   {
     "word": "everything",
     "meaning": "代名詞 すべて",
@@ -9428,7 +9559,12 @@
   },
   {
     "word": "across",
-    "meaning": "前置詞/副詞 〜を横切って",
+    "meaning": "前置詞 〜を横切って／〜の向こう側に",
+    "pos": "others"
+  },
+  {
+    "word": "across",
+    "meaning": "副詞 横切って／向こう側へ",
     "pos": "others"
   },
   {
@@ -9483,7 +9619,17 @@
   },
   {
     "word": "along",
-    "meaning": "前置詞/副詞 〜に沿って",
+    "meaning": "前置詞 〜に沿って",
+    "pos": "others"
+  },
+  {
+    "word": "along",
+    "meaning": "副詞 一緒に／連れて",
+    "pos": "others"
+  },
+  {
+    "word": "along",
+    "meaning": "副詞 先へ／前へ",
     "pos": "others"
   },
   {
@@ -9493,17 +9639,37 @@
   },
   {
     "word": "down",
-    "meaning": "前置詞/副詞 下へ",
+    "meaning": "前置詞 〜を下って／〜に沿って",
+    "pos": "others"
+  },
+  {
+    "word": "down",
+    "meaning": "副詞 下へ／下に",
     "pos": "others"
   },
   {
     "word": "off",
-    "meaning": "前置詞/副詞 離れて/消えて",
+    "meaning": "前置詞 〜から離れて／〜から外れて",
+    "pos": "others"
+  },
+  {
+    "word": "off",
+    "meaning": "副詞 離れて／外れて",
     "pos": "others"
   },
   {
     "word": "over",
-    "meaning": "前置詞/副詞 〜の上に/上へ",
+    "meaning": "前置詞 〜の上に／上方に",
+    "pos": "others"
+  },
+  {
+    "word": "over",
+    "meaning": "前置詞 〜を越えて／〜の上を",
+    "pos": "others"
+  },
+  {
+    "word": "over",
+    "meaning": "副詞 向こうへ／こちらへ",
     "pos": "others"
   },
   {
@@ -9513,12 +9679,32 @@
   },
   {
     "word": "since",
-    "meaning": "前置詞/接続詞 〜以来/〜なので",
+    "meaning": "前置詞 〜以来／〜から",
+    "pos": "others"
+  },
+  {
+    "word": "since",
+    "meaning": "接続詞 〜して以来／〜してから",
+    "pos": "others"
+  },
+  {
+    "word": "since",
+    "meaning": "接続詞 〜なので／〜だから",
+    "pos": "others"
+  },
+  {
+    "word": "since",
+    "meaning": "副詞 それ以来／その後",
     "pos": "others"
   },
   {
     "word": "than",
-    "meaning": "接続詞/前置詞 〜より",
+    "meaning": "前置詞 〜より",
+    "pos": "others"
+  },
+  {
+    "word": "than",
+    "meaning": "接続詞 〜より",
     "pos": "others"
   },
   {
@@ -9577,13 +9763,23 @@
     "pos": "others"
   },
   {
+    "word": "while",
+    "meaning": "接続詞 一方で／〜なのに",
+    "pos": "others"
+  },
+  {
     "word": "some",
     "meaning": "形容詞/代名詞 いくつかの",
     "pos": "others"
   },
   {
     "word": "below",
-    "meaning": "前置詞/副詞 〜より下に",
+    "meaning": "前置詞 〜より下に",
+    "pos": "others"
+  },
+  {
+    "word": "below",
+    "meaning": "副詞 下に／以下に",
     "pos": "others"
   },
   {
@@ -9607,5 +9803,9 @@
     "meaning": "接続詞  〜したあとで",
     "pos": "others"
   }
+  
+  
+  
+  
 
 ]

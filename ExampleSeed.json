@@ -11383,42 +11383,106 @@
           }
         ]
       },
-      {
-        "pos": "others",
-        "word": "while",
-        "wordNote": "while の基本イメージは、二つのことが同じ時間帯に進んでいることです。\n\nwhile I work\n→ 私が仕事をしている間\n\nwhile you wait\n→ あなたが待っている間\n\nI'll make dinner while you finish that report.\n→ あなたがそのレポートを終える間に、夕食を作るよ。\n\nwhile の後ろには基本的に、\n\n主語 + 動詞\n\nが続きます。\n\nwhile I'm driving\nwhile she sleeps\nwhile we're waiting\n\nまた、\n\nYou can listen while you work.\n→ 作業しながら聞いていいよ。\n\nのように「〜しながら」という感覚でもよく使います。\n\nduring が「ある時間そのもの」を見るのに対して、while はその時間に何が進んでいるかを見ています。\n\nduring dinner\n→ 夕食という時間の中\n\nwhile we were eating dinner\n→ 私たちが夕食を食べている間\n\nという違いです。",
-        "meanings": [
-          {
-            "meaning": "接続詞 〜する間",
-            "en": "A: I'll make dinner while you finish that report.\nB: Thanks. I should be done in about twenty minutes.",
-            "ja": "A: そのレポート終わらせてる間に、夕食作るよ。\nB: ありがとう。あと20分くらいで終わると思う。"
-          }
-        ]
-      },
-      {
-        "pos": "others",
-        "word": "since",
-        "wordNote": "since には大きく二つの使い方があります。まず時間では、過去のある地点にピンを立て、そこから後ろへ時間が続く「起点」を表します。\n\nsince Monday\n→ 月曜日からずっと\n\nsince 2022\n→ 2022年からずっと\n\nI've used this laptop since college.\n→ 大学時代からずっとこのノートパソコンを使っています。\n\nsince last week\nsince I moved here\nsince we last talked\n\nのように、日時だけでなく文を続けることもできます。\n\n一方、\n\nfor three years\n→ 3年間\n\nのように、どれくらい続いたかという「長さ」を表すときは for を使います。\n\nsince = スタート地点\nfor = そこからの長さ\n\nと考えると整理しやすくなります。\n\nまた since は、理由を表して「〜なので」と使うこともあります。\n\nSince we're already here, let's take a look.\n→ せっかくここまで来たんだから、見ていこう。\n\nこの since は because よりも、理由を強く押し出すというより「その事情を前提にすると」という背景を添える感じで使われることがあります。\n\n時間の since と理由の since は働きが違うので、無理に一つの日本語訳にまとめず、「時間の起点」と「判断の前提」という二つの主要ルートで覚えると分かりやすいです。",
-        "meanings": [
-          {
-            "meaning": "前置詞/接続詞 〜以来/〜なので",
-            "en": "A: I've used this laptop since college.\nB: Really? How is it still alive?",
-            "ja": "A: 大学の頃からずっとこのノートパソコン使ってるんだ。\nB: 本当に？よくまだ動いてるね。"
-          }
-        ]
-      },
-      {
-        "pos": "others",
-        "word": "until",
-        "wordNote": "until の基本イメージは、ある終点まで状態や行動が続いていくことです。\n\nuntil six\n→ 6時まで\n\nuntil tomorrow\n→ 明日まで\n\nI'll be at the office until six.\n→ 6時までオフィスにいます。\n\nuntil は「6時に何かをする」というより、6時という線まで今の状態が続く感覚です。\n\nWait here until I come back.\n→ 私が戻るまでここで待っていて。\n\nDon't open it until tomorrow.\n→ 明日になるまで開けないで。\n\nこのように、until の後ろには文を続けることもできます。\n\n似た表現の by は「その時刻までに完了する」という締め切りを表します。\n\nStay here until six.\n→ 6時までここにいる。\n\nFinish it by six.\n→ 6時までに終わらせる。\n\nsince が「ここから始まる」というスタート地点なら、until は「ここまで続く」というゴール地点です。",
-        "meanings": [
-          {
-            "meaning": "前置詞/接続詞 〜まで",
-            "en": "A: I'll be at the office until six.\nB: Great. I'll stop by before then.",
-            "ja": "A: 6時までオフィスにいるよ。\nB: よかった。それまでに寄るね。"
-          }
-        ]
-      },
+        {
+          "pos": "others",
+          "word": "before",
+          "meanings": [
+            {
+              "meaning": "前置詞 〜の前に",
+              "en": "A: Do we have time for coffee before the movie?\nB: Yeah, if we order quickly.",
+              "ja": "A：映画の前にコーヒー飲む時間ある？\nB：うん、さっと注文すればね。"
+            },
+            {
+              "meaning": "接続詞 〜する前に",
+              "en": "A: Are you leaving already?\nB: Yeah, I’ll call you before I get on the train.",
+              "ja": "A：もう帰る？\nB：うん。電車に乗る前に電話するよ。"
+            },
+            {
+              "meaning": "副詞 以前に／前に",
+              "en": "A: Have you been to this restaurant before?\nB: Once. Their pasta was really good.",
+              "ja": "A：このレストラン、前に来たことある？\nB：一度だけ。パスタがすごくおいしかったよ。"
+            }
+          ],
+          "wordNote": "before は、「ある出来事や時点より前」という関係を表す語です。\n\n前置詞として使うと、後ろに名詞を置いて、\n\n〜の前に\n\nという意味を表します。\n\nA: Do we have time for coffee before the movie?\nB: Yeah, if we order quickly.\n\nA：映画の前にコーヒー飲む時間ある？\nB：うん、さっと注文すればね。\n\nこの before は、movie という名詞を後ろに置いて、「映画より前の時間」を表しています。\n\n接続詞として使うと、後ろに主語と動詞を続けて、\n\n〜する前に\n\nという意味になります。\n\nA: Are you leaving already?\nB: Yeah, but I’ll call you before I get on the train.\n\nA：もう帰るの？\nB：うん。でも電車に乗る前に電話するよ。\n\nbefore I get on the train のように、before の後ろに文が続いています。\n\n副詞として使うと、後ろに名詞や文を置かず、\n\n以前に\n前に\n\nという意味を表します。\n\nA: Have you been to this restaurant before?\nB: Once. Their pasta was really good.\n\nA：このレストラン、前に来たことある？\nB：一度だけ。パスタがすごくおいしかったよ。\n\nこの before は、「今より前のある時点に」という意味で単独で働いています。\n\nbefore の中心にあるのは、「基準となる時点より前」という感覚です。\n\n後ろに名詞が来れば前置詞、主語と動詞が来れば接続詞、何も続かず単独で働けば副詞になる、と見ると整理しやすくなります。"
+        },
+        {
+          "pos": "others",
+          "word": "down",
+          "meanings": [
+            {
+              "meaning": "前置詞 〜を下って／〜に沿って",
+              "en": "A: Is the lake far from here?\nB: No, just walk down this path for about ten minutes.",
+              "ja": "A：湖ってここから遠い？\nB：ううん、この小道に沿って10分くらい歩けば着くよ。"
+            },
+            {
+              "meaning": "副詞 下へ／下に",
+              "en": "A: Your phone fell off the table!\nB: I know. It landed screen down, too.",
+              "ja": "A：スマホ、テーブルから落ちたよ！\nB：分かってる。しかも画面を下にして落ちた。"
+            }
+          ],
+          "wordNote": "down は、「高いところから低い方向へ進む」というイメージを持つ語です。\n\n前置詞として使うと、後ろに名詞を置いて、\n\n〜を下って\n〜に沿って\n\nなどを表します。\n\nA: Is the lake far from here?\nB: No, just walk down this path for about ten minutes.\n\nA：湖ってここから遠い？\nB：ううん、この小道に沿って10分くらい歩けば着くよ。\n\ndown this path の down は、必ずしも急な坂を下るという意味ではありません。\n\n道や通りが続いている方向へ進むときにも、\n\nwalk down the street\nwalk down the road\n\nのように使います。\n\n一方、\n\nWe walked down the hill before it got dark.\n→ 暗くなる前に丘を下りました。\n\nのように、実際に高いところから低いところへ移動する意味でも使われます。\n\n副詞として使うと、後ろに名詞を置かず、\n\n下へ\n下に\n\nという方向や状態を表します。\n\nA: Your phone fell off the table!\nB: I know. It landed screen down, too.\n\nA：スマホ、テーブルから落ちたよ！\nB：分かってる。しかも画面を下にして落ちた。\n\nscreen down は、「画面側を下向きにして」という意味です。\n\nsit down\n→ 座る\n\nlie down\n→ 横になる\n\nput it down\n→ それを下に置く\n\nのように、down は「低い方向へ」という感覚からさまざまな表現に使われます。\n\ndown の中心にあるのは、「基準となる位置から低い方向へ進む」という感覚です。"
+        },
+        {
+          "pos": "others",
+          "word": "off",
+          "meanings": [
+            {
+              "meaning": "前置詞 〜から離れて／〜から外れて",
+              "en": "A: Where did you take that photo?\nB: On a small island off the coast of Scotland.",
+              "ja": "A：その写真どこで撮ったの？\nB：スコットランド沖の小さな島だよ。"
+            },
+            {
+              "meaning": "副詞 離れて／外れて",
+              "en": "A: Why is your coat missing a button?\nB: It came off on the bus this morning.",
+              "ja": "A：コート、ボタン一個なくなってるよ？\nB：今朝バスの中で取れちゃったんだ。"
+            }
+          ],
+          "wordNote": "off は、「何かに接していた状態や、ある場所から離れる」というイメージを持つ語です。\n\n前置詞として使うと、後ろに名詞を置いて、\n\n〜から離れて\n〜から外れて\n\nという関係を表します。\n\nA: Where did you take that photo?\nB: On a small island off the coast of Scotland.\n\nA：その写真どこで撮ったの？\nB：スコットランド沖の小さな島だよ。\n\noff the coast は、「海岸から少し離れたところに」という意味です。\n\n副詞として使うと、後ろに名詞を置かず、\n\n離れて\n外れて\n\nという意味を表します。\n\nA: Why is your coat missing a button?\nB: It came off on the bus this morning.\n\nA：コート、ボタン一個なくなってるよ？\nB：今朝バスの中で取れちゃったんだ。\n\ncome off は、「付いていたものが外れる」という意味です。\n\noff はこの「接していたところから離れる」という感覚から、さまざまな表現に広がっています。\n\ntake off\n→ 脱ぐ／離陸する\n\nget off\n→ 降りる\n\nfall off\n→ 落ちる\n\nturn off\n→ 消す\n\nなどです。\n\nturn off の「消す」は一見すると「離れる」と関係がないように見えますが、機器の働いている状態から切り離す感覚へ意味が広がった表現と考えると整理しやすくなります。\n\noff の中心にあるのは、「接していたものや、ある位置・状態から離れる」という感覚です。"
+        },
+        {
+          "pos": "others",
+          "word": "through",
+          "meanings": [
+            {
+              "meaning": "前置詞 〜を通って／〜を通り抜けて",
+              "en": "A: Is there a faster way to the station?\nB: Yeah, cut through the park. It’ll save you about ten minutes.",
+              "ja": "A：駅まで近道ある？\nB：うん、公園を抜けていけばいいよ。10分くらい短縮できる。"
+            },
+            {
+              "meaning": "副詞 通り抜けて／通過して",
+              "en": "A: Did the train stop at this station?\nB: No, it went straight through.",
+              "ja": "A：その電車、この駅に停まった？\nB：ううん、そのまま通過していったよ。"
+            }
+          ],
+          "wordNote": "through は、「ある空間や場所の中に入り、その内部を通って反対側まで抜ける」というイメージを持つ語です。\n\n前置詞として使うと、後ろに名詞を置いて、\n\n〜を通って\n〜を通り抜けて\n\nという意味を表します。\n\nA: Is there a faster way to the station?\nB: Yeah, cut through the park. It’ll save you about ten minutes.\n\nA：駅まで近道ある？\nB：うん、公園を抜けていけばいいよ。10分くらい短縮できる。\n\nthrough the park は、公園の中に入り、その中を通って抜けることを表しています。\n\n副詞として使うと、後ろに名詞を置かず、\n\n通り抜けて\n通過して\n\nという意味になります。\n\nA: Did the train stop at this station?\nB: No, it went straight through.\n\nA：その電車、この駅に停まった？\nB：ううん、そのまま通過していったよ。\n\nこの through は、「その場所を止まらず抜けた」という意味で単独で働いています。\n\nacross と似ていますが、移動の見方が違います。\n\nacross\n→ ある場所の一方から反対側まで横切る\n\nthrough\n→ ある場所の中を通り抜ける\n\nという違いがあります。\n\nwalk across the park\n→ 公園を横切って歩く\n\ncut through the park\n→ 公園の中を抜けて近道する\n\nthrough の中心にあるのは、「内部を通過して、その先へ抜ける」という感覚です。"
+        },
+        {
+          "pos": "others",
+          "word": "since",
+          "meanings": [
+            {
+              "meaning": "前置詞 〜以来／〜から",
+              "en": "A: I’ve used this laptop since college.\nB: Really? How is it still alive?",
+              "ja": "A：大学の頃からずっとこのノートパソコン使ってるんだ。\nB：本当に？よくまだ動いてるね。"
+            },
+            {
+              "meaning": "接続詞 〜して以来／〜してから",
+              "en": "A: Have you seen Rosie recently?\nB: Not since she moved to Toronto.",
+              "ja": "A：最近ロージーに会った？\nB：トロントに引っ越してからは会ってないよ。"
+            },
+            {
+              "meaning": "接続詞 〜なので／〜だから",
+              "en": "A: Should we look around the market?\nB: Sure. Since we’re already here, we might as well.",
+              "ja": "A：市場もちょっと見ていく？\nB：いいね。せっかくここまで来たんだし、見ていこうよ。"
+            },
+            {
+              "meaning": "副詞 それ以来／その後",
+              "en": "A: Do you still talk to Mark?\nB: Not really. We worked together years ago, but I haven’t seen him since.",
+              "ja": "A：今でもマークと話す？\nB：あんまり。昔一緒に働いてたけど、それ以来会ってないんだ。"
+            }
+          ],
+          "wordNote": "since は、大きく分けて「時間の起点」と「判断の前提」という二つの働きを持つ語です。\n\n前置詞として使うと、後ろに名詞や時点を置いて、\n\n〜以来\n〜から\n\nという意味を表します。\n\nA: I’ve used this laptop since college.\nB: Really? How is it still alive?\n\nA：大学の頃からずっとこのノートパソコン使ってるんだ。\nB：本当に？よくまだ動いてるね。\n\nsince college のように、過去のある地点をスタート地点として、その後まで続いていることを表します。\n\nsince Monday\n→ 月曜日からずっと\n\nsince 2022\n→ 2022年からずっと\n\nのようにも使います。\n\n時間の長さを表す for とは役割が違います。\n\nsince\n→ スタート地点\n\nfor\n→ そこから続いた時間の長さ\n\nと考えると整理しやすくなります。\n\n接続詞として時間を表す場合は、後ろに主語と動詞を続けて、\n\n〜して以来\n〜してから\n\nという意味になります。\n\nA: Have you seen Rosie recently?\nB: Not since she moved to Toronto.\n\nA：最近ロージーに会った？\nB：トロントに引っ越してからは会ってないよ。\n\nsince she moved to Toronto のように、出来事そのものを時間の起点として示します。\n\nsince は接続詞として、理由を表すこともあります。\n\nこの場合は、\n\n〜なので\n〜だから\n\nという意味です。\n\nA: Should we look around the market?\nB: Sure. Since we’re already here, we might as well.\n\nA：市場もちょっと見ていく？\nB：いいね。せっかくここまで来たんだし、見ていこうよ。\n\nこの since は、because のように理由を強く押し出すというより、「すでにここにいるという事情を前提にすれば」という背景を添える感じがあります。\n\nまた、since は副詞として、後ろに何も続けず、\n\nそれ以来\nその後\n\nという意味でも使われます。\n\nA: Do you still talk to Mark?\nB: Not really. We worked together years ago, but I haven’t seen him since.\n\nA：今でもマークと話す？\nB：あんまり。昔一緒に働いてたけど、それ以来会ってないんだ。\n\nこの since は、「その時点から今まで」という意味を単独で表しています。\n\never since\n→ それ以来ずっと\n\nという形もよく使われます。\n\n時間の since と理由の since は働きが違うので、無理に一つの日本語訳へまとめず、\n\n時間では「起点」\n理由では「判断の前提」\n\nという二つの主要ルートで考えると分かりやすくなります。\n\nsince の中心にあるのは、「ある地点や事情を出発点として、その先を見る」という感覚です。"
+        },
       {
         "pos": "others",
         "word": "although",
@@ -11445,28 +11509,382 @@
       },
       {
         "pos": "others",
-        "word": "as",
-        "wordNote": "as は意味が多い語ですが、中心には、二つのものを同じ立場・基準・時間の流れに重ねるような感覚があります。\n\n1. 「〜として」\n\n人や物に「どんな役割で使われているか」を示します。\n\nShe works as a nurse.\n→ 彼女は看護師として働いています。\n\nI used my jacket as a pillow.\n→ ジャケットを枕代わりに使いました。\n\nこの as は「今、この役割をしています」というイメージです。\n\n2. as ... as「〜と同じくらい」\n\n二つを同じ物差しの上に並べて比べます。\n\nThis one is as good as the expensive one.\n→ これは高い方と同じくらい良いです。\n\nIt's not as difficult as I expected.\n→ 思っていたほど難しくありません。\n\nnot as ... as は「〜ほど…ではない」という、とてもよく使う形です。\n\n3. 「〜するとき・〜するにつれて」\n\n二つの出来事が同じ時間の流れの中で進むときにも as を使います。\n\nAs I was leaving, my phone rang.\n→ 帰ろうとしたとき、電話が鳴りました。\n\nAs the weather got colder, the streets became quieter.\n→ 寒くなるにつれて、通りは静かになっていきました。\n\n「二つの変化が一緒に進む」感じがあります。\n\n4. 「〜なので」\n\n理由を表す as もあります。\n\nAs it was getting late, we decided to leave.\n→ 遅くなってきたので、帰ることにしました。\n\nbecause よりも、理由を強く主張するというより、背景として添える感じになることがあります。\n\nas は一つの日本語訳で覚えるより、\n\n「役割を重ねる」\n「同じ基準に並べる」\n「同じ時間の流れに置く」\n\nという感覚から意味が広がっていると考えると整理しやすくなります。",
+        "word": "over",
         "meanings": [
           {
-            "meaning": "前置詞/接続詞/副詞 〜として/〜する時/同じくらい",
-            "en": "A: She works as a nurse now.\nB: Really? What did she do before that?",
-            "ja": "A: 彼女、今は看護師として働いてるよ。\nB: そうなんだ。その前は何をしてたの？"
+            "meaning": "前置詞 〜の上に／上方に",
+            "en": "A: Where should I hang the picture?\nB: Put it over the sofa.",
+            "ja": "A：その絵、どこに掛ければいい？\nB：ソファの上に掛けて。"
+          },
+          {
+            "meaning": "前置詞 〜を越えて／〜の上を",
+            "en": "A: How did you get to the other side of the river?\nB: We went over a rope bridge. It was a little scary.",
+            "ja": "A：どうやって川の反対側まで行ったの？\nB：つり橋を渡って行ったんだ。ちょっと怖かったよ。"
+          },
+          {
+            "meaning": "副詞 向こうへ／こちらへ",
+            "en": "A: Are you free this evening?\nB: Yeah. Come over around seven.",
+            "ja": "A：今晩空いてる？\nB：うん。7時ごろこっちにおいでよ。"
           }
-        ]
+        ],
+        "wordNote": "over は、「あるものの上を越える・上方に位置する」というイメージを持つ語です。\n\n前置詞として使うと、後ろに名詞を置いて、\n\n〜の上に\n〜の上方に\n〜を越えて\n〜の上を\n\nなどを表します。\n\nPut the picture over the sofa.\n→ その絵をソファの上に掛けて。\n\nこの場合の over は、ソファより高い位置にあることを示しています。\n\nまた、ある場所を越えて反対側へ移動する意味でも使います。\n\nA: How did you get to the other side of the river?\nB: We went over a rope bridge. It was a little scary.\n\nA：どうやって川の反対側まで行ったの？\nB：つり橋を渡って行ったんだ。ちょっと怖かったよ。\n\nこの over は、「橋の上を通り、向こう側へ越える」という移動を表しています。\n\n一方、副詞として使うと、後ろに名詞を置かず、移動の方向を表すことがあります。\n\nCome over around seven.\n→ 7時ごろこっちにおいでよ。\n\nこの come over は、「こちら側へ来る」という意味です。\n\nover は文脈によって「上」という位置だけでなく、「境界を越えて別の側へ」という感覚を持ちます。\n\nなお、\n\nThe meeting is over.\n→ 会議は終わりました。\n\nの over は「終わって」という意味ですが、この使い方は形容詞として扱われます。\n\nover の中心にあるのは、「何かの上方を通ったり、境界を越えて反対側へ移ったりする」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "around",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜のまわりに／〜のあたりに",
+            "en": "A: Were there many people around the station?\nB: Yeah, especially near the main entrance.",
+            "ja": "A：駅のまわり、人多かった？\nB：うん、特に正面入口の近くがね。"
+          },
+          {
+            "meaning": "副詞 周囲に／あちこちに",
+            "en": "A: Did you find your glasses?\nB: Not yet. I’ve looked around, but I can’t find them.",
+            "ja": "A：眼鏡見つかった？\nB：まだ。あちこち探したけど、見つからないんだ。"
+          },
+          {
+            "meaning": "副詞 約／およそ",
+            "en": "A: How many people came to the event?\nB: Around forty, I think.",
+            "ja": "A：イベント何人くらい来た？\nB：たぶん40人くらい。"
+          }
+        ],
+        "wordNote": "around は、「一点だけではなく、その周囲やあたりに広がる」というイメージを持つ語です。\n\n前置詞として使うと、後ろに名詞を置いて、\n\n〜のまわりに\n〜のあたりに\n\nという意味を表します。\n\nThere were a lot of people around the station.\n→ 駅のまわりにはたくさんの人がいました。\n\nこの around は、駅そのものの一点ではなく、その周辺一帯を表しています。\n\n副詞として使うと、後ろに名詞を置かず、\n\n周囲に\nあちこちに\n\nという意味を表すことがあります。\n\nA: Did you find your glasses?\nB: Not yet. I’ve looked around, but I can’t find them.\n\nA：眼鏡見つかった？\nB：まだ。あちこち探したけど、見つからないんだ。\n\nlook around は、「一か所だけでなく、周囲を見て回る」という意味です。\n\nまた、around は副詞として、\n\n約\nおよそ\n\nという意味でもよく使われます。\n\nAround forty people came to the event.\n→ そのイベントには40人くらい来ました。\n\nこの around は、「正確に40人というわけではなく、その付近の数」ということを表しています。\n\nabout と意味が近く、\n\nabout forty people\naround forty people\n\nのどちらも「約40人」という意味で使えます。\n\naround の中心にあるのは、「一点にぴったり限定せず、その周囲・そのあたりまで幅を持たせる」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "across",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜を横切って／〜の向こう側に",
+            "en": "A: Where’s the post office?\nB: It’s across the street from the bank.",
+            "ja": "A：郵便局どこ？\nB：銀行の向かい側だよ。"
+          },
+          {
+            "meaning": "副詞 横切って／向こう側へ",
+            "en": "A: Did you swim to the other side?\nB: Yeah, I swam across.",
+            "ja": "A：向こう岸まで泳いだの？\nB：うん、泳いで渡ったよ。"
+          }
+        ],
+        "wordNote": "across は、「ある場所の一方の側から、反対側まで横切る」というイメージを持つ語です。\n\n前置詞として使うと、後ろに名詞を置いて、\n\n〜を横切って\n〜の向こう側に\n\nなどを表します。\n\nThe post office is across the street from the bank.\n→ 郵便局は銀行の向かい側にあります。\n\nacross the street は、「通りをはさんで反対側に」という意味です。\n\n移動を表す場合は、\n\nShe ran across the road.\n→ 彼女は道路を走って横切りました。\n\nのように使います。\n\n副詞として使うと、後ろに名詞を置かず、\n\n横切って\n向こう側へ\n\nという意味になります。\n\nA: Did you swim to the other side?\nB: Yeah, I swam across.\n\nA：向こう岸まで泳いだの？\nB：うん、泳いで渡ったよ。\n\nこの across は、何を横切ったかを繰り返さなくても、「こちら側から向こう側まで」という移動を表しています。\n\nthrough と混同しやすいですが、\n\nacross\n→ 表面や空間を横切って反対側へ\n\nthrough\n→ 中を通り抜ける\n\nという違いがあります。\n\nwalk across the park\n→ 公園を横切って歩く\n\nwalk through the tunnel\n→ トンネルの中を通り抜けて歩く\n\nacross の中心にあるのは、「こちら側から反対側まで横断する」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "along",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜に沿って",
+            "en": "A: How do we get to the museum?\nB: Walk along this street for about five minutes.",
+            "ja": "A：博物館までどう行くの？\nB：この通りに沿って5分くらい歩いて。"
+          },
+          {
+            "meaning": "副詞 一緒に／連れて",
+            "en": "A: Can Mia come with us?\nB: Sure, she can come along.",
+            "ja": "A：ミアも一緒に来ていい？\nB：もちろん。一緒に来ていいよ。"
+          },
+          {
+            "meaning": "副詞 先へ／前へ",
+            "en": "A: Why are we stopping here?\nB: We’re not. Keep moving along.",
+            "ja": "A：なんでここで止まるの？\nB：止まらないよ。そのまま先へ進んで。"
+          }
+        ],
+        "wordNote": "along は、「細長く続いているものの方向に沿って進む」というイメージを持つ語です。\n\n前置詞として使うと、後ろに名詞を置いて、\n\n〜に沿って\n\nという意味を表します。\n\nA: How do we get to the museum?\nB: Walk along this street for about five minutes.\n\nA：博物館までどう行くの？\nB：この通りに沿って5分くらい歩いて。\n\nalong this street は、道を横切るのではなく、道が伸びている方向に沿って進むことを表します。\n\n副詞として使うと、「一緒に」という意味になることがあります。\n\nA: Can Mia come with us?\nB: Sure, she can come along.\n\nA：ミアも一緒に来ていい？\nB：もちろん。一緒に来ていいよ。\n\ncome along は、「その移動に加わって、一緒に来る」という意味です。\n\nまた、\n\nmove along\n→ 先へ進む\n\nのように、進行方向へそのまま進むことも表します。\n\nA: Why are we stopping here?\nB: We’re not. Keep moving along.\n\nA：なんでここで止まるの？\nB：止まらないよ。そのまま先へ進んで。\n\nalong は、「線や流れに沿って先へ進む」という感覚から、「一緒について行く」という意味にも広がっています。\n\nalong の中心にあるのは、「続いている方向や流れに沿って進む」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "below",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜より下に",
+            "en": "A: Where’s the storage room?\nB: It’s one floor below the office.",
+            "ja": "A：倉庫どこ？\nB：オフィスの1階下だよ。"
+          },
+          {
+            "meaning": "副詞 下に／以下に",
+            "en": "A: Where can I find the details?\nB: They’re listed below.",
+            "ja": "A：詳しい内容どこにある？\nB：下に載ってるよ。"
+          }
+        ],
+        "wordNote": "below は、「ある基準となるものより低い位置にあること」を表します。\n\n前置詞として使うと、後ろに名詞を置いて、\n\n〜より下に\n\nという意味になります。\n\nThe storage room is one floor below the office.\n→ 倉庫はオフィスの1階下にあります。\n\nこの below は、オフィスを基準にして、それより低い位置にあることを表しています。\n\n副詞として使うと、後ろに名詞を置かず、\n\n下に\n以下に\n\nという意味を表します。\n\nA: Where can I find the details?\nB: They’re listed below.\n\nA：詳しい内容どこにある？\nB：下に載ってるよ。\n\nlisted below や see below は、Webサイト、メール、説明書などでもよく使われます。\n\nbelow は under と意味が近く見えますが、少し違います。\n\nbelow\n→ ある基準より低い位置\n\nunder\n→ 何かの真下や覆われた位置\n\nという感覚があります。\n\nThe temperature fell below zero.\n→ 気温が0度を下回りました。\n\nこのように below は、実際の場所だけでなく、数値や基準についても使われます。\n\nbelow の中心にあるのは、「基準となる位置や数値より低い」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "because",
+        "meanings": [
+          {
+            "meaning": "接続詞 〜なので／なぜなら",
+            "en": "A: Why did you take a taxi home?\nB: Because I missed the last train.",
+            "ja": "A：なんでタクシーで帰ったの？\nB：終電に乗り遅れたから。"
+          }
+        ],
+        "wordNote": "because は、「ある出来事や判断について、その理由を示す」接続詞です。\n\n日本語では、\n\n〜なので\nなぜなら\n\nなどと訳されます。\n\nA: Why did you take a taxi home?\nB: Because I missed the last train.\n\nA：なんでタクシーで帰ったの？\nB：終電に乗り遅れたから。\n\nこの because は、「タクシーで帰った」という出来事について、その理由を説明しています。\n\nbecause の後ろには基本的に、\n\n主語 + 動詞\n\nが続きます。\n\nbecause I was tired\n→ 疲れていたので\n\nbecause the train was late\n→ 電車が遅れていたので\n\nbecause we missed the bus\n→ 私たちがバスに乗り遅れたので\n\nという形です。\n\n一方、\n\nbecause of\n\nの後ろには、基本的に名詞や名詞に相当するまとまりが続きます。\n\nbecause the weather was bad\n→ 天気が悪かったので\n\nbecause of the bad weather\n→ 悪天候のため\n\nのように、\n\nbecause + 文\nbecause of + 名詞\n\nという違いがあります。\n\nまた、because は質問への返事として、一文すべてを言わずに使うこともできます。\n\nA: Why are you leaving so early?\nB: Because I have an early meeting tomorrow.\n\nA：なんでそんなに早く帰るの？\nB：明日の朝早く会議があるから。\n\nこのように、会話では理由だけを because から始めて答えることも自然です。\n\nso と意味がつながっていますが、見ている方向が違います。\n\nbecause\n→ 理由を示す\n\nso\n→ その理由から生じる結果を示す\n\nという違いがあります。\n\nI stayed home because it was raining.\n→ 雨が降っていたので家にいました。\n\nIt was raining, so I stayed home.\n→ 雨が降っていました。だから家にいました。\n\nどちらも同じ出来事を表せますが、\n\nbecause は「なぜそうなったか」\nso は「その結果どうなったか」\n\nに焦点を置いています。\n\nbecause の中心にあるのは、「この出来事には、この理由があります」と原因や理由を結びつける感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "if",
+        "meanings": [
+          {
+            "meaning": "接続詞 もし〜なら",
+            "en": "A: What should we do if it rains tomorrow?\nB: Let’s move the picnic indoors.",
+            "ja": "A：明日雨だったらどうする？\nB：ピクニック、屋内に変更しよう。"
+          },
+          {
+            "meaning": "接続詞 〜かどうか",
+            "en": "A: I can’t remember if I sent the attachment.\nB: Check your sent folder. It should be there.",
+            "ja": "A：添付ファイル送ったかどうか思い出せない。\nB：送信済みフォルダ見てみなよ。入ってるはずだよ。"
+          }
+        ],
+        "wordNote": "if は、大きく分けて二つの使い方があります。\n\n一つめは、条件を表す\n\nもし〜なら\n\nという使い方です。\n\nA: What should we do if it rains tomorrow?\nB: Let’s move the picnic indoors.\n\nA：明日雨だったらどうする？\nB：ピクニック、屋内に変更しよう。\n\nこの if は、「雨が降る」という条件が成立した場合にどうするかを表しています。\n\n未来のことについて話していても、条件を表す if の後ろでは通常、未来形ではなく現在形を使います。\n\nIf it rains tomorrow, ...\n→ 明日雨が降ったら……\n\nのように、\n\nif + 主語 + 現在形\n\nとなるのが基本です。\n\nもう一つは、\n\n〜かどうか\n\nという使い方です。\n\nA: I can’t remember if I sent the attachment.\nB: Check your sent folder. It should be there.\n\nA：添付ファイル送ったかどうか思い出せない。\nB：送信済みフォルダ見てみなよ。入ってるはずだよ。\n\nこの if は条件ではなく、「送ったのか、送っていないのか」という二つの可能性のうち、どちらなのかを表しています。\n\n旅行中にもよく使える形です。\n\nA: I’m not sure if this train stops at Shinagawa.\nB: Let’s check the route map before we get on.\n\nA：この電車、品川に停まるかどうか分からない。\nB：乗る前に路線図確認しよう。\n\nI’m not sure if ...\n→ 〜かどうか分からない\n\nI can’t remember if ...\n→ 〜したかどうか思い出せない\n\nのような形は、日常会話でよく使われます。\n\nwhether も「〜かどうか」という意味を表しますが、whether は特に、\n\nAなのか、それともBなのか\n\nという選択肢を意識するときに使いやすい語です。\n\nI don’t know whether to take the train or the bus.\n→ 電車にするかバスにするか分かりません。\n\n一方、if は日常会話で、\n\n〜なのかどうか分からない\n〜したかどうか覚えていない\n\nのように、あることが事実かどうかを確認するときにも非常によく使われます。\n\nif は、日本語ではどちらも短く訳せますが、\n\n条件の if\n→ 「もしそうなったら」\n\n〜かどうかの if\n→ 「そうなのか、そうではないのか」\n\nと考えると、二つの働きを区別しやすくなります。"
+      },
+      {
+        "pos": "others",
+        "word": "while",
+        "meanings": [
+          {
+            "meaning": "接続詞 〜する間",
+            "en": "A: I’ll make dinner while you finish that report.\nB: Thanks. I should be done in about twenty minutes.",
+            "ja": "A：そのレポート終わらせてる間に、夕食作るよ。\nB：ありがとう。あと20分くらいで終わると思う。"
+          },
+          {
+            "meaning": "接続詞 一方で／〜なのに",
+            "en": "A: You always carry a paper notebook.\nB: Yeah. I like writing by hand, while my brother does everything on his tablet.",
+            "ja": "A：いつも紙のノート持ち歩いてるよね。\nB：うん。手で書くのが好きなんだ。弟は何でもタブレットでやるけどね。"
+          }
+        ],
+        "wordNote": "while の基本イメージは、二つのことを並べて見ることです。\n\nまず時間を表す使い方では、二つのことが同じ時間帯に進んでいることを表します。\n\nwhile I work\n→ 私が仕事をしている間\n\nwhile you wait\n→ あなたが待っている間\n\nA: I’ll make dinner while you finish that report.\nB: Thanks. I should be done in about twenty minutes.\n\nA：そのレポート終わらせてる間に、夕食作るよ。\nB：ありがとう。あと20分くらいで終わると思う。\n\nwhile の後ろには基本的に、\n\n主語 + 動詞\n\nが続きます。\n\nwhile I’m driving\nwhile she sleeps\nwhile we’re waiting\n\nまた、\n\nYou can listen while you work.\n→ 作業しながら聞いていいよ。\n\nのように「〜しながら」という感覚でもよく使います。\n\nduring が「ある時間そのもの」を見るのに対して、while はその時間に何が進んでいるかを見ています。\n\nduring dinner\n→ 夕食という時間の中\n\nwhile we were eating dinner\n→ 私たちが夕食を食べている間\n\nという違いです。\n\nまた、while は時間だけでなく、二つの事実や特徴を比べて、\n\n一方で\n〜なのに\n\nという対比を表すこともあります。\n\nA: You always carry a paper notebook.\nB: Yeah. I like writing by hand, while my brother does everything on his tablet.\n\nA：いつも紙のノート持ち歩いてるよね。\nB：うん。手で書くのが好きなんだ。弟は何でもタブレットでやるけどね。\n\nこの while は、「弟がタブレットを使っている間」という時間を表しているわけではありません。\n\n自分は手書きが好き\n一方で\n弟は何でもタブレットでやる\n\nという、二つの異なる特徴を並べて比べています。\n\nこの使い方では、\n\nAである一方、Bである\nAなのに対して、Bである\n\nという関係を作ります。\n\nShe prefers working in the morning, while I work better at night.\n→ 彼女は朝に仕事をする方が好きですが、一方で私は夜の方がよく集中できます。\n\n時間を表す while と対比を表す while は、同じ形でも文の中での働きが違います。\n\n時間の while\n→ 二つの出来事が同じ時間帯に進む\n\n対比の while\n→ 二つの異なる事実や特徴を並べる\n\nと考えると区別しやすくなります。\n\nwhile の中心には、「二つのことを並べて見る」という感覚があります。時間の用法では同じ時間の中に二つの出来事を並べ、対比の用法では二つの事実や特徴を並べて違いを見せます。"
+      },
+      {
+        "pos": "others",
+        "word": "until",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜まで",
+            "en": "A: How late are you staying at the studio?\nB: Probably until eight. I want to finish this tonight.",
+            "ja": "A：スタジオ、何時までいるの？\nB：たぶん8時まで。今日中にこれ終わらせたいんだ。"
+          },
+          {
+            "meaning": "接続詞 〜するまで",
+            "en": "A: Can I open the box now?\nB: Not until everyone gets here.",
+            "ja": "A：もう箱開けていい？\nB：みんなが来るまではだめ。"
+          }
+        ],
+        "wordNote": "until は、「ある時点を終点として、そこまで状態や行動が続く」というイメージを持つ語です。\n\n前置詞として使うと、後ろに時刻や日付などの名詞を置いて、\n\n〜まで\n\nという意味を表します。\n\nA: How late are you staying at the studio?\nB: Probably until eight. I want to finish this tonight.\n\nA：スタジオ、何時までいるの？\nB：たぶん8時まで。今日中にこれ終わらせたいんだ。\n\nuntil eight は、「8時という終点まで、そこにいる状態が続く」という意味です。\n\nuntil tomorrow\n→ 明日まで\n\nuntil Monday\n→ 月曜日まで\n\nのようにも使います。\n\n接続詞として使うと、後ろに主語と動詞を続けて、\n\n〜するまで\n\nという意味を表します。\n\nA: Can I open the box now?\nB: Not until everyone gets here.\n\nA：もう箱開けていい？\nB：みんなが来るまではだめ。\n\nuntil everyone gets here のように、「みんなが来る」という出来事を終点として、それまでは開けないことを表しています。\n\n未来のことを表していても、時間を表す until の後ろでは通常、will ではなく現在形を使います。\n\nWait here until I come back.\n→ 私が戻るまでここで待っていて。\n\nuntil と by は、日本語ではどちらも「〜まで」と訳されることがありますが、見ているものが違います。\n\nuntil\n→ その時点まで状態や行動が続く\n\nby\n→ その時点までに何かを完了する\n\nという違いがあります。\n\nStay here until six.\n→ 6時までここにいる。\n\nFinish it by six.\n→ 6時までに終わらせる。\n\nsince が「ここから始まる」という時間の起点なら、until は「ここまで続く」という時間の終点です。\n\nuntil の中心にあるのは、「ある線まで状態や行動を続ける」という感覚です。"
       },
       {
         "pos": "others",
         "word": "than",
-        "wordNote": "than の基本イメージは、二つを比べるときに「比較する相手・基準」を置くことです。\n\nbigger than\n→ 〜より大きい\n\nmore useful than\n→ 〜より役に立つ\n\nThis bag is lighter than mine.\n→ このバッグは私のものより軽いです。\n\nthan の後ろには「何と比べているのか」が来ます。\n\nShe arrived earlier than me.\n→ 彼女は私より早く着きました。\n\n日常でとてもよく使うのが、\n\nthan I expected\n→ 思っていたより\n\nです。\n\nIt's harder than I expected.\n→ 思っていたより難しい。\n\nThe trip was shorter than I expected.\n→ 旅行は思っていたより短かった。\n\nまた、\n\nrather than ...\n→ 〜ではなく、むしろ…\n\nという表現にも使われます。\n\nI'd walk rather than wait another hour.\n→ もう1時間待つくらいなら歩くよ。\n\nthan は単なる「〜より」ではなく、比べるときにもう一方を基準として置く語だと考えると使いやすくなります。",
         "meanings": [
           {
-            "meaning": "接続詞/前置詞 〜より",
-            "en": "A: This bag is lighter than mine.\nB: Want to switch bags for the trip?",
-            "ja": "A: このバッグ、私のより軽いね。\nB: 旅行の間、交換する？"
+            "meaning": "前置詞 〜より",
+            "en": "A: Is your suitcase heavy?\nB: Not really. It’s actually lighter than mine from last year.",
+            "ja": "A：そのスーツケース重い？\nB：そんなに。去年使ってたのよりむしろ軽いよ。"
+          },
+          {
+            "meaning": "接続詞 〜より",
+            "en": "A: Was the hike difficult?\nB: Less than I expected. The view was worth the climb, too.",
+            "ja": "A：ハイキング大変だった？\nB：思ってたほどじゃなかったよ。景色も登った甲斐あったし。"
           }
-        ]
+        ],
+        "wordNote": "than は、「二つのものを比べるときに、比較する相手や基準を示す」語です。\n\n前置詞として使うと、後ろに名詞や代名詞を置いて、\n\n〜より\n\nという意味を表します。\n\nA: Is your suitcase heavy?\nB: Not really. It’s actually lighter than mine from last year.\n\nA：そのスーツケース重い？\nB：そんなに。去年使ってたのよりむしろ軽いよ。\n\nthan mine の mine が、「何と比べて軽いのか」という比較の相手になっています。\n\nbigger than this one\n→ これより大きい\n\nearlier than me\n→ 私より早く\n\nのようにも使います。\n\n接続詞として使うと、後ろに主語と動詞を含む文を続けて、比較の基準を示します。\n\nA: Was the hike difficult?\nB: Less than I expected. The view was worth the climb, too.\n\nA：ハイキング大変だった？\nB：思ってたほどじゃなかったよ。景色も登った甲斐あったし。\n\nthan I expected\n→ 私が予想していたより\n\nは、日常会話でも非常によく使う形です。\n\nIt was easier than I expected.\n→ 思っていたより簡単でした。\n\nThe train arrived earlier than we thought.\n→ 電車は思っていたより早く到着しました。\n\nまた、\n\nrather than ...\n→ 〜ではなく、むしろ…\n\nという表現にも使われます。\n\nI’d walk rather than wait another hour.\n→ もう1時間待つくらいなら歩くよ。\n\nthan の中心にあるのは、「比較するとき、もう一方のものを基準として置く」という感覚です。"
       },
+      {
+        "pos": "others",
+        "word": "as",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜として",
+            "en": "A: Why are you carrying that old scarf?\nB: I’m using it as a cover for my camera.",
+            "ja": "A：なんでその古いスカーフ持ってるの？\nB：カメラのカバー代わりに使ってるんだ。"
+          },
+          {
+            "meaning": "副詞 〜と同じくらい",
+            "en": "A: Is the cheaper speaker any good?\nB: Honestly, it’s almost as clear as the expensive one.",
+            "ja": "A：安い方のスピーカー、音いい？\nB：正直、高い方とほとんど同じくらいクリアだよ。"
+          },
+          {
+            "meaning": "接続詞 〜するとき／〜するにつれて",
+            "en": "A: Did the trail get harder near the top?\nB: Yeah. As we climbed higher, the wind got much stronger.",
+            "ja": "A：頂上に近づくほど道きつくなった？\nB：うん。高く登るにつれて、風がかなり強くなったよ。"
+          },
+          {
+            "meaning": "接続詞 〜なので",
+            "en": "A: Should we take the bus back?\nB: Yeah. As it’s getting late, that’s probably safer.",
+            "ja": "A：帰りはバスにする？\nB：うん。遅くなってきたし、その方がたぶん安心だね。"
+          }
+        ],
+        "wordNote": "as は意味の広い語ですが、中心には「二つのものを同じ役割・基準・時間や事情の上に重ねる」という感覚があります。\n\n前置詞として使うと、後ろに名詞を置いて、\n\n〜として\n\nという役割を表します。\n\nA: Why are you carrying that old scarf?\nB: I’m using it as a cover for my camera.\n\nA：なんでその古いスカーフ持ってるの？\nB：カメラのカバー代わりに使ってるんだ。\n\nas a cover は、「そのスカーフが今、カバーという役割をしている」という意味です。\n\nShe works as a nurse.\n→ 彼女は看護師として働いています。\n\nこの as は like と区別すると分かりやすくなります。\n\nas a nurse\n→ 実際に看護師という立場・役割で\n\nlike a nurse\n→ 看護師のように\n\nという違いがあります。\n\n副詞としては、\n\nas ... as\n→ 〜と同じくらい…\n\nという比較に使われます。\n\nA: Is the cheaper speaker any good?\nB: Honestly, it’s almost as clear as the expensive one.\n\nA：安い方のスピーカー、音いい？\nB：正直、高い方とほとんど同じくらいクリアだよ。\n\nas clear as ... のように、二つのものを同じ基準の上に置いて程度を比べます。\n\nnot as ... as\n→ 〜ほど…ではない\n\nという形も非常によく使います。\n\nIt’s not as difficult as I expected.\n→ 思っていたほど難しくありません。\n\n接続詞としては、二つの出来事や変化が同じ時間の流れの中で進むことを表せます。\n\nA: Did the trail get harder near the top?\nB: Yeah. As we climbed higher, the wind got much stronger.\n\nA：頂上に近づくほど道きつくなった？\nB：うん。高く登るにつれて、風がかなり強くなったよ。\n\nこの as は、\n\n〜するとき\n〜するにつれて\n\nという意味で、二つの変化が並行して進んでいることを表しています。\n\nAs I was leaving, my phone rang.\n→ 帰ろうとしたとき、電話が鳴りました。\n\nまた、as は接続詞として理由を表すこともあります。\n\nA: Should we take the bus back?\nB: Yeah. As it’s getting late, that’s probably safer.\n\nA：帰りはバスにする？\nB：うん。遅くなってきたし、その方がたぶん安心だね。\n\nこの as は、\n\n〜なので\n\nという意味です。\n\nbecause に比べると、理由そのものを強く押し出すというより、「こういう事情なので」と背景として添える感じになることがあります。\n\nas は一つの日本語訳に押し込まず、\n\n前置詞\n→ 役割を重ねる\n\n副詞\n→ 同じ基準に並べる\n\n接続詞\n→ 同じ時間の流れや事情の上に置く\n\nと考えると整理しやすくなります。"
+      },
+      {
+        "pos": "others",
+        "word": "when",
+        "meanings": [
+          {
+            "meaning": "疑問副詞 いつ",
+            "en": "A: When does the last ferry leave?\nB: At nine, so we still have plenty of time.",
+            "ja": "A：最終フェリー何時に出る？\nB：9時。だからまだ十分時間あるよ。"
+          },
+          {
+            "meaning": "接続詞 〜するとき／〜したら",
+            "en": "A: What should I do when I get to the hotel?\nB: Text me. I’ll meet you in the lobby.",
+            "ja": "A：ホテル着いたらどうすればいい？\nB：メッセージして。ロビーまで行くよ。"
+          },
+          {
+            "meaning": "関係副詞 〜する時",
+            "en": "A: Do you remember the day when we got completely lost in Kyoto?\nB: Of course. We walked twice as far as we needed to.",
+            "ja": "A：京都で完全に道に迷った日のこと覚えてる？\nB：もちろん。必要な距離の倍くらい歩いたよね。"
+          }
+        ],
+        "wordNote": "when は、「ある時点や出来事がいつなのか」を示したり、その時点を別の出来事と結びつけたりする語です。\n\n疑問副詞として使うと、\n\nいつ\n\nと時を尋ねます。\n\nA: When does the last ferry leave?\nB: At nine, so we still have plenty of time.\n\nA：最終フェリー何時に出る？\nB：9時。だからまだ十分時間あるよ。\n\nこの when は、「出発する時刻はいつか」を尋ねています。\n\nWhen did you arrive?\n→ いつ着きましたか。\n\nWhen are you leaving?\n→ いつ出発するの？\n\nのようにも使います。\n\n接続詞として使うと、後ろに主語と動詞を続けて、\n\n〜するとき\n〜したら\n\nという意味を表します。\n\nA: What should I do when I get to the hotel?\nB: Text me. I’ll meet you in the lobby.\n\nA：ホテル着いたらどうすればいい？\nB：メッセージして。ロビーまで行くよ。\n\nwhen I get to the hotel は、「ホテルに着く」という出来事を時の目印にしています。\n\n未来のことを表していても、時間を表す when の後ろでは通常、will ではなく現在形を使います。\n\nCall me when you arrive.\n→ 着いたら電話して。\n\nとなり、\n\nwhen you will arrive\n\nとは通常しません。\n\nまた、when は関係副詞として、前にある「時」を表す名詞を詳しく説明することがあります。\n\nA: Do you remember the day when we got completely lost in Kyoto?\nB: Of course. We walked twice as far as we needed to.\n\nA：京都で完全に道に迷った日のこと覚えてる？\nB：もちろん。必要な距離の倍くらい歩いたよね。\n\nthe day when we got completely lost\n→ 私たちが完全に道に迷った日\n\nでは、when 以下が the day を詳しく説明しています。\n\n疑問副詞の when\n→ 「いつ？」と尋ねる\n\n接続詞の when\n→ 出来事と出来事を「その時」で結ぶ\n\n関係副詞の when\n→ すでに出ている「時」を詳しく説明する\n\nと考えると区別しやすくなります。\n\nwhen の中心にあるのは、「ある出来事を時間の一点に置く」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "to",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜へ／〜に",
+            "en": "A: Which platform do we need for the train to Oxford?\nB: Platform six. We’ve got about ten minutes.",
+            "ja": "A：オックスフォード行きって何番ホーム？\nB：6番。あと10分くらいあるよ。"
+          },
+          {
+            "meaning": "不定詞 〜すること",
+            "en": "A: What do you want to do this weekend?\nB: I’d like to visit the new science museum.",
+            "ja": "A：今週末何したい？\nB：新しい科学博物館に行ってみたいな。"
+          },
+          {
+            "meaning": "不定詞 〜するために",
+            "en": "A: Why did you go back to the station?\nB: I went back to get the umbrella I left there.",
+            "ja": "A：なんで駅に戻ったの？\nB：置き忘れた傘を取りに戻ったんだ。"
+          },
+          {
+            "meaning": "不定詞 〜するための／〜すべき",
+            "en": "A: Do we have anything to eat on the train?\nB: I bought some sandwiches before we left.",
+            "ja": "A：電車の中で食べるもの何かある？\nB：出る前にサンドイッチ買っておいたよ。"
+          }
+        ],
+        "wordNote": "to は、前置詞としても、不定詞を作る語としても使われます。\n\n見た目は同じですが、後ろに何が続くかを見ると働きを区別しやすくなります。\n\n前置詞として使う場合は、後ろに名詞を置いて、\n\n〜へ\n〜に\n\nという到達点を表します。\n\nA: Which platform do we need for the train to Oxford?\nB: Platform six. We’ve got about ten minutes.\n\nA：オックスフォード行きって何番ホーム？\nB：6番。あと10分くらいあるよ。\n\nto Oxford の to は、Oxford という到達点を示しています。\n\ngo to school\n→ 学校へ行く\n\nsend it to Maya\n→ それをマヤに送る\n\nのようにも使います。\n\n一方、不定詞の to の後ろには、動詞の原形が続きます。\n\nto visit\nto buy\nto eat\n\nのような形です。\n\n不定詞にはいくつかの代表的な働きがあります。\n\nまず、\n\n〜すること\n\nのように、動作をひとまとまりのものとして扱う使い方です。\n\nA: What do you want to do this weekend?\nB: I’d like to visit the new science museum.\n\nA：今週末何したい？\nB：新しい科学博物館に行ってみたいな。\n\nto visit は、「訪れること」という内容を表しています。\n\nwant to ...\n→ 〜したい\n\nwould like to ...\n→ 〜したい\n\nのような形でよく使います。\n\n次に、\n\n〜するために\n\nと目的を表す使い方があります。\n\nA: Why did you go back to the station?\nB: I went back to get the umbrella I left there.\n\nA：なんで駅に戻ったの？\nB：置き忘れた傘を取りに戻ったんだ。\n\nto get the umbrella は、「何のために駅へ戻ったのか」という目的を表しています。\n\nまた、不定詞は名詞を後ろから説明して、\n\n〜するための\n〜すべき\n\nという意味になることもあります。\n\nA: Do we have anything to eat on the train?\nB: I bought some sandwiches before we left.\n\nA：電車の中で食べるもの何かある？\nB：出る前にサンドイッチ買っておいたよ。\n\nanything to eat\n→ 何か食べるもの\n\nでは、to eat が anything を後ろから説明しています。\n\nI have a lot of work to do.\n→ やるべき仕事がたくさんあります。\n\nのような使い方もあります。\n\n前置詞の to と不定詞の to を見分けるときは、まず後ろを見るのが便利です。\n\nto + 名詞\n→ 前置詞であることが多い\n\nto + 動詞の原形\n→ 不定詞\n\nという違いがあります。\n\nto の中心にあるのは、前置詞では「ある到達点へ向かうこと」です。\n\n不定詞では、そこから意味が広がって、「これからする動作」や「目的となる動作」を指し示す働きをします。\n\nto を単に「〜へ」や「〜すること」と一語ずつ暗記するより、後ろに何が続き、文の中でどんな仕事をしているかを見ると整理しやすくなります。"
+      },
+      {
+        "pos": "others",
+        "word": "in",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の中に／中で",
+            "en": "A: Where did you put your passport?\nB: It’s in the inside pocket of my backpack.",
+            "ja": "A：パスポートどこに入れた？\nB：リュックの内ポケットに入ってるよ。"
+          },
+          {
+            "meaning": "前置詞 〜に／〜で〔場所・地域〕",
+            "en": "A: Is Ava still in Melbourne?\nB: Yeah. She’s working there until March.",
+            "ja": "A：エイヴァ、まだメルボルンにいるの？\nB：うん。3月まで向こうで働いてるよ。"
+          },
+          {
+            "meaning": "前置詞 〜に〔月・年・季節〕",
+            "en": "A: When did you start learning pottery?\nB: In 2024, after I moved to Bristol.",
+            "ja": "A：陶芸始めたのいつ？\nB：2024年。ブリストルに引っ越したあとだよ。"
+          },
+          {
+            "meaning": "前置詞 〜後に／〜で〔時間〕",
+            "en": "A: When should I check the oven?\nB: In about fifteen minutes. The bread needs a little longer.",
+            "ja": "A：オーブン、いつ確認すればいい？\nB：あと15分くらい。パン、もう少しかかるよ。"
+          }
+        ],
+        "wordNote": "in は、「ある範囲の中に入っている」という感覚を中心に持つ前置詞です。\n\n物の中だけでなく、場所・地域・時間など、さまざまな「範囲」を表します。\n\nまず、物理的な空間について、\n\n〜の中に\n〜の中で\n\nという意味で使います。\n\nA: Where did you put your passport?\nB: It’s in the inside pocket of my backpack.\n\nA：パスポートどこに入れた？\nB：リュックの内ポケットに入ってるよ。\n\nin the pocket は、「ポケットという空間の中」にあることを表しています。\n\nin the box\n→ 箱の中に\n\nin the kitchen\n→ キッチンの中で\n\nのようにも使います。\n\nまた、都市・国・地域などを、一つの広がりを持つ範囲として捉えるときにも in を使います。\n\nA: Is Ava still in Melbourne?\nB: Yeah. She’s working there until March.\n\nA：エイヴァ、まだメルボルンにいるの？\nB：うん。3月まで向こうで働いてるよ。\n\nin Melbourne\nin Australia\nin the city\n\nのように、「その地域の中にいる」という感覚です。\n\n時間については、月・年・季節など、ある程度の幅を持つ期間に in を使います。\n\nA: When did you start learning pottery?\nB: In 2024, after I moved to Bristol.\n\nA：陶芸始めたのいつ？\nB：2024年。ブリストルに引っ越したあとだよ。\n\nin July\n→ 7月に\n\nin 2024\n→ 2024年に\n\nin winter\n→ 冬に\n\nのように使います。\n\n曜日や特定の日付には通常 on、時刻には at を使うので、\n\nin July\non Monday\nat seven\n\nという違いがあります。\n\nin は時間の長さを表すときにも使われます。\n\nA: When should I check the oven?\nB: In about fifteen minutes. The bread needs a little longer.\n\nA：オーブン、いつ確認すればいい？\nB：あと15分くらい。パン、もう少しかかるよ。\n\nin fifteen minutes は、未来のある時点について言えば、\n\n15分後に\n\nという意味になります。\n\n一方、\n\nI finished it in fifteen minutes.\n→ 15分で終わらせました。\n\nのように、ある動作にかかった時間を表すこともできます。\n\n同じ in でも、\n\nI’ll call you in ten minutes.\n→ 10分後に電話します。\n\nI finished the job in ten minutes.\n→ 10分で仕事を終えました。\n\nという違いがあります。\n\nin の中心にあるのは、「境界や幅のある範囲の中に置く」という感覚です。\n\n箱の中、都市の中、ある年の中、ある時間幅の中、と考えると、さまざまな in の使い方を一つにつなげやすくなります。"
+      },
+      {
+        "pos": "others",
+        "word": "on",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の上に／上で",
+            "en": "A: Have you seen the receipt?\nB: It’s on the fridge, under the magnet.",
+            "ja": "A：レシート見なかった？\nB：冷蔵庫に貼ってあるよ。マグネットの下。"
+          },
+          {
+            "meaning": "前置詞 〜に〔曜日・日付〕",
+            "en": "A: When’s your appointment?\nB: On Thursday morning, before work.",
+            "ja": "A：予約いつ？\nB：木曜の朝。仕事の前だよ。"
+          },
+          {
+            "meaning": "前置詞 〜について",
+            "en": "A: What are you reading?\nB: A book on urban wildlife. Crows have taken over three chapters.",
+            "ja": "A：何読んでるの？\nB：都市の野生動物についての本。カラスだけで3章もあるよ。"
+          },
+          {
+            "meaning": "前置詞 〜で／〜上で〔機器・媒体〕",
+            "en": "A: Where did you find that old photo?\nB: On my phone. Apparently I took it in 2022.",
+            "ja": "A：その昔の写真どこで見つけたの？\nB：スマホの中。どうやら2022年に撮ったらしい。"
+          }
+        ],
+        "wordNote": "on は、「何かの表面に接している」という感覚を中心に持つ前置詞です。\n\nそこから、曜日・日付、話題、機器や媒体などにも意味が広がっています。\n\nまず、物の表面について、\n\n〜の上に\n〜の上で\n\nという意味で使います。\n\nA: Have you seen the receipt?\nB: It’s on the fridge, under the magnet.\n\nA：レシート見なかった？\nB：冷蔵庫に貼ってあるよ。マグネットの下。\n\nここでは、レシートが冷蔵庫の表面に接しているので on を使っています。\n\non the table\n→ テーブルの上に\n\non the wall\n→ 壁に\n\nのように、必ずしも「上方向」である必要はありません。\n\n壁でも画面でも、「表面に接している」と考えると on の感覚が分かりやすくなります。\n\n時間については、曜日や特定の日付に on を使います。\n\nA: When’s your appointment?\nB: On Thursday morning, before work.\n\nA：予約いつ？\nB：木曜の朝。仕事の前だよ。\n\non Monday\n→ 月曜日に\n\non May 12\n→ 5月12日に\n\non my birthday\n→ 私の誕生日に\n\nのように使います。\n\n時間の前置詞を並べると、\n\nin July\n→ 7月という期間の中\n\non Thursday\n→ 木曜日という特定の日\n\nat 6:40\n→ 6時40分という一点\n\nという違いがあります。\n\non は、\n\n〜について\n\nという話題を表すこともあります。\n\nA: What are you reading?\nB: A book on urban wildlife. Crows have taken over three chapters.\n\nA：何読んでるの？\nB：都市の野生動物についての本。カラスだけで3章もあるよ。\n\na book on birds\n→ 鳥についての本\n\na lecture on climate change\n→ 気候変動についての講義\n\nのように、ある話題を対象として扱います。\n\nabout も「〜について」と訳されますが、on は本・講義・報告などで、あるテーマをまとまって扱うときによく使われます。\n\nまた、機器や媒体についても on を使います。\n\nA: Where did you find that old photo?\nB: On my phone. Apparently I took it in 2022.\n\nA：その昔の写真どこで見つけたの？\nB：スマホの中。どうやら2022年に撮ったらしい。\n\non my phone\n→ スマホで／スマホ上で\n\non TV\n→ テレビで\n\non the internet\n→ インターネット上で\n\nのように使います。\n\n日本語では「スマホの中」と言うことがありますが、英語では機器や媒体を、一つの面・プラットフォームのように捉えて on を使うことがよくあります。\n\non の中心には、「ある面に接している、ある面の上に載っている」という感覚があります。\n\n物理的な表面だけでなく、日付・話題・媒体などにも、その感覚が広がっています。"
+      },
+      {
+        "pos": "others",
+        "word": "at",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜で／〜に〔地点〕",
+            "en": "A: Where should we meet?\nB: At the north entrance of the museum.",
+            "ja": "A：どこで待ち合わせる？\nB：博物館の北口で。"
+          },
+          {
+            "meaning": "前置詞 〜に〔時刻〕",
+            "en": "A: What time does boarding start?\nB: At 6:40, so we’ve got time for coffee first.",
+            "ja": "A：搭乗開始何時？\nB：6時40分。だから先にコーヒー飲む時間あるよ。"
+          },
+          {
+            "meaning": "前置詞 〜を／〜に〔対象・方向〕",
+            "en": "A: Why is the cat staring at the printer?\nB: It started making a weird noise.",
+            "ja": "A：なんで猫、プリンターじっと見てるの？\nB：変な音し始めたから。"
+          }
+        ],
+        "wordNote": "at は、「広がりよりも一点に注目する」という感覚を中心に持つ前置詞です。\n\n場所・時間・動作の対象などを、一つの点として示します。\n\n場所について使うと、\n\n〜で\n〜に\n\nという意味になります。\n\nA: Where should we meet?\nB: At the north entrance of the museum.\n\nA：どこで待ち合わせる？\nB：博物館の北口で。\n\nat the north entrance は、「北口」という一点を待ち合わせ場所として示しています。\n\nat the station\n→ 駅で\n\nat the door\n→ ドアのところで\n\nat the bus stop\n→ バス停で\n\nのように使います。\n\nin と比べると、\n\nin the museum\n→ 博物館という空間の中\n\nat the museum\n→ 博物館という場所・地点\n\nという違いがあります。\n\n細かい位置関係より、「そこ」という地点を示したいときに at が使われます。\n\n時間については、時刻などの一点に at を使います。\n\nA: What time does boarding start?\nB: At 6:40, so we’ve got time for coffee first.\n\nA：搭乗開始何時？\nB：6時40分。だから先にコーヒー飲む時間あるよ。\n\nat seven\n→ 7時に\n\nat noon\n→ 正午に\n\nat midnight\n→ 真夜中に\n\nのように使います。\n\n時間の in / on / at は、\n\nin 2026\n→ 年という広い範囲\n\non Thursday\n→ 特定の日\n\nat 6:40\n→ 特定の時刻\n\nというように、範囲から一点へだんだん焦点が絞られていくと考えると整理しやすくなります。\n\nat は、動作が向けられる対象や方向を示すこともあります。\n\nA: Why is the cat staring at the printer?\nB: It started making a weird noise.\n\nA：なんで猫、プリンターじっと見てるの？\nB：変な音し始めたから。\n\nstare at the printer は、「視線をプリンターという対象へ向ける」という意味です。\n\nlook at me\n→ 私を見る\n\nsmile at her\n→ 彼女にほほえむ\n\nshout at him\n→ 彼に向かって怒鳴る\n\nthrow a ball at the wall\n→ 壁をめがけてボールを投げる\n\nのように、視線・声・動作などが向かう一点を at が示します。\n\nat の中心にあるのは、「ここ」「この時刻」「この対象」と焦点を一点に合わせる感覚です。\n\nin が範囲、on が面、at が点と考えると、場所の使い分けも見えやすくなります。"
+      },
+      {
+        "pos": "others",
+        "word": "with",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜と一緒に",
+            "en": "A: Who are you going to the concert with?\nB: Olivia. She somehow found two tickets.",
+            "ja": "A：誰とコンサート行くの？\nB：オリヴィア。どういうわけかチケット2枚見つけたんだって。"
+          },
+          {
+            "meaning": "前置詞 〜を使って",
+            "en": "A: How did you open this package?\nB: With a coin. I couldn’t find the scissors.",
+            "ja": "A：この荷物どうやって開けたの？\nB：コインで。ハサミ見つからなくて。"
+          },
+          {
+            "meaning": "前置詞 〜を持った／〜のある",
+            "en": "A: Which apartment did you choose?\nB: The small one with the balcony.",
+            "ja": "A：どっちの部屋にしたの？\nB：バルコニーがある小さい方。"
+          },
+          {
+            "meaning": "前置詞 〜に対して／〜について〔態度・関係〕",
+            "en": "A: Was your manager okay with the schedule change?\nB: Yeah. She was surprisingly flexible.",
+            "ja": "A：上司、予定変更大丈夫だった？\nB：うん。意外なくらい柔軟だったよ。"
+          }
+        ],
+        "wordNote": "with は、「二つのものが一緒にある」という感覚を中心に持つ前置詞です。\n\n人と人だけでなく、道具・特徴・態度など、さまざまなものを結びつけます。\n\nまず、\n\n〜と一緒に\n\nという意味で使います。\n\nA: Who are you going to the concert with?\nB: Olivia. She somehow found two tickets.\n\nA：誰とコンサート行くの？\nB：オリヴィア。どういうわけかチケット2枚見つけたんだって。\n\nwith Olivia は、「オリヴィアと一緒に」という意味です。\n\nI went with Emma.\n→ エマと一緒に行きました。\n\nCome with us.\n→ 私たちと一緒に来て。\n\nのように使います。\n\nwith は、何かをするために使う道具も表します。\n\nA: How did you open this package?\nB: With a coin. I couldn’t find the scissors.\n\nA：この荷物どうやって開けたの？\nB：コインで。ハサミ見つからなくて。\n\nwith a coin\n→ コインを使って\n\nwith a knife\n→ ナイフを使って\n\nwrite with a pencil\n→ 鉛筆で書く\n\nのように、「その道具を伴って動作をする」という感覚です。\n\nまた、\n\n〜を持った\n〜のある\n\nという特徴を表すこともできます。\n\nA: Which apartment did you choose?\nB: The small one with the balcony.\n\nA：どっちの部屋にしたの？\nB：バルコニーがある小さい方。\n\nthe apartment with the balcony\n→ バルコニーのある部屋\n\na woman with glasses\n→ 眼鏡をかけた女性\n\na house with a garden\n→ 庭のある家\n\nのように、その人や物に何かが付いている、備わっていることを表します。\n\nwith は、人や物に対する態度・関係にも使われます。\n\nA: Was your manager okay with the schedule change?\nB: Yeah. She was surprisingly flexible.\n\nA：上司、予定変更大丈夫だった？\nB：うん。意外なくらい柔軟だったよ。\n\nbe okay with ...\n→ 〜で問題ない／〜を受け入れられる\n\nbe happy with ...\n→ 〜に満足している\n\nbe careful with ...\n→ 〜の扱いに気をつける\n\nのように使います。\n\nこの場合も、「ある人や物事とどういう関係にあるか」という考え方で見ると、with の意味がつながります。\n\nwith の中心にあるのは、「何かと何かを一緒の場に置く」という感覚です。\n\n人と一緒に行く、道具を伴って作業する、特徴を備えている、ある物事に対して態度を持つなど、意味は違って見えても、二つのものを結びつける働きがあります。"
+      },
+      {
+        "pos": "others",
+        "word": "without",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜なしで／〜を持たずに",
+            "en": "A: Can we make the soup without cream?\nB: Sure. Let’s use oat milk instead.",
+            "ja": "A：このスープ、生クリームなしでも作れる？\nB：もちろん。代わりにオーツミルク使おう。"
+          },
+          {
+            "meaning": "前置詞 〜せずに",
+            "en": "A: How did you leave without waking the dog?\nB: I put my shoes on in the hallway.",
+            "ja": "A：どうやって犬を起こさずに出たの？\nB：廊下で靴履いたんだ。"
+          }
+        ],
+        "wordNote": "without は、「何かが一緒にない」という感覚を表す前置詞です。\n\nwith が「〜と一緒に／〜を伴って」なら、without はその反対で、\n\n〜なしで\n〜を持たずに\n\nという意味になります。\n\nA: Can we make the soup without cream?\nB: Sure. Let’s use oat milk instead.\n\nA：このスープ、生クリームなしでも作れる？\nB：もちろん。代わりにオーツミルク使おう。\n\nwithout cream\n→ 生クリームなしで\n\nwithout money\n→ お金を持たずに\n\nwithout a reservation\n→ 予約なしで\n\nのように、without の後ろに名詞を置きます。\n\nまた、without の後ろに動詞を置きたいときは、動詞をそのまま続けるのではなく、-ing形を使います。\n\nA: How did you leave without waking the dog?\nB: I put my shoes on in the hallway.\n\nA：どうやって犬を起こさずに出たの？\nB：廊下で靴履いたんだ。\n\nwithout waking the dog\n→ 犬を起こさずに\n\nwithout saying anything\n→ 何も言わずに\n\nwithout checking the map\n→ 地図を確認せずに\n\nのようになります。\n\nwithout + 動詞の原形\n\nとはせず、\n\nwithout + V-ing\n\nとなるのが大切です。\n\nwith と without を並べると、\n\nwith a map\n→ 地図を持って\n\nwithout a map\n→ 地図なしで\n\nとなります。\n\nwithout はさらに、\n\nwithout checking the map\n→ 地図を確認せずに\n\nのように、「ある行動をしないまま」という意味にも広がります。\n\nwithout の中心にあるのは、「本来一緒にあり得るものを伴わない」という感覚です。\n\n物がない場合にも、ある行動をしない場合にも、「それを伴わずに進む」と考えると使い方を整理しやすくなります。"
+      },
+      
+  
   
  
  

@@ -730,8 +730,204 @@ final class HomeworkStore: ObservableObject {
         ) {
             renamedCount += 1
         }
+
+        if migrateBundledMeaningRename(
+            word: "over",
+            pos: .others,
+            from: "前置詞/副詞 〜の上に/上へ",
+            to: "前置詞 〜の上に／上方に"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "over",
+            pos: .others,
+            from: "前置詞 〜の上を",
+            to: "前置詞 〜を越えて／〜の上を"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "around",
+            pos: .others,
+            from: "前置詞/副詞 〜のまわりに",
+            to: "前置詞 〜のまわりに／〜のあたりに"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "across",
+            pos: .others,
+            from: "前置詞/副詞 〜を横切って",
+            to: "前置詞 〜を横切って／〜の向こう側に"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "along",
+            pos: .others,
+            from: "前置詞/副詞 〜に沿って",
+            to: "前置詞 〜に沿って"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "before",
+            pos: .others,
+            from: "前置詞/接続詞 〜の前に",
+            to: "前置詞 〜の前に"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "down",
+            pos: .others,
+            from: "前置詞/副詞 下へ",
+            to: "副詞 下へ／下に"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "off",
+            pos: .others,
+            from: "前置詞/副詞 離れて/消えて",
+            to: "副詞 離れて／外れて"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "through",
+            pos: .others,
+            from: "前置詞 〜を通って",
+            to: "前置詞 〜を通って／〜を通り抜けて"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "since",
+            pos: .others,
+            from: "前置詞/接続詞 〜以来/〜なので",
+            to: "前置詞 〜以来／〜から"
+        ) {
+            renamedCount += 1
+        }
         
+        if migrateBundledMeaningRename(
+            word: "because",
+            pos: .others,
+            from: "接続詞　なぜなら/〜なので",
+            to: "接続詞 〜なので／なぜなら"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "if",
+            pos: .others,
+            from: "接続詞　もし〜なら",
+            to: "接続詞 もし〜なら"
+        ) {
+            renamedCount += 1
+        }
         
+        if migrateBundledMeaningRename(
+            word: "until",
+            pos: .others,
+            from: "前置詞/接続詞 〜まで",
+            to: "前置詞 〜まで"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "than",
+            pos: .others,
+            from: "接続詞/前置詞 〜より",
+            to: "前置詞 〜より"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "as",
+            pos: .others,
+            from: "前置詞/接続詞/副詞 〜として/〜する時/同じくらい",
+            to: "前置詞 〜として"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "when",
+            pos: .others,
+            from: "接続詞 〜するとき",
+            to: "接続詞 〜するとき／〜したら"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "to",
+            pos: .others,
+            from: "前置詞/不定詞　到達点を示す/〜すること",
+            to: "前置詞 〜へ／〜に"
+        ) {
+            renamedCount += 1
+        }
+        
+        if migrateBundledMeaningRename(
+            word: "in",
+            pos: .others,
+            from: "前置詞　〜の中で",
+            to: "前置詞 〜の中に／中で"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "on",
+            pos: .others,
+            from: "前置詞　〜の上に",
+            to: "前置詞 〜の上に／上で"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "at",
+            pos: .others,
+            from: "前置詞　〜で",
+            to: "前置詞 〜で／〜に〔地点〕"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "with",
+            pos: .others,
+            from: "前置詞　〜と一緒に",
+            to: "前置詞 〜と一緒に"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "without",
+            pos: .others,
+            from: "前置詞　〜なしで",
+            to: "前置詞 〜なしで／〜を持たずに"
+        ) {
+            renamedCount += 1
+        }
         
         // ---------------------------------------------------------
         // 3. 「別meaningではなく言い換え」だった旧meaningを統合
@@ -765,7 +961,18 @@ final class HomeworkStore: ObservableObject {
         ) {
             collapsedCount += 1
         }
+        
+        if collapseBundledMeaning(
+            word: "because",
+            pos: .others,
+            from: "接続詞 なぜなら/〜なので",
+            into: "接続詞 〜なので／なぜなら"
+        ) {
+            collapsedCount += 1
+        }
+        
 
+        
         // ---------------------------------------------------------
         // 4. BundledWords.json の不足meaningを追加
         //
