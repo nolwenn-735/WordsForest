@@ -11883,9 +11883,495 @@
         ],
         "wordNote": "without は、「何かが一緒にない」という感覚を表す前置詞です。\n\nwith が「〜と一緒に／〜を伴って」なら、without はその反対で、\n\n〜なしで\n〜を持たずに\n\nという意味になります。\n\nA: Can we make the soup without cream?\nB: Sure. Let’s use oat milk instead.\n\nA：このスープ、生クリームなしでも作れる？\nB：もちろん。代わりにオーツミルク使おう。\n\nwithout cream\n→ 生クリームなしで\n\nwithout money\n→ お金を持たずに\n\nwithout a reservation\n→ 予約なしで\n\nのように、without の後ろに名詞を置きます。\n\nまた、without の後ろに動詞を置きたいときは、動詞をそのまま続けるのではなく、-ing形を使います。\n\nA: How did you leave without waking the dog?\nB: I put my shoes on in the hallway.\n\nA：どうやって犬を起こさずに出たの？\nB：廊下で靴履いたんだ。\n\nwithout waking the dog\n→ 犬を起こさずに\n\nwithout saying anything\n→ 何も言わずに\n\nwithout checking the map\n→ 地図を確認せずに\n\nのようになります。\n\nwithout + 動詞の原形\n\nとはせず、\n\nwithout + V-ing\n\nとなるのが大切です。\n\nwith と without を並べると、\n\nwith a map\n→ 地図を持って\n\nwithout a map\n→ 地図なしで\n\nとなります。\n\nwithout はさらに、\n\nwithout checking the map\n→ 地図を確認せずに\n\nのように、「ある行動をしないまま」という意味にも広がります。\n\nwithout の中心にあるのは、「本来一緒にあり得るものを伴わない」という感覚です。\n\n物がない場合にも、ある行動をしない場合にも、「それを伴わずに進む」と考えると使い方を整理しやすくなります。"
       },
-      
+      {
+        "pos": "others",
+        "word": "under",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の下に／下で",
+            "en": "A: Where did the cat go?\nB: She’s hiding under the dining table again.",
+            "ja": "A：猫どこ行った？\nB：またダイニングテーブルの下に隠れてるよ。"
+          },
+          {
+            "meaning": "前置詞 〜未満で",
+            "en": "A: Can children join the workshop?\nB: Yes, but anyone under twelve needs an adult with them.",
+            "ja": "A：子どももワークショップ参加できる？\nB：うん。でも12歳未満は大人の付き添いが必要だよ。"
+          },
+          {
+            "meaning": "前置詞 〜のもとで／〜の状態で",
+            "en": "A: Why is everyone so quiet today?\nB: We’re under a lot of pressure before the launch.",
+            "ja": "A：今日みんな妙に静かじゃない？\nB：公開前でかなりプレッシャーかかってるんだ。"
+          }
+        ],
+        "wordNote": "under は、「何かの下にある」という位置関係を中心に持つ前置詞です。\n\nまず、物理的な位置について、\n\n〜の下に\n〜の下で\n\nという意味で使います。\n\nA: Where did the cat go?\nB: She’s hiding under the dining table again.\n\nA：猫どこ行った？\nB：またダイニングテーブルの下に隠れてるよ。\n\nunder the table は、「テーブルより下の位置にいる」という意味です。\n\nunder the bed\n→ ベッドの下に\n\nunder the bridge\n→ 橋の下に\n\nのようにも使います。\n\nunder は、数や年齢について、\n\n〜未満\n\nという意味でも使われます。\n\nA: Can children join the workshop?\nB: Yes, but anyone under twelve needs an adult with them.\n\nA：子どももワークショップ参加できる？\nB：うん。でも12歳未満は大人の付き添いが必要だよ。\n\nunder twelve\n→ 12歳未満\n\nunder 100 dollars\n→ 100ドル未満\n\nのように、「ある基準より下」という考え方です。\n\nまた、under は物理的な位置だけでなく、\n\n〜のもとで\n〜の状態で\n\nという意味にも広がります。\n\nA: Why is everyone so quiet today?\nB: We’re under a lot of pressure before the launch.\n\nA：今日みんな妙に静かじゃない？\nB：公開前でかなりプレッシャーかかってるんだ。\n\nunder pressure\n→ プレッシャーを受けて\n\nunder stress\n→ ストレスを受けて\n\nunder control\n→ 管理された状態で\n\nunder construction\n→ 工事中で\n\nのような表現があります。\n\nこの使い方では、「ある力・状況・管理の下に置かれている」と考えると意味がつながります。\n\nunder の中心にあるのは、「ある基準やものより下にある」という感覚です。\n\n位置だけでなく、数値・状態・管理などにも、その上下関係が広がっています。"
+      },
+      {
+        "pos": "others",
+        "word": "behind",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の後ろに／後ろで",
+            "en": "A: Where did you park?\nB: Behind the library, next to the loading area.",
+            "ja": "A：どこに車停めた？\nB：図書館の裏。搬入口の隣だよ。"
+          },
+          {
+            "meaning": "前置詞 〜より遅れて／後れて",
+            "en": "A: Are we still on schedule?\nB: Not quite. We’re about two days behind schedule.",
+            "ja": "A：まだ予定どおり進んでる？\nB：いや、ちょっとね。予定より2日くらい遅れてる。"
+          },
+          {
+            "meaning": "前置詞 〜の背後に／〜を支えて",
+            "en": "A: Who came up with the idea for this exhibition?\nB: Chloe was the person behind the whole project.",
+            "ja": "A：この展示のアイデア出したの誰？\nB：プロジェクト全体を動かしてたのはクロエだよ。"
+          }
+        ],
+        "wordNote": "behind は、「何かの後ろにある」という位置関係を中心に持つ前置詞です。\n\nまず、\n\n〜の後ろに\n〜の後ろで\n\nという意味で使います。\n\nA: Where did you park?\nB: Behind the library, next to the loading area.\n\nA：どこに車停めた？\nB：図書館の裏。搬入口の隣だよ。\n\nbehind the library は、「図書館を基準にして、その後ろ側にある」という意味です。\n\nbehind the door\n→ ドアの後ろに\n\nbehind the building\n→ 建物の裏に\n\nのようにも使います。\n\nbehind は、時間や進み具合について、\n\n〜より遅れて\n〜より後れて\n\nという意味にもなります。\n\nA: Are we still on schedule?\nB: Not quite. We’re about two days behind schedule.\n\nA：まだ予定どおり進んでる？\nB：いや、ちょっとね。予定より2日くらい遅れてる。\n\nbehind schedule\n→ 予定より遅れて\n\nbehind in my work\n→ 仕事が遅れて\n\nのように、予定や基準より後ろにいる感覚です。\n\nさらに、behind は、\n\n〜の背後に\n〜を支えて\n\nという意味でも使われます。\n\nA: Who came up with the idea for this exhibition?\nB: Chloe was the person behind the whole project.\n\nA：この展示のアイデア出したの誰？\nB：プロジェクト全体を動かしてたのはクロエだよ。\n\nthe person behind the project\n→ プロジェクトの背後にいる人／支えている人\n\nthe idea behind the design\n→ そのデザインの背景にある考え\n\nのように、「表からは直接見えないが、その後ろで支えているもの」を表します。\n\nbehind の中心にあるのは、「基準となるものより後ろ側にある」という感覚です。\n\n物理的な後ろだけでなく、進み具合や物事の背景にも意味が広がっています。"
+      },
+      {
+        "pos": "others",
+        "word": "beside",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜のそばに／隣に",
+            "en": "A: Is this seat taken?\nB: No, you can sit beside me.",
+            "ja": "A：この席、誰か座る？\nB：ううん。隣座っていいよ。"
+          }
+        ],
+        "wordNote": "beside は、\n\n〜のそばに\n〜の隣に\n\nという意味を表す前置詞です。\n\nA: Is this seat taken?\nB: No, you can sit beside me.\n\nA：この席、誰か座る？\nB：ううん。隣座っていいよ。\n\nbeside me は、「私のすぐそばに」という意味です。\n\nbeside the window\n→ 窓のそばに\n\nbeside the road\n→ 道路のそばに\n\nのようにも使います。\n\nbeside は next to と非常に近い意味で使われます。\n\nSit beside me.\nSit next to me.\n\nはどちらも、\n\n私の隣に座って。\n\nという意味になります。\n\n日常会話では next to も非常によく使われますが、beside も自然な表現です。\n\nただし、\n\nbeside\n→ 〜のそばに\n\nbesides\n→ そのうえ／〜以外にも\n\nは別の語なので注意が必要です。\n\nBesides English, she speaks French.\n→ 英語以外に、彼女はフランス語も話します。\n\nこの besides を、「隣に」という意味の beside と混同しないようにします。\n\nbeside の中心にあるのは、「何かのすぐ横・そばに位置する」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "near",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の近くに／近くで",
+            "en": "A: Did you find a hotel?\nB: Yeah, one near the station, so we won’t need a taxi.",
+            "ja": "A：ホテル見つかった？\nB：うん。駅の近く。だからタクシーいらないよ。"
+          },
+          {
+            "meaning": "前置詞 〜に近い〔時間・状態〕",
+            "en": "A: What time did you finally get home?\nB: It was near midnight by the time I got back.",
+            "ja": "A：結局何時に帰ったの？\nB：家に着いた頃にはもう真夜中近くだったよ。"
+          }
+        ],
+        "wordNote": "near は、「距離や時間などが近い」という感覚を表す語です。\n\n前置詞として使うと、\n\n〜の近くに\n〜の近くで\n\nという意味になります。\n\nA: Did you find a hotel?\nB: Yeah, one near the station, so we won’t need a taxi.\n\nA：ホテル見つかった？\nB：うん。駅の近く。だからタクシーいらないよ。\n\nnear the station\n→ 駅の近くに\n\nnear the river\n→ 川の近くに\n\nnear my house\n→ 私の家の近くに\n\nのように使います。\n\nnear は、場所だけでなく時間や状態にも使えます。\n\nA: What time did you finally get home?\nB: It was near midnight by the time I got back.\n\nA：結局何時に帰ったの？\nB：家に着いた頃にはもう真夜中近くだったよ。\n\nnear midnight\n→ 真夜中近く\n\nnear the end\n→ 終わりに近いところで\n\nnear completion\n→ 完成間近で\n\nのように、「ある地点・時点・状態に近づいている」ことを表します。\n\nnear と nearby は似ていますが、使い方が少し違います。\n\nnear the station\n→ 駅の近くに\n\na nearby station\n→ 近くの駅\n\nのように、near は後ろに対象を置くことができ、nearby は「近くの」「近くに」と単独でも使いやすい語です。\n\nnear の中心にあるのは、「ある基準との距離が小さい」という感覚です。\n\n場所だけでなく、時間や進行状態にもその距離感が広がっています。"
+      },
+      {
+        "pos": "others",
+        "word": "beyond",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の向こうに／越えて",
+            "en": "A: Is there anything beyond that hill?\nB: Yeah, there’s a small lake on the other side.",
+            "ja": "A：あの丘の向こうって何かある？\nB：うん。反対側に小さな湖があるよ。"
+          },
+          {
+            "meaning": "前置詞 〜を超えて／〜の範囲外で",
+            "en": "A: Can this old laptop still be fixed?\nB: I’m afraid it’s beyond repair.",
+            "ja": "A：この古いノートPC、まだ直せる？\nB：残念だけど、もう修理できる範囲を超えてるね。"
+          }
+        ],
+        "wordNote": "beyond は、「ある境界や基準を越えて、その先にある」という感覚を持つ前置詞です。\n\nまず、物理的な位置について、\n\n〜の向こうに\n〜を越えて\n\nという意味で使います。\n\nA: Is there anything beyond that hill?\nB: Yeah, there’s a small lake on the other side.\n\nA：あの丘の向こうって何かある？\nB：うん。反対側に小さな湖があるよ。\n\nbeyond that hill は、「丘という境界を越えたその先」という意味です。\n\nbeyond the bridge\n→ 橋の向こうに\n\nbeyond the city limits\n→ 市の境界を越えて\n\nのようにも使います。\n\nbeyond は、物理的な境界だけでなく、\n\n〜を超えて\n〜の範囲外で\n\nという抽象的な意味にも使われます。\n\nA: Can this old laptop still be fixed?\nB: I’m afraid it’s beyond repair.\n\nA：この古いノートPC、まだ直せる？\nB：残念だけど、もう修理できる範囲を超えてるね。\n\nbeyond repair\n→ 修理できる範囲を超えて\n\nbeyond my control\n→ 私にはどうにもできない範囲で\n\nbeyond expectations\n→ 期待を超えて\n\nのように使います。\n\nこの beyond は、「ここまでは可能」「ここまでは予想できる」といった境界線を越えた先を表しています。\n\nbeyond と over はどちらも「越える」という意味を持つことがありますが、beyond は特に、\n\n境界を越えたその先\n限界や範囲を超えたところ\n\nに焦点があります。\n\nbeyond の中心にあるのは、「ある線を越え、その向こう側に出る」という感覚です。\n\n場所の境界から、能力・修理・期待・管理などの抽象的な限界まで、同じイメージでつながっています。"
+      },
+      {
+        "pos": "others",
+        "word": "against",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜に接して／〜にもたれて",
+            "en": "A: Where should I leave the folding chairs?\nB: Just lean them against the wall for now.",
+            "ja": "A：折りたたみ椅子どこに置けばいい？\nB：とりあえず壁に立てかけといて。"
+          },
+          {
+            "meaning": "前置詞 〜に反対して／〜に対抗して",
+            "en": "A: Are you in favor of the new rule?\nB: No, I’m against it. It’ll just make things more complicated.",
+            "ja": "A：新しいルール賛成？\nB：いや、反対。かえって面倒になるだけだと思う。"
+          },
+          {
+            "meaning": "前置詞 〜を背景に／〜と照らし合わせて",
+            "en": "A: Which photo should we use for the poster?\nB: The one with the red umbrella. It stands out against the gray sky.",
+            "ja": "A：ポスター、どの写真使う？\nB：赤い傘のやつ。灰色の空を背景にするとすごく目立つよ。"
+          }
+        ],
+        "wordNote": "against は、「何かに向かい合い、接したり、ぶつかったりする」という感覚を中心に持つ前置詞です。\n\nまず、物理的に何かへ接しているときに使います。\n\nA: Where should I leave the folding chairs?\nB: Just lean them against the wall for now.\n\nA：折りたたみ椅子どこに置けばいい？\nB：とりあえず壁に立てかけといて。\n\nagainst the wall は、「壁に向かって接している」という位置関係を表しています。\n\nlean against the wall\n→ 壁にもたれる\n\nput the ladder against the house\n→ はしごを家に立てかける\n\nのようにも使います。\n\nこの「向かい合う」感覚から、\n\n〜に反対して\n〜に対抗して\n\nという意味にも広がります。\n\nA: Are you in favor of the new rule?\nB: No, I’m against it. It’ll just make things more complicated.\n\nA：新しいルール賛成？\nB：いや、反対。かえって面倒になるだけだと思う。\n\nbe against the plan\n→ その計画に反対している\n\nplay against another team\n→ 別のチームと対戦する\n\nのように、相手や考えと向かい合う関係を表します。\n\nまた、against は背景や比較の基準を示すこともあります。\n\nA: Which photo should we use for the poster?\nB: The one with the red umbrella. It stands out against the gray sky.\n\nA：ポスター、どの写真使う？\nB：赤い傘のやつ。灰色の空を背景にするとすごく目立つよ。\n\nagainst the gray sky は、「灰色の空を背景として、その前に置いて見る」という感覚です。\n\nThe white letters stand out against the black background.\n→ 白い文字が黒い背景によく映えます。\n\ncheck the numbers against the original report\n→ 元の報告書と照らし合わせて数字を確認する\n\nのようにも使えます。\n\nagainst の中心にあるのは、「何かと向き合って接する」という感覚です。\n\n物理的に接する場合も、意見に反対する場合も、背景や基準と比べる場合も、「こちら側と向こう側を向かい合わせる」と考えると意味がつながります。"
+      },
+      {
+        "pos": "others",
+        "word": "onto",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の上へ／〜の上に",
+            "en": "A: Where do I put my suitcase?\nB: Lift it onto the conveyor belt and keep the tag with you.",
+            "ja": "A：スーツケースどこに置けばいい？\nB：ベルトコンベアの上に載せて、タグは持ってて。"
+          }
+        ],
+        "wordNote": "onto は、「ある場所から別の場所へ動いて、その表面の上に到達する」という移動を表す前置詞です。\n\nA: Where do I put my suitcase?\nB: Lift it onto the conveyor belt and keep the tag with you.\n\nA：スーツケースどこに置けばいい？\nB：ベルトコンベアの上に載せて、タグは持ってて。\n\nonto the conveyor belt は、「別の場所にあったスーツケースを、ベルトコンベアの上へ移動させる」という意味です。\n\njump onto the stage\n→ ステージの上へ飛び乗る\n\nput the books onto the shelf\n→ 本を棚の上へ置く\n\nのようにも使います。\n\non と onto は似ていますが、違いは「移動」にあります。\n\nThe suitcase is on the belt.\n→ スーツケースはベルトの上にあります。\n\nLift the suitcase onto the belt.\n→ スーツケースをベルトの上へ載せてください。\n\non\n→ すでにその表面にある\n\nonto\n→ その表面へ移動する\n\nという違いです。\n\nonto の中心にあるのは、「上へ移動して、その面に到達する」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "toward",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の方へ／〜に向かって",
+            "en": "A: Which way is the harbor?\nB: Keep walking toward the clock tower. You’ll see the water soon.",
+            "ja": "A：港どっち？\nB：時計塔の方へそのまま歩いて。すぐ海が見えてくるよ。"
+          },
+          {
+            "meaning": "前置詞 〜に対して〔態度・感情〕",
+            "en": "A: How does your team feel about the new system?\nB: Their attitude toward it is getting more positive.",
+            "ja": "A：チーム、新しいシステムのことどう思ってる？\nB：だんだん前向きな反応になってきてるよ。"
+          },
+          {
+            "meaning": "前置詞 〜に向けて／〜に近づいて",
+            "en": "A: Are you still saving for that camera?\nB: Yeah. Every little bit goes toward it.",
+            "ja": "A：あのカメラのためにまだ貯金してるの？\nB：うん。少しずつだけど全部そのために回してるよ。"
+          }
+        ],
+        "wordNote": "toward は、「ある方向へ向かう」という感覚を中心に持つ前置詞です。\n\nまず、物理的な方向について、\n\n〜の方へ\n〜に向かって\n\nという意味で使います。\n\nA: Which way is the harbor?\nB: Keep walking toward the clock tower. You’ll see the water soon.\n\nA：港どっち？\nB：時計塔の方へそのまま歩いて。すぐ海が見えてくるよ。\n\ntoward the clock tower は、「時計塔の方向へ進む」という意味です。\n\nwalk toward the station\n→ 駅の方へ歩く\n\nturn toward the window\n→ 窓の方を向く\n\nのようにも使います。\n\ntoward は、方向を示しますが、必ずしもそこへ到達したことまでは表しません。\n\nwalk to the station\n→ 駅まで歩く\n\nwalk toward the station\n→ 駅の方向へ歩く\n\nという違いがあります。\n\nまた、toward は人や物事に向けられる態度や感情にも使います。\n\nA: How does your team feel about the new system?\nB: Their attitude toward it is getting more positive.\n\nA：チーム、新しいシステムのことどう思ってる？\nB：だんだん前向きな反応になってきてるよ。\n\nattitude toward change\n→ 変化に対する態度\n\nfeelings toward someone\n→ 誰かに対する感情\n\nのように、気持ちや考えが向かう方向を表します。\n\nさらに、\n\n〜に向けて\n〜に近づいて\n\nという意味でも使われます。\n\nA: Are you still saving for that camera?\nB: Yeah. Every little bit goes toward it.\n\nA：あのカメラのためにまだ貯金してるの？\nB：うん。少しずつだけど全部そのために回してるよ。\n\nwork toward a goal\n→ 目標に向けて取り組む\n\nmoney toward the cost\n→ 費用に充てるお金\n\nmove toward an agreement\n→ 合意に近づく\n\nのように、物理的な場所ではなくても、目標や状態へ向かうことを表せます。\n\ntoward の中心にあるのは、「まだそこには到達していないが、その方向へ進んでいる」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "within",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜以内に〔時間・距離〕",
+            "en": "A: When should the results arrive?\nB: They said within three business days.",
+            "ja": "A：結果いつ届くって？\nB：3営業日以内だって。"
+          },
+          {
+            "meaning": "前置詞 〜の中に／内部で",
+            "en": "A: Is there a pharmacy near the hotel?\nB: There’s actually one within the station complex.",
+            "ja": "A：ホテルの近くに薬局ある？\nB：駅の複合施設の中に一軒あるよ。"
+          },
+          {
+            "meaning": "前置詞 〜の範囲内で",
+            "en": "A: Can we replace the chairs and stay within budget?\nB: Yes, if we keep the current tables.",
+            "ja": "A：予算内で椅子を入れ替えられる？\nB：今のテーブルをそのまま使えば大丈夫。"
+          }
+        ],
+        "wordNote": "within は、「ある境界や範囲の内側に収まっている」という感覚を持つ前置詞です。\n\nまず、時間や距離について、\n\n〜以内に\n\nという意味で使います。\n\nA: When should the results arrive?\nB: They said within three business days.\n\nA：結果いつ届くって？\nB：3営業日以内だって。\n\nwithin three business days は、「3営業日という限界を越えない範囲で」という意味です。\n\nwithin an hour\n→ 1時間以内に\n\nwithin five kilometers\n→ 5キロ以内に\n\nのようにも使います。\n\nin と比較すると違いが分かりやすくなります。\n\nI’ll call you in ten minutes.\n→ 10分後に電話します。\n\nI’ll call you within ten minutes.\n→ 10分以内に電話します。\n\nin ten minutes は「10分後」という時点を示し、within ten minutes は「10分を限界として、それより前ならいつでもよい」という範囲を示します。\n\nwithin は、物理的な境界の中も表します。\n\nA: Is there a pharmacy near the hotel?\nB: There’s actually one within the station complex.\n\nA：ホテルの近くに薬局ある？\nB：駅の複合施設の中に一軒あるよ。\n\nwithin the station complex\n→ 駅の複合施設の内部に\n\nwithin the city walls\n→ 市壁の内側に\n\nのように、ある境界を越えない内部を表します。\n\nさらに、\n\n〜の範囲内で\n\nという抽象的な使い方もあります。\n\nA: Can we replace the chairs and stay within budget?\nB: Yes, if we keep the current tables.\n\nA：予算内で椅子を入れ替えられる？\nB：今のテーブルをそのまま使えば大丈夫。\n\nwithin budget\n→ 予算の範囲内で\n\nwithin the rules\n→ 規則の範囲内で\n\nwithin my authority\n→ 私の権限の範囲内で\n\nのように使います。\n\nwithin の中心にあるのは、「決められた境界線を越えず、その内側に収まる」という感覚です。\n\n時間・距離・場所・予算など、種類が違っても「ここまで」という枠の中にある点は共通しています。"
+      },
+      {
+        "pos": "others",
+        "word": "throughout",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の至る所に／〜全体に",
+            "en": "A: Did you see the murals downtown?\nB: Yeah, they’re scattered throughout the neighborhood.",
+            "ja": "A：中心街の壁画見た？\nB：うん。あの地区のあちこちにあるよ。"
+          },
+          {
+            "meaning": "前置詞 〜の間ずっと",
+            "en": "A: Did it rain during the travel?\nB: Almost throughout the entire weekend.",
+            "ja": "A：旅行の間、雨降った？\nB：ほぼ週末ずっと降ってたよ。"
+          }
+        ],
+        "wordNote": "throughout は、「ある空間や時間の一部分だけでなく、全体にわたって広がっている」という感覚を持つ前置詞です。\n\nまず、場所について、\n\n〜の至る所に\n〜全体に\n\nという意味で使います。\n\nA: Did you see the murals downtown?\nB: Yeah, they’re scattered throughout the neighborhood.\n\nA：中心街の壁画見た？\nB：うん。あの地区のあちこちにあるよ。\n\nthroughout the neighborhood は、「地区の一か所だけではなく、全体のさまざまな場所に」という意味です。\n\nthroughout the city\n→ 市内全体に\n\nthroughout the building\n→ 建物全体に\n\nのようにも使います。\n\nthrough は「中を通り抜ける」という移動に注目することが多いのに対して、throughout は「範囲全体に行き渡っている」ことに注目します。\n\nwalk through the park\n→ 公園の中を通り抜ける\n\ntrees throughout the park\n→ 公園全体にある木々\n\nという違いがあります。\n\nthroughout は、時間についても使えます。\n\nA: Did it rain during the festival?\nB: Almost throughout the entire weekend.\n\nA：フェスの間、雨降った？\nB：ほぼ週末ずっと降ってたよ。\n\nthroughout the weekend\n→ 週末の間ずっと\n\nthroughout the year\n→ 一年を通して\n\nthroughout the night\n→ 一晩中\n\nのように、時間の最初から最後まで広く続くことを表します。\n\nduring も「〜の間」と訳されますが、\n\nduring the weekend\n→ 週末という期間の中で\n\nthroughout the weekend\n→ 週末全体を通して\n\nという違いがあります。\n\nthroughout の中心にあるのは、「範囲の端から端まで、全体に広がる」という感覚です。\n\n場所なら空間全体、時間なら期間全体を覆うと考えると分かりやすくなります。"
+      },
+      {
+        "pos": "others",
+        "word": "of",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の〔所属・関係〕",
+            "en": "A: What’s the name of that bookstore?\nB: Paper Moon. It’s just around the corner.",
+            "ja": "A：あの本屋、名前なんていうの？\nB：ペーパー・ムーン。すぐ角を曲がったところだよ。"
+          },
+          {
+            "meaning": "前置詞 〜のうちの／〜からなる〔部分・数量〕",
+            "en": "A: Can I have one of those pastries?\nB: Sure. Take the almond one. It’s really good.",
+            "ja": "A：そのペストリー、一つもらっていい？\nB：もちろん。アーモンドのやつにしなよ。すごくおいしいよ。"
+          },
+          {
+            "meaning": "前置詞 〜でできた／〜からできている〔材料・構成〕",
+            "en": "A: Is this shelf solid wood?\nB: Yeah, it’s made of oak.",
+            "ja": "A：この棚、無垢材？\nB：うん。オーク材でできてるよ。"
+          }
+        ],
+        "wordNote": "of は、「あるものと別のものを結びつけ、その関係を示す」前置詞です。\n\n日本語では非常によく「〜の」と訳されますが、所有だけでなく、部分・所属・内容・材料など、さまざまな関係を表します。\n\nまず、\n\n〜の\n\nという所属や関係を表します。\n\nA: What’s the name of that bookstore?\nB: Paper Moon. It’s just around the corner.\n\nA：あの本屋、名前なんていうの？\nB：ペーパー・ムーン。すぐ角を曲がったところだよ。\n\nthe name of the bookstore\n→ その本屋の名前\n\nthe roof of the house\n→ その家の屋根\n\nthe end of the movie\n→ その映画の終わり\n\nのように、「AとBにはこのような関係があります」と二つを結びつけます。\n\nof は、全体の中から一部を取り出すときにも使います。\n\nA: Can I have one of those pastries?\nB: Sure. Take the almond one. It’s really good.\n\nA：そのペストリー、一つもらっていい？\nB：もちろん。アーモンドのやつにしなよ。すごくおいしいよ。\n\none of those pastries\n→ そのペストリーのうちの一つ\n\nthree of my friends\n→ 私の友達のうち3人\n\na group of students\n→ 学生の一団\n\nのように、全体とその一部・数量を結びつけます。\n\nまた、材料や構成を表すこともあります。\n\nA: Is this shelf solid wood?\nB: Yeah, it’s made of oak.\n\nA：この棚、無垢材？\nB：うん。オーク材でできてるよ。\n\nbe made of ...\n→ 〜でできている\n\nという形では、完成したものを見ても元の材料が分かる場合によく使います。\n\nThe table is made of wood.\n→ そのテーブルは木でできています。\n\n一方、材料が加工されて元の形が分かりにくくなる場合には made from がよく使われます。\n\nPaper is made from wood.\n→ 紙は木から作られます。\n\nof は意味が非常に広いため、一つの日本語訳に固定するより、「二つのものの関係を結ぶ語」と考えると整理しやすくなります。"
+      },
+      {
+        "pos": "others",
+        "word": "for",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜のために／〜用の",
+            "en": "A: I brought this charger for you.\nB: Perfect. My battery’s down to eight percent.",
+            "ja": "A：これ、あなた用に充電器持ってきたよ。\nB：助かった。バッテリーもう8％なんだ。"
+          },
+          {
+            "meaning": "前置詞 〜にとって",
+            "en": "A: Is this hiking route okay for beginners?\nB: This one is. The northern trail is much steeper.",
+            "ja": "A：このハイキングコース、初心者でも大丈夫？\nB：こっちはね。北側のコースはかなり急だよ。"
+          },
+          {
+            "meaning": "前置詞 〜の間〔期間〕",
+            "en": "A: How long are you staying in Dublin?\nB: For five days. Then I’m taking the train to Galway.",
+            "ja": "A：ダブリンにはどのくらいいるの？\nB：5日間。そのあと電車でゴールウェイに行くよ。"
+          },
+          {
+            "meaning": "前置詞 〜に対して／〜と引き換えに〔価格・交換〕",
+            "en": "A: How much did you pay for that lamp?\nB: Thirty euros. I found it at a weekend market.",
+            "ja": "A：そのランプいくらだった？\nB：30ユーロ。週末のマーケットで見つけたんだ。"
+          }
+        ],
+        "wordNote": "for は、「何かが向けられる先」を表す感覚を中心に持つ前置詞です。\n\n人・目的・用途・期間・交換など、さまざまな場面で使われます。\n\nまず、\n\n〜のために\n〜用の\n\nという意味で使います。\n\nA: I brought this charger for you.\nB: Perfect. My battery’s down to eight percent.\n\nA：これ、あなた用に充電器持ってきたよ。\nB：助かった。バッテリーもう8％なんだ。\n\nfor you\n→ あなたのために／あなた用に\n\na present for Emma\n→ エマへのプレゼント\n\na room for meetings\n→ 会議用の部屋\n\nのように、「誰のためか」「何の用途か」を示します。\n\nfor は、\n\n〜にとって\n\nという意味にも使われます。\n\nA: Is this hiking route okay for beginners?\nB: This one is. The northern trail is much steeper.\n\nA：このハイキングコース、初心者でも大丈夫？\nB：こっちはね。北側のコースはかなり急だよ。\n\ngood for beginners\n→ 初心者にとってよい\n\ndifficult for me\n→ 私にとって難しい\n\nのように、判断や状態が誰に当てはまるかを示します。\n\nまた、期間を表して、\n\n〜の間\n\nという意味でも使います。\n\nA: How long are you staying in Dublin?\nB: For five days. Then I’m taking the train to Galway.\n\nA：ダブリンにはどのくらいいるの？\nB：5日間。そのあと電車でゴールウェイに行くよ。\n\nfor five days\n→ 5日間\n\nfor two hours\n→ 2時間\n\nfor a long time\n→ 長い間\n\nのように、「どれくらい続くか」という長さを表します。\n\nsince が開始地点を示すのに対して、for は期間の長さを示します。\n\nsince Monday\n→ 月曜日から\n\nfor three days\n→ 3日間\n\nという違いがあります。\n\nさらに、for は交換や価格についても使われます。\n\nA: How much did you pay for that lamp?\nB: Thirty euros. I found it at a weekend market.\n\nA：そのランプいくらだった？\nB：30ユーロ。週末のマーケットで見つけたんだ。\n\npay thirty euros for the lamp\n→ そのランプに30ユーロ払う\n\nbuy it for ten dollars\n→ それを10ドルで買う\n\nのように、「何に対してその金額や物を差し出すか」を表します。\n\nfor の中心にあるのは、「ある人・目的・期間・対象へ向ける」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "from",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜から〔出発点・起点〕",
+            "en": "A: How far is the hotel from the station?\nB: About ten minutes on foot.",
+            "ja": "A：ホテル、駅からどのくらい？\nB：歩いて10分くらい。"
+          },
+          {
+            "meaning": "前置詞 〜から〔出所・由来〕",
+            "en": "A: Who sent this package?\nB: It’s from Lucas in Vancouver.",
+            "ja": "A：この荷物、誰から？\nB：バンクーバーのルーカスからだよ。"
+          },
+          {
+            "meaning": "前置詞 〜から〔分離・違い〕",
+            "en": "A: Is this version different from the old one?\nB: Yeah. The layout is much simpler now.",
+            "ja": "A：これ、前のバージョンと違う？\nB：うん。今の方がレイアウトずっとシンプル。"
+          }
+        ],
+        "wordNote": "from は、「何かが始まる場所や起点」を表す前置詞です。\n\n場所・時間・人・情報・違いなど、さまざまなものについて「どこから来たのか」を示します。\n\nまず、\n\n〜から\n\nという出発点を表します。\n\nA: How far is the hotel from the station?\nB: About ten minutes on foot.\n\nA：ホテル、駅からどのくらい？\nB：歩いて10分くらい。\n\nfrom the station\n→ 駅から\n\nfrom Tokyo to Osaka\n→ 東京から大阪まで\n\nのように、移動や距離の起点を示します。\n\nfrom は、人や場所などの出所・由来も表します。\n\nA: Who sent this package?\nB: It’s from Lucas in Vancouver.\n\nA：この荷物、誰から？\nB：バンクーバーのルーカスからだよ。\n\na message from Olivia\n→ オリヴィアからのメッセージ\n\nwine from France\n→ フランス産のワイン\n\na flight from Sydney\n→ シドニーからの便\n\nのように、「どこから来たものか」を示します。\n\nさらに、from は二つのものが離れていることや、違っていることにも使われます。\n\nA: Is this version different from the old one?\nB: Yeah. The layout is much simpler now.\n\nA：これ、前のバージョンと違う？\nB：うん。今の方がレイアウトずっとシンプル。\n\ndifferent from ...\n→ 〜と違う\n\nfar from home\n→ 家から遠い\n\nkeep away from the edge\n→ 端から離れている\n\nのように、「基準となるものから離れる」という感覚です。\n\nfrom の中心にあるのは、「ここを起点として、そこから離れていく」というイメージです。\n\n場所の出発点も、人から届くものも、二つのものの違いも、「どこから離れているか」という考え方でつながります。"
+      },
+      {
+        "pos": "others",
+        "word": "by",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜によって〔行為者〕",
+            "en": "A: Who designed this poster?\nB: It was made by a local illustrator.",
+            "ja": "A：このポスター誰がデザインしたの？\nB：地元のイラストレーターが作ったんだって。"
+          },
+          {
+            "meaning": "前置詞 〜までに",
+            "en": "A: Can you send me the draft by noon?\nB: Sure. I just need to check the last page.",
+            "ja": "A：正午までに下書き送ってくれる？\nB：もちろん。最後のページ確認するだけだから。"
+          },
+          {
+            "meaning": "前置詞 〜のそばに／近くに",
+            "en": "A: Can we sit by the window?\nB: Sure. There are two seats free over there.",
+            "ja": "A：窓際座れる？\nB：うん。向こうに2席空いてるよ。"
+          },
+          {
+            "meaning": "前置詞 〜で〔交通・通信・方法〕",
+            "en": "A: How are you getting to Sendai?\nB: By train. Driving would take too long.",
+            "ja": "A：仙台までどうやって行くの？\nB：電車で。車だと時間かかりすぎるから。"
+          }
+        ],
+        "wordNote": "by は意味の広い前置詞ですが、「あるものを手段・基準・近接点として使う」という感覚で整理できます。\n\nまず、受動態では、\n\n〜によって\n\nと、動作をした人やものを示します。\n\nA: Who designed this poster?\nB: It was made by a local illustrator.\n\nA：このポスター誰がデザインしたの？\nB：地元のイラストレーターが作ったんだって。\n\nmade by a local illustrator\n→ 地元のイラストレーターによって作られた\n\nwritten by Orwell\n→ オーウェルによって書かれた\n\nのように、「誰がその動作をしたのか」を示します。\n\nby は期限を表して、\n\n〜までに\n\nという意味でも使われます。\n\nA: Can you send me the draft by noon?\nB: Sure. I just need to check the last page.\n\nA：正午までに下書き送ってくれる？\nB：もちろん。最後のページ確認するだけだから。\n\nby noon\n→ 正午までに\n\nby Friday\n→ 金曜日までに\n\nのように、「その時点を越えないうちに完了する」ことを表します。\n\nuntil との違いは重要です。\n\nStay here until noon.\n→ 正午までここにいる。\n\nSend it by noon.\n→ 正午までに送る。\n\nuntil\n→ その時点まで状態や行動が続く\n\nby\n→ その時点までに何かを完了する\n\nという違いがあります。\n\nby は、\n\n〜のそばに\n〜の近くに\n\nという位置も表します。\n\nA: Can we sit by the window?\nB: Sure. There are two seats free over there.\n\nA：窓際座れる？\nB：うん。向こうに2席空いてるよ。\n\nby the window\n→ 窓のそばに\n\nby the river\n→ 川のそばに\n\nのように使います。\n\nまた、交通手段や通信方法などについて、\n\n〜で\n\nという意味でも使われます。\n\nA: How are you getting to Sendai?\nB: By train. Driving would take too long.\n\nA：仙台までどうやって行くの？\nB：電車で。車だと時間かかりすぎるから。\n\nby train\n→ 電車で\n\nby bus\n→ バスで\n\nby email\n→ メールで\n\nby hand\n→ 手作業で\n\nのように、「どんな方法・手段を使うか」を示します。\n\n交通手段では通常、\n\nby train\nby bus\nby plane\n\nのように冠詞を付けません。\n\nby のさまざまな意味は一見ばらばらに見えますが、「何かを基準や手段として、そのそばを通って物事が成立する」と考えると整理しやすくなります。"
+      },
+      {
+        "pos": "others",
+        "word": "about",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜について",
+            "en": "A: What were you two talking about?\nB: The new photography exhibition. We’re thinking of going this weekend.",
+            "ja": "A：二人で何の話してたの？\nB：新しい写真展のこと。今週末行こうかって話してたんだ。"
+          }
+        ],
+        "wordNote": "about は、前置詞として使うと、\n\n〜について\n\nという話題や対象を表します。\n\nA: What were you two talking about?\nB: The new photography exhibition. We’re thinking of going this weekend.\n\nA：二人で何の話してたの？\nB：新しい写真展のこと。今週末行こうかって話してたんだ。\n\ntalk about the exhibition\n→ 展示について話す\n\na story about friendship\n→ 友情についての話\n\ninformation about the hotel\n→ そのホテルについての情報\n\nのように、「話・考え・情報などが何を中心にしているか」を示します。\n\nabout と on は、どちらも「〜について」と訳されることがあります。\n\na book about birds\na book on birds\n\nはどちらも「鳥についての本」と訳せますが、on はあるテーマをまとまって扱う本・講義・報告などで使われることが多く、about は日常的な話題や内容について幅広く使えます。\n\ntalk about the problem\n→ その問題について話す\n\na lecture on the problem\n→ その問題についての講義\n\nという違いを考えると分かりやすくなります。\n\nabout には「〜のあたりに」「周囲に」という古くからの空間的な感覚もあり、そこから「ある対象の周辺をめぐって」という話題の意味につながっています。\n\nただし、現在の日常英語では、前置詞としては「〜について」という使い方が特に重要です。\n\nまた、\n\nabout ten minutes\n→ 約10分\n\nbe about to leave\n→ まさに出発しようとしている\n\nのような about は、前置詞の「〜について」とは働きが異なります。\n\nabout の中心には、「あるものの周辺に意識を向ける」という感覚があります。\n\nそこから、「その話題をめぐって話す・考える」という意味につながっています。"
+      },
+      {
+        "pos": "others",
+        "word": "into",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の中へ／〜の中に",
+            "en": "A: Where did Rosie go?\nB: She went into the bakery to get some bread.",
+            "ja": "A：ロージーどこ行った？\nB：パン買いにベーカリーの中に入ってったよ。"
+          },
+          {
+            "meaning": "前置詞 〜へと変化して",
+            "en": "A: What happened to the puddles this morning?\nB: They turned into ice overnight.",
+            "ja": "A：今朝、水たまりどうしたの？\nB：夜のうちに氷になったよ。"
+          },
+          {
+            "meaning": "前置詞 〜に夢中で／〜に関心を持って",
+            "en": "A: What’s Lily into these days?\nB: She’s really into street photography.",
+            "ja": "A：リリー最近何にハマってるの？\nB：ストリート写真にすごくハマってるよ。"
+          }
+        ],
+        "wordNote": "into は、「外から中へ入っていく」という感覚を中心に持つ前置詞です。\n\nまず、場所について、\n\n〜の中へ\n〜の中に\n\nという移動を表します。\n\nA: Where did Rosie go?\nB: She went into the bakery to get some bread.\n\nA：ロージーどこ行った？\nB：パン買いにベーカリーの中に入ってったよ。\n\ninto the bakery は、「外にいたロージーが、ベーカリーの中へ移動した」という意味です。\n\ngo into the room\n→ 部屋の中へ入る\n\nput it into the bag\n→ それをバッグの中へ入れる\n\nのようにも使います。\n\nin と into は似ていますが、違いは移動にあります。\n\nShe is in the bakery.\n→ 彼女はベーカリーの中にいます。\n\nShe went into the bakery.\n→ 彼女はベーカリーの中へ入りました。\n\nin\n→ 中にいる状態\n\ninto\n→ 外から中へ移動する\n\nという違いです。\n\ninto は、物理的な場所だけでなく、別の状態へ変化するときにも使います。\n\nA: What happened to the puddles this morning?\nB: They turned into ice overnight.\n\nA：今朝、水たまりどうしたの？\nB：夜のうちに氷になったよ。\n\nturn into ice\n→ 氷に変わる\n\nchange into something else\n→ 別のものに変わる\n\nのように、「ある状態から別の状態の中へ入る」と考えることができます。\n\nまた、\n\nbe into ...\n\nという形で、\n\n〜に夢中で\n〜に関心を持って\n\nという意味にもなります。\n\nA: What’s Lily into these days?\nB: She’s really into street photography.\n\nA：リリー最近何にハマってるの？\nB：ストリート写真にすごくハマってるよ。\n\nbe into photography\n→ 写真にハマっている\n\nbe into jazz\n→ ジャズが好きで夢中になっている\n\nのように、ある興味の世界の中に深く入っている感覚です。\n\ninto の中心にあるのは、「外側から内側へ入っていく」というイメージです。\n\n場所へ入る場合も、状態が変化する場合も、何かに夢中になる場合も、「別の領域の中へ入る」と考えると意味がつながります。"
+      },
+      {
+        "pos": "others",
+        "word": "above",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜より上に／上方に",
+            "en": "A: Where’s the apartment?\nB: It’s right above the bookstore.",
+            "ja": "A：部屋どこ？\nB：本屋のちょうど上だよ。"
+          },
+          {
+            "meaning": "前置詞 〜を超えて〔数量・程度〕",
+            "en": "A: Is it warm enough to swim today?\nB: Maybe. The temperature’s finally above twenty degrees.",
+            "ja": "A：今日泳げるくらい暖かい？\nB：たぶん。やっと20度超えたよ。"
+          }
+        ],
+        "wordNote": "above は、「ある基準より高い位置にある」という感覚を持つ前置詞です。\n\nまず、場所について、\n\n〜より上に\n〜の上方に\n\nという意味で使います。\n\nA: Where’s the apartment?\nB: It’s right above the bookstore.\n\nA：部屋どこ？\nB：本屋のちょうど上だよ。\n\nabove the bookstore は、「本屋より高い位置にある」という意味です。\n\nabove the clouds\n→ 雲より上に\n\nabove the door\n→ ドアの上方に\n\nのようにも使います。\n\nabove は、必ずしも対象に接している必要はありません。\n\nThe picture is above the sofa.\n→ 絵はソファより上の位置にあります。\n\nのように、間に空間があっても使えます。\n\nabove は、数字や程度についても使われます。\n\nA: Is it warm enough to swim today?\nB: Maybe. The temperature’s finally above twenty degrees.\n\nA：今日泳げるくらい暖かい？\nB：たぶん。やっと20度超えたよ。\n\nabove twenty degrees\n→ 20度を超えて\n\nabove average\n→ 平均より上で\n\nabove the limit\n→ 制限を超えて\n\nのように、「ある基準線より上」という意味になります。\n\nabove と over は似ていますが、above は特に「基準より高い位置」に焦点があります。\n\nThe plane is flying above the clouds.\n→ 飛行機は雲より高いところを飛んでいます。\n\nThe plane flew over the city.\n→ 飛行機は都市の上空を通過しました。\n\nのように、over は覆う・越える・移動する感覚を持つことがあります。\n\nabove の中心にあるのは、「基準となる線より上にある」という感覚です。\n\n場所でも数字でも、基準線を思い浮かべると理解しやすくなります。"
+      },
+      {
+        "pos": "others",
+        "word": "inside",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の中に／内部で",
+            "en": "A: Where should I wait for you?\nB: Inside the main entrance. It’s too cold outside.",
+            "ja": "A：どこで待ってればいい？\nB：正面入口の中で。外寒すぎるから。"
+          }
+        ],
+        "wordNote": "inside は、「境界で囲まれたものの内側」を表す前置詞です。\n\nA: Where should I wait for you?\nB: Inside the main entrance. It’s too cold outside.\n\nA：どこで待ってればいい？\nB：正面入口の中で。外寒すぎるから。\n\ninside the main entrance は、「正面入口という境界を越えた内側」という意味です。\n\ninside the building\n→ 建物の中に\n\ninside the box\n→ 箱の中に\n\ninside the station\n→ 駅の中に\n\nのようにも使います。\n\ninside と in はどちらも「〜の中に」と訳せます。\n\nin the building\n→ 建物の中に\n\ninside the building\n→ 建物の内部に\n\nというように、inside は特に「外側との境界」を意識して、その内側であることをはっきり示します。\n\noutside と対になる語として考えると分かりやすくなります。\n\ninside the house\n→ 家の中\n\noutside the house\n→ 家の外\n\ninside の中心にあるのは、「境界線より内側」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "outside",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の外に／外で",
+            "en": "A: Is Theo still waiting?\nB: Yeah, he’s outside the theater with the tickets.",
+            "ja": "A：テオまだ待ってる？\nB：うん。チケット持って劇場の外にいるよ。"
+          },
+          {
+            "meaning": "前置詞 〜の範囲外で",
+            "en": "A: Can we add another feature this month?\nB: Probably not. It’s outside the current budget.",
+            "ja": "A：今月もう一つ機能追加できる？\nB：たぶん無理。今の予算の範囲外だよ。"
+          }
+        ],
+        "wordNote": "outside は、「境界で囲まれたものの外側」を表す前置詞です。\n\nまず、場所について、\n\n〜の外に\n〜の外で\n\nという意味で使います。\n\nA: Is Theo still waiting?\nB: Yeah, he’s outside the theater with the tickets.\n\nA：テオまだ待ってる？\nB：うん。チケット持って劇場の外にいるよ。\n\noutside the theater\n→ 劇場の外に\n\noutside the building\n→ 建物の外で\n\noutside the station\n→ 駅の外に\n\nのように使います。\n\ninside が境界の内側なら、outside はその反対です。\n\ninside the museum\n→ 博物館の中\n\noutside the museum\n→ 博物館の外\n\nという対比になります。\n\noutside は、物理的な場所だけでなく、\n\n〜の範囲外で\n\nという抽象的な意味にも使われます。\n\nA: Can we add another feature this month?\nB: Probably not. It’s outside the current budget.\n\nA：今月もう一つ機能追加できる？\nB：たぶん無理。今の予算の範囲外だよ。\n\noutside the budget\n→ 予算の範囲外で\n\noutside my area of expertise\n→ 私の専門分野の範囲外で\n\noutside the rules\n→ 規則の範囲外で\n\nのように使います。\n\nこの使い方でも、「ここまでが内側」という境界を越えて外に出ている感覚は同じです。\n\noutside の中心にあるのは、「境界線より外側」という感覚です。\n\n建物の外も、予算や専門分野の外も、同じ「枠の外」と考えると意味がつながります。"
+      },
+      {
+        "pos": "others",
+        "word": "like",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜のような／〜のように",
+            "en": "A: Do you know anyone like Nina who could help with the event?\nB: Maybe Sophie. She’s great at organizing things.",
+            "ja": "A：ニーナみたいにイベント手伝えそうな人、誰か知らない？\nB：ソフィーかな。段取りすごく上手だよ。"
+          }
+        ],
+        "wordNote": "like は、前置詞として使うと、\n\n〜のような\n〜のように\n\nという類似を表します。\n\nA: Do you know anyone like Nina who could help with the event?\nB: Maybe Sophie. She’s great at organizing things.\n\nA：ニーナみたいにイベント手伝えそうな人、誰か知らない？\nB：ソフィーかな。段取りすごく上手だよ。\n\nsomeone like Nina\n→ ニーナのような人\n\nのように、「完全に同じではないが、似た特徴を持つ」という意味です。\n\nlook like ...\n→ 〜のように見える\n\nsound like ...\n→ 〜のように聞こえる\n\nsmell like ...\n→ 〜のような匂いがする\n\nのようにも使います。\n\nIt smells like coffee.\n→ コーヒーみたいな匂いがします。\n\nHe looks like his father.\n→ 彼は父親に似ています。\n\nlike は、役割を表す as と区別すると分かりやすくなります。\n\nShe works as a nurse.\n→ 彼女は看護師として働いています。\n\nShe talks like a nurse.\n→ 彼女は看護師のような話し方をします。\n\nas\n→ 実際の役割・立場\n\nlike\n→ 似ていること\n\nという違いです。\n\nlike の中心にあるのは、「同じではないが、特徴や様子が似ている」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "except",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜を除いて／〜以外は",
+            "en": "A: Is everyone coming to dinner?\nB: Everyone except Lucy. She has to work late.",
+            "ja": "A：夕食みんな来る？\nB：ルーシー以外は全員。遅くまで仕事なんだって。"
+          },
+          {
+            "meaning": "接続詞 〜ということを除けば／ただし",
+            "en": "A: Do you like the new apartment?\nB: Yeah, except that the kitchen is a little small.",
+            "ja": "A：新しい部屋気に入ってる？\nB：うん。ただ、キッチンがちょっと狭いんだよね。"
+          }
+        ],
+        "wordNote": "except は、「全体の中から一つを取り除く」という感覚を持つ語です。\n\n前置詞として使うと、\n\n〜を除いて\n〜以外は\n\nという意味になります。\n\nA: Is everyone coming to dinner?\nB: Everyone except Lucy. She has to work late.\n\nA：夕食みんな来る？\nB：ルーシー以外は全員。遅くまで仕事なんだって。\n\neveryone except Lucy\n→ ルーシーを除く全員\n\nnothing except water\n→ 水以外何もない\n\nevery day except Sunday\n→ 日曜日以外の毎日\n\nのように、ある集合から例外を一つ外します。\n\nexcept は接続詞として、文を続けることもあります。\n\nA: Do you like the new apartment?\nB: Yeah, except that the kitchen is a little small.\n\nA：新しい部屋気に入ってる？\nB：うん。ただ、キッチンがちょっと狭いんだよね。\n\nexcept that ...\n→ 〜という点を除けば／ただし〜\n\nという形で、全体としてはそうなのだけれど、一点だけ例外を付け加えるときに使います。\n\nEverything was perfect except that the room was cold.\n→ 部屋が寒かったことを除けば、すべて完璧でした。\n\nexcept と besides は意味が違います。\n\nexcept Lucy\n→ ルーシーを除いて\n\nbesides Lucy\n→ ルーシーに加えて／ルーシー以外にも\n\nとなります。\n\nexcept\n→ 全体から外す\n\nbesides\n→ 追加する\n\nという反対方向の働きがあります。\n\nexcept の中心にあるのは、「全体から例外だけを外へ出す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "past",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜を通り過ぎて／〜の先に",
+            "en": "A: Did I miss the post office?\nB: Yeah, you walked right past it. It’s next to the flower shop.",
+            "ja": "A：郵便局、通り過ぎちゃった？\nB：うん、思いっきり通り過ぎたよ。花屋の隣。"
+          },
+          {
+            "meaning": "前置詞 〜を過ぎて〔時刻・年齢・限度〕",
+            "en": "A: Is the restaurant still serving dinner?\nB: I doubt it. It’s already past ten.",
+            "ja": "A：あのレストラン、まだ夕食やってるかな？\nB：どうかな。もう10時過ぎてるよ。"
+          }
+        ],
+        "wordNote": "past は、「ある基準となる場所や時点を通り越して、その先へ進む」という感覚を持つ前置詞です。\n\nまず、場所について、\n\n〜を通り過ぎて\n〜の先に\n\nという意味で使います。\n\nA: Did I miss the post office?\nB: Yeah, you walked right past it. It’s next to the flower shop.\n\nA：郵便局、通り過ぎちゃった？\nB：うん、思いっきり通り過ぎたよ。花屋の隣。\n\nwalk past the post office は、「郵便局という地点を通過して、その先まで進む」という意味です。\n\nwalk past the station\n→ 駅を通り過ぎる\n\ndrive past the entrance\n→ 入口を車で通り過ぎる\n\nのようにも使います。\n\npast は、時間や年齢などの基準を越えたことにも使われます。\n\nA: Is the restaurant still serving dinner?\nB: I doubt it. It’s already past ten.\n\nA：あのレストラン、まだ夕食やってるかな？\nB：どうかな。もう10時過ぎてるよ。\n\npast ten\n→ 10時を過ぎて\n\npast midnight\n→ 真夜中を過ぎて\n\npast the age of sixty\n→ 60歳を過ぎて\n\nのように使います。\n\n場所でも時間でも、「ここが基準点」というところを通り越して、その先にある感覚は同じです。\n\npast の中心にあるのは、「ある地点や基準を越えて先へ進む」というイメージです。"
+      },
+      {
+        "pos": "others",
+        "word": "via",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜経由で",
+            "en": "A: Are you flying straight to Prague?\nB: No, I’m going via Vienna and staying there for one night.",
+            "ja": "A：プラハまで直行便？\nB：ううん、ウィーン経由。一泊してから行くよ。"
+          },
+          {
+            "meaning": "前置詞 〜によって／〜を使って〔手段〕",
+            "en": "A: How should I send you the large files?\nB: Send them via the shared folder. Email might compress them.",
+            "ja": "A：大きいファイル、どうやって送ればいい？\nB：共有フォルダ経由で送って。メールだと圧縮されるかも。"
+          }
+        ],
+        "wordNote": "via は、「ある場所・経路・手段を通して目的地や相手へ届く」という感覚を持つ前置詞です。\n\nまず、\n\n〜経由で\n\nという意味で使います。\n\nA: Are you flying straight to Prague?\nB: No, I’m going via Vienna and staying there for one night.\n\nA：プラハまで直行便？\nB：ううん、ウィーン経由。一泊してから行くよ。\n\nvia Vienna\n→ ウィーン経由で\n\nfly to London via Helsinki\n→ ヘルシンキ経由でロンドンへ飛ぶ\n\nのように、目的地までの途中で通る場所を示します。\n\nvia は、物理的な交通経路だけでなく、情報やデータなどが通る手段にも使われます。\n\nA: How should I send you the large files?\nB: Send them via the shared folder. Email might compress them.\n\nA：大きいファイル、どうやって送ればいい？\nB：共有フォルダ経由で送って。メールだと圧縮されるかも。\n\nvia the shared folder\n→ 共有フォルダ経由で\n\nvia email\n→ メールを通じて\n\nvia the app\n→ アプリを通して\n\nのように使います。\n\nby email も「メールで」という意味になりますが、via は特に「その経路を通して届く」という感覚を出しやすい語です。\n\nSend it by email.\n→ メールという方法で送って。\n\nSend it via email.\n→ メールを経由して送って。\n\nという違いがあります。\n\nvia の中心にあるのは、「途中でそこを通る」という感覚です。\n\n都市を経由する場合も、デジタルの通信経路を通る場合も、目的地までのルートの途中に何かがあると考えると分かりやすくなります。"
+      },
+      {
+        "pos": "others",
+        "word": "per",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜につき／〜ごとに",
+            "en": "A: How much does the bike rental cost?\nB: Twelve euros per day, and the helmet is included.",
+            "ja": "A：レンタサイクルいくら？\nB：1日につき12ユーロ。ヘルメット込みだよ。"
+          },
+          {
+            "meaning": "前置詞 〜に従って／〜によれば",
+            "en": "A: Do we need to submit a printed copy too?\nB: Yes. Per the instructions, they want both versions.",
+            "ja": "A：印刷したものも提出必要？\nB：うん。指示によると、両方必要だって。"
+          }
+        ],
+        "wordNote": "per は、「一つの単位を基準として、その単位ごとに」という感覚を持つ前置詞です。\n\nまず、\n\n〜につき\n〜ごとに\n\nという意味で使います。\n\nA: How much does the bike rental cost?\nB: Twelve euros per day, and the helmet is included.\n\nA：レンタサイクルいくら？\nB：1日につき12ユーロ。ヘルメット込みだよ。\n\ntwelve euros per day\n→ 1日につき12ユーロ\n\n60 kilometers per hour\n→ 1時間につき60キロ、つまり時速60キロ\n\ntwice per week\n→ 週2回\n\nのように、料金・速度・頻度などを「一単位あたり」で表します。\n\nper は、\n\n〜に従って\n〜によれば\n\nという意味でも使われます。\n\nA: Do we need to submit a printed copy too?\nB: Yes. Per the instructions, they want both versions.\n\nA：印刷したものも提出必要？\nB：うん。指示によると、両方必要だって。\n\nper the instructions\n→ 指示に従って／指示によれば\n\nper your request\n→ ご依頼に従って\n\nのように使います。\n\nこの使い方は日常会話の中心というより、業務文書・案内・メールなどでよく見かける少しフォーマルな表現です。\n\nper の中心にあるのは、「ある基準を一単位として、それに合わせる」という感覚です。\n\n料金や速度では数量の基準、per the instructions では行動の基準を示しています。"
+      },
+      {
+        "pos": "others",
+        "word": "despite",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜にもかかわらず",
+            "en": "A: Did the outdoor concert still happen?\nB: Yeah. They went ahead despite the rain.",
+            "ja": "A：野外コンサート、結局やったの？\nB：うん。雨にもかかわらず予定どおりやったよ。"
+          }
+        ],
+        "wordNote": "despite は、\n\n〜にもかかわらず\n\nという意味を表す前置詞です。\n\n予想される結果とは反対のことが起きたり、何かが障害になりそうなのに、それでも別のことが成立したりするときに使います。\n\nA: Did the outdoor concert still happen?\nB: Yeah. They went ahead despite the rain.\n\nA：野外コンサート、結局やったの？\nB：うん。雨にもかかわらず予定どおりやったよ。\n\ndespite the rain\n→ 雨にもかかわらず\n\ndespite the delay\n→ 遅れにもかかわらず\n\ndespite the cold weather\n→ 寒い天気にもかかわらず\n\nのように、despite の後ろには基本的に名詞や名詞に相当するまとまりが続きます。\n\nalthough も「〜だけれども」という逆接を表しますが、後ろに続く形が違います。\n\ndespite the rain\n→ 雨にもかかわらず\n\nalthough it was raining\n→ 雨が降っていたけれども\n\nのように、\n\ndespite + 名詞\nalthough + 主語 + 動詞\n\nという違いがあります。\n\ndespite は「これが障害になりそうなのに、それを越えて結果が成立する」という感覚を持っています。\n\nそのため、「予想に反して、それでも」という関係を作ると考えると使いやすくなります。"
+      },
+      {
+        "pos": "others",
+        "word": "opposite",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の向かいに／反対側に",
+            "en": "A: Where’s the little stationery shop you mentioned?\nB: It’s opposite the art museum, beside a small hotel.",
+            "ja": "A：話してた小さい文房具屋どこ？\nB：美術館の向かい。小さなホテルの隣だよ。"
+          }
+        ],
+        "wordNote": "opposite は、前置詞として使うと、\n\n〜の向かいに\n〜の反対側に\n\nという位置関係を表します。\n\nA: Where’s the little stationery shop you mentioned?\nB: It’s opposite the art museum, beside a small hotel.\n\nA：話してた小さい文房具屋どこ？\nB：美術館の向かい。小さなホテルの隣だよ。\n\nopposite the art museum\n→ 美術館の向かいに\n\nopposite the station\n→ 駅の向かいに\n\nopposite the entrance\n→ 入口の反対側に\n\nのように、あるものを基準として、その正面側・反対側に位置することを表します。\n\nnear や beside と違い、opposite には「向かい合っている」という関係があります。\n\nbeside the museum\n→ 美術館の隣に\n\nopposite the museum\n→ 美術館の向かいに\n\nという違いです。\n\nopposite の中心にあるのは、「基準となるものと向かい合う位置」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "alongside",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜のそばに／並んで",
+            "en": "A: Is there a walking path to the old bridge?\nB: Yeah. Follow the path alongside the canal.",
+            "ja": "A：古い橋まで歩いて行ける道ある？\nB：うん。運河沿いの道をそのまま行けばいいよ。"
+          },
+          {
+            "meaning": "前置詞 〜と一緒に／〜と並行して",
+            "en": "A: Who’s working on the exhibition with your team?\nB: We’re working alongside several local photographers.",
+            "ja": "A：その展示、チーム以外に誰か一緒にやってるの？\nB：地元の写真家何人かと一緒に進めてるよ。"
+          }
+        ],
+        "wordNote": "alongside は、「何かの横に並んで、その長さや進む方向を共有する」という感覚を持つ前置詞です。\n\nまず、場所について、\n\n〜のそばに\n〜と並んで\n\nという意味で使います。\n\nA: Is there a walking path to the old bridge?\nB: Yeah. Follow the path alongside the canal.\n\nA：古い橋まで歩いて行ける道ある？\nB：うん。運河沿いの道をそのまま行けばいいよ。\n\nalongside the canal は、「運河の横に沿って並んでいる」という意味です。\n\nwalk alongside the river\n→ 川と並んで歩く\n\npark alongside the road\n→ 道路沿いに車を止める\n\nのようにも使います。\n\nbeside も「〜のそばに」という意味ですが、alongside は特に「横に並びながら同じ方向へ続く」という感覚を持っています。\n\nbeside the river\n→ 川のそばに\n\nalongside the river\n→ 川に沿って横並びに\n\nという違いがあります。\n\nさらに、alongside は人や組織と一緒に何かをするときにも使います。\n\nA: Who’s working on the exhibition with your team?\nB: We’re working alongside several local photographers.\n\nA：その展示、チーム以外に誰か一緒にやってるの？\nB：地元の写真家何人かと一緒に進めてるよ。\n\nwork alongside local photographers\n→ 地元の写真家と一緒に働く\n\nwork alongside another team\n→ 別のチームと協力して働く\n\nのように、「横に並んで同じ仕事を進める」という意味になります。\n\nwith が広く「〜と一緒に」を表すのに対して、alongside は「対等に並び、同じ方向へ進む」という感覚を出しやすい語です。\n\nalongside の中心にあるのは、「何かの横に並んで、その方向や活動を共有する」というイメージです。"
+      },
   
   
+  
+ 
+ 
  
  
  

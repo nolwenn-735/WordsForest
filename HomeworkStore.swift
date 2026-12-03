@@ -929,6 +929,98 @@ final class HomeworkStore: ObservableObject {
             renamedCount += 1
         }
         
+        if migrateBundledMeaningRename(
+            word: "under",
+            pos: .others,
+            from: "前置詞　〜の下に",
+            to: "前置詞 〜の下に／下で"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "behind",
+            pos: .others,
+            from: "前置詞 〜の後ろに",
+            to: "前置詞 〜の後ろに／後ろで"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "beside",
+            pos: .others,
+            from: "前置詞 〜のそばに",
+            to: "前置詞 〜のそばに／隣に"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "near",
+            pos: .others,
+            from: "前置詞 〜の近くに",
+            to: "前置詞 〜の近くに／近くで"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "beyond",
+            pos: .others,
+            from: "前置詞 〜の向こうに",
+            to: "前置詞 〜の向こうに／越えて"
+        ) {
+            renamedCount += 1
+        }
+        
+        if migrateBundledMeaningRename(
+            word: "onto",
+            pos: .others,
+            from: "前置詞 〜の上へ",
+            to: "前置詞 〜の上へ／〜の上に"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "toward",
+            pos: .others,
+            from: "前置詞 〜の方へ",
+            to: "前置詞 〜の方へ／〜に向かって"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "within",
+            pos: .others,
+            from: "前置詞 〜の中に",
+            to: "前置詞 〜の中に／内部で"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "throughout",
+            pos: .others,
+            from: "前置詞 〜の間じゅう",
+            to: "前置詞 〜の間ずっと"
+        ) {
+            renamedCount += 1
+        }
+        
+        if migrateBundledMeaningRename(
+            word: "past",
+            pos: .others,
+            from: "前置詞 〜を過ぎて",
+            to: "前置詞 〜を通り過ぎて／〜の先に"
+        ) {
+            renamedCount += 1
+        }
+        
+        
+        
         // ---------------------------------------------------------
         // 3. 「別meaningではなく言い換え」だった旧meaningを統合
         // ---------------------------------------------------------

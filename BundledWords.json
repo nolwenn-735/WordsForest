@@ -9403,7 +9403,17 @@
   },
   {
     "word": "under",
-    "meaning": "前置詞　〜の下に",
+    "meaning": "前置詞 〜の下に／下で",
+    "pos": "others"
+  },
+  {
+    "word": "under",
+    "meaning": "前置詞 〜未満で",
+    "pos": "others"
+  },
+  {
+    "word": "under",
+    "meaning": "前置詞 〜のもとで／〜の状態で",
     "pos": "others"
   },
   {
@@ -9438,7 +9448,17 @@
   },
   {
     "word": "behind",
-    "meaning": "前置詞 〜の後ろに",
+    "meaning": "前置詞 〜の後ろに／後ろで",
+    "pos": "others"
+  },
+  {
+    "word": "behind",
+    "meaning": "前置詞 〜より遅れて／後れて",
+    "pos": "others"
+  },
+  {
+    "word": "behind",
+    "meaning": "前置詞 〜の背後に／〜を支えて",
     "pos": "others"
   },
   {
@@ -9634,7 +9654,7 @@
   },
   {
     "word": "beside",
-    "meaning": "前置詞 〜のそばに",
+    "meaning": "前置詞 〜のそばに／隣に",
     "pos": "others"
   },
   {
@@ -9674,7 +9694,12 @@
   },
   {
     "word": "past",
-    "meaning": "前置詞 〜を過ぎて",
+    "meaning": "前置詞 〜を通り過ぎて／〜の先に",
+    "pos": "others"
+  },
+  {
+    "word": "past",
+    "meaning": "前置詞 〜を過ぎて〔時刻・年齢・限度〕",
     "pos": "others"
   },
   {
@@ -9719,22 +9744,82 @@
   },
   {
     "word": "beyond",
-    "meaning": "前置詞 〜の向こうに",
+    "meaning": "前置詞 〜の向こうに／越えて",
+    "pos": "others"
+  },
+  {
+    "word": "beyond",
+    "meaning": "前置詞 〜を超えて／〜の範囲外で",
     "pos": "others"
   },
   {
     "word": "near",
-    "meaning": "前置詞 〜の近くに",
+    "meaning": "前置詞 〜の近くに／近くで",
+    "pos": "others"
+  },
+  {
+    "word": "near",
+    "meaning": "前置詞 〜に近い〔時間・状態〕",
+    "pos": "others"
+  },
+  {
+    "word": "against",
+    "meaning": "前置詞 〜に接して／〜にもたれて",
+    "pos": "others"
+  },
+  {
+    "word": "against",
+    "meaning": "前置詞 〜に反対して／〜に対抗して",
+    "pos": "others"
+  },
+  {
+    "word": "against",
+    "meaning": "前置詞 〜を背景に／〜と照らし合わせて",
     "pos": "others"
   },
   {
     "word": "onto",
-    "meaning": "前置詞 〜の上へ",
+    "meaning": "前置詞 〜の上へ／〜の上に",
     "pos": "others"
   },
   {
     "word": "toward",
-    "meaning": "前置詞 〜の方へ",
+    "meaning": "前置詞 〜の方へ／〜に向かって",
+    "pos": "others"
+  },
+  {
+    "word": "toward",
+    "meaning": "前置詞 〜に対して〔態度・感情〕",
+    "pos": "others"
+  },
+  {
+    "word": "toward",
+    "meaning": "前置詞 〜に向けて／〜に近づいて",
+    "pos": "others"
+  },
+  {
+    "word": "within",
+    "meaning": "前置詞 〜以内に〔時間・距離〕",
+    "pos": "others"
+  },
+  {
+    "word": "within",
+    "meaning": "前置詞 〜の中に／内部で",
+    "pos": "others"
+  },
+  {
+    "word": "within",
+    "meaning": "前置詞 〜の範囲内で",
+    "pos": "others"
+  },
+  {
+    "word": "throughout",
+    "meaning": "前置詞 〜の至る所に／〜全体に",
+    "pos": "others"
+  },
+  {
+    "word": "throughout",
+    "meaning": "前置詞 〜の間ずっと",
     "pos": "others"
   },
   {
@@ -9743,8 +9828,38 @@
     "pos": "others"
   },
   {
-    "word": "within",
-    "meaning": "前置詞 〜の中に",
+    "word": "via",
+    "meaning": "前置詞 〜によって／〜を使って〔手段〕",
+    "pos": "others"
+  },
+  {
+    "word": "per",
+    "meaning": "前置詞 〜につき／〜ごとに",
+    "pos": "others"
+  },
+  {
+    "word": "per",
+    "meaning": "前置詞 〜に従って／〜によれば",
+    "pos": "others"
+  },
+  {
+    "word": "despite",
+    "meaning": "前置詞 〜にもかかわらず",
+    "pos": "others"
+  },
+  {
+    "word": "opposite",
+    "meaning": "前置詞 〜の向かいに／反対側に",
+    "pos": "others"
+  },
+  {
+    "word": "alongside",
+    "meaning": "前置詞 〜のそばに／並んで",
+    "pos": "others"
+  },
+  {
+    "word": "alongside",
+    "meaning": "前置詞 〜と一緒に／〜と並行して",
     "pos": "others"
   },
   {
@@ -9783,12 +9898,6 @@
     "pos": "others"
   },
   {
-    "word": "throughout",
-    "meaning": "前置詞 〜の間じゅう",
-    "pos": "others"
-  },
-
-  {
     "word": "after",
     "meaning": "前置詞　〜の後で",
     "pos": "others"
@@ -9802,7 +9911,139 @@
     "word": "after",
     "meaning": "接続詞  〜したあとで",
     "pos": "others"
-  }
+  },
+  {
+    "word": "of",
+    "meaning": "前置詞 〜の〔所属・関係〕",
+    "pos": "others"
+  },
+  {
+    "word": "of",
+    "meaning": "前置詞 〜のうちの／〜からなる〔部分・数量〕",
+    "pos": "others"
+  },
+  {
+    "word": "of",
+    "meaning": "前置詞 〜でできた／〜からできている〔材料・構成〕",
+    "pos": "others"
+  },
+  {
+    "word": "for",
+    "meaning": "前置詞 〜のために／〜用の",
+    "pos": "others"
+  },
+  {
+    "word": "for",
+    "meaning": "前置詞 〜にとって",
+    "pos": "others"
+  },
+  {
+    "word": "for",
+    "meaning": "前置詞 〜の間〔期間〕",
+    "pos": "others"
+  },
+  {
+    "word": "for",
+    "meaning": "前置詞 〜に対して／〜と引き換えに〔価格・交換〕",
+    "pos": "others"
+  },
+  {
+    "word": "from",
+    "meaning": "前置詞 〜から〔出発点・起点〕",
+    "pos": "others"
+  },
+  {
+    "word": "from",
+    "meaning": "前置詞 〜から〔出所・由来〕",
+    "pos": "others"
+  },
+  {
+    "word": "from",
+    "meaning": "前置詞 〜から〔分離・違い〕",
+    "pos": "others"
+  },
+  {
+    "word": "by",
+    "meaning": "前置詞 〜によって〔行為者〕",
+    "pos": "others"
+  },
+  {
+    "word": "by",
+    "meaning": "前置詞 〜までに",
+    "pos": "others"
+  },
+  {
+    "word": "by",
+    "meaning": "前置詞 〜のそばに／近くに",
+    "pos": "others"
+  },
+  {
+    "word": "by",
+    "meaning": "前置詞 〜で〔交通・通信・方法〕",
+    "pos": "others"
+  },
+  {
+    "word": "about",
+    "meaning": "前置詞 〜について",
+    "pos": "others"
+  },
+  {
+    "word": "into",
+    "meaning": "前置詞 〜の中へ／〜の中に",
+    "pos": "others"
+  },
+  {
+    "word": "into",
+    "meaning": "前置詞 〜へと変化して",
+    "pos": "others"
+  },
+  {
+    "word": "into",
+    "meaning": "前置詞 〜に夢中で／〜に関心を持って",
+    "pos": "others"
+  },
+  {
+    "word": "above",
+    "meaning": "前置詞 〜より上に／上方に",
+    "pos": "others"
+  },
+  {
+    "word": "above",
+    "meaning": "前置詞 〜を超えて〔数量・程度〕",
+    "pos": "others"
+  },
+  {
+    "word": "inside",
+    "meaning": "前置詞 〜の中に／内部で",
+    "pos": "others"
+  },
+  {
+    "word": "outside",
+    "meaning": "前置詞 〜の外に／外で",
+    "pos": "others"
+  },
+  {
+    "word": "outside",
+    "meaning": "前置詞 〜の範囲外で",
+    "pos": "others"
+  },
+  {
+    "word": "like",
+    "meaning": "前置詞 〜のような／〜のように",
+    "pos": "others"
+  },
+  {
+    "word": "except",
+    "meaning": "前置詞 〜を除いて／〜以外は",
+    "pos": "others"
+  },
+  {
+    "word": "except",
+    "meaning": "接続詞 〜ということを除けば／ただし",
+    "pos": "others"
+  },
+  
+  
   
   
   
