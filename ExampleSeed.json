@@ -8354,7 +8354,6 @@
           ],
           "wordNote": "really の中心には、「本当にそうだ」という感覚があります。事実を確かめるときにも、気持ちを強く伝えるときにも使えます。\n\n1. 「本当に」\n\nIs that really true?\n→ それは本当ですか？\n\nI really didn't know.\n→ 本当に知りませんでした。\n\n2. 「とても・すごく」\n\nI really love this song.\n→ この曲が本当に大好きです。\n\nThat really helped.\n→ それは本当に助かりました。\n\nvery は通常、動詞を直接強めませんが、really は love や help のような動詞にも使えます。\n\n3. 会話での返答\n\nNot really.\n→ あまりそうでもありません。\n\nReally?\n→ 本当ですか？\n\nreally は、単なる強さだけでなく「本当なんです」という話し手の実感を伝える言葉です。"
         },
-
         {
           "pos": "adverb",
           "word": "so",
@@ -12367,10 +12366,351 @@
         ],
         "wordNote": "alongside は、「何かの横に並んで、その長さや進む方向を共有する」という感覚を持つ前置詞です。\n\nまず、場所について、\n\n〜のそばに\n〜と並んで\n\nという意味で使います。\n\nA: Is there a walking path to the old bridge?\nB: Yeah. Follow the path alongside the canal.\n\nA：古い橋まで歩いて行ける道ある？\nB：うん。運河沿いの道をそのまま行けばいいよ。\n\nalongside the canal は、「運河の横に沿って並んでいる」という意味です。\n\nwalk alongside the river\n→ 川と並んで歩く\n\npark alongside the road\n→ 道路沿いに車を止める\n\nのようにも使います。\n\nbeside も「〜のそばに」という意味ですが、alongside は特に「横に並びながら同じ方向へ続く」という感覚を持っています。\n\nbeside the river\n→ 川のそばに\n\nalongside the river\n→ 川に沿って横並びに\n\nという違いがあります。\n\nさらに、alongside は人や組織と一緒に何かをするときにも使います。\n\nA: Who’s working on the exhibition with your team?\nB: We’re working alongside several local photographers.\n\nA：その展示、チーム以外に誰か一緒にやってるの？\nB：地元の写真家何人かと一緒に進めてるよ。\n\nwork alongside local photographers\n→ 地元の写真家と一緒に働く\n\nwork alongside another team\n→ 別のチームと協力して働く\n\nのように、「横に並んで同じ仕事を進める」という意味になります。\n\nwith が広く「〜と一緒に」を表すのに対して、alongside は「対等に並び、同じ方向へ進む」という感覚を出しやすい語です。\n\nalongside の中心にあるのは、「何かの横に並んで、その方向や活動を共有する」というイメージです。"
       },
-  
-  
-  
- 
+      {
+        "pos": "others",
+        "word": "and",
+        "meanings": [
+          {
+            "meaning": "接続詞 〜と／そして",
+            "en": "A: What did you pick up at the market?\nB: Some bread and a jar of honey.",
+            "ja": "A：マーケットで何買ったの？\nB：パンと蜂蜜を一瓶。"
+          }
+        ],
+        "wordNote": "and は、「二つ以上のものを並べてつなぐ」接続詞です。\n\nまず、\n\n〜と\n\nという意味で、語と語をつなぎます。\n\nA: What did you pick up at the market?\nB: Some bread and a jar of honey.\n\nA：マーケットで何買ったの？\nB：パンと蜂蜜を一瓶。\n\nbread and honey\n→ パンと蜂蜜\n\ntea and coffee\n→ 紅茶とコーヒー\n\nのように、同じ種類のものを並べてつなぎます。\n\nand は、文や動作をつないで、\n\nそして\nそれから\n\nという意味を表すこともあります。\n\nI finished the report and sent it to Sophie.\n→ レポートを仕上げて、ソフィーに送りました。\n\nこの場合は、\n\nレポートを仕上げる\n↓\n送る\n\nという二つの出来事が順番につながっています。\n\nShe opened the window and looked outside.\n→ 彼女は窓を開けて外を見ました。\n\nのように、一連の動作を自然につなぐときにも使います。\n\nand は必ずしも単に「AとB」という並列だけではなく、文脈によっては「Aして、その結果Bする」という流れを作ることもあります。\n\nPress this button and the screen will turn on.\n→ このボタンを押すと、画面がつきます。\n\nここでは「ボタンを押すこと」と「画面がつくこと」が順につながっています。\n\nand の中心にあるのは、「別々のものや出来事を一つの流れの中につなぐ」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "but",
+        "meanings": [
+          {
+            "meaning": "接続詞 しかし／〜だが",
+            "en": "A: Did you like the hotel?\nB: Yeah, but the walls were really thin.",
+            "ja": "A：ホテルどうだった？\nB：よかったよ。でも壁がすごく薄かった。"
+          }
+        ],
+        "wordNote": "but は、「前に述べた内容から予想される流れとは違う内容を続ける」接続詞です。\n\n日本語では、\n\nしかし\nでも\n〜だが\n\nなどと訳されます。\n\nA: Did you like the hotel?\nB: Yeah, but the walls were really thin.\n\nA：ホテルどうだった？\nB：よかったよ。でも壁がすごく薄かった。\n\n前半では、\n\nホテルはよかった\n\nと言っているので、そのままなら良い話が続きそうです。\n\nそこで but を使うと、\n\nでも、壁は薄かった\n\nと、前半とは少し反対方向の情報を加えることができます。\n\nThe café was crowded, but we found a table.\n→ カフェは混んでいましたが、席を見つけられました。\n\nI was tired, but I finished the work.\n→ 疲れていましたが、仕事を終えました。\n\nのように使います。\n\nalthough も逆接を表しますが、文の作り方が違います。\n\nAlthough the hotel was nice, the walls were thin.\n→ ホテルはよかったけれど、壁は薄かったです。\n\nThe hotel was nice, but the walls were thin.\n→ ホテルはよかったですが、壁は薄かったです。\n\nbut は二つの内容を直接つなぎ、although は一方を「〜だけれども」という背景として置きます。\n\n標準的な文では、\n\nAlthough ..., but ...\n\nのように although と but を重ねて使わないのが基本です。\n\nbut の中心にあるのは、「今まで進んでいた流れを、ここで別の方向へ曲げる」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "or",
+        "meanings": [
+          {
+            "meaning": "接続詞 〜か／または",
+            "en": "A: Do you want tea or sparkling water?\nB: Sparkling water, please.",
+            "ja": "A：紅茶と炭酸水、どっちがいい？\nB：炭酸水お願い。"
+          },
+          {
+            "meaning": "接続詞 そうしないと／さもないと",
+            "en": "A: We should leave now.\nB: Yeah, or we’ll miss the last ferry.",
+            "ja": "A：もう出た方がいいね。\nB：うん、そうしないと最終フェリー逃すよ。"
+          }
+        ],
+        "wordNote": "or は、「二つ以上の可能性や選択肢のうち、どれかを示す」接続詞です。\n\nまず、\n\n〜か\nまたは\n\nという意味で使います。\n\nA: Do you want tea or sparkling water?\nB: Sparkling water, please.\n\nA：紅茶と炭酸水、どっちがいい？\nB：炭酸水お願い。\n\ntea or sparkling water\n→ 紅茶か炭酸水\n\ntoday or tomorrow\n→ 今日か明日\n\nのように、選択肢を並べます。\n\nor は、質問だけでなく普通の文でも使えます。\n\nYou can call me or send me a message.\n→ 電話してもいいし、メッセージを送ってもいいです。\n\nこの場合も、「二つの方法のどちらでもよい」という選択を表しています。\n\nまた、or は、\n\nそうしないと\nさもないと\n\nという意味で使われることがあります。\n\nA: We should leave now.\nB: Yeah, or we’ll miss the last ferry.\n\nA：もう出た方がいいね。\nB：うん、そうしないと最終フェリー逃すよ。\n\nここでは、\n\n今出る\nor\n最終フェリーを逃す\n\nという二つの可能性が並んでいます。\n\n日本語では「そうしないと」と訳すと自然ですが、英語では「Aか、それともB」という or の基本的な働きから生まれた使い方です。\n\nHurry up, or we’ll be late.\n→ 急いで。そうしないと遅れるよ。\n\nTake an umbrella, or you’ll get wet.\n→ 傘を持っていって。そうしないと濡れるよ。\n\nのように使います。\n\nor の中心にあるのは、「こちらか、別の可能性か」という分岐を作ることです。"
+      },
+      {
+        "pos": "others",
+        "word": "so",
+        "meanings": [
+          {
+            "meaning": "接続詞 だから／そのため",
+            "en": "A: Why are you taking an umbrella?\nB: The forecast says rain, so I’m bringing one just in case.",
+            "ja": "A：なんで傘持ってくの？\nB：予報で雨って言ってるから、念のため持ってく。"
+          }
+        ],
+        "wordNote": "so は、接続詞として使うと、\n\nだから\nそのため\n\nという結果を表します。\n\nA: Why are you taking an umbrella?\nB: The forecast says rain, so I’m bringing one just in case.\n\nA：なんで傘持ってくの？\nB：予報で雨って言ってるから、念のため持ってく。\n\nこの文では、\n\n雨の予報が出ている\n↓\nだから傘を持っていく\n\nという原因と結果の関係になっています。\n\nThe train was delayed, so we arrived late.\n→ 電車が遅れたので、私たちは遅く着きました。\n\nI was hungry, so I made some pasta.\n→ お腹が空いていたので、パスタを作りました。\n\nのように使います。\n\nbecause と so は同じ出来事を別の方向からつなげることができます。\n\nI brought an umbrella because it might rain.\n→ 雨が降るかもしれないので、傘を持ってきました。\n\nIt might rain, so I brought an umbrella.\n→ 雨が降るかもしれません。だから傘を持ってきました。\n\nbecause\n→ 理由を示す\n\nso\n→ その理由から生じる結果を示す\n\nという違いです。\n\n標準的な文では、\n\nBecause it was raining, so I stayed home.\n\nのように because と so を同じ関係の中で重ねるのではなく、\n\nBecause it was raining, I stayed home.\n\nまたは、\n\nIt was raining, so I stayed home.\n\nのようにします。\n\nなお、so には、\n\nso beautiful\n→ とても美しい\n\nabout ten or so\n→ 10くらい\n\nなど、接続詞ではない別の使い方もあります。\n\n接続詞の so の中心にあるのは、「前の出来事を理由として、その先に結果をつなぐ」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "unless",
+        "meanings": [
+          {
+            "meaning": "接続詞 〜でない限り／もし〜でなければ",
+            "en": "A: Are we still having lunch outside?\nB: Yeah, unless it gets too windy.",
+            "ja": "A：まだ外でランチする予定？\nB：うん、風が強くなりすぎなければね。"
+          }
+        ],
+        "wordNote": "unless は、「ある条件だけを例外として外す」接続詞です。\n\n日本語では、\n\n〜でない限り\nもし〜でなければ\n\nなどと訳されます。\n\nA: Are we still having lunch outside?\nB: Yeah, unless it gets too windy.\n\nA：まだ外でランチする予定？\nB：うん、風が強くなりすぎなければね。\n\nここでは基本的に、\n\n外でランチする\n\nという予定があります。\n\nただし、\n\n風が強くなる\n\nという条件だけが例外です。\n\nそのため、\n\nunless it gets too windy\n→ 風が強くなりすぎない限り\n\nとなります。\n\nunless は、多くの場合、\n\nif ... not\n\nに近い意味を表します。\n\nI’ll go unless it rains.\n→ 雨が降らない限り行きます。\n\nI’ll go if it doesn’t rain.\n→ 雨が降らなければ行きます。\n\nこの二つは非常に近い意味です。\n\nただし、unless は単純に not を置き換えるというより、\n\n基本的にはこうする\nただし、この条件の場合だけ違う\n\nという「例外条件」を置く感覚が強い語です。\n\nDon’t call me unless it’s urgent.\n→ 緊急でない限り電話しないで。\n\nYou can’t enter unless you have a ticket.\n→ チケットがなければ入れません。\n\nのように使います。\n\nまた、unless 自体に「〜でなければ」という否定の意味が含まれているため、通常は後ろをさらに否定形にしません。\n\nunless it rains\n→ 雨が降らない限り\n\nのように、unless の後ろは肯定形でも、日本語では否定を含む意味になります。\n\nunless の中心にあるのは、「通常の流れから、これだけは例外という条件を一つ切り出す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "can",
+        "meanings": [
+          {
+            "meaning": "助動詞 〜できる〔能力〕",
+            "en": "A: Can Felix cook Thai food?\nB: Yeah, he learned from his roommate in Bangkok.",
+            "ja": "A：フェリックスってタイ料理作れる？\nB：うん、バンコクにいたルームメイトから教わったんだって。"
+          },
+          {
+            "meaning": "助動詞 〜してよい〔許可〕",
+            "en": "A: Can I charge my phone here?\nB: Sure. There’s an outlet under the table.",
+            "ja": "A：ここでスマホ充電してもいい？\nB：いいよ。テーブルの下にコンセントあるよ。"
+          },
+          {
+            "meaning": "助動詞 〜することがある／あり得る〔可能性〕",
+            "en": "A: Is the sea calm around here?\nB: Usually, but it can get rough very quickly.",
+            "ja": "A：この辺の海って穏やか？\nB：たいていはね。でも急に荒れることもあるよ。"
+          }
+        ],
+        "wordNote": "can は、「その人や物に、あることをする力・条件・可能性がある」という感覚を持つ助動詞です。\n\nまず、\n\n〜できる\n\nという能力を表します。\n\nA: Can Leo drive a manual car?\nB: Yeah, he learned when he lived in Italy.\n\nA：レオってマニュアル車運転できる？\nB：うん、イタリアに住んでたときに覚えたよ。\n\ncan drive\n→ 運転できる\n\ncan swim\n→ 泳げる\n\ncan speak French\n→ フランス語を話せる\n\nのように、人が持っている能力を表します。\n\ncan は、\n\n〜してよい\n\nという許可にも使います。\n\nA: Can I leave my bag here for a minute?\nB: Sure. I’ll keep an eye on it.\n\nA：ちょっとここにバッグ置いてもいい？\nB：いいよ。見ておくね。\n\nCan I ...? は、日常会話で許可を求めるときによく使われます。\n\nmay にも許可の意味がありますが、日常会話では Can I ...? の方が自然な場面が多くあります。\n\ncan はさらに、\n\n〜することがある\n〜ということもあり得る\n\nという一般的な可能性を表します。\n\nA: Is the sea calm around here?\nB: Usually, but it can get rough very quickly.\n\nA：この辺の海って穏やか？\nB：たいていはね。でも急に荒れることもあるよ。\n\nIt can get rough.\n→ 荒れることがある\n\nMistakes can happen.\n→ 間違いは起こることがあります。\n\nのように、「いつもそうなるわけではないが、その可能性はある」と表すことができます。\n\ncan の中心にあるのは、「それを可能にする力や条件がある」という感覚です。\n\n能力、許可、一般的な可能性は一見別々に見えますが、どれも「それが可能な状態にある」というところでつながっています。"
+      },
+      {
+        "pos": "others",
+        "word": "could",
+        "meanings": [
+          {
+            "meaning": "助動詞 〜できた〔過去の能力〕",
+            "en": "A: Could you read music when you were a child?\nB: Yeah, I could read simple scores by the time I was eight.",
+            "ja": "A：子どものころ楽譜読めた？\nB：うん、8歳くらいには簡単な楽譜なら読めたよ。"
+          },
+          {
+            "meaning": "助動詞 〜していただけますか〔丁寧な依頼〕",
+            "en": "A: Could you move your chair a little?\nB: Of course. Is this better?",
+            "ja": "A：椅子、少し動かしてもらえますか？\nB：もちろん。これでいい？"
+          },
+          {
+            "meaning": "助動詞 〜かもしれない／あり得る〔可能性〕",
+            "en": "A: Why is the gallery closed today?\nB: It could be because they’re changing the exhibition.",
+            "ja": "A：今日なんでギャラリー閉まってるんだろう？\nB：展示替えしてるからかもしれないね。"
+          }
+        ],
+        "wordNote": "could は can と関係の深い助動詞ですが、単純に「can の過去形」とだけ覚えると使い方を取りこぼします。\n\nまず、\n\n〜できた\n\nという過去の能力を表します。\n\nA: Could you read music when you were a child?\nB: Yeah, I could read simple scores by the time I was eight.\n\nA：子どものころ楽譜読めた？\nB：うん、8歳くらいには簡単な楽譜なら読めたよ。\n\ncould read\n→ 読むことができた\n\ncould swim\n→ 泳ぐことができた\n\nのように、過去のある期間に持っていた能力を表します。\n\nただし、「ある一回の場面で実際に成功した」と言いたいときは、could より was able to や managed to が自然になることがあります。\n\nI was able to fix the problem.\n→ その問題を解決することができました。\n\nというように使います。\n\ncould は、丁寧な依頼にもよく使われます。\n\nA: Could you move your chair a little?\nB: Of course. Is this better?\n\nA：椅子、少し動かしてもらえますか？\nB：もちろん。これでいい？\n\nCould you ...? は Can you ...? より少し控えめで丁寧な響きがあります。\n\n過去について尋ねているわけではありません。\n\nCould you open the window?\n→ 窓を開けてもらえますか。\n\nという現在の依頼です。\n\ncould は、\n\n〜かもしれない\n〜という可能性がある\n\nという控えめな可能性も表します。\n\nA: Why is the gallery closed today?\nB: It could be because they’re changing the exhibition.\n\nA：今日なんでギャラリー閉まってるんだろう？\nB：展示替えしてるからかもしれないね。\n\nIt could be ...\n→ 〜かもしれない\n\nという形は、断定せずに一つの可能性を提示するときによく使われます。\n\ncould の中心にあるのは、「can より少し距離を置いた可能性」です。\n\nその距離が過去に向けば「できた」、相手への依頼に向けば丁寧さ、判断に向けば控えめな可能性として現れます。"
+      },
+      {
+        "pos": "others",
+        "word": "may",
+        "meanings": [
+          {
+            "meaning": "助動詞 〜してもよい〔許可〕",
+            "en": "A: May I take a photo of this manuscript?\nB: Yes, but please don’t use the flash.",
+            "ja": "A：この写本、写真を撮ってもよろしいですか？\nB：はい。ただしフラッシュは使わないでください。"
+          },
+          {
+            "meaning": "助動詞 〜かもしれない〔可能性〕",
+            "en": "A: Are Ruby and Daniel coming tonight?\nB: Ruby is, but Daniel may join us later.",
+            "ja": "A：ルビーとダニエル、今夜来るの？\nB：ルビーは来るよ。ダニエルはあとから合流するかもしれない。"
+          }
+        ],
+        "wordNote": "may は、「それを認める」または「そうなる可能性がある」と表す助動詞です。\n\nまず、\n\n〜してもよい\n\nという許可を表します。\n\nA: May I come in?\nB: Yes, please do.\n\nA：入ってもよろしいですか？\nB：はい、どうぞ。\n\nMay I ...? は許可を求める表現ですが、Can I ...? より改まった響きがあります。\n\n日常会話では Can I ...? がよく使われますが、丁寧な場面や形式的な場面では May I ...? も使われます。\n\nmay は、\n\n〜かもしれない\n\nという可能性も表します。\n\nA: Are Ruby and Daniel coming tonight?\nB: Ruby is, but Daniel may join us later.\n\nA：ルビーとダニエル、今夜来るの？\nB：ルビーは来るよ。ダニエルはあとから合流するかもしれない。\n\nDaniel may join us later.\n→ ダニエルはあとから合流するかもしれない。\n\nIt may rain tomorrow.\n→ 明日は雨が降るかもしれません。\n\nのように、まだ確定していない可能性を表します。\n\nmay の中心にあるのは、「その可能性を開いたままにしておく」という感覚です。\n\n許可では「してよいという可能性を認める」、推量では「そうなる可能性を残す」と考えると、二つの意味がつながります。"
+      },
+      {
+        "pos": "others",
+        "word": "might",
+        "meanings": [
+          {
+            "meaning": "助動詞 〜かもしれない〔控えめな可能性〕",
+            "en": "A: Are you going hiking on Sunday?\nB: Maybe. I might go if the weather improves.",
+            "ja": "A：日曜、ハイキング行くの？\nB：たぶん。天気が良くなったら行くかも。"
+          }
+        ],
+        "wordNote": "might は、\n\n〜かもしれない\n\nという可能性を表す助動詞です。\n\nmay とよく似ていますが、might は話し手が少し距離を置いて、より控えめに可能性を述べるときによく使われます。\n\nA: Are you going hiking on Sunday?\nB: Maybe. I might go if the weather improves.\n\nA：日曜、ハイキング行くの？\nB：たぶん。天気が良くなったら行くかも。\n\nI might go.\n→ 行くかもしれない。\n\nShe might know the answer.\n→ 彼女なら答えを知っているかもしれません。\n\nのように使います。\n\nmay と might は、どちらも「〜かもしれない」を表し、実際の会話では使い方がかなり重なります。\n\nmight を「may より必ず可能性が低い」と数字のように覚える必要はありません。\n\nむしろ、\n\nmay\n→ 可能性があると比較的そのまま述べる\n\nmight\n→ 少し控えめに、可能性の一つとして述べる\n\nくらいに捉えると使いやすくなります。\n\nmight は、まだ決めていない予定や、慎重な予想とも相性のよい語です。\n\nWe might stay another night.\n→ もう一泊するかもしれません。\n\nIt might take longer than expected.\n→ 予想より時間がかかるかもしれません。\n\nmight の中心にあるのは、「断定せず、少し距離を置いて可能性を残す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "must",
+        "meanings": [
+          {
+            "meaning": "助動詞 〜しなければならない〔義務〕",
+            "en": "A: Are you leaving already?\nB: Yeah. I must call my father before he goes to bed.",
+            "ja": "A：もう帰るの？\nB：うん。父が寝る前に電話しなきゃ。"
+          },
+          {
+            "meaning": "助動詞 〜に違いない〔強い推量〕",
+            "en": "A: The lights are still on upstairs.\nB: Nora must still be awake.",
+            "ja": "A：上の階、まだ電気ついてるね。\nB：ノラ、まだ起きてるに違いないね。"
+          }
+        ],
+        "wordNote": "must は、「話し手が強く必要だと判断する」または「状況から見て強くそうだと判断する」助動詞です。\n\nまず、\n\n〜しなければならない\n\nという義務や必要を表します。\n\nA: Are you leaving already?\nB: Yeah. I must call my father before he goes to bed.\n\nA：もう帰るの？\nB：うん。父が寝る前に電話しなきゃ。\n\nI must call him.\n→ 彼に電話しなければ。\n\nという文では、話し手自身が「これはする必要がある」と強く感じています。\n\nmust と have to はどちらも「〜しなければならない」と訳されますが、感じ方には違いがあります。\n\nmust は、\n\n話し手が「必要だ」「そうすべきだ」と強く判断したり、その必要を相手に強く提示したりする\n\nときによく使われます。\n\nhave to は、\n\n規則・予定・状況などから、その必要が生じている\n\nことを述べるときによく使われます。\n\nI must call my father tonight.\n→ 今夜父に電話しなきゃ。\n\nI have to wear a uniform at work.\n→ 仕事では制服を着なければなりません。\n\nという違いです。\n\nただし、must が必ず主観的、have to が必ず客観的というわけではありません。\n\nYou must show your passport at the border.\n→ 国境ではパスポートを提示しなければなりません。\n\nのように、規則を強く提示するときにも must は使われます。\n\n反対に、\n\nI have to finish this tonight.\n→ これ、今夜終わらせないと。\n\nのように、自分自身について have to を使うことも普通です。\n\nそのため、\n\nmust\n→ 話し手が必要性を強く判断・提示する\n\nhave to\n→ 状況から生じる必要を述べる\n\nという違いを基本にすると分かりやすくなります。\n\nmust は、\n\n〜に違いない\n\nという強い推量にも使われます。\n\nA: The lights are on upstairs.\nB: Nora must still be awake.\n\nA：上の階、電気ついてるね。\nB：ノラ、まだ起きてるに違いないね。\n\nNora must be awake.\n→ ノラは起きているに違いない。\n\nという文では、「起きなければならない」という義務ではありません。\n\n目の前にある情報から考えて、\n\nそう考えるのが自然だ\nかなり確かだと思う\n\nという強い推量を表しています。\n\nYou must be tired.\n→ 疲れてるでしょう。\n\nThat must be the place.\n→ あそこに違いありません。\n\nのようにも使います。\n\nmust の否定形 must not / mustn’t は、\n\n〜してはいけない\n\nという禁止を表します。\n\nYou mustn’t touch this switch.\n→ このスイッチに触ってはいけません。\n\n一方、\n\ndon’t have to\n\nは、\n\n〜する必要はない\n\nという意味です。\n\nYou mustn’t come tomorrow.\n→ 明日は来てはいけません。\n\nYou don’t have to come tomorrow.\n→ 明日は来る必要はありません。\n\nこの二つは意味が大きく違います。\n\nまた、過去の義務については、通常 must の代わりに had to を使います。\n\nI had to leave early yesterday.\n→ 昨日は早く帰らなければなりませんでした。\n\nmust の中心にあるのは、「これは必要だ」「これはそうに違いない」と、話し手が強く判断することです。\n\n義務では行動について強く必要だと判断し、推量では事実について強くそうだと判断しています。"
+      },
+      {
+        "pos": "others",
+        "word": "will",
+        "meanings": [
+          {
+            "meaning": "助動詞 〜するつもりだ／〜する〔意志・未来〕",
+            "en": "A: Who’s going to call the hotel in Edinburgh?\nB: I’ll do it after lunch.",
+            "ja": "A：エディンバラのホテル、誰が電話する？\nB：昼ごはんのあと私がやるよ。"
+          },
+          {
+            "meaning": "助動詞 〜だろう〔予測〕",
+            "en": "A: Do you think the snow will stop by morning?\nB: Probably. The forecast says it’ll clear overnight.",
+            "ja": "A：朝までに雪やむと思う？\nB：たぶん。予報だと夜のうちに晴れるって。"
+          }
+        ],
+        "wordNote": "will は、未来について述べる助動詞ですが、単に「未来形」と覚えるだけでは大切な使い方を取りこぼします。\n\nwill には、\n\n〜するつもりだ\n〜する\n\nという意志の使い方があります。\n\nA: Who’s going to call the hotel in Edinburgh?\nB: I’ll do it after lunch.\n\nA：エディンバラのホテル、誰が電話する？\nB：昼ごはんのあと私がやるよ。\n\nこの I’ll do it. では、話しているその場で「じゃあ自分がやる」と決めています。\n\nwill は、このように、その場で決めたことや、今ここで示す意志によく使われます。\n\nThe phone is ringing. I’ll get it.\n→ 電話鳴ってる。私が出るよ。\n\nI’ll help you with that.\n→ それ手伝うよ。\n\nのように使います。\n\n一方、be going to も未来を表しますが、will とは感じ方が少し違います。\n\nI’ll call the hotel after lunch.\n→ 昼食後、ホテルに電話するよ。\n\nI’m going to call the hotel after lunch.\n→ 昼食後、ホテルに電話する予定です。\n\nwill は、話しているその場で決めた意志と相性がよく、be going to は、話す前から考えていた予定・計画・意図と相性がよい表現です。\n\nたとえば、\n\nA: We need someone to buy the tickets.\nB: I’ll do it.\n\nA：誰かチケット買わないと。\nB：じゃあ私がやるよ。\n\nでは、その場で決めています。\n\n一方、\n\nI’m going to buy the tickets tonight.\n→ 今夜チケットを買う予定です。\n\nでは、すでに予定として考えていることを表しています。\n\nただし、実際の会話では will と be going to の使える範囲は重なるため、「その場で決めたら必ず will」「計画なら必ず be going to」と機械的に分ける必要はありません。\n\n基本として、\n\nwill\n→ 今ここで示す意志\n\nbe going to\n→ すでにある意図・計画\n\nと捉えると使いやすくなります。\n\nwill は、\n\n〜だろう\n\nという予測にも使われます。\n\nA: Do you think the snow will stop by morning?\nB: Probably. The forecast says it’ll clear overnight.\n\nA：朝までに雪やむと思う？\nB：たぶん。予報だと夜のうちに晴れるって。\n\nこの場合の will には、「雪がやむ意志がある」という意味はありません。\n\n話し手が未来について、\n\nそうなると思う\nそうなるだろう\n\nと予測しています。\n\nI think it will rain tomorrow.\n→ 明日は雨が降ると思います。\n\nShe’ll probably be home by eight.\n→ 彼女はたぶん8時までには家にいるでしょう。\n\nのように使います。\n\n予測でも、will と be going to には違いが見えることがあります。\n\nI think it will rain tomorrow.\n→ 明日は雨が降ると思います。\n\nこれは、話し手の判断や予測です。\n\nLook at those clouds. It’s going to rain.\n→ あの雲見て。雨が降りそう。\n\nこちらは、今見えている雲という根拠から、「すでに雨へ向かう流れが見えている」と判断しています。\n\nそのため、未来については、\n\nwill\n→ 話し手の意志や予測\n\nbe going to\n→ すでにある計画や、現在の状況から見える未来\n\nという違いを基本にすると分かりやすくなります。\n\nwill の中心にあるのは、「今の時点から先のことについて、話し手が意志や判断を示す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "would",
+        "meanings": [
+          {
+            "meaning": "助動詞 〜するだろう／〜するのに〔仮定〕",
+            "en": "A: Would you move to Lisbon if you got the chance?\nB: I think I would. I loved it when I visited.",
+            "ja": "A：機会があったらリスボンに引っ越す？\nB：たぶん引っ越すと思う。旅行したときすごく気に入ったんだ。"
+          },
+          {
+            "meaning": "助動詞 〜していただけますか〔丁寧な依頼〕",
+            "en": "A: Would you hold the door for me?\nB: Of course.",
+            "ja": "A：ドアを押さえておいていただけますか？\nB：もちろん。"
+          },
+          {
+            "meaning": "助動詞 〜したい／〜はいかがですか〔丁寧な希望・申し出〕",
+            "en": "A: Would you like some more soup?\nB: Yes, please. Just a little.",
+            "ja": "A：スープ、もう少しいかがですか？\nB：お願いします。少しだけ。"
+          },
+          {
+            "meaning": "助動詞 よく〜したものだ〔過去の習慣〕",
+            "en": "A: Did you spend much time by the sea when you were young?\nB: Yeah. We would walk along the beach every evening in summer.",
+            "ja": "A：若いころ、海のそばでよく過ごした？\nB：うん。夏は毎晩、浜辺を歩いたものだよ。"
+          }
+        ],
+        "wordNote": "would は will と関係の深い助動詞ですが、「will の過去形」とだけ覚えると、多くの重要な使い方を取りこぼします。\n\nまず、\n\n〜するだろう\n〜するのに\n\nという仮定を表します。\n\nA: Would you move to Lisbon if you got the chance?\nB: I think I would. I loved it when I visited.\n\nA：機会があったらリスボンに引っ越す？\nB：たぶん引っ越すと思う。旅行したときすごく気に入ったんだ。\n\nここでは、実際にリスボンへ引っ越す予定が決まっているわけではありません。\n\nif you got the chance\n→ もし機会があったら\n\nという仮定の条件を置き、その場合ならどうするかを述べています。\n\nI would go if I had more time.\n→ もっと時間があれば行くのに。\n\nShe would probably agree.\n→ 彼女ならたぶん賛成するでしょう。\n\nのように使います。\n\nwould は、丁寧な依頼にも使われます。\n\nA: Would you hold the door for me?\nB: Of course.\n\nA：ドアを押さえておいていただけますか？\nB：もちろん。\n\nWould you ...? は、相手に直接命令するのではなく、少し距離を置いて丁寧に依頼する表現です。\n\nCan you ...?\n→ 〜してくれる？\n\nCould you ...?\n→ 〜していただけますか？\n\nWould you ...?\n→ 〜していただけますか？\n\nのように、could や would を使うことで、直接性を少し弱めることができます。\n\nwould は、would like の形でも非常によく使われます。\n\nA: Would you like some more soup?\nB: Yes, please. Just a little.\n\nA：スープ、もう少しいかがですか？\nB：お願いします。少しだけ。\n\nWould you like ...?\n→ 〜はいかがですか？\n\nI’d like ...\n→ 〜が欲しいです／〜したいです\n\nという丁寧な表現になります。\n\nI’d like a window seat.\n→ 窓側の席をお願いします。\n\nI’d like to speak to the manager.\n→ 責任者の方とお話ししたいのですが。\n\nwant より柔らかく、店・ホテル・旅行などでも非常によく使われます。\n\nwould は、\n\nよく〜したものだ\n\nという過去の習慣も表します。\n\nA: Did you spend much time by the sea when you were young?\nB: Yeah. We would walk along the beach every evening in summer.\n\nA：若いころ、海のそばでよく過ごした？\nB：うん。夏は毎晩、浜辺を歩いたものだよ。\n\nここでは一回だけ歩いたのではなく、昔繰り返していた習慣を表しています。\n\nWhen we were children, we would play outside until sunset.\n→ 子どものころ、日が沈むまでよく外で遊んだものです。\n\nのように使います。\n\nused to も過去の習慣を表しますが、would は特に「昔、繰り返ししていた行動」と相性があります。\n\nused to は、\n\n昔はそういう状態だった\n\nという状態にも使えます。\n\nI used to live in Dublin.\n→ 昔ダブリンに住んでいました。\n\n一方、would は通常、このような状態そのものより、繰り返された行動を表すときに使います。\n\nwould の中心にあるのは、「現実や現在から少し距離を置く」という感覚です。\n\n仮定では現実から距離を置き、依頼では相手への直接性から距離を置き、過去の習慣では現在から時間的な距離を置いています。"
+      },
+      {
+        "pos": "others",
+        "word": "should",
+        "meanings": [
+          {
+            "meaning": "助動詞 〜すべきだ／〜した方がよい〔助言・義務〕",
+            "en": "A: My laptop keeps getting really hot.\nB: You should back up your files before you do anything else.",
+            "ja": "A：ノートPCがずっとすごく熱くなるんだよね。\nB：まず何より先にファイルをバックアップした方がいいよ。"
+          },
+          {
+            "meaning": "助動詞 〜のはずだ〔予想〕",
+            "en": "A: What time will Iris get here?\nB: Her train should arrive around six.",
+            "ja": "A：アイリス何時ごろ着く？\nB：電車が6時ごろ着くはずだよ。"
+          }
+        ],
+        "wordNote": "should は、\n\n〜すべきだ\n〜した方がよい\n\nという助言や義務を表す助動詞です。\n\nA: My laptop keeps getting really hot.\nB: You should back up your files before you do anything else.\n\nA：ノートPCがずっとすごく熱くなるんだよね。\nB：まず何より先にファイルをバックアップした方がいいよ。\n\nYou should back up your files.\n→ ファイルをバックアップした方がいいです。\n\nYou should get some rest.\n→ 少し休んだ方がいいです。\n\nのように、相手に「それが良い判断だ」と助言するときに使います。\n\nmust と比べると、should は通常それほど強くありません。\n\nYou must wear a seat belt.\n→ シートベルトを着用しなければなりません。\n\nYou should wear comfortable shoes.\n→ 歩きやすい靴を履いた方がいいですよ。\n\nmust は強い必要・義務、should は「そうするのが望ましい」という助言や判断を表すことが多くあります。\n\nただし、規則や道徳的な義務について should を使うこともあります。\n\nPeople should respect other people’s privacy.\n→ 人は他人のプライバシーを尊重すべきです。\n\nこの場合は単なる軽いおすすめではなく、「そうするのが正しい」という判断を表しています。\n\nshould は、\n\n〜のはずだ\n\nという予想にも使われます。\n\nA: What time will Iris get here?\nB: Her train should arrive around six.\n\nA：アイリス何時ごろ着く？\nB：電車が6時ごろ着くはずだよ。\n\nここでは「電車は6時に着くべきだ」と義務を述べているわけではありません。\n\n時刻表や予定などの情報から考えて、\n\n普通ならそうなる\n順調ならそうなるはずだ\n\nという予想を表しています。\n\nThe package should arrive tomorrow.\n→ 荷物は明日届くはずです。\n\nThis should work.\n→ これでうまくいくはずです。\n\nのように使います。\n\nmust の推量と比べると、強さにも違いがあります。\n\nNora must be home.\n→ ノラは家にいるに違いない。\n\nNora should be home by now.\n→ ノラはもう家に着いているはずだ。\n\nmust は「かなり確かだ」と強く判断するのに対して、should は「予定や状況から考えれば、そうなっているはず」という見込みを表しやすい語です。\n\nshould の中心にあるのは、「そうなることが適切・妥当だ」という感覚です。\n\n行動についてなら「そうした方がよい」、出来事についてなら「普通に考えればそうなるはず」となります。"
+      },
+      {
+        "pos": "others",
+        "word": "shall",
+        "meanings": [
+          {
+            "meaning": "助動詞 〜しましょうか／〜しませんか〔提案・申し出〕",
+            "en": "A: Shall we take the ferry or the train?\nB: Let’s take the ferry. The weather’s perfect.",
+            "ja": "A：フェリーと電車、どっちにしようか？\nB：フェリーにしよう。天気最高だし。"
+          }
+        ],
+        "wordNote": "shall は現代英語では使われる場面が以前より限定されていますが、\n\n〜しましょうか\n〜しませんか\n\nという提案や申し出では今でも使われます。\n\nA: Shall we take the ferry or the train?\nB: Let’s take the ferry. The weather’s perfect.\n\nA：フェリーと電車、どっちにしようか？\nB：フェリーにしよう。天気最高だし。\n\nShall we ...? は、\n\n一緒に〜しましょうか\nどうする？\n\nと相手に提案するときに使います。\n\nShall we start?\n→ 始めましょうか？\n\nShall we sit outside?\n→ 外に座りましょうか？\n\nのように使います。\n\nshall は Shall I ...? の形で申し出にも使われます。\n\nShall I carry that for you?\n→ それ持ちましょうか？\n\nShall I open the window?\n→ 窓を開けましょうか？\n\nShall we ...?\n→ 私たち一緒にどうする？\n\nShall I ...?\n→ 私がしましょうか？\n\nという違いです。\n\n現代の日常英語では未来を表すために I shall や we shall を常に使う必要はなく、通常は will が広く使われます。\n\nI’ll call you tomorrow.\n→ 明日電話します。\n\nのように言うのが一般的です。\n\n一方、shall は契約書・規則・非常に形式的な文章などで使われることもありますが、日常会話を学ぶ段階では、まず Shall I ...? と Shall we ...? をしっかり使えるようにすると実用的です。\n\nshall の中心にあるのは、「これからどうするかを相手に持ちかける」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "have to",
+        "meanings": [
+          {
+            "meaning": "準助動詞 〜しなければならない〔必要・義務〕",
+            "en": "A: Why are you leaving so early tomorrow?\nB: I have to catch the first train to Osaka.",
+            "ja": "A：明日なんでそんな早く出るの？\nB：大阪行きの始発に乗らなきゃいけないんだ。"
+          }
+        ],
+        "wordNote": "have to は、「状況・規則・予定などから、そうする必要がある」という意味を表す表現です。\n\n〜しなければならない\n\nという意味で使います。\n\nA: Why are you leaving so early tomorrow?\nB: I have to catch the first train to Osaka.\n\nA：明日なんでそんな早く出るの？\nB：大阪行きの始発に乗らなきゃいけないんだ。\n\nここでは、話し手自身が「絶対そうしたい」と強く決意しているというより、\n\n始発に乗る必要がある\n↓\nだから早く出なければならない\n\nという状況から必要性が生まれています。\n\nI have to wear a uniform at work.\n→ 仕事では制服を着なければなりません。\n\nWe have to submit the form by Friday.\n→ 金曜日までにその書類を提出しなければなりません。\n\nのように、規則・締切・予定・事情などによって必要になることによく使います。\n\nmust も「〜しなければならない」という意味ですが、感じ方には違いがあります。\n\nI must call my father tonight.\n→ 今夜父に電話しなきゃ。\n\nI have to wear a uniform at work.\n→ 仕事では制服を着なければなりません。\n\nmust は、話し手が「これは必要だ」と強く判断したり、その必要を強く提示したりするときによく使われます。\n\nhave to は、外側の事情や状況から「そうする必要がある」と述べるときによく使われます。\n\nただし、この違いは完全な主観・客観の二分ではなく、実際には使える範囲がかなり重なります。\n\nhave to は時制を変えやすいのも特徴です。\n\nI had to leave early yesterday.\n→ 昨日は早く帰らなければなりませんでした。\n\nI’ll have to call them tomorrow.\n→ 明日そこへ電話しなければならないでしょう。\n\nのように、過去や未来の必要も表せます。\n\nまた、\n\ndon’t have to\n\nは、\n\n〜する必要はない\n\nという意味です。\n\nYou don’t have to come early.\n→ 早く来る必要はありません。\n\nこれは、\n\nmust not\n→ 〜してはいけない\n\nとは意味が大きく違います。\n\nYou must not enter.\n→ 入ってはいけません。\n\nYou don’t have to enter.\n→ 入る必要はありません。\n\nhave to の中心にあるのは、「状況や事情から必要性が生じている」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "need to",
+        "meanings": [
+          {
+            "meaning": "準助動詞 〜する必要がある",
+            "en": "A: The battery is almost dead.\nB: Then we need to charge it before we leave.",
+            "ja": "A：バッテリーもうほとんどないよ。\nB：じゃあ出かける前に充電する必要あるね。"
+          }
+        ],
+        "wordNote": "need to は、\n\n〜する必要がある\n\nという意味を表します。\n\nA: The battery is almost dead.\nB: Then we need to charge it before we leave.\n\nA：バッテリーもうほとんどないよ。\nB：じゃあ出かける前に充電する必要あるね。\n\nここでは誰かに命令されたわけではありません。\n\nバッテリーがほとんど残っていない\n↓\n充電する必要がある\n\nという必要性そのものに注目しています。\n\nI need to buy some groceries.\n→ 食料品を買う必要があります。\n\nWe need to check the schedule again.\n→ もう一度予定を確認する必要があります。\n\nのように使います。\n\nhave to と need to は非常に近い意味を表すことがあります。\n\nI have to leave now.\n→ もう行かなければなりません。\n\nI need to leave now.\n→ もう行く必要があります。\n\nhave to は「状況によってそうせざるを得ない」という義務・事情の感じが出やすく、need to は「それをする必要がある」という必要性そのものに焦点を置きやすい表現です。\n\nただし、日常会話では両方使える場面も多くあります。\n\nneed to の否定形、\n\ndon’t need to\n\nは、\n\n〜する必要はない\n\nという意味です。\n\nYou don’t need to bring anything.\n→ 何も持ってくる必要はありません。\n\nこの意味は don’t have to と非常に近くなります。\n\nneed to の中心にあるのは、「目的や状況から考えて、それをする必要がある」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "ought to",
+        "meanings": [
+          {
+            "meaning": "準助動詞 〜すべきだ／〜した方がよい〔助言・義務〕",
+            "en": "A: I borrowed Hugo’s camera two weeks ago.\nB: You ought to return it before he has to ask.",
+            "ja": "A：ヒューゴのカメラ、2週間前に借りたままなんだ。\nB：向こうから言われる前に返した方がいいよ。"
+          },
+          {
+            "meaning": "準助動詞 〜のはずだ〔予想〕",
+            "en": "A: Is the museum open on Mondays?\nB: It ought to be. Their website says they’re open every day this month.",
+            "ja": "A：その博物館、月曜も開いてる？\nB：開いてるはずだよ。今月は毎日開館ってサイトに書いてある。"
+          }
+        ],
+        "wordNote": "ought to は、\n\n〜すべきだ\n〜した方がよい\n\nという助言や義務を表します。\n\nA: I borrowed Hugo’s camera two weeks ago.\nB: You ought to return it before he has to ask.\n\nA：ヒューゴのカメラ、2週間前に借りたままなんだ。\nB：向こうから言われる前に返した方がいいよ。\n\nこの場合は単なる便利なおすすめというより、\n\n借りたものは返すのが妥当だ\nそれが筋だ\n\nという判断が含まれています。\n\nYou ought to apologize.\n→ 謝った方がいいですよ。\n\nWe ought to help them.\n→ 私たちは彼らを助けるべきです。\n\nのように使います。\n\nshould と意味はかなり近く、\n\nYou should return it.\nYou ought to return it.\n\nはどちらも「返した方がいい」という意味になります。\n\n一般的な日常会話では should の方が広く使われます。\n\nought to は少し硬めで、「そうするのが妥当だ」「そうあるのが望ましい」という当然性・道義的な響きが出ることがあります。\n\nただし、ought to を必ず強い義務と考える必要はありません。\n\nought to は、\n\n〜のはずだ\n\nという予想にも使えます。\n\nA: Is the museum open on Mondays?\nB: It ought to be. Their website says they’re open every day this month.\n\nA：その博物館、月曜も開いてる？\nB：開いてるはずだよ。今月は毎日開館ってサイトに書いてある。\n\nこの場合は義務ではなく、\n\n情報から考えれば、そうなっているはず\n\nという予想です。\n\nThe train ought to arrive soon.\n→ 電車はもうすぐ到着するはずです。\n\nThat ought to be enough.\n→ それで十分なはずです。\n\nのように使います。\n\nshould の「〜のはずだ」とかなり近い使い方です。\n\nought to の中心にあるのは、「普通に考えれば、それが妥当・当然だ」という感覚です。\n\n行動についてなら「そうするのがよい」、予想についてなら「そうなっているはず」となります。"
+      },
+      {
+        "pos": "others",
+        "word": "had better",
+        "meanings": [
+          {
+            "meaning": "準助動詞 〜した方がよい〔強い助言・警告〕",
+            "en": "A: My vision suddenly went blurry in one eye.\nB: You’d better get that checked right away.",
+            "ja": "A：片方の目が急にかすんできた。\nB：それ、すぐ診てもらった方がいいよ。"
+          }
+        ],
+        "wordNote": "had better は、\n\n〜した方がよい\n\nと訳されますが、単なる優しいおすすめではありません。\n\n今の具体的な状況で、\n\nそうした方がよい\nそうしないと悪い結果になりそうだ\n\nという強い助言や警告を表します。\n\nA: My vision suddenly went blurry in one eye.\nB: You’d better get that checked right away.\n\nA：片方の目が急にかすんできた。\nB：それ、すぐ診てもらった方がいいよ。\n\nここでは、\n\n診てもらうのがおすすめですよ\n\nという軽い助言ではなく、\n\n放っておくのはまずい可能性があるから、すぐ診てもらった方がいい\n\nという強い意味があります。\n\nhad better は会話ではよく、\n\nYou’d better ...\n\nという短縮形で使われます。\n\nYou’d better leave now, or you’ll miss the last ferry.\n→ もう出た方がいいよ。そうしないと最終フェリーを逃すよ。\n\nYou’d better save the file before restarting the computer.\n→ コンピュータを再起動する前に、そのファイルを保存した方がいいよ。\n\nのように、「そうしない場合の困った結果」が意識される場面によく使います。\n\nshould との違いは特に重要です。\n\nYou should try this cake.\n→ このケーキ食べてみた方がいいよ。\n\nこれは、良いと思うものをすすめる普通の助言です。\n\nYou should visit Lisbon someday.\n→ いつかリスボンに行ってみた方がいいよ。\n\nこれもおすすめです。\n\n一方、\n\nYou’d better see a doctor right away.\n→ すぐ診てもらった方がいいよ。\n\nでは、「そうしないと状態が悪くなるかもしれない」という警告が含まれます。\n\nそのため、\n\nshould\n→ それが良い判断だ、そうするのがおすすめだ\n\nhad better\n→ 今の状況ではそうした方がよい。そうしないと悪い結果になりそうだ\n\nという違いがあります。\n\n日本語では should を「〜すべきだ」、had better を「〜した方がよい」と訳すことがあります。\n\nこの訳だけを見ると had better の方が柔らかく感じられますが、実際の英語では had better の方が強い警告になることがあります。\n\n特に相手に向かって使う場合、文脈によってはかなり強い響きになります。\n\nYou’d better apologize.\n→ 謝った方がいいよ。\n\n状況によっては、「謝わないとまずいことになるよ」という圧を含むことがあります。\n\n否定形は、\n\nhad better not\n\nです。\n\nYou’d better not touch that wire.\n→ その線には触らない方がいいよ。\n\nYou’d better not be late.\n→ 遅れない方がいいよ。\n\nのように使います。\n\nshouldn’t と比べると、\n\nYou shouldn’t eat so much sugar.\n→ 砂糖をそんなに摂らない方がいいよ。\n\nは一般的な助言ですが、\n\nYou’d better not touch that wire.\n→ その線には触らない方がいいよ。\n\nは、今その場で触ると困ったことになりそうだという警告の感じがあります。\n\nなお、had という形が入っていますが、had better 自体が過去を意味するわけではありません。\n\nYou’d better leave now.\n→ 今出た方がいいよ。\n\nのように、現在やこれからの行動について使います。\n\nhad better の中心にあるのは、「今の状況を考えると、これを選ばないと望ましくない結果になりそうだ」という強い助言・警告です。"
+      },
+      {
+        "pos": "others",
+        "word": "be supposed to",
+        "meanings": [
+          {
+            "meaning": "準助動詞 〜することになっている〔予定・決まり〕",
+            "en": "A: Aren’t you meeting Alice tonight?\nB: Yeah, I’m supposed to meet her at seven near the theater.",
+            "ja": "A：今夜アリスと会うんじゃなかった？\nB：うん、7時に劇場の近くで会うことになってる。"
+          },
+          {
+            "meaning": "準助動詞 〜するはずだ／〜すべきだ〔期待・義務〕",
+            "en": "A: Why is everyone wearing safety glasses?\nB: We’re supposed to wear them in this room.",
+            "ja": "A：なんでみんな保護メガネしてるの？\nB：この部屋では着けることになってるんだ。"
+          }
+        ],
+        "wordNote": "be supposed to は、「予定・決まり・周囲からの期待として、そうすることになっている」という意味を表します。\n\nまず、\n\n〜することになっている\n\nという予定や決まりに使います。\n\nA: Aren’t you meeting Alice tonight?\nB: Yeah, I’m supposed to meet her at seven near the theater.\n\nA：今夜アリスと会うんじゃなかった？\nB：うん、7時に劇場の近くで会うことになってる。\n\nI’m supposed to meet her at seven.\n→ 7時に彼女と会うことになっています。\n\nThe train is supposed to leave at nine.\n→ その電車は9時に出発することになっています。\n\nのように、すでに決まっている予定を表します。\n\nbe going to が自分の意図・計画を表しやすいのに対して、be supposed to は、\n\n予定表\n約束\n決まり\n周囲との取り決め\n\nなどによって「そうなっている」という感覚があります。\n\nI’m going to meet Alice at seven.\n→ 7時にアリスと会う予定です。\n\nI’m supposed to meet Alice at seven.\n→ 7時にアリスと会うことになっています。\n\nという違いです。\n\nbe supposed to は、\n\n〜するはずだ\n〜すべきだ\n\nという期待や義務にも使います。\n\nA: Why is everyone wearing safety glasses?\nB: We’re supposed to wear them in this room.\n\nA：なんでみんな保護メガネしてるの？\nB：この部屋では着けることになってるんだ。\n\nここでは、\n\nこの場所では保護メガネを着用することが期待・規定されている\n\nという意味です。\n\nYou’re supposed to sign in at the front desk.\n→ 受付で記名することになっています。\n\nStudents are supposed to submit the assignment by Friday.\n→ 生徒は金曜日までに課題を提出することになっています。\n\nのように使います。\n\n否定形の、\n\nbe not supposed to\n\nも非常によく使われます。\n\nYou’re not supposed to park here.\n→ ここには駐車してはいけないことになっています。\n\nWe’re not supposed to use our phones during the exam.\n→ 試験中はスマホを使ってはいけないことになっています。\n\nmust not ほど直接的な禁止命令ではなく、「規則・取り決めではそうしてはいけない」という感じが出ます。\n\nまた、\n\nwas supposed to ...\n\nは、\n\n〜する予定だった\n〜することになっていた\n\nという意味で、予定どおりにならなかった話にもよく使われます。\n\nI was supposed to meet Clara at six, but my train was delayed.\n→ 6時にクララと会う予定だったけれど、電車が遅れました。\n\nbe supposed to の中心にあるのは、「自分一人の意志ではなく、予定・規則・約束・周囲の期待によって、そうすることになっている」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "be able to",
+        "meanings": [
+          {
+            "meaning": "準助動詞 〜することができる〔能力・可能〕",
+            "en": "A: Were you able to recover the photos from the old laptop?\nB: Yeah, Felix helped me copy everything to an external drive.",
+            "ja": "A：古いノートPCから写真、取り出せた？\nB：うん。フェリックスが手伝って、全部外付けドライブにコピーできたよ。"
+          }
+        ],
+        "wordNote": "be able to は、\n\n〜することができる\n\nという能力や可能を表します。\n\nA: Were you able to recover the photos from the old laptop?\nB: Yeah, Felix helped me copy everything to an external drive.\n\nA：古いノートPCから写真、取り出せた？\nB：うん。フェリックスが手伝って、全部外付けドライブにコピーできたよ。\n\nここでは、単に「写真を取り出す能力があった」というより、\n\n実際に取り出すことができた\nその場面で成功した\n\nという結果に焦点があります。\n\ncan も be able to も「〜できる」を表しますが、使い方には少し違いがあります。\n\nI can swim.\n→ 泳げます。\n\nこの can は、その人が持っている一般的な能力を直接表しています。\n\nI was able to swim back to shore.\n→ 岸まで泳いで戻ることができました。\n\nこちらは、ある具体的な場面で実際にそれを実現できたことに焦点があります。\n\n特に過去について、\n\ncould\n→ 過去のある期間に持っていた一般的な能力\n\nwas / were able to\n→ ある具体的な場面で実際にできたこと\n\nという違いが見えることがあります。\n\nWhen I was ten, I could swim very well.\n→ 10歳のころ、かなり上手に泳げました。\n\nThe boat overturned, but I was able to swim back to shore.\n→ ボートが転覆しましたが、岸まで泳いで戻ることができました。\n\nただし、could と was able to の使える範囲は重なるため、すべての文で機械的に分ける必要はありません。\n\ncan が使える現在の普通の文では、can の方が簡潔で自然なことが多くあります。\n\nI can speak French.\n→ フランス語を話せます。\n\nのような普通の能力について、わざわざ I am able to speak French. と言う必要はありません。\n\nbe able to が特に便利なのは、can だけでは作れない形を表せることです。\n\nI’ll be able to come tomorrow.\n→ 明日は来られます。\n\nI haven’t been able to sleep well lately.\n→ 最近よく眠れていません。\n\nI want to be able to speak Spanish.\n→ スペイン語を話せるようになりたいです。\n\nのように、\n\nwill be able to\nhave been able to\nto be able to\n\nなど、さまざまな時制や文の形にできます。\n\nそのため、\n\ncan\n→ 日常的で直接的な「できる」\n\nbe able to\n→ 実際に可能だったことを強調したり、can では作りにくい時制・形を補ったりする\n\nと考えると分かりやすくなります。\n\nbe able to の中心にあるのは、「実際にそれを可能にする能力や条件があり、実現できる」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "be going to",
+        "meanings": [
+          {
+            "meaning": "準助動詞 〜する予定だ／〜するつもりだ〔計画・意図〕",
+            "en": "A: What are you doing during the winter break?\nB: I’m going to spend a few days in Copenhagen.",
+            "ja": "A：冬休みどうするの？\nB：コペンハーゲンで数日過ごす予定だよ。"
+          },
+          {
+            "meaning": "準助動詞 〜しそうだ／〜するだろう〔現在の根拠による予測〕",
+            "en": "A: Look at the sky over the harbor.\nB: Yeah, it’s going to rain any minute.",
+            "ja": "A：港の向こうの空見て。\nB：うん、もうすぐ雨降りそう。"
+          }
+        ],
+        "wordNote": "be going to は、未来について、\n\n〜する予定だ\n〜するつもりだ\n\nという計画や意図を表します。\n\nA: What are you doing during the winter break?\nB: I’m going to spend a few days in Copenhagen.\n\nA：冬休みどうするの？\nB：コペンハーゲンで数日過ごす予定だよ。\n\nここでは、話しているその場で旅行を決めたのではありません。\n\n話す前から、\n\nコペンハーゲンへ行こう\nそこで数日過ごそう\n\nという予定や意図があります。\n\nこの点が will との重要な違いです。\n\nA: Someone needs to call the hotel.\nB: I’ll do it.\n\nA：誰かホテルに電話しないと。\nB：じゃあ私がやるよ。\n\nこの will は、その場で「自分がやる」と決めた意志です。\n\n一方、\n\nI’m going to call the hotel after lunch.\n→ 昼食後にホテルへ電話する予定です。\n\nでは、すでに電話するつもりでいます。\n\nそのため、基本として、\n\nwill\n→ 今ここで示す意志、その場で決めたこと\n\nbe going to\n→ すでにある計画・意図\n\nという違いがあります。\n\nただし、実際の会話では使える範囲が重なるため、すべての未来表現を完全に二分する必要はありません。\n\nbe going to は、\n\n〜しそうだ\n〜するだろう\n\nという予測にも使います。\n\nA: Look at the sky over the harbor.\nB: Yeah, it’s going to rain any minute.\n\nA：港の向こうの空見て。\nB：うん、もうすぐ雨降りそう。\n\nここでは、黒い雲など、今目の前にある状況を根拠に未来を予測しています。\n\nwill の予測と比べると違いが見えます。\n\nI think it will rain tomorrow.\n→ 明日は雨が降ると思います。\n\nこれは話し手自身の判断・予測です。\n\nLook at those clouds. It’s going to rain.\n→ あの雲見て。雨が降りそう。\n\nこちらは、現在の状況に「すでにその未来へ向かっている兆候がある」と感じています。\n\nほかにも、\n\nBe careful! You’re going to drop that glass.\n→ 気をつけて。そのグラス落としそうだよ。\n\nのように、目の前の状況から結果が見えているときに使います。\n\nそのため、\n\nwill\n→ 話し手の意志・予測\n\nbe going to\n→ すでにある計画・意図、現在の根拠から見える未来\n\nという対比を基本にすると分かりやすくなります。\n\nbe going to の中心にあるのは、「今すでに、未来へ向かう流れができている」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "used to",
+        "meanings": [
+          {
+            "meaning": "準助動詞 以前は〜した／よく〜した〔過去の習慣〕",
+            "en": "A: Did you come to this lake often when you were a child?\nB: Yeah, we used to rent a little boat here every summer.",
+            "ja": "A：子どものころ、この湖よく来てた？\nB：うん。毎年夏になると、ここで小さなボートを借りてたよ。"
+          },
+          {
+            "meaning": "準助動詞 以前は〜だった／〜していた〔過去の状態〕",
+            "en": "A: Was this building always a library?\nB: No, it used to be a railway station.",
+            "ja": "A：この建物、ずっと図書館だったの？\nB：ううん。昔は駅だったんだよ。"
+          }
+        ],
+        "wordNote": "used to は、\n\n以前は〜した\nよく〜した\n\nという過去の習慣を表します。\n\nA: Did you come to this lake often when you were a child?\nB: Yeah, we used to rent a little boat here every summer.\n\nA：子どものころ、この湖よく来てた？\nB：うん。毎年夏になると、ここで小さなボートを借りてたよ。\n\nここでは、一回だけボートを借りたのではなく、\n\n昔は毎年そうしていた\n\nという繰り返された習慣を表しています。\n\nWe used to go camping every summer.\n→ 昔は毎年夏にキャンプへ行っていました。\n\nI used to walk to school.\n→ 昔は歩いて学校へ通っていました。\n\nのように使います。\n\nwould も、過去に繰り返していた行動を表すことがあります。\n\nWhen we were children, we would play outside until sunset.\n→ 子どものころ、日が沈むまでよく外で遊んだものです。\n\nWe used to play outside until sunset.\n→ 昔は日が沈むまでよく外で遊んでいました。\n\nこのような繰り返された行動では、would と used to の両方が使えることがあります。\n\nただし、used to には大きな特徴があります。\n\nused to は、\n\n以前は〜だった\n以前は〜していた\n\nという過去の状態にも使えます。\n\nA: Was this building always a library?\nB: No, it used to be a railway station.\n\nA：この建物、ずっと図書館だったの？\nB：ううん。昔は駅だったんだよ。\n\nIt used to be a railway station.\n→ 昔は駅でした。\n\nI used to live in Dublin.\n→ 昔ダブリンに住んでいました。\n\nShe used to have long hair.\n→ 彼女は昔、髪が長かったです。\n\nのように、過去の状態を表せます。\n\nwould は通常、このような状態そのものを表す目的では使いません。\n\nそのため、\n\nwould\n→ 昔、繰り返していた行動\n\nused to\n→ 昔の習慣にも、昔の状態にも使える\n\nという違いがあります。\n\nused to はさらに、「昔はそうだったが、今は違う」という対比を感じさせることがよくあります。\n\nI used to drink coffee every morning.\n→ 昔は毎朝コーヒーを飲んでいました。\n\nというと、現在はその習慣が変わっていることが自然に意識されます。\n\nただし、「今は絶対にしていない」と必ず明言しているわけではありません。\n\nused to と形がよく似た別の表現にも注意が必要です。\n\nused to do\n→ 昔は〜した\n\nbe used to doing\n→ 〜することに慣れている\n\nget used to doing\n→ 〜することに慣れる\n\nという三つは意味が異なります。\n\nI used to get up early.\n→ 昔は早起きしていました。\n\nI’m used to getting up early.\n→ 早起きすることに慣れています。\n\nI’m getting used to getting up early.\n→ 早起きすることに慣れてきています。\n\nused to の後ろは動詞の原形ですが、\n\nbe used to\nget used to\n\nの to は前置詞なので、その後ろには名詞や動名詞が続きます。\n\nまた、疑問文では一般に、\n\nDid you use to live here?\n→ 昔ここに住んでいましたか？\n\n否定文では、\n\nI didn’t use to like olives.\n→ 昔はオリーブが好きではありませんでした。\n\nのように、did と一緒になると use の形になります。\n\nused to の中心にあるのは、「過去にはそういう習慣や状態があった」と、現在から振り返って述べることです。"
+      },
+      
  
  
  

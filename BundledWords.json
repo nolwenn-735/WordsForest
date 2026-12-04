@@ -9308,17 +9308,87 @@
   },
   {
     "word": "and",
-    "meaning": "接続詞　〜と、そして",
+    "meaning": "接続詞 〜と／そして",
     "pos": "others"
   },
   {
     "word": "but",
-    "meaning": "接続詞　しかし",
+    "meaning": "接続詞 しかし／〜だが",
+    "pos": "others"
+  },
+  {
+    "word": "or",
+    "meaning": "接続詞 〜か／または",
+    "pos": "others"
+  },
+  {
+    "word": "or",
+    "meaning": "接続詞 そうしないと／さもないと",
+    "pos": "others"
+  },
+  {
+    "word": "so",
+    "meaning": "接続詞 だから／そのため",
+    "pos": "others"
+  },
+  {
+    "word": "unless",
+    "meaning": "接続詞 〜でない限り／もし〜でなければ",
     "pos": "others"
   },
   {
     "word": "can",
-    "meaning": "助動詞　〜できる",
+    "meaning": "助動詞 〜できる〔能力〕",
+    "pos": "others"
+  },
+  {
+    "word": "can",
+    "meaning": "助動詞 〜してよい〔許可〕",
+    "pos": "others"
+  },
+  {
+    "word": "can",
+    "meaning": "助動詞 〜することがある／あり得る〔可能性〕",
+    "pos": "others"
+  },
+  {
+    "word": "could",
+    "meaning": "助動詞 〜できた〔過去の能力〕",
+    "pos": "others"
+  },
+  {
+    "word": "could",
+    "meaning": "助動詞 〜していただけますか〔丁寧な依頼〕",
+    "pos": "others"
+  },
+  {
+    "word": "could",
+    "meaning": "助動詞 〜かもしれない／あり得る〔可能性〕",
+    "pos": "others"
+  },
+  {
+    "word": "may",
+    "meaning": "助動詞 〜してもよい〔許可〕",
+    "pos": "others"
+  },
+  {
+    "word": "may",
+    "meaning": "助動詞 〜かもしれない〔可能性〕",
+    "pos": "others"
+  },
+  {
+    "word": "might",
+    "meaning": "助動詞 〜かもしれない〔控えめな可能性〕",
+    "pos": "others"
+  },
+  {
+    "word": "must",
+    "meaning": "助動詞 〜しなければならない〔義務〕",
+    "pos": "others"
+  },
+  {
+    "word": "must",
+    "meaning": "助動詞 〜に違いない〔強い推量〕",
     "pos": "others"
   },
   {
@@ -9353,7 +9423,107 @@
   },
   {
     "word": "will",
-    "meaning": "助動詞　〜するだろう",
+    "meaning": "助動詞 〜するつもりだ／〜する〔意志・未来〕",
+    "pos": "others"
+  },
+  {
+    "word": "will",
+    "meaning": "助動詞 〜だろう〔予測〕",
+    "pos": "others"
+  },
+  {
+    "word": "would",
+    "meaning": "助動詞 〜するだろう／〜するのに〔仮定〕",
+    "pos": "others"
+  },
+  {
+    "word": "would",
+    "meaning": "助動詞 〜していただけますか〔丁寧な依頼〕",
+    "pos": "others"
+  },
+  {
+    "word": "would",
+    "meaning": "助動詞 〜したい／〜はいかがですか〔丁寧な希望・申し出〕",
+    "pos": "others"
+  },
+  {
+    "word": "would",
+    "meaning": "助動詞 よく〜したものだ〔過去の習慣〕",
+    "pos": "others"
+  },
+  {
+    "word": "should",
+    "meaning": "助動詞 〜すべきだ／〜した方がよい〔助言・義務〕",
+    "pos": "others"
+  },
+  {
+    "word": "should",
+    "meaning": "助動詞 〜のはずだ〔予想〕",
+    "pos": "others"
+  },
+  {
+    "word": "shall",
+    "meaning": "助動詞 〜しましょうか／〜しませんか〔提案・申し出〕",
+    "pos": "others"
+  },
+  {
+    "word": "have to",
+    "meaning": "準助動詞 〜しなければならない〔必要・義務〕",
+    "pos": "others"
+  },
+  {
+    "word": "need to",
+    "meaning": "準助動詞 〜する必要がある",
+    "pos": "others"
+  },
+  {
+    "word": "ought to",
+    "meaning": "準助動詞 〜すべきだ／〜した方がよい〔助言・義務〕",
+    "pos": "others"
+  },
+  {
+    "word": "ought to",
+    "meaning": "準助動詞 〜のはずだ〔予想〕",
+    "pos": "others"
+  },
+  {
+    "word": "had better",
+    "meaning": "準助動詞 〜した方がよい〔強い助言・警告〕",
+    "pos": "others"
+  },
+  {
+    "word": "be supposed to",
+    "meaning": "準助動詞 〜することになっている〔予定・決まり〕",
+    "pos": "others"
+  },
+  {
+    "word": "be supposed to",
+    "meaning": "準助動詞 〜するはずだ／〜すべきだ〔期待・義務〕",
+    "pos": "others"
+  },
+  {
+    "word": "be able to",
+    "meaning": "準助動詞 〜することができる〔能力・可能〕",
+    "pos": "others"
+  },
+  {
+    "word": "be going to",
+    "meaning": "準助動詞 〜する予定だ／〜するつもりだ〔計画・意図〕",
+    "pos": "others"
+  },
+  {
+    "word": "be going to",
+    "meaning": "準助動詞 〜しそうだ／〜するだろう〔現在の根拠による予測〕",
+    "pos": "others"
+  },
+  {
+    "word": "used to",
+    "meaning": "準助動詞 以前は〜した／よく〜した〔過去の習慣〕",
+    "pos": "others"
+  },
+  {
+    "word": "used to",
+    "meaning": "準助動詞 以前は〜だった／〜していた〔過去の状態〕",
     "pos": "others"
   },
   {

@@ -1019,6 +1019,42 @@ final class HomeworkStore: ObservableObject {
             renamedCount += 1
         }
         
+        if migrateBundledMeaningRename(
+            word: "and",
+            pos: .others,
+            from: "接続詞　〜と、そして",
+            to: "接続詞 〜と／そして"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "but",
+            pos: .others,
+            from: "接続詞　しかし",
+            to: "接続詞 しかし／〜だが"
+        ) {
+            renamedCount += 1
+        }
+        
+        if migrateBundledMeaningRename(
+            word: "can",
+            pos: .others,
+            from: "助動詞　〜できる",
+            to: "助動詞 〜できる〔能力〕"
+        ) {
+            renamedCount += 1
+        }
+        
+        if migrateBundledMeaningRename(
+            word: "will",
+            pos: .others,
+            from: "助動詞　〜するだろう",
+            to: "助動詞 〜だろう〔予測〕"
+        ) {
+            renamedCount += 1
+        }
+        
         
         
         // ---------------------------------------------------------
