@@ -8498,7 +8498,7 @@
           ],
           "wordNote": "much の中心には、「量や程度が大きい」という感覚があります。副詞としては、気持ちや比較の差を強めるときに役立ちます。\n\n1. 「とても・大いに」\n\nThank you very much.\n→ 本当にありがとうございます。\n\nI don't go out much.\n→ あまり外出しません。\n\nvery much や not much のような組み合わせもよく使います。\n\n2. 「ずっと・はるかに」\n\nThis one is much better.\n→ こちらの方がずっといいです。\n\nShe runs much faster now.\n→ 彼女は今ではずっと速く走ります。\n\n比較級の better や faster を強めるときは、very ではなく much が使えます。\n\n3. よく使う組み合わせ\n\nso much\n→ そんなにたくさん／とても\n\nHow much longer?\n→ あとどのくらいですか？\n\nmuch は、量の大きさから、気持ちの強さや比較の差の大きさまで表す言葉です。"
         },
-
+        
         {
           "pos": "adverb",
           "word": "enough",
@@ -11277,50 +11277,80 @@
       {
         "pos": "others",
         "word": "both",
-        "wordNote": "both の基本イメージは、二つあるものを「二つとも」まとめてつかむことです。\n\nboth A and B\n→ AもBも両方\n\nBoth my parents work from home.\n→ 両親は二人とも在宅勤務です。\n\nboth books\n→ 2冊とも\n\nboth of them\n→ その二人・二つとも\n\nのように、both は必ず「二つ」を意識します。\n\nWe both forgot the password.\n→ 私たちは二人ともパスワードを忘れました。\n\nこのように、名詞の前だけでなく、主語の後ろに置くこともできます。\n\nall が三つ以上を含む全体にも使えるのに対して、both は「二つをまとめて両方」。\n\n「あなたも私も」「右も左も」のように、二つを同時につかむ感覚で覚えると分かりやすいです。",
         "meanings": [
           {
             "meaning": "代名詞/形容詞/副詞 両方",
             "en": "A: Both of my parents work from home.\nB: Really? Is it hard to find a quiet place?",
-            "ja": "A: 両親とも在宅勤務なんだ。\nB: そうなんだ。静かな場所を見つけるの大変じゃない？"
+            "ja": "A：両親とも在宅勤務なんだ。\nB：そうなんだ。静かな場所を見つけるの大変じゃない？"
           }
-        ]
+        ],
+        "wordNote": "both の基本イメージは、二つあるものを「二つとも」まとめてつかむことです。\n\nA: Both of my parents work from home.\nB: Really? Is it hard to find a quiet place?\n\nA：両親とも在宅勤務なんだ。\nB：そうなんだ。静かな場所を見つけるの大変じゃない？\n\nboth A and B\n→ AもBも両方\n\nboth books\n→ 2冊とも\n\nboth of them\n→ その二人・二つとも\n\nのように、both は必ず「二つ」を意識します。\n\nBoth my parents work from home.\n→ 両親は二人とも在宅勤務です。\n\nWe both forgot the password.\n→ 私たちは二人ともパスワードを忘れました。\n\nこのように、名詞の前だけでなく、主語の後ろに置くこともできます。\n\nall が三つ以上を含む全体にも使えるのに対して、both は「二つをまとめて両方」です。\n\nboth\n→ 二つとも\n\neither\n→ 二つのうち、どちらか・どちらでも\n\nneither\n→ 二つとも〜ない\n\nと並べると関係が見えやすくなります。\n\nboth の中心にあるのは、「二つあるものを、一つも外さず両方とも含める」という感覚です。"
       },
       {
         "pos": "others",
         "word": "either",
-        "wordNote": "either の基本イメージは、二つあるものを見て「どちらか一方」を選べることです。\n\neither A or B\n→ AかBのどちらか\n\nEither answer is fine.\n→ どちらの答えでも大丈夫です。\n\nYou can sit on either side.\n→ どちら側に座ってもいいよ。\n\nこの場合は「二つのうち、どちらを選んでもよい」という感覚です。\n\n否定文では、\n\nI don't like either one.\n→ どちらも好きではありません。\n\nのように「二つのうち、どちらも〜ない」という意味になります。\n\nまた会話では、\n\nI don't know either.\n→ 私も分からない。\n\nのように、否定文の最後で「〜もまた…ない」と言うこともあります。\n\nboth が「二つとも」なら、either は「二つを見比べて、そのどちらか」。二択の場面を思い浮かべると使いやすい語です。",
         "meanings": [
           {
-            "meaning": "代名詞/形容詞/副詞 どちらか",
+            "meaning": "代名詞/形容詞 どちらか／どちらでも",
             "en": "A: Either answer is fine.\nB: Okay. Which one sounds more natural to you?",
-            "ja": "A: どちらの答えでも大丈夫だよ。\nB: 分かった。どっちの方が自然に聞こえる？"
+            "ja": "A：どちらの答えでも大丈夫だよ。\nB：分かった。どっちの方が自然に聞こえる？"
+          },
+          {
+            "meaning": "副詞 〜もまた…ない〔否定文〕",
+            "en": "A: I can’t hear the announcement clearly.\nB: I can’t either. It’s too noisy in here.",
+            "ja": "A：アナウンス、よく聞こえない。\nB：私も聞こえない。ここ、うるさすぎるね。"
           }
-        ]
+        ],
+        "wordNote": "either の基本イメージは、二つあるものの間で「どちらか一方」を見ることです。\n\nA: Either answer is fine.\nB: Okay. Which one sounds more natural to you?\n\nA：どちらの答えでも大丈夫だよ。\nB：分かった。どっちの方が自然に聞こえる？\n\neither A or B\n→ AかBのどちらか\n\nEither answer is fine.\n→ どちらの答えでも大丈夫です。\n\nYou can sit on either side.\n→ どちら側に座ってもいいよ。\n\nのように使います。\n\n「どちらか」と「どちらでも」は日本語では違って見えますが、either の中心には「二つの選択肢のうち一方」という感覚があります。\n\nEither train will take you downtown.\n→ どちらの電車でも中心部へ行けます。\n\nこの文では、二本のうち好きな方を選べるため、日本語では「どちらでも」と訳すのが自然です。\n\nまた、either は否定文の最後に置いて、\n\n〜もまた…ない\n\nという意味にもなります。\n\nA: I can’t hear the announcement clearly.\nB: I can’t either. It’s too noisy in here.\n\nA：アナウンス、よく聞こえない。\nB：私も聞こえない。ここ、うるさすぎるね。\n\nI don’t like it either.\n→ 私もそれは好きではありません。\n\nShe can’t come either.\n→ 彼女も来られません。\n\n肯定文の「私も」は too を使って、\n\nI like it too.\n→ 私も好きです。\n\nと言えます。\n\n一方、否定文では、\n\nI don’t like it either.\n→ 私も好きではありません。\n\nとなります。\n\neither の中心にあるのは、「二つのうち一方を見ること」で、否定文では「こちら側にも当てはまらない」という使い方に広がります。"
+      },
+      {
+        "pos": "others",
+        "word": "neither",
+        "meanings": [
+          {
+            "meaning": "代名詞/形容詞 どちらも〜ない／どちらでもない",
+            "en": "A: Which jacket do you like, the gray one or the brown one?\nB: Neither. I’d go with the navy one.",
+            "ja": "A：グレーと茶色のジャケット、どっちがいい？\nB：どっちもかな。ネイビーにすると思う。"
+          }
+        ],
+        "wordNote": "neither は、二つあるものについて「どちらも〜ない」「どちらでもない」と表す語です。\n\nA: Which jacket do you like, the gray one or the brown one?\nB: Neither. I’d go with the navy one.\n\nA：グレーと茶色のジャケット、どっちがいい？\nB：どっちもかな。ネイビーにすると思う。\n\nNeither answer is correct.\n→ どちらの答えも正しくありません。\n\nNeither of them came.\n→ 二人とも来ませんでした。\n\nneither A nor B\n→ AもBも〜ない\n\nという形もよく使います。\n\nNeither Liam nor Noah was available.\n→ リアムもノアも都合がつきませんでした。\n\neither が「二つのうち一方」なら、neither は「その二つのどちらにも当てはまらない」と考えると分かりやすくなります。\n\nそして会話で非常によく使うのが、\n\nMe neither.\n→ 私も。\n\nです。\n\nただし、これは肯定文への「私も」ではありません。\n\nA: I don’t like crowded trains.\nB: Me neither.\n\nA：混んだ電車、好きじゃないんだ。\nB：私も。\n\nのように、相手の否定文に「私もそうではない」と同意するときに使います。\n\nより文の形を整えるなら、\n\nNeither do I.\n→ 私もそうではありません。\n\nI don’t either.\n→ 私もそうではありません。\n\nとも言えます。\n\nここで気になるのが Me either. です。\n\nくだけた会話、特にアメリカ英語では、否定文への返事として Me either. と言う人もいます。\n\nA: I don’t know.\nB: Me either.\n\nのような形です。\n\n実際の会話では耳にする表現ですが、学習者がまず身につけるなら、\n\nMe neither.\nNeither do I.\nI don’t either.\n\nを使う方が安定しています。\n\nつまり、\n\n肯定への同意\n→ Me too.\n\n否定への同意\n→ Me neither.\n\nと覚えておくと使いやすいです。\n\nneither の中心にあるのは、「二つとも範囲から外す」という感覚です。"
       },
       {
         "pos": "others",
         "word": "each",
-        "wordNote": "each の基本イメージは、全体の中の一つひとつを順番に指さして見ることです。\n\neach student\n→ 生徒一人ひとり\n\nEach student has a tablet.\n→ 生徒は一人ひとりタブレットを持っています。\n\neach は全員を含んでいても、視線は一人ずつに向いています。\n\nThey each chose a different color.\n→ 彼らはそれぞれ違う色を選びました。\n\neach of us\n→ 私たち一人ひとり\n\nのような形もよく使います。\n\nevery も「すべての」と訳せますが、\n\neach\n→ 一つひとつを見る\n\nevery\n→ 一つも漏らさず全体を見る\n\nという違いがあります。\n\n「全員いるけれど、一人ずつ顔が見えている」のが each と考えると分かりやすいです。",
         "meanings": [
           {
-            "meaning": "形容詞/代名詞 それぞれの",
+            "meaning": "形容詞/代名詞 それぞれの／それぞれ",
             "en": "A: Each student has a tablet.\nB: Do we need to bring our own chargers too?",
-            "ja": "A: 生徒は一人ひとりタブレットを持ってるよ。\nB: 充電器も自分で持ってきた方がいい？"
+            "ja": "A：生徒は一人ひとりタブレットを持ってるよ。\nB：充電器も自分で持ってきた方がいい？"
           }
-        ]
+        ],
+        "wordNote": "each の基本イメージは、全体の中の一つひとつを順番に指さして見ることです。\n\nA: Each student has a tablet.\nB: Do we need to bring our own chargers too?\n\nA：生徒は一人ひとりタブレットを持ってるよ。\nB：充電器も自分で持ってきた方がいい？\n\neach student\n→ 生徒一人ひとり\n\nEach student has a tablet.\n→ 生徒は一人ひとりタブレットを持っています。\n\neach は全員を含んでいても、視線は一人ずつに向いています。\n\nThey each chose a different color.\n→ 彼らはそれぞれ違う色を選びました。\n\nEach of us has a different role.\n→ 私たちにはそれぞれ違う役割があります。\n\nのように、代名詞として使うこともできます。\n\neach of us\n→ 私たち一人ひとり\n\neach of them\n→ 彼ら・それら一つひとつ\n\nという形です。\n\nevery も「すべての」と訳せますが、\n\neach\n→ 一つひとつに視線を向ける\n\nevery\n→ 一つも漏らさず全体を覆う\n\nという違いがあります。\n\nEach student chose a different topic.\n→ 生徒は一人ひとり違うテーマを選びました。\n\nEvery student needs an ID card.\n→ すべての生徒にIDカードが必要です。\n\neach は、一人ずつの違いや個別性を意識するときにも使いやすい語です。\n\neach の中心にあるのは、「全体の中にいる一人ひとり、一つひとつへ視線を向ける」という感覚です。"
       },
       {
         "pos": "others",
         "word": "every",
-        "wordNote": "every の基本イメージは、一つひとつを数えながら「一つも抜けず、全部に当てはまる」と見ることです。\n\nevery student\n→ すべての生徒\n\nevery day\n→ 毎日\n\nI check the weather every morning.\n→ 毎朝、天気を確認します。\n\nevery の後ろには通常、単数名詞を置きます。\n\nevery student\nevery room\nevery weekend\n\n日本語では「全部」と訳すこともありますが、形としては一つずつを数えながら、例外なく全体を覆う感覚があります。\n\nI've tried every café on this street.\n→ この通りのカフェは全部行ってみました。\n\neach が「一つずつに視線を向ける」のに対して、every は「一つも漏らさず全体を覆う」。この違いを意識すると使い分けやすくなります。",
         "meanings": [
           {
-            "meaning": "形容詞 すべての",
+            "meaning": "形容詞 すべての／どの〜も",
             "en": "A: I check the weather every morning.\nB: Does it actually help you decide what to wear?",
-            "ja": "A: 毎朝、天気を確認するんだ。\nB: 実際、着るものを決めるのに役立つ？"
+            "ja": "A：毎朝、天気を確認するんだ。\nB：実際、着るものを決めるのに役立つ？"
           }
-        ]
+        ],
+        "wordNote": "every の基本イメージは、一つひとつを含めながら「一つも漏らさず全部に当てはまる」と見ることです。\n\nA: I check the weather every morning.\nB: Does it actually help you decide what to wear?\n\nA：毎朝、天気を確認するんだ。\nB：実際、着るものを決めるのに役立つ？\n\nevery student\n→ すべての生徒、どの生徒も\n\nevery room\n→ すべての部屋、どの部屋も\n\nevery day\n→ 毎日\n\nevery morning\n→ 毎朝\n\nのように使います。\n\nevery の後ろには通常、単数名詞を置きます。\n\nevery student\nevery room\nevery weekend\n\nのような形です。\n\n日本語では「すべての」と訳すこともありますが、形としては一つずつを含めながら、例外なく全体を覆っています。\n\nEvery seat was taken.\n→ どの席も埋まっていました。\n\nI’ve tried every café on this street.\n→ この通りのカフェは全部行ってみました。\n\neach と every は似ていますが、見ている方向が少し違います。\n\neach\n→ 一つひとつに視線を向ける\n\nevery\n→ 一つも漏らさず全体を覆う\n\nたとえば、\n\nEach student chose a different topic.\n→ 生徒は一人ひとり違うテーマを選びました。\n\nでは、一人ずつの違いに注目しています。\n\nEvery student submitted the assignment.\n→ すべての生徒が課題を提出しました。\n\nでは、誰も漏れていないことに注目しています。\n\nevery の中心にあるのは、「一つずつを含みながら、例外なく全部を覆う」という感覚です。"
+      },
+      
+      {
+        "pos": "others",
+        "word": "no",
+        "meanings": [
+          {
+            "meaning": "形容詞 一つも〜ない／少しも〜ない",
+            "en": "A: Are there any seats left on the evening train?\nB: No, there are no seats available until tomorrow morning.",
+            "ja": "A：夕方の列車、まだ席ある？\nB：ううん、明日の朝まで空席は一つもないよ。"
+          }
+        ],
+        "wordNote": "no は、名詞の前に置いて、\n\n一つも〜ない\n少しも〜ない\n\nという意味を表します。\n\nA: Are there any seats left on the evening train?\nB: No, there are no seats available until tomorrow morning.\n\nA：夕方の列車、まだ席ある？\nB：ううん、明日の朝まで空席は一つもないよ。\n\nno seats\n→ 席が一つもない\n\nno tickets\n→ チケットが一枚もない\n\nno time\n→ 時間が少しもない\n\nno information\n→ 情報がまったくない\n\nのように、数えられる名詞にも数えられない名詞にも使えます。\n\nno は、名詞そのものを「ゼロ」とする感覚です。\n\nThere are no seats.\n→ 空席は一つもありません。\n\nI have no money.\n→ お金をまったく持っていません。\n\nこの意味は、not ... any を使って表すこともできます。\n\nThere are no seats.\n= There aren’t any seats.\n\nI have no money.\n= I don’t have any money.\n\n意味はかなり近いですが、形が違います。\n\nno + 名詞\n\nに対して、\n\nnot + 動詞 + any + 名詞\n\nという形になります。\n\nそのため、\n\nI don’t have no money.\n\nのように、標準的な英語で no と not を同じ否定として重ねる形は避けます。\n\nまた、\n\nNo, I don’t.\n\nの No は返事として使う語ですが、\n\nno seats\nno time\n\nの no は名詞の前に立って数量をゼロにする語です。\n\nこのカードでは、こちらの使い方を扱っています。\n\nno の中心にあるのは、「その名詞に当てはまるものがゼロ」という感覚です。"
       },
       {
         "pos": "others",
@@ -11336,16 +11366,65 @@
       },
       {
         "pos": "others",
+        "word": "a",
+        "meanings": [
+          {
+            "meaning": "不定冠詞 ある〜／一つの",
+            "en": "A: What did you buy at the museum shop?\nB: A sketchbook and some postcards.",
+            "ja": "A：博物館のショップで何買ったの？\nB：スケッチブックを一冊と、ポストカードを何枚か。"
+          }
+        ],
+        "wordNote": "a は、「たくさんある同じ種類のものの中から、一つを取り出す」という感覚を持つ不定冠詞です。\n\nA: What did you buy at the museum shop?\nB: A sketchbook and some postcards.\n\nA：博物館のショップで何買ったの？\nB：スケッチブックを一冊と、ポストカードを何枚か。\n\nここでの a sketchbook は、聞いた人にはまだ「どのスケッチブックのことか」が分かっていません。\n\n同じ種類のものがいくつもある中から、一つを取り出して初めて話題に出しています。\n\na book\n→ 本を一冊\n\na chair\n→ 椅子を一脚\n\na hotel\n→ あるホテル／一軒のホテル\n\nのように使います。\n\na は日本語に必ず「一つの」と訳すわけではありません。\n\nI saw a dog in the park.\n→ 公園で犬を見ました。\n\nという文でも、「一匹の犬」と訳さなくても自然ですが、英語では「犬という種類の中から一匹を初めて話題に出す」ので a が付きます。\n\na は、人や物をある種類の一員として表すときにも使います。\n\nShe’s a teacher.\n→ 彼女は先生です。\n\nThis is a good idea.\n→ これはいい考えです。\n\nここでも、「teacher という種類の一人」「idea という種類の一つ」という感覚があります。\n\na は基本的に、単数の可算名詞の前に使います。\n\na book\na station\na problem\n\nのような形です。\n\na の中心にあるのは、「まだ聞いた人にはどれのことか分からないものを、一つ取り出して話題に出す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "an",
+        "meanings": [
+          {
+            "meaning": "不定冠詞 ある〜／一つの",
+            "en": "A: Is there anywhere good to eat near the hotel?\nB: There’s an Italian restaurant just around the corner.",
+            "ja": "A：ホテルの近くにどこかいい店ある？\nB：角を曲がったところにイタリアンレストランがあるよ。"
+          }
+        ],
+        "wordNote": "an は a と同じ不定冠詞で、「まだ聞いた人にはどれのことか分からない一つ」を話題に出すときに使います。\n\nA: Is there anywhere good to eat near the hotel?\nB: There’s an Italian restaurant just around the corner.\n\nA：ホテルの近くにどこかいい店ある？\nB：角を曲がったところにイタリアンレストランがあるよ。\n\nan Italian restaurant は、聞き手がまだ知らない一軒のレストランを初めて話題に出しています。\n\na と an の違いは意味ではなく、次に続く語の音です。\n\n母音の音で始まる語の前では an を使います。\n\nan apple\n→ りんご一個\n\nan idea\n→ 一つの考え\n\nan old building\n→ 古い建物一棟\n\nのように使います。\n\n重要なのは、つづりではなく発音で決まることです。\n\nan hour\n→ 1時間\n\nhour は h で始まっていますが、最初の h を発音せず、母音の音から始まるため an を使います。\n\n一方、\n\na university\n→ ある大学\n\na European city\n→ ヨーロッパのある都市\n\nのように、u や E で始まっていても、最初の音が子音の音になる場合は a を使います。\n\nそのため、a / an は文字を見て決めるのではなく、「次にどんな音が来るか」で決まると考えるのが大切です。\n\nan の中心にある意味は a と同じで、「まだ聞いた人にはどれのことか分からない一つ」です。\n\na と an は別の意味を持つ冠詞ではなく、後ろに続く音に合わせて形が変わったものです。"
+      },
+      {
+        "pos": "others",
+        "word": "the",
+        "meanings": [
+          {
+            "meaning": "定冠詞 その〜／特定の",
+            "en": "A: Where did you put the tickets?\nB: They’re on the table by the window.",
+            "ja": "A：チケットどこに置いた？\nB：窓のそばのテーブルの上だよ。"
+          }
+        ],
+        "wordNote": "the は、聞いた人が「あ、あれのことね」と、どれのことかわかるものに使います。\n\n文法では、こうして「どれのことか分かる」状態を「特定できる」と言います。\n\nA: Where did you put the tickets?\nB: They’re on the table by the window.\n\nA：チケットどこに置いた？\nB：窓のそばのテーブルの上だよ。\n\nここで話し手が the tickets と言えるのは、聞き手も、\n\n「あ、あのチケットのことね」\n\nと分かるからです。\n\nthe table も同じです。\n\nこの会話の状況では、\n\n「あ、窓のそばにあるあのテーブルね」\n\nと、どのテーブルなのか分かります。\n\nそのため、the を単純に「その」と訳して覚えるより、\n\n自分も相手も「あ、あれのことね」と共通認識を持てるもの\n\nと考えると分かりやすくなります。\n\nたとえば、\n\nI saw a dog in the park. The dog was carrying a ball.\n→ 公園で犬を見ました。その犬はボールをくわえていました。\n\n最初は、聞き手がまだどの犬か知らないので a dog です。\n\n一度話題に出ると、\n\n「あ、さっきの犬ね」\n\nと分かるので、次から the dog になります。\n\nthe は、その場の状況からどれのことか分かるものにも使います。\n\nClose the door, please.\n→ ドアを閉めてください。\n\n部屋にいて、話し手と聞き手の両方が「あのドアね」と分かっていれば the door です。\n\nさらに、話し手と聞き手だけでなく、一般的な知識からみんなが「あー、あれね」と思い浮かべられるものにも the が使われます。\n\nthe sun\n→ 太陽\n\nthe moon\n→ 月\n\nのように、普通の文脈では「どの太陽？」「どの月？」と選ぶ必要がなく、みんなが「あー、あれね」と分かります。\n\nまた、\n\nthe Pacific Ocean\n→ 太平洋\n\nのように、名称そのものが一つのものを指す表現にも the が含まれるものがあります。\n\nつまり the には、大きく二つの「あ、あれね」があります。\n\n話し手と聞き手が、その会話や状況の中で「あ、あれね」と分かるもの\n\nそして、\n\n一般的な知識から、みんなが「あー、あれね」と分かるもの\n\nです。\n\nただし、「世界に一つしかないものには必ず the」とだけ覚えるより、「聞いた人がどれのことか分かるか」を中心に考える方が、いろいろな場面に応用できます。\n\nthe の中心にあるのは、「聞いた人が、どれのことか分かる」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "other",
+        "meanings": [
+          {
+            "meaning": "形容詞 ほかの／別の",
+            "en": "A: Are there any other trains to Glasgow tonight?\nB: Yeah, there’s one at 9:40.",
+            "ja": "A：今夜グラスゴー行き、ほかの電車もある？\nB：うん、9時40分発が一本あるよ。"
+          }
+        ],
+        "wordNote": "other は、\n\nほかの\n別の\n\nという意味を表し、今話題にしているもの以外へ目を向ける語です。\n\nA: Are there any other trains to Glasgow tonight?\nB: Yeah, there’s one at 9:40.\n\nA：今夜グラスゴー行き、ほかの電車もある？\nB：うん、9時40分発が一本あるよ。\n\nother trains\n→ ほかの電車\n\nother people\n→ ほかの人たち\n\nother information\n→ ほかの情報\n\nのように使います。\n\nanother と比べると違いが分かりやすくなります。\n\nanother train\n→ もう一本の電車／別の一本\n\nother trains\n→ ほかの電車\n\nanother は「別の一つ」を取り出します。\n\nother は、「今話題にしているもの以外」という範囲を示します。\n\nさらに、other には関連する形がいくつかあります。\n\nthe other\n→ もう一方／残りの一つ\n\nothers\n→ ほかのもの・人たち\n\nthe others\n→ 残りのもの・人たち\n\nたとえば、二つあるものについて、\n\nOne is red, and the other is blue.\n→ 一つは赤で、もう一方は青です。\n\nと言えます。\n\n二つしかないので、一つを選んだあとに残るものは一つに決まります。\n\nそのため、the other は「残りのあの一つ」という感覚になります。\n\n一方、\n\nSome students went home, but others stayed.\n→ 帰った生徒もいましたが、ほかの生徒は残りました。\n\nでは、others は特定の一人ではなく、「ほかの人たち」を表しています。\n\nThe others are waiting outside.\n→ 残りの人たちは外で待っています。\n\nでは、「どの人たちか」がすでに分かっているため the others になります。\n\n整理すると、\n\nanother\n→ もう一つ／別の一つ\n\nother\n→ ほかの〜\n\nthe other\n→ もう一方／残りの一つ\n\nothers\n→ ほかのもの・人たち\n\nthe others\n→ 残りのもの・人たち\n\nとなります。\n\nother の中心にあるのは、「今見ているものから視線を外して、それ以外を見る」という感覚です。"
+      },
+      {
+        "pos": "others",
         "word": "another",
-        "wordNote": "another の基本イメージは、今ある一つとは別に「もう一つ」を取り出すことです。\n\nanother cup\n→ もう一杯\n\nanother idea\n→ 別の案をもう一つ\n\nCan I have another cup of coffee?\n→ コーヒーをもう一杯もらえますか？\n\nanother は基本的に、\n\nanother + 単数可算名詞\n\nの形で使います。\n\nLet's try another way.\n→ 別の方法を試してみよう。\n\nこの文では「同じ方法をもう一度」ではなく、今とは別の一つを選んでいます。\n\nまた、\n\nanother five minutes\n→ あと5分\n\nのように、数＋複数名詞の前に置いて「さらに〜」を表すこともあります。\n\nanother / other / the other / others は似ていますが、まず another は「もう一個」「別の一個」という感覚をつかむと使いやすくなります。",
         "meanings": [
           {
             "meaning": "形容詞/代名詞 もう一つの",
             "en": "A: Can I have another cup of coffee?\nB: Sure. I'll make some more.",
             "ja": "A: コーヒー、もう一杯もらっていい？\nB: もちろん。もう少し淹れるね。"
           }
-        ]
+        ],
+        "wordNote": "another の基本イメージは、今ある一つとは別に「もう一つ」を取り出すことです。\n\nA: Can I have another cup of coffee?\nB: Sure. I'll make some more.\n\nA：コーヒー、もう一杯もらっていい？\nB：もちろん。もう少し淹れるね。\n\nanother cup\n→ もう一杯\n\nanother idea\n→ 別の案をもう一つ\n\nのように使います。\n\nanother は基本的に、\n\nanother + 単数可算名詞\n\nの形になります。\n\nLet's try another way.\n→ 別の方法を試してみよう。\n\nこの文では「同じ方法をもう一度」ではなく、今の方法とは別の一つを選んでいます。\n\nanother は、\n\nan + other\n\nからできた形と考えると、「別の一つ」という感覚もつかみやすくなります。\n\nanother と other の違いは重要です。\n\nanother book\n→ もう一冊／別の一冊\n\nother books\n→ ほかの本\n\nanother は一つを追加したり、別の一つを選んだりするときに使います。\n\nother は、一つに限らず「それ以外のもの」を広く指します。\n\nまた、\n\nanother five minutes\n→ あと5分\n\nanother two weeks\n→ さらに2週間\n\nのように、数＋複数名詞のまとまりの前に置いて「さらに〜」を表すこともあります。\n\nanother five minutes は、「5分という一まとまりをもう一つ追加する」と考えると分かりやすくなります。\n\nanother の中心にあるのは、「今あるものとは別に、もう一つ追加する・選び直す」という感覚です。"
       },
+      
       {
         "pos": "others",
         "word": "between",
@@ -11421,6 +11500,7 @@
           ],
           "wordNote": "down は、「高いところから低い方向へ進む」というイメージを持つ語です。\n\n前置詞として使うと、後ろに名詞を置いて、\n\n〜を下って\n〜に沿って\n\nなどを表します。\n\nA: Is the lake far from here?\nB: No, just walk down this path for about ten minutes.\n\nA：湖ってここから遠い？\nB：ううん、この小道に沿って10分くらい歩けば着くよ。\n\ndown this path の down は、必ずしも急な坂を下るという意味ではありません。\n\n道や通りが続いている方向へ進むときにも、\n\nwalk down the street\nwalk down the road\n\nのように使います。\n\n一方、\n\nWe walked down the hill before it got dark.\n→ 暗くなる前に丘を下りました。\n\nのように、実際に高いところから低いところへ移動する意味でも使われます。\n\n副詞として使うと、後ろに名詞を置かず、\n\n下へ\n下に\n\nという方向や状態を表します。\n\nA: Your phone fell off the table!\nB: I know. It landed screen down, too.\n\nA：スマホ、テーブルから落ちたよ！\nB：分かってる。しかも画面を下にして落ちた。\n\nscreen down は、「画面側を下向きにして」という意味です。\n\nsit down\n→ 座る\n\nlie down\n→ 横になる\n\nput it down\n→ それを下に置く\n\nのように、down は「低い方向へ」という感覚からさまざまな表現に使われます。\n\ndown の中心にあるのは、「基準となる位置から低い方向へ進む」という感覚です。"
         },
+        
         {
           "pos": "others",
           "word": "off",
@@ -12710,8 +12790,431 @@
         ],
         "wordNote": "used to は、\n\n以前は〜した\nよく〜した\n\nという過去の習慣を表します。\n\nA: Did you come to this lake often when you were a child?\nB: Yeah, we used to rent a little boat here every summer.\n\nA：子どものころ、この湖よく来てた？\nB：うん。毎年夏になると、ここで小さなボートを借りてたよ。\n\nここでは、一回だけボートを借りたのではなく、\n\n昔は毎年そうしていた\n\nという繰り返された習慣を表しています。\n\nWe used to go camping every summer.\n→ 昔は毎年夏にキャンプへ行っていました。\n\nI used to walk to school.\n→ 昔は歩いて学校へ通っていました。\n\nのように使います。\n\nwould も、過去に繰り返していた行動を表すことがあります。\n\nWhen we were children, we would play outside until sunset.\n→ 子どものころ、日が沈むまでよく外で遊んだものです。\n\nWe used to play outside until sunset.\n→ 昔は日が沈むまでよく外で遊んでいました。\n\nこのような繰り返された行動では、would と used to の両方が使えることがあります。\n\nただし、used to には大きな特徴があります。\n\nused to は、\n\n以前は〜だった\n以前は〜していた\n\nという過去の状態にも使えます。\n\nA: Was this building always a library?\nB: No, it used to be a railway station.\n\nA：この建物、ずっと図書館だったの？\nB：ううん。昔は駅だったんだよ。\n\nIt used to be a railway station.\n→ 昔は駅でした。\n\nI used to live in Dublin.\n→ 昔ダブリンに住んでいました。\n\nShe used to have long hair.\n→ 彼女は昔、髪が長かったです。\n\nのように、過去の状態を表せます。\n\nwould は通常、このような状態そのものを表す目的では使いません。\n\nそのため、\n\nwould\n→ 昔、繰り返していた行動\n\nused to\n→ 昔の習慣にも、昔の状態にも使える\n\nという違いがあります。\n\nused to はさらに、「昔はそうだったが、今は違う」という対比を感じさせることがよくあります。\n\nI used to drink coffee every morning.\n→ 昔は毎朝コーヒーを飲んでいました。\n\nというと、現在はその習慣が変わっていることが自然に意識されます。\n\nただし、「今は絶対にしていない」と必ず明言しているわけではありません。\n\nused to と形がよく似た別の表現にも注意が必要です。\n\nused to do\n→ 昔は〜した\n\nbe used to doing\n→ 〜することに慣れている\n\nget used to doing\n→ 〜することに慣れる\n\nという三つは意味が異なります。\n\nI used to get up early.\n→ 昔は早起きしていました。\n\nI’m used to getting up early.\n→ 早起きすることに慣れています。\n\nI’m getting used to getting up early.\n→ 早起きすることに慣れてきています。\n\nused to の後ろは動詞の原形ですが、\n\nbe used to\nget used to\n\nの to は前置詞なので、その後ろには名詞や動名詞が続きます。\n\nまた、疑問文では一般に、\n\nDid you use to live here?\n→ 昔ここに住んでいましたか？\n\n否定文では、\n\nI didn’t use to like olives.\n→ 昔はオリーブが好きではありませんでした。\n\nのように、did と一緒になると use の形になります。\n\nused to の中心にあるのは、「過去にはそういう習慣や状態があった」と、現在から振り返って述べることです。"
       },
+      {
+        "pos": "others",
+        "word": "some",
+        "meanings": [
+          {
+            "meaning": "形容詞/代名詞 いくつかの／いくらかの",
+            "en": "A: What did you get at the farmers’ market?\nB: Some peaches and some local cheese.",
+            "ja": "A：ファーマーズマーケットで何買ったの？\nB：桃をいくつかと、地元のチーズを少し。"
+          }
+        ],
+        "wordNote": "some は、「ある程度の数や量がある」と見込んでいるときに使う語です。\n\nA: What did you get at the farmers’ market?\nB: Some peaches and some local cheese.\n\nA：ファーマーズマーケットで何買ったの？\nB：桃をいくつかと、地元のチーズを少し。\n\nsome peaches\n→ 桃をいくつか\n\nsome cheese\n→ チーズをいくらか\n\nのように、数えられる名詞にも数えられない名詞にも使えます。\n\nsome の大事な感覚は、「具体的な数や量は言わないけれど、何かはある」と考えていることです。\n\nそのため、肯定文でよく使われます。\n\nI bought some books.\n→ 本を何冊か買いました。\n\nWe need some water.\n→ 水がいくらか必要です。\n\nただし、「some は肯定文だけ」と覚える必要はありません。\n\n疑問文でも、話し手が「たぶんある」「相手が受け入れる可能性が高い」と考えていると some を使うことがあります。\n\nWould you like some coffee?\n→ コーヒーはいかがですか？\n\nCan I have some water?\n→ お水を少しもらえますか？\n\nここでは、「コーヒーや水が存在するかどうか」をゼロから確認しているというより、あることをある程度見込んでいます。\n\nsome の中心にあるのは、「数や量ははっきりしないが、何かはある」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "any",
+        "meanings": [
+          {
+            "meaning": "形容詞/代名詞 いくらかの／何か〔疑問・否定〕",
+            "en": "A: Do you have any cash with you?\nB: No, I don’t have any at all.",
+            "ja": "A：現金何か持ってる？\nB：ううん、全然持ってない。"
+          },
+          {
+            "meaning": "形容詞/代名詞 どれでも／どんな〜でも〔肯定〕",
+            "en": "A: Which table should we take?\nB: Any table is fine. They all have a good view.",
+            "ja": "A：どのテーブルにする？\nB：どこでもいいよ。全部眺めいいし。"
+          }
+        ],
+        "wordNote": "any は、「あるかもしれないし、ゼロかもしれない」という開いた状態で使われることが多い語です。\n\nA: Do you have any cash with you?\nB: No, I don’t have any at all.\n\nA：現金何か持ってる？\nB：ううん、全然持ってない。\n\nDo you have any cash? では、質問する側は「現金がある」と決めていません。\n\nあるかもしれない\nゼロかもしれない\n\nという両方の可能性を残しています。\n\nそのため、any は疑問文や否定文でよく使われます。\n\nDo you have any questions?\n→ 何か質問ありますか？\n\nI don’t have any money.\n→ お金を全然持っていません。\n\nsome と比べると違いが見えやすくなります。\n\nWould you like some coffee?\n→ コーヒーいかがですか？\n\nDo you have any coffee?\n→ コーヒーありますか？\n\nsome は「ある」とある程度見込んでいます。\n\nany は「あるかどうか分からない。ゼロでもおかしくない」という感覚です。\n\nただし、any は肯定文でも使います。\n\nその場合は、\n\nどれでも\nどんな〜でも\n\nという意味になります。\n\nA: Which table should we take?\nB: Any table is fine. They all have a good view.\n\nA：どのテーブルにする？\nB：どこでもいいよ。全部眺めいいし。\n\nAny table is fine.\n→ どのテーブルでも大丈夫です。\n\nYou can choose any color.\n→ どの色を選んでもいいです。\n\nここでは「選択肢を限定しない」という意味になります。\n\nany の中心にあるのは、「範囲を決めず、可能性を広く開いておく」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "many",
+        "meanings": [
+          {
+            "meaning": "形容詞/代名詞 たくさんの〔可算名詞〕",
+            "en": "A: Did many people come to the book fair?\nB: Yeah, especially in the afternoon.",
+            "ja": "A：ブックフェア、人たくさん来た？\nB：うん、特に午後はね。"
+          }
+        ],
+        "wordNote": "many は、\n\nたくさんの\n\nという意味で、数えられる名詞に使います。\n\nA: Did many people come to the book fair?\nB: Yeah, especially in the afternoon.\n\nA：ブックフェア、人たくさん来た？\nB：うん、特に午後はね。\n\nmany people\n→ たくさんの人\n\nmany books\n→ たくさんの本\n\nmany questions\n→ たくさんの質問\n\nのように、複数形の可算名詞と一緒に使います。\n\nmany は特に疑問文や否定文で自然に使われます。\n\nDo you have many books?\n→ 本をたくさん持っていますか？\n\nI don’t have many books.\n→ 本はあまりたくさん持っていません。\n\n一方、日常会話の肯定文では、many より a lot of や lots of の方が自然なことが多くあります。\n\nI have a lot of books.\n→ 本をたくさん持っています。\n\nI have lots of books.\n→ 本をたくさん持っています。\n\na lot of と lots of はどちらも日常会話で非常によく使われます。\n\nlots of は a lot of より少しくだけた響きがありますが、意味はほぼ同じです。\n\nそのため、\n\n肯定文の日常会話\n→ a lot of / lots of が非常に使いやすい\n\n疑問文・否定文\n→ many が自然に働きやすい\n\nと考えると実用的です。\n\nもちろん、many が肯定文で使えないわけではありません。\n\nMany people use this app.\n→ 多くの人がこのアプリを使っています。\n\nのように、書き言葉や少し説明的な文では普通に使います。\n\nmany の中心にあるのは、「数えられるものの数が多い」ということです。"
+      },
+      {
+        "pos": "others",
+        "word": "much",
+        "meanings": [
+          {
+            "meaning": "形容詞/代名詞 たくさんの〔不可算名詞〕",
+            "en": "A: Do we have much time before the ferry leaves?\nB: Not really. About twenty minutes.",
+            "ja": "A：フェリー出るまで、まだ時間かなりある？\nB：あんまりないよ。20分くらい。"
+          }
+        ],
+        "wordNote": "much は、\n\nたくさんの\n\nという意味で、数えられない名詞に使います。\n\nA: Do we have much time before the ferry leaves?\nB: Not really. About twenty minutes.\n\nA：フェリー出るまで、まだ時間かなりある？\nB：あんまりないよ。20分くらい。\n\nmuch time\n→ たくさんの時間\n\nmuch money\n→ たくさんのお金\n\nmuch information\n→ たくさんの情報\n\nのように、不可算名詞と一緒に使います。\n\nmuch も many と同じく、疑問文や否定文で自然に使われます。\n\nDo you have much time?\n→ 時間はたくさんありますか？\n\nI don’t have much time.\n→ あまり時間がありません。\n\n一方、肯定文の日常会話では、much より a lot of や lots of の方が自然なことが多くあります。\n\nI have a lot of time.\n→ 時間がたくさんあります。\n\nWe have lots of information.\n→ 情報がたくさんあります。\n\n日常会話では、\n\na lot of time\na lot of money\nlots of information\n\nのような形が非常によく使われます。\n\nそのため、実際に話すときは、\n\nたくさんの本\n→ a lot of books / lots of books\n\nたくさんの時間\n→ a lot of time / lots of time\n\nのように、a lot of / lots of なら可算・不可算の両方に使えるので便利です。\n\nmany books\nmuch time\n\nのように many / much を使い分ける必要がありますが、\n\na lot of books\na lot of time\n\nなら両方に使えます。\n\nただし、much には、\n\nThank you very much.\n\nのような副詞としての別の使い方もあります。\n\nこのカードでは、名詞の量を表す much を扱っています。\n\nmuch の中心にあるのは、「数えられないものの量が多い」ということです。"
+      },
+      {
+        "pos": "others",
+        "word": "several",
+        "meanings": [
+          {
+            "meaning": "形容詞/代名詞 いくつかの／数人の",
+            "en": "A: Did you find anything useful at the design exhibition?\nB: Yeah, I took notes on several ideas.",
+            "ja": "A：デザイン展で何か参考になるものあった？\nB：うん、いくつかのアイデアについてメモしてきた。"
+          }
+        ],
+        "wordNote": "several は、\n\nいくつかの\n数人の\n\nという意味を表します。\n\nA: Did you find anything useful at the design exhibition?\nB: Yeah, I took notes on several ideas.\n\nA：デザイン展で何か参考になるものあった？\nB：うん、いくつかのアイデアについてメモしてきた。\n\nseveral ideas\n→ いくつかのアイデア\n\nseveral people\n→ 数人\n\nseveral days\n→ 数日\n\nのように、数えられる名詞と一緒に使います。\n\nsome と似ていますが、several は「複数ある」ということをよりはっきり意識させます。\n\nsome ideas\n→ いくつかのアイデア\n\nseveral ideas\n→ 複数のアイデア、数個のアイデア\n\nという違いです。\n\nsome は数をぼんやりさせたまま使えますが、several は「一つではなく、いくつかある」という数の感覚が少し強くなります。\n\nただし、several が具体的に何個を意味するかは決まっていません。\n\n通常は、\n\n一つや二つではない\nでも非常に多いわけでもない\n\nという範囲を表します。\n\nseveral の中心にあるのは、「数えられるものが、少なすぎず多すぎず、いくつか存在する」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "few",
+        "meanings": [
+          {
+            "meaning": "形容詞/代名詞 ほとんどない／少数の〔可算名詞〕",
+            "en": "A: Is it easy to find a taxi here after midnight?\nB: Not really. There are very few around that late.",
+            "ja": "A：この辺、深夜でもタクシーすぐ見つかる？\nB：あんまり。そんな遅い時間だと、ほとんど走ってないよ。"
+          }
+        ],
+        "wordNote": "few は、\n\nほとんどない\n少数の\n\nという意味を表し、数えられる名詞に使います。\n\nA: Is it easy to find a taxi here after midnight?\nB: Not really. There are very few around that late.\n\nA：この辺、深夜でもタクシーすぐ見つかる？\nB：あんまり。そんな遅い時間だと、ほとんど走ってないよ。\n\nfew taxis\n→ タクシーがほとんどない\n\nfew people\n→ 人がほとんどいない\n\nfew opportunities\n→ 機会がほとんどない\n\nのように使います。\n\nfew は、単に「数が少ない」と述べるだけでなく、\n\n少なすぎる\n十分ではない\n\nという否定的な感じを持つことがあります。\n\nI have few friends here.\n→ ここには友達がほとんどいません。\n\nこの文では、友達がゼロとは限りませんが、「かなり少ない」という感じです。\n\n特に重要なのが、few と a few の違いです。\n\nfew friends\n→ 友達がほとんどいない\n\na few friends\n→ 友達が少しはいる\n\na が一つ加わるだけで、見方が変わります。\n\nI have few friends here.\n→ ここには友達がほとんどいません。\n\nI have a few friends here.\n→ ここには友達が何人かいます。\n\nfew は「少なすぎる」という方向から見ています。\n\na few は「多くはないけれど、ちゃんといくつかある」という方向から見ています。\n\nそのため、\n\nfew\n→ ほとんどない 😑\n\na few\n→ 少しはある 👍\n\nと考えると分かりやすくなります。\n\nfew の中心にあるのは、「数えられるものが、期待するほど存在しない」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "little",
+        "meanings": [
+          {
+            "meaning": "形容詞/代名詞 ほとんどない／少量の〔不可算名詞〕",
+            "en": "A: Can we decide after dinner?\nB: We have little time. The booking closes at eight.",
+            "ja": "A：夕食のあと決めてもいい？\nB：時間ほとんどないよ。予約、8時で締め切られるから。"
+          }
+        ],
+        "wordNote": "little は、\n\nほとんどない\n少量の\n\nという意味を表し、数えられない名詞に使います。\n\nA: Can we decide after dinner?\nB: We have little time. The booking closes at eight.\n\nA：夕食のあと決めてもいい？\nB：時間ほとんどないよ。予約、8時で締め切られるから。\n\nlittle time\n→ 時間がほとんどない\n\nlittle money\n→ お金がほとんどない\n\nlittle information\n→ 情報がほとんどない\n\nのように使います。\n\nlittle も few と同じように、\n\n少なすぎる\n十分ではない\n\nという否定的な感じを持つことがあります。\n\nWe have little time.\n→ 時間がほとんどありません。\n\nでは、時間が完全にゼロというわけではありませんが、「もうほとんど残っていない」と感じています。\n\nそして little にも、a が付くと意味の見え方が変わります。\n\nlittle time\n→ 時間がほとんどない\n\na little time\n→ 少し時間がある\n\nたとえば、\n\nWe have little time.\n→ 時間がほとんどありません。\n\nWe have a little time.\n→ 少し時間があります。\n\nとなります。\n\nlittle は「足りないくらい少ない」という方向から見ています。\n\na little は「少ないけれど、まだある」という方向から見ています。\n\nそのため、\n\nlittle\n→ ほとんどない 😑\n\na little\n→ 少しはある 👍\n\nと考えると分かりやすくなります。\n\nfew / a few は数えられる名詞、\n\nlittle / a little は数えられない名詞\n\nに使います。\n\nfew books\n→ 本がほとんどない\n\na few books\n→ 本が何冊かある\n\nlittle water\n→ 水がほとんどない\n\na little water\n→ 水が少しある\n\nという対応です。\n\nlittle の中心にあるのは、「数えられないものの量が、期待するほど残っていない」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "enough",
+        "meanings": [
+          {
+            "meaning": "形容詞/代名詞 十分な／十分な量",
+            "en": "A: Do we have enough chairs for everyone?\nB: Almost. We need two more.",
+            "ja": "A：全員分の椅子、足りてる？\nB：あと少し。もう2脚必要。"
+          }
+        ],
+        "wordNote": "enough は、\n\n十分な\n十分な量\n\nという意味を表します。\n\n単に「多い」という意味ではなく、\n\n必要な基準に届いている\n\nという感覚が大切です。\n\nA: Do we have enough chairs for everyone?\nB: Almost. We need two more.\n\nA：全員分の椅子、足りてる？\nB：あと少し。もう2脚必要。\n\nenough chairs\n→ 十分な数の椅子\n\nenough money\n→ 十分なお金\n\nenough time\n→ 十分な時間\n\nのように使います。\n\nenough は、数えられる名詞にも数えられない名詞にも使えます。\n\nDo we have enough plates?\n→ お皿は十分ありますか？\n\nDo we have enough water?\n→ 水は十分ありますか？\n\nどちらも、「必要な量に届いているか」を見ています。\n\nenough は代名詞のように、名詞を繰り返さずに使うこともできます。\n\nDo we have enough?\n→ 十分ありますか？\n\nThat should be enough.\n→ それで十分なはずです。\n\nという形です。\n\nenough の語順にも注意が必要です。\n\n名詞を修飾するときは、\n\nenough time\nenough chairs\n\nのように、名詞の前に置きます。\n\n一方、\n\nwarm enough\n→ 十分暖かい\n\nquickly enough\n→ 十分速く\n\nのように、形容詞や副詞を修飾するときは後ろに置きます。\n\nこのカードでは特に、\n\nenough + 名詞\n→ 必要な数・量に届いている\n\nという数量の使い方を中心に考えると分かりやすくなります。\n\nenough の中心にあるのは、「必要なラインまで届いている」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "most",
+        "meanings": [
+          {
+            "meaning": "形容詞/代名詞 ほとんどの／大部分",
+            "en": "A: Do people usually pay by card here?\nB: Yeah, most people do.",
+            "ja": "A：ここって、みんなだいたいカードで払う？\nB：うん、ほとんどの人はそうだよ。"
+          }
+        ],
+        "wordNote": "most は、\n\nほとんどの\n大部分\n\nという意味を表します。\n\nA: Do people usually pay by card here?\nB: Yeah, most people do.\n\nA：ここって、みんなだいたいカードで払う？\nB：うん、ほとんどの人はそうだよ。\n\nmost people\n→ ほとんどの人\n\nmost students\n→ ほとんどの生徒\n\nmost information\n→ 情報の大部分\n\nのように使います。\n\nmost は、数えられる名詞にも数えられない名詞にも使えます。\n\n特に重要なのが、\n\nmost people\n\nと\n\nmost of the people\n\nの違いです。\n\nMost people use smartphones.\n→ ほとんどの人はスマートフォンを使います。\n\nここでは、一般的に人々全体について話しています。\n\nMost of the people at the meeting agreed.\n→ 会議にいた人たちの大部分が賛成しました。\n\nこちらは、「会議にいた人たち」という範囲がすでに決まっています。\n\nそのため、\n\nmost + 名詞\n→ 一般的な集団の大部分\n\nmost of + the / this / these / my など + 名詞\n→ すでに範囲が決まっているものの大部分\n\nと考えると分かりやすくなります。\n\nまた、\n\nmost of them\n→ 彼らの大部分\n\nmost of us\n→ 私たちの大部分\n\nのように、代名詞の前では most of を使います。\n\nmost の中心にあるのは、「全部ではないが、その中の大部分」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "all",
+        "meanings": [
+          {
+            "meaning": "形容詞/代名詞 すべての／全部",
+            "en": "A: Did everyone submit the forms?\nB: Yeah, all the students handed them in this morning.",
+            "ja": "A：みんな書類出した？\nB：うん、生徒は全員、今朝提出したよ。"
+          }
+        ],
+        "wordNote": "all は、\n\nすべての\n全部\n\nという意味を表します。\n\nA: Did everyone submit the forms?\nB: Yeah, all the students handed them in this morning.\n\nA：みんな書類出した？\nB：うん、生徒は全員、今朝提出したよ。\n\nall the students\n→ その生徒たち全員\n\nall the books\n→ その本を全部\n\nall the information\n→ その情報をすべて\n\nのように使います。\n\nall は、数えられる名詞にも数えられない名詞にも使えます。\n\nall students\n→ すべての生徒\n\nall the students\n→ その生徒たち全員\n\nこの二つには少し違いがあります。\n\nAll students need an ID card.\n→ すべての生徒にIDカードが必要です。\n\nこれは、生徒という集団全体について一般的に述べています。\n\nAll the students are waiting outside.\n→ その生徒たちは全員、外で待っています。\n\nこちらは、今話題になっている生徒たち全員を指しています。\n\n代名詞と一緒に使うときは、\n\nall of them\n→ 彼ら全員\n\nall of us\n→ 私たち全員\n\nall of it\n→ それを全部\n\nのように使います。\n\nall them とはせず、\n\nall of them\n\nとします。\n\n一方、\n\nall the students\n\nのように名詞の前では、of を入れない形が普通です。\n\nall the students\nall of the students\n\nはどちらも使えます。\n\nまた、\n\nWe all agreed.\n→ 私たちは全員賛成しました。\n\nThey all left early.\n→ 彼らは全員早く帰りました。\n\nのように、主語の後ろに all を置くこともあります。\n\nall の中心にあるのは、「一つも残さず、範囲の全部」という感覚です。"
+      },
       
- 
+      {
+        "pos": "others",
+        "word": "someone",
+        "meanings": [
+          {
+            "meaning": "代名詞 だれか",
+            "en": "A: Someone left a blue umbrella by the entrance.\nB: I’ll take it to the front desk.",
+            "ja": "A：入口のところに誰か青い傘を置き忘れてるよ。\nB：受付に持っていくね。"
+          }
+        ],
+        "wordNote": "someone は、\n\nだれか\n\nという意味を表します。\n\nA: Someone left a blue umbrella by the entrance.\nB: I’ll take it to the front desk.\n\nA：入口のところに誰か青い傘を置き忘れてるよ。\nB：受付に持っていくね。\n\nsomeone は、「誰なのかは分からない、または言わないけれど、誰かはいる」と考えているときに使います。\n\nSomeone is waiting outside.\n→ 誰かが外で待っています。\n\nI need someone to help me.\n→ 誰かに手伝ってもらう必要があります。\n\nsome の、\n\n「具体的には分からないけれど、何かはある」\n\nという感覚が、人を表す someone にもつながっています。\n\nsomeone は意味としては「誰か一人」なので、文法上は単数として扱います。\n\nSomeone is at the door.\n→ 誰かがドアのところにいます。\n\nSomeone has left their phone here.\n→ 誰かがここにスマホを置き忘れています。\n\n後ろの their は、性別が分からない人を受ける singular they の使い方です。\n\nsomeone の中心にあるのは、「誰なのかは特定していないが、誰かはいる」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "something",
+        "meanings": [
+          {
+            "meaning": "代名詞 何か",
+            "en": "A: There’s something unusual about this painting.\nB: Yeah, the shadows look completely different up close.",
+            "ja": "A：この絵、何か変わったところがあるね。\nB：うん、近くで見ると影の見え方が全然違う。"
+          }
+        ],
+        "wordNote": "something は、\n\n何か\n\nという意味を表します。\n\nA: There’s something unusual about this painting.\nB: Yeah, the shadows look completely different up close.\n\nA：この絵、何か変わったところがあるね。\nB：うん、近くで見ると影の見え方が全然違う。\n\nsomething は、「何なのかは分からない、または言わないけれど、何かはある」と考えているときに使います。\n\nI heard something outside.\n→ 外で何か聞こえました。\n\nThere’s something in the box.\n→ 箱の中に何かあります。\n\nsome が「何かはある」と見込む感覚を持つのと同じように、something も存在をある程度前提にしています。\n\nそのため、\n\nI need something to drink.\n→ 何か飲むものが欲しいです。\n\nのように、具体的なものをまだ決めていない場合にも使います。\n\nsomething は一つのまとまりとして扱うので、文法上は単数です。\n\nSomething is wrong.\n→ 何かおかしいです。\n\nsomething の中心にあるのは、「何なのかは特定していないが、何かは存在する」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "anyone",
+        "meanings": [
+          {
+            "meaning": "代名詞 だれか〔疑問・否定〕",
+            "en": "A: Did anyone find a pair of glasses in the meeting room?\nB: No, I didn’t see anyone there.",
+            "ja": "A：会議室で眼鏡を見つけた人いる？\nB：ううん、誰も見なかったよ。"
+          },
+          {
+            "meaning": "代名詞 だれでも〔肯定〕",
+            "en": "A: Do I need experience to join the photography workshop?\nB: No. Anyone can join.",
+            "ja": "A：その写真ワークショップ、参加するのに経験必要？\nB：ううん。誰でも参加できるよ。"
+          }
+        ],
+        "wordNote": "anyone は、人について、\n\nだれか\nだれでも\n\nを表します。\n\n疑問文や否定文では、「誰かいるかもしれないし、誰もいないかもしれない」という開いた状態を表します。\n\nA: Did anyone find a pair of glasses in the meeting room?\nB: No, I didn’t see anyone there.\n\nA：会議室で眼鏡を見つけた人いる？\nB：ううん、誰も見なかったよ。\n\nDid anyone find them?\n→ 誰か見つけましたか？\n\nI didn’t see anyone.\n→ 誰も見ませんでした。\n\nここでは、「誰かがいる」と決めず、ゼロの可能性も残しています。\n\n一方、肯定文では、\n\nだれでも\n\nという意味になります。\n\nA: Do I need experience to join the photography workshop?\nB: No. Anyone can join.\n\nA：その写真ワークショップ、参加するのに経験必要？\nB：ううん。誰でも参加できるよ。\n\nAnyone can join.\n→ 誰でも参加できます。\n\nYou can ask anyone.\n→ 誰に聞いてもかまいません。\n\nこの場合は、「誰を選んでも制限がない」という感覚です。\n\nこれは any の、\n\nDo you have any questions?\n→ 何か質問ありますか？\n\nAny seat is fine.\n→ どの席でも大丈夫です。\n\nという二つの使い方と同じ考え方です。\n\nanyone も文法上は単数として扱います。\n\nDoes anyone know the answer?\n→ 誰か答えを知っていますか？\n\nanyone の中心にあるのは、「人の範囲を限定せず、可能性を開いておく」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "anything",
+        "meanings": [
+          {
+            "meaning": "代名詞 何か〔疑問・否定〕",
+            "en": "A: Did you buy anything at the airport?\nB: No, I didn’t find anything I needed.",
+            "ja": "A：空港で何か買った？\nB：ううん、必要なものは何も見つからなかった。"
+          },
+          {
+            "meaning": "代名詞 何でも〔肯定〕",
+            "en": "A: What can I ask during the Q&A?\nB: Anything. The speaker said there are no restrictions.",
+            "ja": "A：質疑応答では何を聞いていいの？\nB：何でも。講演者が特に制限はないって言ってたよ。"
+          }
+        ],
+        "wordNote": "anything は、ものやことについて、\n\n何か\n何でも\n\nを表します。\n\n疑問文や否定文では、「何かあるかもしれないし、何もないかもしれない」という開いた状態を表します。\n\nA: Did you buy anything at the airport?\nB: No, I didn’t find anything I needed.\n\nA：空港で何か買った？\nB：ううん、必要なものは何も見つからなかった。\n\nDid you buy anything?\n→ 何か買いましたか？\n\nI didn’t buy anything.\n→ 何も買いませんでした。\n\nここでは、何かが存在すると決めず、ゼロの可能性も残しています。\n\n一方、肯定文では、\n\n何でも\n\nという意味になります。\n\nA: What can I ask during the Q&A?\nB: Anything. The speaker said there are no restrictions.\n\nA：質疑応答では何を聞いていいの？\nB：何でも。講演者が特に制限はないって言ってたよ。\n\nYou can ask me anything.\n→ 何でも聞いていいですよ。\n\nAnything is possible.\n→ 何でもあり得ます。\n\nこの場合は、「何を選んでも範囲を限定しない」という感覚です。\n\nanything は、anyone のもの・こと版と考えると分かりやすくなります。\n\nanyone\n→ 誰か／誰でも\n\nanything\n→ 何か／何でも\n\nという対応です。\n\nanything の中心にあるのは、「ものやことの範囲を限定せず、可能性を開いておく」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "everyone",
+        "meanings": [
+          {
+            "meaning": "代名詞 みんな／全員",
+            "en": "A: Is everyone ready to leave?\nB: Almost. Daniel is still looking for his jacket.",
+            "ja": "A：みんな出発する準備できた？\nB：もう少し。ダニエルがまだジャケット探してる。"
+          }
+        ],
+        "wordNote": "everyone は、\n\nみんな\n全員\n\nという意味を表します。\n\nA: Is everyone ready to leave?\nB: Almost. Daniel is still looking for his jacket.\n\nA：みんな出発する準備できた？\nB：もう少し。ダニエルがまだジャケット探してる。\n\neveryone は、多くの人をまとめて指していますが、文法上は単数として扱います。\n\nEveryone is ready.\n→ みんな準備ができています。\n\nEveryone has a ticket.\n→ 全員チケットを持っています。\n\nEveryone are ready. とはしません。\n\neveryone は every + one と考えると分かりやすく、意味は「みんな」でも、動詞は one に合わせて単数になります。\n\nただし、everyone を後ろから代名詞で受けるときは、現代英語では singular they が広く使われます。\n\nEveryone has their own opinion.\n→ 誰にでも自分の意見があります。\n\nEveryone should bring their ID.\n→ 全員、自分の身分証を持ってくる必要があります。\n\n意味としては複数の人を含んでいても、\n\neveryone is\neveryone has\n\nのように動詞は単数形になります。\n\n一方、その人を後ろから受ける代名詞には their を使うことができます。\n\nevery が、\n\nevery student\n→ すべての生徒\n\nのように名詞の前に置かれるのに対して、\n\neveryone\n→ みんな、全員\n\nは、それだけで人を表せます。\n\neveryone の中心にあるのは、「一人も漏らさず、人の全体をまとめて含める」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "everything",
+        "meanings": [
+          {
+            "meaning": "代名詞 すべて／何もかも",
+            "en": "A: Did you back up everything before updating the laptop?\nB: Yeah, the photos and documents are all on an external drive.",
+            "ja": "A：ノートPCを更新する前に全部バックアップした？\nB：うん、写真も書類も全部外付けドライブに入ってるよ。"
+          }
+        ],
+        "wordNote": "everything は、\n\nすべて\n何もかも\n\nという意味を表します。\n\nA: Did you back up everything before updating the laptop?\nB: Yeah, the photos and documents are all on an external drive.\n\nA：ノートPCを更新する前に全部バックアップした？\nB：うん、写真も書類も全部外付けドライブに入ってるよ。\n\neverything は、ものやことを一つずつ列挙せず、「全部まとめて」と表す語です。\n\nI packed everything.\n→ 全部荷造りしました。\n\nEverything is ready.\n→ すべて準備できています。\n\neverything も文法上は単数として扱います。\n\nEverything is fine.\n→ すべて順調です。\n\nEverything looks different now.\n→ 今は何もかも違って見えます。\n\nevery が、\n\nevery file\n→ すべてのファイル\n\nのように名詞の前に置かれるのに対して、\n\neverything\n→ すべて、何もかも\n\nは、それだけで「もの・こと全部」を表します。\n\neveryone\n→ 人を全部\n\neverything\n→ もの・ことを全部\n\nと並べると分かりやすくなります。\n\neverything の中心にあるのは、「ものやことを一つも漏らさず、全部まとめて含める」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "nothing",
+        "meanings": [
+          {
+            "meaning": "代名詞 何も〜ない／何もない",
+            "en": "A: What happened when you pressed the button?\nB: Nothing. The screen didn’t even turn on.",
+            "ja": "A：そのボタン押したらどうなった？\nB：何も。画面すらつかなかったよ。"
+          }
+        ],
+        "wordNote": "nothing は、\n\n何も〜ない\n何もない\n\nという意味を表します。\n\nA: What happened when you pressed the button?\nB: Nothing. The screen didn’t even turn on.\n\nA：そのボタン押したらどうなった？\nB：何も。画面すらつかなかったよ。\n\nnothing は、それ自体に「何もない」という否定の意味が入っています。\n\nNothing happened.\n→ 何も起こりませんでした。\n\nThere’s nothing in the box.\n→ 箱の中には何もありません。\n\nI found nothing.\n→ 何も見つけませんでした。\n\nそのため、標準的な英語では、同じ意味の否定を重ねて、\n\nNothing didn’t happen.\n\nとはしません。\n\n「何も起こらなかった」なら、\n\nNothing happened.\n\nで完成します。\n\nanything を使えば、\n\nI didn’t find anything.\n→ 何も見つけませんでした。\n\nとも言えます。\n\nI found nothing.\n= I didn’t find anything.\n\nのように、意味はかなり近くなります。\n\n形としては、\n\nnothing\n→ 語そのものに否定が入っている\n\nnot ... anything\n→ 動詞側を否定して anything を使う\n\nという違いがあります。\n\nまた、nothing は文法上は単数として扱います。\n\nNothing is missing.\n→ 何もなくなっていません。\n\nnothing の中心にあるのは、「もの・ことがゼロ」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "no one",
+        "meanings": [
+          {
+            "meaning": "代名詞 だれも〜ない",
+            "en": "A: Has anyone replied to the group message yet?\nB: No one has. They’re probably all busy.",
+            "ja": "A：グループメッセージ、もう誰か返信した？\nB：まだ誰も。たぶんみんな忙しいんだよ。"
+          }
+        ],
+        "wordNote": "no one は、\n\nだれも〜ない\n\nという意味を表します。\n\nA: Has anyone replied to the group message yet?\nB: No one has. They’re probably all busy.\n\nA：グループメッセージ、もう誰か返信した？\nB：まだ誰も。たぶんみんな忙しいんだよ。\n\nno one は、それ自体に「誰もいない」という否定の意味があります。\n\nNo one replied.\n→ 誰も返信しませんでした。\n\nNo one knows the answer.\n→ 誰も答えを知りません。\n\nそのため、標準的な英語では、同じ意味の否定を重ねて、\n\nNo one didn’t reply.\n\nとはしません。\n\n「誰も返信しなかった」なら、\n\nNo one replied.\n\nで完成します。\n\nanyone を使えば、\n\nI didn’t see anyone.\n→ 誰も見ませんでした。\n\nとも言えます。\n\nI saw no one.\n= I didn’t see anyone.\n\nのように、意味はかなり近くなります。\n\n形としては、\n\nno one\n→ 語そのものに否定が入っている\n\nnot ... anyone\n→ 動詞側を否定して anyone を使う\n\nという違いがあります。\n\nno one も意味としては「誰も」と複数の人を思い浮かべることがありますが、文法上は単数として扱います。\n\nNo one is here.\n→ 誰もここにいません。\n\nNo one knows.\n→ 誰も知りません。\n\nまた、no one は二語で書きます。\n\nno one\n→ ○\n\nnoone\n→ ×\n\neveryone や someone が一語なので、ここだけ注意が必要です。\n\nsomeone\n→ 誰か\n\nanyone\n→ 誰か／誰でも\n\neveryone\n→ みんな\n\nno one\n→ 誰も〜ない\n\nと並べると、人を表す不定代名詞の関係が見えやすくなります。\n\nno one の中心にあるのは、「人が一人もいない」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "myself",
+        "meanings": [
+          {
+            "meaning": "代名詞 私自身／自分で",
+            "en": "A: Did someone help you assemble the shelf?\nB: No, I did it myself.",
+            "ja": "A：その棚、誰かに組み立ててもらったの？\nB：ううん、自分でやったよ。"
+          }
+        ],
+        "wordNote": "myself は、\n\n私自身\n自分で\n\nという意味を表します。\n\nA: Did someone help you assemble the shelf?\nB: No, I did it myself.\n\nA：その棚、誰かに組み立ててもらったの？\nB：ううん、自分でやったよ。\n\nmyself には大きく二つの使い方があります。\n\n一つは、主語と動作を受ける人が同じときです。\n\nI hurt myself.\n→ 自分自身を傷つけました。\n\nI saw myself in the mirror.\n→ 鏡に映った自分を見ました。\n\nこの場合は、\n\nI\n→ myself\n\nと、動作が自分自身へ戻っています。\n\nもう一つは、「ほかの人ではなく、自分で」と強調するときです。\n\nI made it myself.\n→ 自分で作りました。\n\nI’ll check it myself.\n→ 自分で確認します。\n\nこの場合は、myself を取っても文の基本的な意味は成立しますが、「自分でやった」ということを強く示します。\n\nまた、\n\nby myself\n\nという形もよく使います。\n\nI went there by myself.\n→ 一人でそこへ行きました。\n\nI fixed it by myself.\n→ 自分一人で直しました。\n\n文脈によって、「一人で」または「人の助けを借りずに」という意味になります。\n\nmyself の中心にあるのは、「I がもう一度、自分自身を指す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "yourself",
+        "meanings": [
+          {
+            "meaning": "代名詞 あなた自身／自分で",
+            "en": "A: Did you hurt yourself when you fell?\nB: No, I’m fine. I just got some mud on my coat.",
+            "ja": "A：転んだとき、けがしなかった？\nB：うん、大丈夫。コートにちょっと泥がついただけ。"
+          }
+        ],
+        "wordNote": "yourself は、\n\nあなた自身\n自分で\n\nという意味を表します。\n\nA: Did you hurt yourself when you fell?\nB: No, I’m fine. I just got some mud on my coat.\n\nA：転んだとき、けがしなかった？\nB：うん、大丈夫。コートにちょっと泥がついただけ。\n\n主語の you と、動作を受ける人が同じ場合、\n\nyou\n→ yourself\n\nとなります。\n\nDid you hurt yourself?\n→ 自分自身を傷つけませんでしたか？\n\nLook at yourself in the mirror.\n→ 鏡で自分を見てください。\n\nまた、「あなた自身が」「自分で」と強調するときにも使います。\n\nDid you make this yourself?\n→ これ、自分で作ったの？\n\nYou should check it yourself.\n→ 自分で確認した方がいいですよ。\n\nby yourself では、\n\n一人で\n自分一人で\n\nという意味になります。\n\nCan you do it by yourself?\n→ 一人でできますか？\n\nここで注意したいのが、you の人数です。\n\n英語の you は、\n\nあなた一人\nあなたたち\n\nのどちらにも使えます。\n\nしかし再帰代名詞になると、\n\nyourself\n→ あなた一人\n\nyourselves\n→ あなたたち\n\nと区別します。\n\nyou 本体では隠れていた単数・複数の違いが、-self / -selves では表に出てきます。\n\nyourself の中心にあるのは、「一人の you が自分自身を指す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "himself",
+        "meanings": [
+          {
+            "meaning": "代名詞 彼自身／彼自身で",
+            "en": "A: Who repaired Adrian’s bicycle?\nB: He fixed it himself.",
+            "ja": "A：エイドリアンの自転車、誰が直したの？\nB：自分で直したよ。"
+          }
+        ],
+        "wordNote": "himself は、\n\n彼自身\n彼自身で\n\nという意味を表します。\n\nA: Who repaired Adrian’s bicycle?\nB: He fixed it himself.\n\nA：エイドリアンの自転車、誰が直したの？\nB：自分で直したよ。\n\n主語の he と、動作を受ける人が同じ場合、\n\nhe\n→ himself\n\nとなります。\n\nHe hurt himself.\n→ 彼は自分自身を傷つけました。\n\nHe saw himself in the photo.\n→ 彼は写真の中の自分を見ました。\n\nまた、「ほかの人ではなく彼自身が」と強調するときにも使います。\n\nHe fixed it himself.\n→ 彼自身が直しました。\n\nThe director himself answered the question.\n→ 監督本人がその質問に答えました。\n\nこのように、himself は「本人」という強調にも使えます。\n\nby himself では、\n\nHe traveled by himself.\n→ 彼は一人で旅行しました。\n\nのように、「一人で」という意味になります。\n\nhimself の中心にあるのは、「he が自分自身へ戻る、または本人であることを強調する」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "herself",
+        "meanings": [
+          {
+            "meaning": "代名詞 彼女自身／彼女自身で",
+            "en": "A: Did Zoe design the poster herself?\nB: Yeah, even the illustrations are hers.",
+            "ja": "A：ゾーイ、あのポスター自分でデザインしたの？\nB：うん、イラストまで本人が描いたんだよ。"
+          }
+        ],
+        "wordNote": "herself は、\n\n彼女自身\n彼女自身で\n\nという意味を表します。\n\nA: Did Zoe design the poster herself?\nB: Yeah, even the illustrations are hers.\n\nA：ゾーイ、あのポスター自分でデザインしたの？\nB：うん、イラストまで本人が描いたんだよ。\n\n主語の she と、動作を受ける人が同じ場合、\n\nshe\n→ herself\n\nとなります。\n\nShe taught herself French.\n→ 彼女は独学でフランス語を学びました。\n\nShe saw herself in the window.\n→ 彼女は窓に映った自分を見ました。\n\nまた、「彼女本人が」「自分で」と強調するときにも使います。\n\nShe designed the poster herself.\n→ 彼女自身がそのポスターをデザインしました。\n\nThe author herself signed the book.\n→ 著者本人がその本にサインしました。\n\nby herself では、\n\nShe went to the exhibition by herself.\n→ 彼女は一人でその展覧会へ行きました。\n\nのように使えます。\n\nherself の中心にあるのは、「she が自分自身へ戻る、または本人であることを強調する」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "itself",
+        "meanings": [
+          {
+            "meaning": "代名詞 それ自体／それ自体で",
+            "en": "A: Why did the screen turn off?\nB: The tablet shuts itself down when it gets too hot.",
+            "ja": "A：なんで画面消えたの？\nB：そのタブレット、熱くなりすぎると自動で電源が切れるんだ。"
+          }
+        ],
+        "wordNote": "itself は、\n\nそれ自体\nそれ自体で\n\nという意味を表します。\n\nA: Why did the screen turn off?\nB: The tablet shuts itself down when it gets too hot.\n\nA：なんで画面消えたの？\nB：そのタブレット、熱くなりすぎると自動で電源が切れるんだ。\n\n主語が it で、動作を受けるものも同じ場合、\n\nit\n→ itself\n\nとなります。\n\nThe door closed itself.\n→ ドアがひとりでに閉まりました。\n\nThe machine turns itself off automatically.\n→ その機械は自動で電源が切れます。\n\nまた、「それ自体」を強調するときにも使います。\n\nThe building itself is quite small.\n→ 建物自体はかなり小さいです。\n\nThe idea itself isn’t bad.\n→ アイデア自体は悪くありません。\n\nby itself では、\n\nThe device can work by itself.\n→ その機器はそれ単体で動作できます。\n\nThe door opened by itself.\n→ ドアがひとりでに開きました。\n\nのように、「それだけで」「自動的に」という意味になることがあります。\n\nitself の中心にあるのは、「it が自分自身を指す、またはそのもの自体を強調する」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "ourselves",
+        "meanings": [
+          {
+            "meaning": "代名詞 私たち自身／自分たちで",
+            "en": "A: Should we hire someone to paint the room?\nB: We could do it ourselves this weekend.",
+            "ja": "A：部屋のペンキ塗り、誰かに頼む？\nB：今週末、自分たちでやってもいいんじゃない？"
+          }
+        ],
+        "wordNote": "ourselves は、\n\n私たち自身\n自分たちで\n\nという意味を表します。\n\nA: Should we hire someone to paint the room?\nB: We could do it ourselves this weekend.\n\nA：部屋のペンキ塗り、誰かに頼む？\nB：今週末、自分たちでやってもいいんじゃない？\n\n主語の we と、動作を受ける人が同じ場合、\n\nwe\n→ ourselves\n\nとなります。\n\nWe introduced ourselves.\n→ 私たちは自己紹介しました。\n\nWe need to remind ourselves of the deadline.\n→ 私たちは締め切りを自分たちで意識しておく必要があります。\n\nまた、「ほかの人ではなく自分たちで」と強調するときにも使います。\n\nWe painted the room ourselves.\n→ 私たち自身で部屋を塗りました。\n\nWe built the website ourselves.\n→ 私たち自身でそのウェブサイトを作りました。\n\nby ourselves では、\n\nWe traveled by ourselves.\n→ 私たちだけで旅行しました。\n\nのように、「自分たちだけで」という意味になります。\n\nourselves の中心にあるのは、「we が自分たち自身を指す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "yourselves",
+        "meanings": [
+          {
+            "meaning": "代名詞 あなたたち自身／自分たちで",
+            "en": "A: Did you two make these costumes yourselves?\nB: Yeah, we worked on them all weekend.",
+            "ja": "A：二人でこの衣装、自分たちで作ったの？\nB：うん、週末ずっと作業してたよ。"
+          }
+        ],
+        "wordNote": "yourselves は、\n\nあなたたち自身\n自分たちで\n\nという意味を表します。\n\nA: Did you two make these costumes yourselves?\nB: Yeah, we worked on them all weekend.\n\nA：二人でこの衣装、自分たちで作ったの？\nB：うん、週末ずっと作業してたよ。\n\n主語の you が複数で、動作を受ける人もその同じ人たちの場合、\n\nyou\n→ yourselves\n\nとなります。\n\nDid you introduce yourselves?\n→ みなさん、自己紹介しましたか？\n\nYou should ask yourselves why this happened.\n→ なぜこうなったのか、自分たち自身に問いかけるべきです。\n\nまた、「あなたたち自身が」「自分たちで」と強調するときにも使います。\n\nDid you make these yourselves?\n→ これ、自分たちで作ったの？\n\nYou can decide for yourselves.\n→ 自分たちで決めていいですよ。\n\nここで yourself との違いが重要です。\n\nyourself\n→ あなた一人\n\nyourselves\n→ あなたたち\n\n英語では you 自体は単数でも複数でも同じ形ですが、再帰代名詞では人数によって形が変わります。\n\nyou\n→ yourself\n\nyou\n→ yourselves\n\nつまり、you 本体では消えていた人数情報が、ここで突然戻ってきます。\n\nyourselves の中心にあるのは、「複数の you が自分たち自身を指す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "themselves",
+        "meanings": [
+          {
+            "meaning": "代名詞 彼ら自身／彼女ら自身／それら自体／自分たちで",
+            "en": "A: Did the students choose the project topics themselves?\nB: Yeah, the teacher only gave them a few guidelines.",
+            "ja": "A：生徒たち、研究テーマは自分たちで決めたの？\nB：うん、先生はいくつか指針を出しただけ。"
+          }
+        ],
+        "wordNote": "themselves は、\n\n彼ら自身\n彼女ら自身\nそれら自体\n自分たちで\n\nという意味を表します。\n\nA: Did the students choose the project topics themselves?\nB: Yeah, the teacher only gave them a few guidelines.\n\nA：生徒たち、研究テーマは自分たちで決めたの？\nB：うん、先生はいくつか指針を出しただけ。\n\n主語の they と、動作を受ける人・ものが同じ場合、\n\nthey\n→ themselves\n\nとなります。\n\nThey introduced themselves.\n→ 彼らは自己紹介しました。\n\nThe cats cleaned themselves.\n→ 猫たちは自分たちの体をきれいにしました。\n\nまた、「彼ら自身が」「自分たちで」と強調するときにも使います。\n\nThe students chose the topics themselves.\n→ 生徒たち自身がテーマを選びました。\n\nThey built the furniture themselves.\n→ 彼らは自分たちで家具を作りました。\n\nby themselves では、\n\nThey traveled by themselves.\n→ 彼らだけで旅行しました。\n\nのように使えます。\n\nまた、現代英語では singular they と組み合わせて、性別が分からない一人の人を受けることもあります。\n\nSomeone should decide for themselves.\n→ 誰でも自分自身で決めるべきです。\n\nこの場合、意味としては一人でも、先に someone を they で受けているため themselves が使われます。\n\nthemselves の中心にあるのは、「they が自分自身・自分たち自身を指す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "myself",
+        "meanings": [
+          {
+            "meaning": "代名詞 私自身／自分で",
+            "en": "A: Did someone help you assemble the shelf?\nB: No, I did it myself.",
+            "ja": "A：その棚、誰かに組み立ててもらったの？\nB：ううん、自分でやったよ。"
+          }
+        ],
+        "wordNote": "myself は、\n\n私自身\n自分で\n\nという意味を表します。\n\nA: Did someone help you assemble the shelf?\nB: No, I did it myself.\n\nA：その棚、誰かに組み立ててもらったの？\nB：ううん、自分でやったよ。\n\nmyself には大きく二つの使い方があります。\n\n一つは、主語と動作を受ける人が同じときです。\n\nI hurt myself.\n→ 自分自身を傷つけました。\n\nI saw myself in the mirror.\n→ 鏡に映った自分を見ました。\n\nこの場合は、\n\nI\n→ myself\n\nと、動作が自分自身へ戻っています。\n\nもう一つは、「ほかの人ではなく、自分で」と強調するときです。\n\nI made it myself.\n→ 自分で作りました。\n\nI’ll check it myself.\n→ 自分で確認します。\n\nこの場合は、myself を取っても文の基本的な意味は成立しますが、「自分でやった」ということを強く示します。\n\nまた、\n\nby myself\n\nという形もよく使います。\n\nI went there by myself.\n→ 一人でそこへ行きました。\n\nI fixed it by myself.\n→ 自分一人で直しました。\n\n文脈によって、「一人で」または「人の助けを借りずに」という意味になります。\n\nmyself の中心にあるのは、「I がもう一度、自分自身を指す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "yourself",
+        "meanings": [
+          {
+            "meaning": "代名詞 あなた自身／自分で",
+            "en": "A: Did you hurt yourself when you fell?\nB: No, I’m fine. I just got some mud on my coat.",
+            "ja": "A：転んだとき、けがしなかった？\nB：うん、大丈夫。コートにちょっと泥がついただけ。"
+          }
+        ],
+        "wordNote": "yourself は、\n\nあなた自身\n自分で\n\nという意味を表します。\n\nA: Did you hurt yourself when you fell?\nB: No, I’m fine. I just got some mud on my coat.\n\nA：転んだとき、けがしなかった？\nB：うん、大丈夫。コートにちょっと泥がついただけ。\n\n主語の you と、動作を受ける人が同じ場合、\n\nyou\n→ yourself\n\nとなります。\n\nDid you hurt yourself?\n→ 自分自身を傷つけませんでしたか？\n\nLook at yourself in the mirror.\n→ 鏡で自分を見てください。\n\nまた、「あなた自身が」「自分で」と強調するときにも使います。\n\nDid you make this yourself?\n→ これ、自分で作ったの？\n\nYou should check it yourself.\n→ 自分で確認した方がいいですよ。\n\nby yourself では、\n\n一人で\n自分一人で\n\nという意味になります。\n\nCan you do it by yourself?\n→ 一人でできますか？\n\nここで注意したいのが、you の人数です。\n\n英語の you は、\n\nあなた一人\nあなたたち\n\nのどちらにも使えます。\n\nしかし再帰代名詞になると、\n\nyourself\n→ あなた一人\n\nyourselves\n→ あなたたち\n\nと区別します。\n\nyou 本体では隠れていた単数・複数の違いが、-self / -selves では表に出てきます。\n\nyourself の中心にあるのは、「一人の you が自分自身を指す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "himself",
+        "meanings": [
+          {
+            "meaning": "代名詞 彼自身／彼自身で",
+            "en": "A: Who repaired Adrian’s bicycle?\nB: He fixed it himself.",
+            "ja": "A：エイドリアンの自転車、誰が直したの？\nB：自分で直したよ。"
+          }
+        ],
+        "wordNote": "himself は、\n\n彼自身\n彼自身で\n\nという意味を表します。\n\nA: Who repaired Adrian’s bicycle?\nB: He fixed it himself.\n\nA：エイドリアンの自転車、誰が直したの？\nB：自分で直したよ。\n\n主語の he と、動作を受ける人が同じ場合、\n\nhe\n→ himself\n\nとなります。\n\nHe hurt himself.\n→ 彼は自分自身を傷つけました。\n\nHe saw himself in the photo.\n→ 彼は写真の中の自分を見ました。\n\nまた、「ほかの人ではなく彼自身が」と強調するときにも使います。\n\nHe fixed it himself.\n→ 彼自身が直しました。\n\nThe director himself answered the question.\n→ 監督本人がその質問に答えました。\n\nこのように、himself は「本人」という強調にも使えます。\n\nby himself では、\n\nHe traveled by himself.\n→ 彼は一人で旅行しました。\n\nのように、「一人で」という意味になります。\n\nhimself の中心にあるのは、「he が自分自身へ戻る、または本人であることを強調する」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "herself",
+        "meanings": [
+          {
+            "meaning": "代名詞 彼女自身／彼女自身で",
+            "en": "A: Did Zoe design the poster herself?\nB: Yeah, even the illustrations are hers.",
+            "ja": "A：ゾーイ、あのポスター自分でデザインしたの？\nB：うん、イラストまで本人が描いたんだよ。"
+          }
+        ],
+        "wordNote": "herself は、\n\n彼女自身\n彼女自身で\n\nという意味を表します。\n\nA: Did Zoe design the poster herself?\nB: Yeah, even the illustrations are hers.\n\nA：ゾーイ、あのポスター自分でデザインしたの？\nB：うん、イラストまで本人が描いたんだよ。\n\n主語の she と、動作を受ける人が同じ場合、\n\nshe\n→ herself\n\nとなります。\n\nShe taught herself French.\n→ 彼女は独学でフランス語を学びました。\n\nShe saw herself in the window.\n→ 彼女は窓に映った自分を見ました。\n\nまた、「彼女本人が」「自分で」と強調するときにも使います。\n\nShe designed the poster herself.\n→ 彼女自身がそのポスターをデザインしました。\n\nThe author herself signed the book.\n→ 著者本人がその本にサインしました。\n\nby herself では、\n\nShe went to the exhibition by herself.\n→ 彼女は一人でその展覧会へ行きました。\n\nのように使えます。\n\nherself の中心にあるのは、「she が自分自身へ戻る、または本人であることを強調する」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "itself",
+        "meanings": [
+          {
+            "meaning": "代名詞 それ自体／それ自体で",
+            "en": "A: Why did the screen turn off?\nB: The tablet shuts itself down when it gets too hot.",
+            "ja": "A：なんで画面消えたの？\nB：そのタブレット、熱くなりすぎると自動で電源が切れるんだ。"
+          }
+        ],
+        "wordNote": "itself は、\n\nそれ自体\nそれ自体で\n\nという意味を表します。\n\nA: Why did the screen turn off?\nB: The tablet shuts itself down when it gets too hot.\n\nA：なんで画面消えたの？\nB：そのタブレット、熱くなりすぎると自動で電源が切れるんだ。\n\n主語が it で、動作を受けるものも同じ場合、\n\nit\n→ itself\n\nとなります。\n\nThe door closed itself.\n→ ドアがひとりでに閉まりました。\n\nThe machine turns itself off automatically.\n→ その機械は自動で電源が切れます。\n\nまた、「それ自体」を強調するときにも使います。\n\nThe building itself is quite small.\n→ 建物自体はかなり小さいです。\n\nThe idea itself isn’t bad.\n→ アイデア自体は悪くありません。\n\nby itself では、\n\nThe device can work by itself.\n→ その機器はそれ単体で動作できます。\n\nThe door opened by itself.\n→ ドアがひとりでに開きました。\n\nのように、「それだけで」「自動的に」という意味になることがあります。\n\nitself の中心にあるのは、「it が自分自身を指す、またはそのもの自体を強調する」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "ourselves",
+        "meanings": [
+          {
+            "meaning": "代名詞 私たち自身／自分たちで",
+            "en": "A: Should we hire someone to paint the room?\nB: We could do it ourselves this weekend.",
+            "ja": "A：部屋のペンキ塗り、誰かに頼む？\nB：今週末、自分たちでやってもいいんじゃない？"
+          }
+        ],
+        "wordNote": "ourselves は、\n\n私たち自身\n自分たちで\n\nという意味を表します。\n\nA: Should we hire someone to paint the room?\nB: We could do it ourselves this weekend.\n\nA：部屋のペンキ塗り、誰かに頼む？\nB：今週末、自分たちでやってもいいんじゃない？\n\n主語の we と、動作を受ける人が同じ場合、\n\nwe\n→ ourselves\n\nとなります。\n\nWe introduced ourselves.\n→ 私たちは自己紹介しました。\n\nWe need to remind ourselves of the deadline.\n→ 私たちは締め切りを自分たちで意識しておく必要があります。\n\nまた、「ほかの人ではなく自分たちで」と強調するときにも使います。\n\nWe painted the room ourselves.\n→ 私たち自身で部屋を塗りました。\n\nWe built the website ourselves.\n→ 私たち自身でそのウェブサイトを作りました。\n\nby ourselves では、\n\nWe traveled by ourselves.\n→ 私たちだけで旅行しました。\n\nのように、「自分たちだけで」という意味になります。\n\nourselves の中心にあるのは、「we が自分たち自身を指す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "yourselves",
+        "meanings": [
+          {
+            "meaning": "代名詞 あなたたち自身／自分たちで",
+            "en": "A: Did you two make these costumes yourselves?\nB: Yeah, we worked on them all weekend.",
+            "ja": "A：二人でこの衣装、自分たちで作ったの？\nB：うん、週末ずっと作業してたよ。"
+          }
+        ],
+        "wordNote": "yourselves は、\n\nあなたたち自身\n自分たちで\n\nという意味を表します。\n\nA: Did you two make these costumes yourselves?\nB: Yeah, we worked on them all weekend.\n\nA：二人でこの衣装、自分たちで作ったの？\nB：うん、週末ずっと作業してたよ。\n\n主語の you が複数で、動作を受ける人もその同じ人たちの場合、\n\nyou\n→ yourselves\n\nとなります。\n\nDid you introduce yourselves?\n→ みなさん、自己紹介しましたか？\n\nYou should ask yourselves why this happened.\n→ なぜこうなったのか、自分たち自身に問いかけるべきです。\n\nまた、「あなたたち自身が」「自分たちで」と強調するときにも使います。\n\nDid you make these yourselves?\n→ これ、自分たちで作ったの？\n\nYou can decide for yourselves.\n→ 自分たちで決めていいですよ。\n\nここで yourself との違いが重要です。\n\nyourself\n→ あなた一人\n\nyourselves\n→ あなたたち\n\n英語では you 自体は単数でも複数でも同じ形ですが、再帰代名詞では人数によって形が変わります。\n\nyou\n→ yourself\n\nyou\n→ yourselves\n\nつまり、you 本体では消えていた人数情報が、ここで突然戻ってきます。\n\nyourselves の中心にあるのは、「複数の you が自分たち自身を指す」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "themselves",
+        "meanings": [
+          {
+            "meaning": "代名詞 彼ら自身／彼女ら自身／それら自体／自分たちで",
+            "en": "A: Did the students choose the project topics themselves?\nB: Yeah, the teacher only gave them a few guidelines.",
+            "ja": "A：生徒たち、研究テーマは自分たちで決めたの？\nB：うん、先生はいくつか指針を出しただけ。"
+          }
+        ],
+        "wordNote": "themselves は、\n\n彼ら自身\n彼女ら自身\nそれら自体\n自分たちで\n\nという意味を表します。\n\nA: Did the students choose the project topics themselves?\nB: Yeah, the teacher only gave them a few guidelines.\n\nA：生徒たち、研究テーマは自分たちで決めたの？\nB：うん、先生はいくつか指針を出しただけ。\n\n主語の they と、動作を受ける人・ものが同じ場合、\n\nthey\n→ themselves\n\nとなります。\n\nThey introduced themselves.\n→ 彼らは自己紹介しました。\n\nThe cats cleaned themselves.\n→ 猫たちは自分たちの体をきれいにしました。\n\nまた、「彼ら自身が」「自分たちで」と強調するときにも使います。\n\nThe students chose the topics themselves.\n→ 生徒たち自身がテーマを選びました。\n\nThey built the furniture themselves.\n→ 彼らは自分たちで家具を作りました。\n\nby themselves では、\n\nThey traveled by themselves.\n→ 彼らだけで旅行しました。\n\nのように使えます。\n\nまた、現代英語では singular they と組み合わせて、性別が分からない一人の人を受けることもあります。\n\nSomeone should decide for themselves.\n→ 誰でも自分自身で決めるべきです。\n\nこの場合、意味としては一人でも、先に someone を they で受けているため themselves が使われます。\n\nthemselves の中心にあるのは、「they が自分自身・自分たち自身を指す」という感覚です。"
+      },
+      
  
  
  

@@ -23,33 +23,6 @@ struct SpellingChallengeMenuView: View {
     // ゲーム用の単語
     @State private var gameWords: [SpellingWord] = []
 
-    // My Collection
-    // My Collection（お気に入り WordCard を構築）
-    private var favoriteList: [WordCard] {
-
-        // HomeworkStore に保存されているすべての StoredWord
-        let stored = HomeworkStore.shared.words
-
-        let favIDs = HomeworkStore.shared.favoriteIDs
-        let favStored = stored.filter { favIDs.contains($0.id) }
-        let grouped = Dictionary(grouping: favStored, by: { "\($0.pos.rawValue)|\($0.word)" })
-
-        // WordCard に再構成（複数意味まとめ）
-        let cards: [WordCard] = grouped.values.compactMap { group in
-            guard let first = group.first else { return nil }
-            let meanings = group.map(\.meaning).sorted()
-
-            return WordCard(
-                id: first.id,          // ← これ大事（UUID引き継ぎ）
-                pos: first.pos,
-                word: first.word,
-                meanings: meanings
-            )
-        }
-
-        // アルファベット順で返す
-        return cards.sorted { $0.word < $1.word }
-    }
     var body: some View {
         NavigationStack {
             List {
@@ -90,7 +63,6 @@ struct SpellingChallengeMenuView: View {
         }
         .sheet(isPresented: $showSelection) {
             MyCollectionSelectionView(
-                collection: favoriteList,
                 selectedDifficulty: $selectedDifficulty,
                 selectedIDs: $selectedIDs
             ) { chosen in
@@ -157,6 +129,7 @@ struct SpellingChallengeMenuView: View {
             .padding(.vertical, 6)
         }
         .buttonStyle(.plain)
-    }    
+    }
 }
+
 

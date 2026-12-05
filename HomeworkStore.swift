@@ -1055,6 +1055,141 @@ final class HomeworkStore: ObservableObject {
             renamedCount += 1
         }
         
+        if migrateBundledMeaningRename(
+            word: "a",
+            pos: .others,
+            from: "不定冠詞　ある〜、ひとつの",
+            to: "不定冠詞 ある〜／一つの"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "the",
+            pos: .others,
+            from: "定冠詞　その〜、例の",
+            to: "定冠詞 その〜／特定の"
+        ) {
+            renamedCount += 1
+        }
+        
+        if migrateBundledMeaningRename(
+            word: "some",
+            pos: .others,
+            from: "形容詞/代名詞 いくつかの",
+            to: "形容詞/代名詞 いくつかの／いくらかの"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "many",
+            pos: .others,
+            from: "形容詞/代名詞 たくさんの",
+            to: "形容詞/代名詞 たくさんの〔可算名詞〕"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "several",
+            pos: .others,
+            from: "形容詞/代名詞 いくつかの",
+            to: "形容詞/代名詞 いくつかの／数人の"
+        ) {
+            renamedCount += 1
+        }
+        
+        if migrateBundledMeaningRename(
+            word: "few",
+            pos: .others,
+            from: "形容詞/代名詞 ほとんどない/少数",
+            to: "形容詞/代名詞 ほとんどない／少数の〔可算名詞〕"
+        ) {
+            renamedCount += 1
+        }
+        
+        if migrateBundledMeaningRename(
+            word: "either",
+            pos: .others,
+            from: "代名詞/形容詞/副詞 どちらか",
+            to: "代名詞/形容詞 どちらか／どちらでも"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "each",
+            pos: .others,
+            from: "形容詞/代名詞 それぞれの",
+            to: "形容詞/代名詞 それぞれの／それぞれ"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "every",
+            pos: .others,
+            from: "形容詞 すべての",
+            to: "形容詞 すべての／どの〜も"
+        ) {
+            renamedCount += 1
+        }
+        
+        if migrateBundledMeaningRename(
+            word: "anyone",
+            pos: .others,
+            from: "代名詞 だれでも/だれか",
+            to: "代名詞 だれか〔疑問・否定〕"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "everyone",
+            pos: .others,
+            from: "代名詞 みんな",
+            to: "代名詞 みんな／全員"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "everything",
+            pos: .others,
+            from: "代名詞 すべて",
+            to: "代名詞 すべて／何もかも"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "nothing",
+            pos: .others,
+            from: "代名詞 何も〜ないもの",
+            to: "代名詞 何も〜ない／何もない"
+        ) {
+            renamedCount += 1
+        }
+        
+        if migrateBundledMeaningRename(
+            word: "myself",
+            pos: .others,
+            from: "代名詞 私自身",
+            to: "代名詞 私自身／自分で"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "yourself",
+            pos: .others,
+            from: "代名詞 あなた自身",
+            to: "代名詞 あなた自身／自分で"
+        ) {
+            renamedCount += 1
+        }
+        
         
         
         // ---------------------------------------------------------

@@ -9238,12 +9238,17 @@
   
   {
     "word": "the",
-    "meaning": "定冠詞　その〜、例の",
+    "meaning": "定冠詞 その〜／特定の",
     "pos": "others"
   },
   {
     "word": "a",
-    "meaning": "不定冠詞　ある〜、ひとつの",
+    "meaning": "不定冠詞 ある〜／一つの",
+    "pos": "others"
+  },
+  {
+    "word": "an",
+    "meaning": "不定冠詞 ある〜／一つの",
     "pos": "others"
   },
   {
@@ -9708,9 +9713,15 @@
   },
   {
     "word": "nothing",
-    "meaning": "代名詞 何も〜ないもの",
+    "meaning": "代名詞 何も〜ない／何もない",
     "pos": "others"
   },
+  {
+    "word": "no one",
+    "meaning": "代名詞 だれも〜ない",
+    "pos": "others"
+  },
+  
   {
     "word": "around",
     "meaning": "前置詞 〜のまわりに／〜のあたりに",
@@ -9733,13 +9744,17 @@
   },
   {
     "word": "everyone",
-    "meaning": "代名詞 みんな",
+    "meaning": "代名詞 みんな／全員",
     "pos": "others"
   },
-  
   {
     "word": "everything",
-    "meaning": "代名詞 すべて",
+    "meaning": "代名詞 すべて／何もかも",
+    "pos": "others"
+  },
+  {
+    "word": "other",
+    "meaning": "形容詞 ほかの／別の",
     "pos": "others"
   },
   {
@@ -9769,7 +9784,17 @@
   },
   {
     "word": "either",
-    "meaning": "代名詞/形容詞/副詞 どちらか",
+    "meaning": "代名詞/形容詞 どちらか／どちらでも",
+    "pos": "others"
+  },
+  {
+    "word": "either",
+    "meaning": "副詞 〜もまた…ない〔否定文〕",
+    "pos": "others"
+  },
+  {
+    "word": "neither",
+    "meaning": "代名詞/形容詞 どちらも〜ない／どちらでもない",
     "pos": "others"
   },
   {
@@ -9779,19 +9804,50 @@
   },
   {
     "word": "every",
-    "meaning": "形容詞 すべての",
+    "meaning": "形容詞 すべての／どの〜も",
+    "pos": "others"
+  },
+  {
+    "word": "no",
+    "meaning": "形容詞 一つも〜ない／少しも〜ない",
     "pos": "others"
   },
   {
     "word": "few",
-    "meaning": "形容詞/代名詞 ほとんどない/少数",
+    "meaning": "形容詞/代名詞 ほとんどない／少数の〔可算名詞〕",
+    "pos": "others"
+  },
+  {
+    "word": "little",
+    "meaning": "形容詞/代名詞 ほとんどない／少量の〔不可算名詞〕",
+    "pos": "others"
+  },
+  {
+    "word": "enough",
+    "meaning": "形容詞/代名詞 十分な／十分な量",
+    "pos": "others"
+  },
+  {
+    "word": "most",
+    "meaning": "形容詞/代名詞 ほとんどの／大部分",
+    "pos": "others"
+  },
+  {
+    "word": "all",
+    "meaning": "形容詞/代名詞 すべての／全部",
     "pos": "others"
   },
   {
     "word": "many",
-    "meaning": "形容詞/代名詞 たくさんの",
+    "meaning": "形容詞/代名詞 たくさんの〔可算名詞〕",
     "pos": "others"
   },
+  {
+    "word": "much",
+    "meaning": "形容詞/代名詞 たくさんの〔不可算名詞〕",
+    "pos": "others"
+  },
+  
   {
     "word": "most",
     "meaning": "形容詞/代名詞/副詞 ほとんどの/最も",
@@ -9799,7 +9855,7 @@
   },
   {
     "word": "several",
-    "meaning": "形容詞/代名詞 いくつかの",
+    "meaning": "形容詞/代名詞 いくつかの／数人の",
     "pos": "others"
   },
   {
@@ -9903,13 +9959,48 @@
     "pos": "others"
   },
   {
+    "word": "myself",
+    "meaning": "代名詞 私自身／自分で",
+    "pos": "others"
+  },
+  {
     "word": "yourself",
-    "meaning": "代名詞 あなた自身",
+    "meaning": "代名詞 あなた自身／自分で",
+    "pos": "others"
+  },
+  {
+    "word": "himself",
+    "meaning": "代名詞 彼自身／彼自身で",
+    "pos": "others"
+  },
+  {
+    "word": "herself",
+    "meaning": "代名詞 彼女自身／彼女自身で",
+    "pos": "others"
+  },
+  {
+    "word": "itself",
+    "meaning": "代名詞 それ自体／それ自体で",
+    "pos": "others"
+  },
+  {
+    "word": "ourselves",
+    "meaning": "代名詞 私たち自身／自分たちで",
+    "pos": "others"
+  },
+  {
+    "word": "yourselves",
+    "meaning": "代名詞 あなたたち自身／自分たちで",
+    "pos": "others"
+  },
+  {
+    "word": "themselves",
+    "meaning": "代名詞 彼ら自身／彼女ら自身／それら自体／自分たちで",
     "pos": "others"
   },
   {
     "word": "each",
-    "meaning": "形容詞/代名詞 それぞれの",
+    "meaning": "形容詞/代名詞 それぞれの／それぞれ",
     "pos": "others"
   },
   {
@@ -10034,12 +10125,22 @@
   },
   {
     "word": "anyone",
-    "meaning": "代名詞 だれでも/だれか",
+    "meaning": "代名詞 だれか〔疑問・否定〕",
     "pos": "others"
   },
   {
-    "word": "myself",
-    "meaning": "代名詞 私自身",
+    "word": "anyone",
+    "meaning": "代名詞 だれでも〔肯定〕",
+    "pos": "others"
+  },
+  {
+    "word": "anything",
+    "meaning": "代名詞 何か〔疑問・否定〕",
+    "pos": "others"
+  },
+  {
+    "word": "anything",
+    "meaning": "代名詞 何でも〔肯定〕",
     "pos": "others"
   },
   {
@@ -10054,7 +10155,17 @@
   },
   {
     "word": "some",
-    "meaning": "形容詞/代名詞 いくつかの",
+    "meaning": "形容詞/代名詞 いくつかの／いくらかの",
+    "pos": "others"
+  },
+  {
+    "word": "any",
+    "meaning": "形容詞/代名詞 いくらかの／何か〔疑問・否定〕",
+    "pos": "others"
+  },
+  {
+    "word": "any",
+    "meaning": "形容詞/代名詞 どれでも／どんな〜でも〔肯定〕",
     "pos": "others"
   },
   {

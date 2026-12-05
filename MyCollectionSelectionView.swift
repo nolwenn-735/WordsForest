@@ -2,13 +2,13 @@
 //  MyCollectionSelectionView.swift
 //  WordsForest
 //
-//  Created by Nami .T on 2025/11/04.
+//  Created by Nami .T on 2025/11/04.→2026/12/05 bug fixed
 //
 
 import SwiftUI
 
 struct MyCollectionSelectionView: View {
-    let collection: [WordCard]
+    @ObservedObject private var store = HomeworkStore.shared
     @Binding var selectedDifficulty: SpellingDifficulty
     @Binding var selectedIDs: Set<UUID>
     let onStart: ([WordCard]) -> Void
@@ -16,12 +16,16 @@ struct MyCollectionSelectionView: View {
     private let maxPick = 5
     
     var body: some View {
+        let collection = store.collectionFavorites
+        let availableIDs = Set(collection.map(\.id))
+        let validSelectedIDs = selectedIDs.intersection(availableIDs)
+
         VStack(spacing: 12) {
             // ヘッダ
             VStack(spacing: 4) {
                 Text("💗 My Collection から 5つ選んでね")
                     .font(.title3).bold()
-                Text("選択中：\(selectedIDs.count) / \(maxPick)")
+                Text("選択中：\(validSelectedIDs.count) / \(maxPick)")
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }
@@ -29,7 +33,7 @@ struct MyCollectionSelectionView: View {
             
             // 単語リスト
             List(collection) { card in
-                Button { toggle(card.id) } label: {
+                Button { toggle(card.id, availableIDs: availableIDs) } label: {
                     HStack {
                         VStack(alignment: .leading, spacing: 2) {
                             Text(card.word).font(.headline)
@@ -38,12 +42,12 @@ struct MyCollectionSelectionView: View {
                                 .foregroundStyle(.secondary)
                         }
                         Spacer()
-                        Image(systemName: selectedIDs.contains(card.id) ? "checkmark.circle.fill" : "circle")
-                            .foregroundStyle(selectedIDs.contains(card.id) ? Color.pink : Color.secondary)
+                        Image(systemName: validSelectedIDs.contains(card.id) ? "checkmark.circle.fill" : "circle")
+                            .foregroundStyle(validSelectedIDs.contains(card.id) ? Color.pink : Color.secondary)
                     }
                     .contentShape(Rectangle())      // ← 行のどこを押しても反応
                 }
-                .disabled(selectedIDs.count >= maxPick && !selectedIDs.contains(card.id))
+                .disabled(validSelectedIDs.count >= maxPick && !validSelectedIDs.contains(card.id))
                 .buttonStyle(.plain)
             }
             .listStyle(.plain)
@@ -60,9 +64,11 @@ struct MyCollectionSelectionView: View {
                      
             // 開始ボタン
             Button {
-                // ちょうど5つ選ばれている前提（ボタンは count != 5 で無効化済み）
-                let chosen = collection.filter { selectedIDs.contains($0.id) }
-                guard chosen.count == maxPick else { return } // 必要に応じてガード
+                // 開始直前にも最新の My Collection から選択内容を確定する
+                let latestCollection = store.collectionFavorites
+                selectedIDs.formIntersection(latestCollection.map(\.id))
+                let chosen = latestCollection.filter { selectedIDs.contains($0.id) }
+                guard chosen.count == maxPick else { return }
                 onStart(chosen)
             } label: {
                 Text("✅ スペリングチャレンジ開始！")
@@ -70,16 +76,20 @@ struct MyCollectionSelectionView: View {
                     .frame(maxWidth: .infinity)
             }
             .buttonStyle(.borderedProminent)
-            .disabled(selectedIDs.count != maxPick)
-            .opacity(selectedIDs.count == maxPick ? 1 : 0.5)
-            .animation(.default, value: selectedIDs.count)
+            .disabled(validSelectedIDs.count != maxPick)
+            .opacity(validSelectedIDs.count == maxPick ? 1 : 0.5)
+            .animation(.default, value: validSelectedIDs.count)
             
             // キャンセル
             Button("キャンセル") { dismiss() }
                 .padding(.bottom, 8)
         }
         .padding(.horizontal)
-        .navigationTitle("💗 My Collection")        // ★ タイトル（戻るの横）       
+        .onChange(of: availableIDs, initial: true) { _, newIDs in
+            // My Collection から外れた単語は選択状態からも外す
+            selectedIDs.formIntersection(newIDs)
+        }
+        .navigationTitle("💗 My Collection")        // ★ タイトル（戻るの横）
         .navigationBarTitleDisplayMode(.inline)
         .tint(.blue)                                  // ★ 戻る矢印やリンクを青に統一
         .navigationBarBackButtonHidden(true)   // デフォルトの戻るを隠す
@@ -98,7 +108,10 @@ struct MyCollectionSelectionView: View {
     }
     
     
-    private func toggle(_ id: UUID) {
+    private func toggle(_ id: UUID, availableIDs: Set<UUID>) {
+        selectedIDs.formIntersection(availableIDs)
+        guard availableIDs.contains(id) else { return }
+
         if selectedIDs.contains(id) {
             selectedIDs.remove(id)
         } else if selectedIDs.count < maxPick {
@@ -107,4 +120,5 @@ struct MyCollectionSelectionView: View {
     }
 }
     
+
 
