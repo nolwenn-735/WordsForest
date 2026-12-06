@@ -1190,7 +1190,50 @@ final class HomeworkStore: ObservableObject {
             renamedCount += 1
         }
         
+        if migrateBundledMeaningRename(
+            word: "do",
+            pos: .others,
+            from: "助動詞/動詞　する",
+            to: "動詞 する／行う"
+        ) {
+            renamedCount += 1
+        }
         
+        if migrateBundledMeaningRename(
+            word: "does",
+            pos: .others,
+            from: "助動詞/動詞　〜する(3単現)",
+            to: "助動詞 疑問文・否定文を作る〔3単現〕"
+        ) {
+            renamedCount += 1
+        }
+        
+        if migrateBundledMeaningRename(
+            word: "did",
+            pos: .others,
+            from: "助動詞/動詞　〜した",
+            to: "動詞 した／行った"
+        ) {
+            renamedCount += 1
+        }
+        
+        if migrateBundledMeaningRename(
+            word: "oh",
+            pos: .others,
+            from: "間投詞　おおっ",
+            to: "間投詞 ああ／おお／へえ"
+        ) {
+            renamedCount += 1
+        }
+
+        if migrateBundledMeaningRename(
+            word: "hey",
+            pos: .others,
+            from: "間投詞　ねえ",
+            to: "間投詞 ねえ／やあ"
+        ) {
+            renamedCount += 1
+        }
         
         // ---------------------------------------------------------
         // 3. 「別meaningではなく言い換え」だった旧meaningを統合

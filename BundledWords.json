@@ -9413,17 +9413,42 @@
   },
   {
     "word": "do",
-    "meaning": "助動詞/動詞　する",
+    "meaning": "助動詞 疑問文・否定文を作る〔現在〕",
+    "pos": "others"
+  },
+  {
+    "word": "do",
+    "meaning": "助動詞 本当に〜する／ぜひ〜する〔強調〕",
+    "pos": "others"
+  },
+  {
+    "word": "do",
+    "meaning": "動詞 する／行う",
     "pos": "others"
   },
   {
     "word": "does",
-    "meaning": "助動詞/動詞　〜する(3単現)",
+    "meaning": "助動詞 疑問文・否定文を作る〔3単現〕",
+    "pos": "others"
+  },
+  {
+    "word": "does",
+    "meaning": "助動詞 本当に〜する〔強調・3単現〕",
     "pos": "others"
   },
   {
     "word": "did",
-    "meaning": "助動詞/動詞　〜した",
+    "meaning": "助動詞 疑問文・否定文を作る〔過去〕",
+    "pos": "others"
+  },
+  {
+    "word": "did",
+    "meaning": "助動詞 本当に〜した〔強調〕",
+    "pos": "others"
+  },
+  {
+    "word": "did",
+    "meaning": "動詞 した／行った",
     "pos": "others"
   },
   {
@@ -9613,12 +9638,17 @@
   },
   {
     "word": "oh",
-    "meaning": "間投詞　おおっ",
+    "meaning": "間投詞 ああ／おお／へえ",
     "pos": "others"
   },
   {
     "word": "hey",
-    "meaning": "間投詞　ねえ",
+    "meaning": "間投詞 ねえ／やあ",
+    "pos": "others"
+  },
+  {
+    "word": "yeah",
+    "meaning": "間投詞 うん／そう／そうだね",
     "pos": "others"
   },
   {
@@ -9847,7 +9877,6 @@
     "meaning": "形容詞/代名詞 たくさんの〔不可算名詞〕",
     "pos": "others"
   },
-  
   {
     "word": "most",
     "meaning": "形容詞/代名詞/副詞 ほとんどの/最も",
@@ -10323,7 +10352,36 @@
     "meaning": "接続詞 〜ということを除けば／ただし",
     "pos": "others"
   },
-  
+  {
+    "word": "have",
+    "meaning": "動詞 持っている／ある",
+    "pos": "others"
+  },
+  {
+    "word": "have",
+    "meaning": "助動詞 完了形を作る〔現在〕",
+    "pos": "others"
+  },
+  {
+    "word": "has",
+    "meaning": "動詞 持っている／ある〔3単現〕",
+    "pos": "others"
+  },
+  {
+    "word": "has",
+    "meaning": "助動詞 完了形を作る〔3単現〕",
+    "pos": "others"
+  },
+  {
+    "word": "had",
+    "meaning": "動詞 持っていた／あった",
+    "pos": "others"
+  },
+  {
+    "word": "had",
+    "meaning": "助動詞 完了形を作る〔過去完了〕",
+    "pos": "others"
+  },
   
   
   
