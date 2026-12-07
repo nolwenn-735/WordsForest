@@ -1235,6 +1235,17 @@ final class HomeworkStore: ObservableObject {
             renamedCount += 1
         }
         
+        if migrateBundledMeaningRename(
+            word: "include",
+            pos: .verb,
+            from: "含む",
+            to: "動詞 含む／含める"
+        ) {
+            renamedCount += 1
+        }
+        
+        
+        
         // ---------------------------------------------------------
         // 3. 「別meaningではなく言い換え」だった旧meaningを統合
         // ---------------------------------------------------------

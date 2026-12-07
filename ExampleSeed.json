@@ -11795,6 +11795,54 @@
       },
       {
         "pos": "others",
+        "word": "what",
+        "meanings": [
+          {
+            "meaning": "疑問代名詞/形容詞 何／どんな",
+            "en": "A: What do you need from the supermarket?\nB: Just some milk and bread.",
+            "ja": "A：スーパーで何が必要？\nB：牛乳とパンだけ。"
+          }
+        ],
+        "wordNote": "what は、「何」「どんなもの・こと」をたずねるときに使います。\n\nA: What do you need from the supermarket?\nB: Just some milk and bread.\n\nA：スーパーで何が必要？\nB：牛乳とパンだけ。\n\nこの文では、\n\nWhat\n→ 何を\n\ndo\n→ 疑問文を作る助動詞\n\nneed\n→ 必要とする本動詞\n\nという役割です。\n\nwhat は、単独で「何」をたずねることもできます。\n\nWhat happened?\n→ 何が起きたの？\n\nWhat do you mean?\n→ どういう意味？\n\nまた、名詞の前に置いて、\n\nWhat color do you like?\n→ 何色が好き？\n\nWhat time does the movie start?\n→ 映画は何時に始まる？\n\nのようにも使います。\n\nこの場合の what は、\n\n「何の〜」\n「どんな〜」\n\nという形で、後ろの名詞についてたずねています。\n\nwhat は、選択肢があらかじめ決まっていないときによく使います。\n\nWhat do you want to drink?\n→ 何飲みたい？\n\nのように、「何でもいいから答えて」という広い聞き方です。\n\n一方、\n\nWhich drink do you want?\n→ どの飲み物がいい？\n\nなら、いくつか候補がある中から選ぶ感じになります。\n\nwhat の中心にあるのは、「内容や正体をたずねる」という働きです。"
+      },
+      {
+        "pos": "others",
+        "word": "who",
+        "meanings": [
+          {
+            "meaning": "疑問代名詞 だれ",
+            "en": "A: Who left this umbrella by the door?\nB: I think Ethan did.",
+            "ja": "A：この傘、ドアのそばに置いたのだれ？\nB：イーサンだと思う。"
+          }
+        ],
+        "wordNote": "who は、「だれ」をたずねる疑問代名詞です。\n\nA: Who left this umbrella by the door?\nB: I think Ethan did.\n\nA：この傘、ドアのそばに置いたのだれ？\nB：イーサンだと思う。\n\nここで大切なのは、\n\nWho left this umbrella?\n\nの who 自身が、文の主語になっていることです。\n\nつまり、\n\nWho\n→ だれが\n\nleft\n→ 置いた\n\nという形です。\n\nこの場合、do / does / did は使いません。\n\nWho called you?\n→ だれがあなたに電話したの？\n\nWho broke the window?\n→ だれが窓を割ったの？\n\nのようになります。\n\n一方、\n\nWho did you call?\n→ あなたはだれに電話したの？\n\nでは、主語は you です。\n\nwho は「だれに」をたずねる側なので、\n\nWho + did + you + call?\n\nという普通の疑問文の形になります。\n\n比べると、\n\nWho called you?\n→ who が主語なので did はいらない\n\nWho did you call?\n→ you が主語なので did が必要\n\nとなります。\n\n同じ who でも、文の中で何を担当しているかを見ると分かりやすくなります。\n\nまた、who は疑問文だけでなく、人について説明を追加するときにも使われます。\n\nThose who arrive early can choose their seats.\n→ 早く来た人たちは席を選べます。\n\nこの\n\nthose who ...\n\nは、\n\n「〜する人たち」\n「〜である人たち」\n\nという意味でよく使われる形です。\n\nthose はここでは「それら」ではなく、「その人たち」「人々」という意味で使われています。\n\nwho 以下が、その人たちがどんな人なのかを説明しています。\n\nthose who arrive early\n→ 早く来る人たち\n\nthose who need help\n→ 助けが必要な人たち\n\nthose who disagree\n→ 反対する人たち\n\nのように使えます。\n\nこの who は「だれ？」と質問しているわけではなく、前の those を説明する関係代名詞です。\n\nThe people who need help ...\n\nと言うこともできますが、\n\nthose who need help ...\n\nとすると、「助けを必要としている人たち」という少しまとまった言い方になります。文章や説明でもよく見かけます。\n\nwho の中心にあるのは、「人を指す」という働きです。\n\n疑問文では「だれ？」となり、those who ... では「〜する人たち」をつなぐ役割になります。"
+      },
+      {
+        "pos": "others",
+        "word": "whose",
+        "meanings": [
+          {
+            "meaning": "疑問代名詞/形容詞 だれの",
+            "en": "A: Whose notebook is this?\nB: It’s mine. I left it on the desk.",
+            "ja": "A：これ、だれのノート？\nB：私の。机に置きっぱなしにしてた。"
+          }
+        ],
+        "wordNote": "whose は、「だれのものか」「だれに属するものか」をたずねるときに使います。\n\nA: Whose notebook is this?\nB: It’s mine. I left it on the desk.\n\nA：これ、だれのノート？\nB：私の。机に置きっぱなしにしてた。\n\nwhose は、名詞の前に置いて使うことがよくあります。\n\nWhose bag is this?\n→ これはだれのバッグ？\n\nWhose phone is ringing?\n→ だれのスマホが鳴ってるの？\n\nWhose idea was that?\n→ それはだれのアイデアだったの？\n\nこの形では、\n\nwhose + 名詞\n\nで「だれの〜」をたずねています。\n\n一方、名詞を後ろに置かず、\n\nWhose is this?\n→ これはだれの？\n\nのように、whose 単独でも使えます。\n\n答えるときは、\n\nIt’s mine.\n→ 私のです。\n\nIt’s Emma’s.\n→ エマのです。\n\nのようになります。\n\nwhose と who は似ていますが、\n\nwho\n→ だれ\n\nwhose\n→ だれの\n\nという違いがあります。\n\nWho called you?\n→ だれが電話したの？\n\nWhose phone is this?\n→ これはだれのスマホ？\n\nと比べると分かりやすくなります。\n\nwhose の中心にあるのは、「持ち主をたずねる」という働きです。"
+      },
+      {
+        "pos": "others",
+        "word": "which",
+        "meanings": [
+          {
+            "meaning": "疑問代名詞/形容詞 どちら／どの",
+            "en": "A: Which train should we take, the express or the local?\nB: The express. It gets there twenty minutes earlier.",
+            "ja": "A：快速と各駅停車、どっちの電車に乗る？\nB：快速。20分早く着くよ。"
+          }
+        ],
+        "wordNote": "which は、いくつかの候補の中から「どれ」「どちら」「どの〜」かをたずねるときに使います。\n\nA: Which train should we take, the express or the local?\nB: The express. It gets there twenty minutes earlier.\n\nA：快速と各駅停車、どっちの電車に乗る？\nB：快速。20分早く着くよ。\n\nこの例では、\n\nthe express\nthe local\n\nという候補が見えています。\n\nその中から、\n\nWhich train?\n\n→ どの電車？\n\nと選んでいます。\n\nwhich は単独でも使えます。\n\nWhich do you prefer?\n→ どっちがいい？\n\nWhich is yours?\n→ どれがあなたの？\n\nまた、名詞の前に置いて、\n\nWhich route is faster?\n→ どのルートの方が速い？\n\nWhich book did you choose?\n→ どの本を選んだ？\n\nのようにも使います。\n\nwhat と which は日本語ではどちらも「何」「どれ」などに訳されるので、混乱しやすいところです。\n\n大まかには、\n\nwhat\n→ 選択肢を特に限定せず、広くたずねる\n\nwhich\n→ いくつか候補があり、その中から選ぶ\n\nと考えると分かりやすくなります。\n\nWhat do you want to eat?\n→ 何食べたい？\n\nWhich do you want, pasta or curry?\n→ パスタとカレー、どっちがいい？\n\nという違いです。\n\nただし実際の会話では、候補の範囲が文脈から分かっている場合など、what と which の境界が必ずしも機械的に決まるわけではありません。\n\nまずは、\n\nwhich = 候補の中から選ぶ\n\nという中心イメージを持っておくと使いやすくなります。"
+      },
+      {
+        "pos": "others",
         "word": "when",
         "meanings": [
           {
@@ -11814,6 +11862,78 @@
           }
         ],
         "wordNote": "when は、「ある時点や出来事がいつなのか」を示したり、その時点を別の出来事と結びつけたりする語です。\n\n疑問副詞として使うと、\n\nいつ\n\nと時を尋ねます。\n\nA: When does the last ferry leave?\nB: At nine, so we still have plenty of time.\n\nA：最終フェリー何時に出る？\nB：9時。だからまだ十分時間あるよ。\n\nこの when は、「出発する時刻はいつか」を尋ねています。\n\nWhen did you arrive?\n→ いつ着きましたか。\n\nWhen are you leaving?\n→ いつ出発するの？\n\nのようにも使います。\n\n接続詞として使うと、後ろに主語と動詞を続けて、\n\n〜するとき\n〜したら\n\nという意味を表します。\n\nA: What should I do when I get to the hotel?\nB: Text me. I’ll meet you in the lobby.\n\nA：ホテル着いたらどうすればいい？\nB：メッセージして。ロビーまで行くよ。\n\nwhen I get to the hotel は、「ホテルに着く」という出来事を時の目印にしています。\n\n未来のことを表していても、時間を表す when の後ろでは通常、will ではなく現在形を使います。\n\nCall me when you arrive.\n→ 着いたら電話して。\n\nとなり、\n\nwhen you will arrive\n\nとは通常しません。\n\nまた、when は関係副詞として、前にある「時」を表す名詞を詳しく説明することがあります。\n\nA: Do you remember the day when we got completely lost in Kyoto?\nB: Of course. We walked twice as far as we needed to.\n\nA：京都で完全に道に迷った日のこと覚えてる？\nB：もちろん。必要な距離の倍くらい歩いたよね。\n\nthe day when we got completely lost\n→ 私たちが完全に道に迷った日\n\nでは、when 以下が the day を詳しく説明しています。\n\n疑問副詞の when\n→ 「いつ？」と尋ねる\n\n接続詞の when\n→ 出来事と出来事を「その時」で結ぶ\n\n関係副詞の when\n→ すでに出ている「時」を詳しく説明する\n\nと考えると区別しやすくなります。\n\nwhen の中心にあるのは、「ある出来事を時間の一点に置く」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "whom",
+        "meanings": [
+          {
+            "meaning": "疑問代名詞 だれを／だれに",
+            "en": "A: To whom should I send the application?\nB: Send it to Ms. Carter in the admissions office.",
+            "ja": "A：申込書はだれに送ればいいですか？\nB：入学担当のカーターさんに送ってください。"
+          }
+        ],
+        "wordNote": "whom は、「だれを」「だれに」のように、人を目的語としてたずねるときに使う疑問代名詞です。\n\nA: To whom should I send the application?\nB: Send it to Ms. Carter in the admissions office.\n\nA：申込書はだれに送ればいいですか？\nB：入学担当のカーターさんに送ってください。\n\nこの文では、\n\nto whom\n\nで、\n\n「だれに」\n\nを表しています。\n\n一見すると少し堅そうに見えますが、構造はとても単純です。\n\nto\n→ 〜に\n\nwhom\n→ だれを／だれに\n\nなので、\n\nTo whom should I send this?\n→ これはだれに送ればいいですか？\n\nとなります。\n\nwhom は、who の目的格にあたる形です。\n\nまず、\n\nWho called you?\n→ だれがあなたに電話したの？\n\nでは、who が電話をした人、つまり文の主語です。\n\n一方、\n\nWhom did you call?\n→ あなたはだれに電話したの？\n\nでは、電話をしたのは you で、whom は電話の相手です。\n\nつまり、\n\nWho called you?\n→ who = だれが\n\nWhom did you call?\n→ whom = だれを／だれに\n\nという違いがあります。\n\nただし、現在の日常会話では、目的語であっても whom の代わりに who を使うことが非常によくあります。\n\nWho did you call?\n→ だれに電話したの？\n\nWho did you invite?\n→ だれを招待したの？\n\nのような言い方は、ごく普通です。\n\nそのため、\n\nwho = 必ず「だれが」\n\nとだけ覚えていると、\n\nWho did you invite?\n\nを見たときに、\n\n「who なのに、どうして『だれを』になるの？」\n\nと混乱しやすくなります。\n\nここでは形よりも、文の中での役割を見ることが大切です。\n\nWho called you?\n\nでは who 自身が主語ですが、\n\nWho did you call?\n\nでは主語は you です。\n\nwho は call の相手、つまり目的語になっています。\n\n日常会話では、この目的語の who が whom の代わりをすることが多いと考えると分かりやすくなります。\n\nでは whom はもう使われないのかというと、そうではありません。\n\nwhom は、文章や改まった場面で今でも使われます。\n\n特に、\n\nto whom\nfor whom\nwith whom\nfrom whom\n\nのように、前置詞を前に置く形では whom がよく使われます。\n\nTo whom did you speak?\n→ だれと話しましたか？\n\nFor whom is this package?\n→ この荷物はだれ宛てですか？\n\nWith whom did she travel?\n→ 彼女はだれと旅行しましたか？\n\nFrom whom did you receive the message?\n→ だれからそのメッセージを受け取りましたか？\n\nこれらは見た目が少し改まっていますが、\n\nto whom\n→ だれに\n\nfor whom\n→ だれのために\n\nwith whom\n→ だれと\n\nfrom whom\n→ だれから\n\nと前置詞の意味をそのまま足して考えれば、構造はむしろ分かりやすい形です。\n\n日常会話では、\n\nWho did you speak to?\nWho is this package for?\nWho did she travel with?\nWho did you receive the message from?\n\nのように、who を使って前置詞を後ろに置く形がよく使われます。\n\n比べると、\n\nTo whom did you speak?\n→ 改まった形\n\nWho did you speak to?\n→ 日常会話で自然な形\n\nとなります。\n\n意味はほぼ同じですが、言い方の雰囲気が違います。\n\nwhom を見るときは、\n\n「難しい別の疑問詞」\n\nと考えるより、\n\n「人を目的語として表す who の形」\n\nと考えると分かりやすくなります。\n\nそして、日常会話ではその仕事を who が代わりにすることが多い、と覚えておくと混乱しにくくなります。\n\nwhom の中心にあるのは、「動作や前置詞の相手になる人を指す」という働きです。"
+      },
+      {
+        "pos": "others",
+        "word": "where",
+        "meanings": [
+          {
+            "meaning": "疑問副詞 どこで／どこへ",
+            "en": "A: Where did you leave the museum tickets?\nB: They’re in the side pocket of my backpack.",
+            "ja": "A：博物館のチケット、どこに置いた？\nB：リュックの横ポケットに入ってるよ。"
+          }
+        ],
+        "wordNote": "where は、「どこで」「どこへ」のように、場所をたずねる疑問副詞です。\n\nA: Where did you leave the museum tickets?\nB: They’re in the side pocket of my backpack.\n\nA：博物館のチケット、どこに置いた？\nB：リュックの横ポケットに入ってるよ。\n\nこの文では、\n\nwhere\n→ どこに\n\ndid\n→ 過去の疑問文を作る助動詞\n\nyou\n→ 主語\n\nleave\n→ 置く、残す\n\nという役割です。\n\ndid が過去を担当しているので、\n\nWhere did you left ...?\n\nではなく、\n\nWhere did you leave ...?\n\nとなります。\n\nwhere は、\n\nWhere do you live?\n→ どこに住んでるの？\n\nWhere does this bus stop?\n→ このバスはどこに停まるの？\n\nWhere are you going?\n→ どこへ行くの？\n\nのように、場所や行き先をたずねるときに幅広く使います。\n\nまた、where は疑問文だけでなく、場所を表す名詞を詳しく説明するときにも使われます。\n\nThis is the town where I grew up.\n→ ここは私が育った町です。\n\nthe town where I grew up\n\nでは、\n\nthe town\n→ 町\n\nwhere I grew up\n→ 私が育った\n\nという関係で、where 以下が「どんな町なのか」を説明しています。\n\nこの where は「どこ？」と質問しているのではなく、前にある場所と後ろの内容をつなぐ関係副詞です。\n\nThe café where we met has closed.\n→ 私たちが会ったカフェは閉店しました。\n\nDo you remember the place where we parked?\n→ 車を停めた場所覚えてる？\n\nのようにも使います。\n\n疑問副詞の where\n→ 「どこ？」と場所をたずねる\n\n関係副詞の where\n→ すでに出ている場所を詳しく説明する\n\nと考えると分かりやすくなります。\n\nwhere の中心にあるのは、「場所を指し示す」という働きです。"
+      },
+      {
+        "pos": "others",
+        "word": "why",
+        "meanings": [
+          {
+            "meaning": "疑問副詞 なぜ／どうして",
+            "en": "A: Why did the meeting end so early?\nB: The manager had to leave for the airport.",
+            "ja": "A：どうして会議そんなに早く終わったの？\nB：マネージャーが空港へ行かなきゃならなかったんだ。"
+          }
+        ],
+        "wordNote": "why は、「なぜ」「どうして」と理由をたずねる疑問副詞です。\n\nA: Why did the meeting end so early?\nB: The manager had to leave for the airport.\n\nA：どうして会議そんなに早く終わったの？\nB：マネージャーが空港へ行かなきゃならなかったんだ。\n\nwhy は、\n\nWhy are you laughing?\n→ どうして笑ってるの？\n\nWhy did she cancel the trip?\n→ どうして彼女は旅行をキャンセルしたの？\n\nWhy does this happen?\n→ どうしてこうなるの？\n\nのように、出来事の理由をたずねます。\n\nwhy で聞かれたからといって、答えを必ず because で始める必要はありません。\n\nWhy are you leaving early?\n→ どうして早く帰るの？\n\nI have an appointment.\n→ 予定があるんだ。\n\nのように、理由そのものを答えれば自然です。\n\nもちろん、\n\nBecause I have an appointment.\n→ 予定があるから。\n\nと答えることもできます。\n\nまた、\n\nthe reason why ...\n\nという形もよく使います。\n\nThat’s the reason why I called you.\n→ それが私があなたに電話した理由です。\n\nthe reason why I called you\n\nでは、why 以下が reason の内容を説明しています。\n\nこの why は「なぜ？」と質問しているわけではなく、\n\n「〜する理由」\n\nという形で前の reason と後ろの内容をつないでいます。\n\nさらに、会話では、\n\nWhy don’t we take a break?\n→ ちょっと休まない？\n\nWhy don’t you ask her?\n→ 彼女に聞いてみたら？\n\nのような形もよく使います。\n\nこれは文字どおり「なぜ〜しないの？」と理由を問いただしているとは限らず、\n\n〜しない？\n〜したらどう？\n\nという提案になることがあります。\n\nwhy の中心にあるのは、「理由を指す」という働きです。\n\n疑問文では理由をたずね、the reason why ... ではその理由の内容を説明します。"
+      },
+      {
+        "pos": "others",
+        "word": "how",
+        "meanings": [
+          {
+            "meaning": "疑問副詞 どのように／どうやって",
+            "en": "A: How did you get the stain out of your shirt?\nB: I soaked it in cold water first.",
+            "ja": "A：シャツの染み、どうやって落としたの？\nB：最初に冷たい水につけておいたよ。"
+          }
+        ],
+        "wordNote": "how は、「どのように」「どうやって」と、方法や状態、程度をたずねる疑問副詞です。\n\nA: How did you get the stain out of your shirt?\nB: I soaked it in cold water first.\n\nA：シャツの染み、どうやって落としたの？\nB：最初に冷たい水につけておいたよ。\n\nこの how は、\n\n「どんな方法で？」\n\nをたずねています。\n\nHow did you fix it?\n→ どうやって直したの？\n\nHow do I get to the station?\n→ 駅にはどうやって行けばいい？\n\nHow does this machine work?\n→ この機械はどういう仕組みで動くの？\n\nのように使います。\n\nただし、how は「方法」だけをたずねる語ではありません。\n\nHow are you?\n→ 元気？／調子どう？\n\nでは、相手の状態をたずねています。\n\nさらに how は、形容詞や副詞と組み合わせて、「どのくらい」をたずねることができます。\n\nHow old are you?\n→ 何歳ですか？\n\nHow long does it take?\n→ どのくらい時間がかかりますか？\n\nHow far is the station?\n→ 駅までどのくらい遠いですか？\n\nHow often do you exercise?\n→ どのくらいの頻度で運動しますか？\n\nHow much is this?\n→ これはいくらですか？\n\nHow many people came?\n→ 何人来ましたか？\n\nこの形では、\n\nhow + 形容詞・副詞\n\nで、\n\n「どのくらい〜？」\n\nという程度や量をたずねています。\n\n特に、\n\nhow much\n→ どのくらいの量／いくら\n\nhow many\n→ いくつ／何人\n\nはよく使います。\n\nmuch は主に数えられないもの、many は数えられるものと組み合わせます。\n\nHow much water do we need?\n→ 水はどのくらい必要？\n\nHow many bottles do we need?\n→ ボトルは何本必要？\n\nという違いです。\n\nhow は日本語にすると、\n\nどう\nどうやって\nどのくらい\nどんな状態で\n\nなど、場面によって訳し方が変わります。\n\nそのため、「how = どうやって」と一つだけで覚えるより、\n\n「方法・状態・程度をたずねる語」\n\nと考えると使いやすくなります。\n\nhow の中心にあるのは、「どんな具合・程度・方法なのか」をたずねるという感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "beneath",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の下に／〜より下に",
+            "en": "A: Did you find your earring?\nB: Yeah, it was beneath the bench by the entrance.",
+            "ja": "A：イヤリング見つかった？\nB：うん、入口のそばのベンチの下にあったよ。"
+          }
+        ],
+        "wordNote": "beneath は、「〜の下に」「〜より下に」を表す前置詞です。\n\nA: Did you find your earring?\nB: Yeah, it was beneath the bench by the entrance.\n\nA：イヤリング見つかった？\nB：うん、入口のそばのベンチの下にあったよ。\n\nbeneath は、位置が何かより低いところにあることを表します。\n\nThe box was beneath the table.\n→ 箱はテーブルの下にありました。\n\nClouds drifted beneath the plane.\n→ 雲が飛行機の下を流れていました。\n\nのように使います。\n\n意味は under によく似ています。\n\n日常会話では、\n\nunder the table\n→ テーブルの下に\n\nのように under の方が広く普通に使われます。\n\nbeneath は under よりやや文章的で、描写的な響きを持つことがあります。\n\nそのため、\n\nbeneath the surface\n→ 表面の下に\n\nという表現もよく使われます。\n\nThere was a layer of ice beneath the snow.\n→ 雪の下に氷の層がありました。\n\nまた、beneath は物理的な位置だけでなく、比喩的にも使われます。\n\nBeneath his calm expression, he was nervous.\n→ 落ち着いた表情の裏では、彼は緊張していました。\n\nここでは、実際に何かが上下に置かれているわけではありません。\n\n外から見えるもののさらに下に、別の状態や性質が隠れているという感覚です。\n\nさらに、\n\nThat kind of behavior is beneath you.\n→ そんな振る舞いはあなたらしくない。／あなたがするようなことではありません。\n\nのように、「人の品位や立場より下である」という比喩的な使い方もあります。\n\nまずは、\n\nunder\n→ 日常的で幅広い「〜の下」\n\nbeneath\n→ 少し文章的で、物理的にも比喩的にも「さらに下」\n\nくらいの感覚を持っておくと分かりやすくなります。\n\nbeneath の中心にあるのは、「何かより低い位置・層にある」という感覚です。"
+      },
+      {
+        "pos": "others",
+        "word": "upon",
+        "meanings": [
+          {
+            "meaning": "前置詞 〜の上に／〜するとすぐに",
+            "en": "A: What happened when you arrived at the hotel?\nB: Upon arrival, we found a note waiting for us at the front desk.",
+            "ja": "A：ホテルに着いたらどうなった？\nB：到着すると、フロントに私たち宛てのメモが置いてあるのを見つけたよ。"
+          }
+        ],
+        "wordNote": "upon は、「〜の上に」を表す前置詞で、on に近い意味を持ちます。\n\nただし、upon は on より文章的・改まった表現で使われることが多く、時間や出来事を表す表現にもよく現れます。\n\nA: What happened when you arrived at the hotel?\nB: Upon arrival, we found a note waiting for us at the front desk.\n\nA：ホテルに着いたらどうなった？\nB：到着すると、フロントに私たち宛てのメモが置いてあるのを見つけたよ。\n\nここでの\n\nupon arrival\n\nは、\n\n到着時に\n到着すると\n\nという意味です。\n\nupon + 名詞\n\nで、ある出来事が起こった時点を表すことがあります。\n\nUpon arrival, please check in at the front desk.\n→ 到着したら、フロントで受付をしてください。\n\nUpon request, we can provide a printed copy.\n→ ご希望があれば、印刷したものをご用意できます。\n\nのように使います。\n\nまた、\n\nupon + -ing\n\nの形でも使えます。\n\nUpon hearing the news, she called her family.\n→ その知らせを聞くと、彼女は家族に電話しました。\n\nUpon opening the box, I noticed a small crack.\n→ 箱を開けると、小さなひびに気づきました。\n\nこの upon は、\n\n〜すると\n〜したとき\n\nという意味で、ある出来事をきっかけに次のことが起こる関係を表しています。\n\n文脈によっては「〜するとすぐに」というニュアンスになることもあります。\n\nupon には、on と同じように物理的な「〜の上に」という使い方もあります。\n\nThe book lay upon the table.\n→ 本はテーブルの上に置かれていました。\n\nただし、現代の日常会話なら、\n\nThe book was on the table.\n\nの方が普通です。\n\nupon は、文章や少し改まった表現で見かけることが多い語です。\n\nそして、とても有名な形が、\n\nOnce upon a time ...\n\nです。\n\nこれは物語の冒頭で使われる、\n\n昔々……\n\nという決まり文句です。\n\nこの表現で upon を見たことがある人は多くても、upon 単独の意味を意識したことはないかもしれません。\n\nupon を見るときは、\n\non に近い「〜の上に」\n\nだけでなく、\n\nupon arrival\n→ 到着すると\n\nupon hearing ...\n→ 〜を聞くと\n\nのように、\n\n「ある出来事が起きた時点で」\n\nという使い方も重要です。\n\nupon の中心にあるのは、「何かに接して、その時点・位置を基準にする」という感覚です。"
       },
       {
         "pos": "others",
@@ -16361,6 +16481,7 @@
         ],
         "wordNote": "cook の中心には、「食べ物に熱を加えて、食べられる状態にする」という感覚があります。\n\n人が料理をするときは、\n\ncook\n→ 料理する\n\nという意味になります。\n\nI cook every day.\n→ 毎日料理します。\n\nAre you cooking tonight?\n→ 今夜料理するの？\n\n何を料理するかを表すこともできます。\n\ncook dinner\n→ 夕食を作る\n\ncook chicken\n→ 鶏肉を調理する\n\ncook rice\n→ ご飯を炊く\n\ncook は、食べ物そのものが加熱されている場合にも使えます。\n\nThe chicken is cooking.\n→ 鶏肉に火が通っているところです。\n\nThe rice is still cooking.\n→ ご飯はまだ炊いている途中です。\n\nここでは、鶏肉やご飯が料理をしているわけではありません。\n\n食べ物が、\n\n加熱される\n→ 火が通る\n→ 食べられる状態へ変化する\n\nという意味で cook が使われています。\n\n違いを並べると分かりやすくなります。\n\nI’m cooking the chicken.\n→ 私が鶏肉を調理しています。\n\nThe chicken is cooking.\n→ 鶏肉に火が通っているところです。\n\n最初は他動詞、後ろは自動詞です。\n\nA: Is the chicken ready yet?\nB: Not quite. It needs to cook for another five minutes.\n\nA：鶏肉、もうできた？\nB：まだ。あと5分くらい火を通さないと。\n\nmake と cook の違いもあります。\n\nmake dinner\n→ 夕食を作る\n\ncook dinner\n→ 加熱調理を含めて夕食を作る\n\nmake は「作る」という広い意味ですが、cook は特に「熱を使った調理」が中心です。\n\nそのため、\n\nmake a sandwich\n\nは自然ですが、加熱しないサンドイッチなら通常、\n\ncook a sandwich\n\nとは言いません。\n\ncook の中心にあるのは、\n\n「熱を加えて、食べ物を食べられる状態へ変える」\n\nという感覚です。"
       },
+      
       {
         "pos": "verb",
         "word": "heat",
@@ -16525,8 +16646,208 @@
           }
         ],
         "wordNote": "discuss は、「ある話題について、考えや情報を出し合って話す」という感覚を表します。\n\n基本は、\n\ndiscuss something\n→ ～について話し合う／議論する\n\nという形です。\n\ndiscuss the problem\n→ 問題について話し合う\n\ndiscuss the plan\n→ 計画について話し合う\n\ndiscuss the options\n→ 選択肢を検討する\n\nA: Have you talked to Ken about the schedule?\nB: Not yet. We’re going to discuss it tomorrow.\n\nA：スケジュールのこと、ケンと話した？\nB：まだ。明日話し合う予定だよ。\n\nここで大切なのは、discuss 自体に「～について話す」という意味が含まれていることです。\n\nそのため、\n\ndiscuss the problem\n→ 問題について話し合う\n\nと言い、\n\ndiscuss about the problem\n\nとは通常言いません。\n\n一方、\n\ntalk about the problem\n→ 問題について話す\n\nでは about が必要です。\n\n並べると違いがよく見えます。\n\ndiscuss the problem\n→ 問題について話し合う\n\ntalk about the problem\n→ 問題について話す\n\ndiscuss は、単に会話するというより、\n\n意見を出す\n→ 内容を検討する\n→ 判断や結論へ近づく\n\nという感覚を持つことがあります。\n\nそのため、仕事では、\n\ndiscuss the options\n→ 選択肢を検討する\n\ndiscuss the proposal\n→ 提案について検討する\n\ndiscuss what to do next\n→ 次に何をするか話し合う\n\nのようによく使われます。\n\nA: Have you decided which plan to use?\nB: Not yet. We’re still discussing the options.\n\nA：どの案にするか決まった？\nB：まだ。今いくつかの案を検討してるところ。\n\ndiscuss の中心にあるのは、\n\n「ある話題を取り上げ、考えや情報を出し合いながら検討する」\n\nという感覚です。"
-      }
-     
+      },
+      {
+        "pos": "verb",
+        "word": "exist",
+        "meanings": [
+          {
+            "meaning": "動詞 存在する／実在する",
+            "en": "A: Do any wild horses still exist on the island?\nB: Yes, a small population still lives there.",
+            "ja": "A：その島には今でも野生の馬がいるの？\nB：うん、今も少数が暮らしているよ。"
+          }
+        ],
+        "wordNote": "exist は、「人・物・生き物・考え方などが、実際に存在している」ことを表します。\n\nA: Do any wild horses still exist on the island?\nB: Yes, a small population still lives there.\n\nA：その島には今でも野生の馬がいるの？\nB：うん、今も少数が暮らしているよ。\n\nこの exist は、\n\n「今もその野生馬が存在しているのか」\n\nという、存在そのものに焦点を当てています。\n\nexist と live は、どちらも日本語では「いる」と訳せることがありますが、見ているところが違います。\n\nWild horses still exist on the island.\n→ その島には今でも野生馬が存在しています。\n\nWild horses live on the island.\n→ 野生馬がその島で暮らしています。\n\nlive は「そこで生きる・暮らす」という生活や生存に目が向いています。\n\n一方、exist は、\n\n「そもそもそれがあるのか、ないのか」\n\nという存在に目が向いています。\n\nそのため exist は、生き物だけでなくさまざまなものに使えます。\n\nDoes this rule still exist?\n→ この規則はまだ存在しますか？\n\nSuch problems still exist.\n→ そのような問題は今も存在します。\n\nNo simple solution exists.\n→ 簡単な解決策は存在しません。\n\nのように、制度・問題・方法・考え方などにも使えます。\n\nまた、\n\nThere is ...\n\nと exist は似た内容を表すことがあります。\n\nThere is a solution.\n→ 解決策があります。\n\nA solution exists.\n→ 解決策は存在します。\n\n日常会話では There is ... の方が自然な場面も多いですが、exist は「存在する」という点をはっきり意識して述べたいときに使われます。\n\nexist は基本的に、\n\nexist + 目的語\n\nという形にはしません。\n\n何かを「存在させる」というより、\n\n何かが存在する\n\nという動詞だからです。\n\nexist の中心にあるのは、「それが実際にある」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "remain",
+        "meanings": [
+          {
+            "meaning": "動詞 残る／〜のままでいる",
+            "en": "A: Is the old theater still open?\nB: Yes, and most of the original interior remains.",
+            "ja": "A：あの古い劇場、まだ開いてる？\nB：うん、内装もほとんど昔のまま残ってるよ。"
+          }
+        ],
+        "wordNote": "remain は、「何かがなくならずに残る」「状態が変わらず、そのままでいる」ことを表します。\n\nA: Is the old theater still open?\nB: Yes, and most of the original interior remains.\n\nA：あの古い劇場、まだ開いてる？\nB：うん、内装もほとんど昔のまま残ってるよ。\n\nこの remain は、\n\n時間がたっても、元の内装の多くが失われずに残っている\n\nという意味です。\n\nremain にはまず、\n\n残る\n\nという使い方があります。\n\nOnly three tickets remain.\n→ チケットはあと3枚だけ残っています。\n\nVery little evidence remains.\n→ 証拠はほとんど残っていません。\n\nSome questions remain.\n→ いくつか疑問が残っています。\n\nのように使います。\n\nしかし remain の大切な使い方は、それだけではありません。\n\nremain + 形容詞\n\nで、\n\n「〜の状態のままでいる」\n\nという意味になります。\n\nPlease remain calm.\n→ 落ち着いたままでいてください。\n\nThe door remained closed.\n→ ドアは閉まったままでした。\n\nShe remained silent.\n→ 彼女は黙ったままでした。\n\nここでは、何かが物として「残っている」のではなく、\n\n状態が変わらず続いている\n\nという感覚です。\n\n名詞が後ろに来ることもあります。\n\nThe cause remains a mystery.\n→ 原因はいまだに謎のままです。\n\nHe remained a close friend for many years.\n→ 彼は長年、親しい友人であり続けました。\n\nremain は stay に近いこともあります。\n\nStay calm.\n→ 落ち着いていて。\n\nRemain calm.\n→ 落ち着いた状態を保ってください。\n\nどちらも使えますが、remain は stay より文章や案内、説明などで使われることが多く、「状態が変わらない」という点が少し強く感じられます。\n\nremain の中心にあるのは、\n\n「時間が進んでも、消えず・変わらず、そこにある」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "appear",
+        "meanings": [
+          {
+            "meaning": "動詞 現れる／〜のように見える",
+            "en": "A: Did the missing file ever appear?\nB: Yeah, it suddenly appeared in the shared folder this morning.",
+            "ja": "A：なくなってたファイル、結局出てきた？\nB：うん、今朝突然共有フォルダに現れたよ。"
+          }
+        ],
+        "wordNote": "appear は、「見えなかったものが姿を現す」「見たところ〜のようである」という二つの使い方をよくします。\n\nA: Did the missing file ever appear?\nB: Yeah, it suddenly appeared in the shared folder this morning.\n\nA：なくなってたファイル、結局出てきた？\nB：うん、今朝突然共有フォルダに現れたよ。\n\nこの appear は、\n\nそれまで見当たらなかったものが、見えるところに現れる\n\nという意味です。\n\nA rainbow appeared over the hills.\n→ 丘の上に虹が現れました。\n\nA message suddenly appeared on the screen.\n→ 画面に突然メッセージが表示されました。\n\nShe appeared at the doorway.\n→ 彼女が戸口に姿を現しました。\n\nのように使います。\n\n一方、appear には、\n\n「〜のように見える」\n\nという使い方もあります。\n\nShe appears tired.\n→ 彼女は疲れているように見えます。\n\nThe problem appears simple.\n→ その問題は簡単そうに見えます。\n\nHe appears to know the answer.\n→ 彼は答えを知っているようです。\n\n最初の「現れる」と、こちらの「〜のように見える」は、日本語ではかなり違って見えます。\n\nしかし共通しているのは、\n\n「外から見えるところに、ある姿・状態が現れる」\n\nという感覚です。\n\nA rainbow appeared.\n→ 虹が姿を現した\n\nShe appears tired.\n→ 疲れている姿に見える\n\nと考えると、二つの意味がつながります。\n\n「〜のように見える」という意味では seem もよく使われます。\n\nShe seems tired.\nShe appears tired.\n\nはどちらも「疲れているようだ」という意味になります。\n\nappear は、見た様子や観察できる情報からそう見える、という響きを持つことがあります。\n\nまた、\n\nappear to + 動詞\n\nの形もよく使います。\n\nThe train appears to be delayed.\n→ 電車は遅れているようです。\n\nThey appear to have changed the schedule.\n→ 彼らは予定を変更したようです。\n\nappear の中心にあるのは、「何かが見える形で現れる」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "include",
+        "meanings": [
+          {
+            "meaning": "動詞 含む／含める",
+            "en": "A: Does the tour price include lunch?\nB: Yes, lunch and museum admission are both included.",
+            "ja": "A：ツアー料金に昼食も含まれてる？\nB：うん、昼食と博物館の入場料、両方含まれてるよ。"
+          }
+        ],
+        "wordNote": "include は、「全体の中に、一つの要素・人・物などを含む」ことを表します。\n\nA: Does the tour price include lunch?\nB: Yes, lunch and museum admission are both included.\n\nA：ツアー料金に昼食も含まれてる？\nB：うん、昼食と博物館の入場料、両方含まれてるよ。\n\nこの会話では、\n\nツアー料金という全体の中に、\n\n昼食\n博物館の入場料\n\nが構成要素として入っています。\n\ninclude は、\n\nA includes B.\n\n→ A は B を含む\n\nという形でよく使います。\n\nThe price includes breakfast.\n→ 料金には朝食が含まれています。\n\nThe course includes five practical lessons.\n→ そのコースには5回の実習が含まれています。\n\nThe group includes students from six countries.\n→ そのグループには6か国の学生が含まれています。\n\n「全体の中には、こういうものも入っています」と、一部を取り出して示す感覚があります。\n\n受け身の形もよく使います。\n\nBreakfast is included.\n→ 朝食は料金に含まれています。\n\nTax is included in the price.\n→ 税金は価格に含まれています。\n\nまた、\n\nincluding ...\n\nという形も非常によく見かけます。\n\nSeveral people, including Daniel, joined the project.\n→ ダニエルを含む数人がそのプロジェクトに参加しました。\n\nThe museum is open every day, including holidays.\n→ その博物館は祝日を含め毎日開いています。\n\ninclude は contain とどちらも「含む」と訳されますが、中心の見方が違います。\n\nThe price includes breakfast.\n→ 料金という全体の一部に朝食が入っている\n\nThe bottle contains water.\n→ ボトルの中身として水が入っている\n\ninclude は、\n\n「全体を構成するものの一つとして含む」\n\nという感覚が中心です。\n\nそのため、「含まれているものをいくつか挙げる」ときにも使いやすい動詞です。\n\ninclude の中心にあるのは、「全体の仲間・構成要素の中に入れる」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "contain",
+        "meanings": [
+          {
+            "meaning": "動詞 含む／中に入っている",
+            "en": "A: Does this soup contain peanuts?\nB: Yes, it contains a small amount of peanut oil.",
+            "ja": "A：このスープ、ピーナッツ入ってる？\nB：うん、少量のピーナッツオイルが入ってるよ。"
+          }
+        ],
+        "wordNote": "contain は、「物・容器・文章などの中に、何かが中身として入っている」ことを表します。\n\nA: Does this soup contain peanuts?\nB: Yes, it contains a small amount of peanut oil.\n\nA：このスープ、ピーナッツ入ってる？\nB：うん、少量のピーナッツオイルが入ってるよ。\n\nこの contain は、\n\nスープの中身としてピーナッツ由来のものが入っている\n\nという意味です。\n\ncontain は、容器の中身についてよく使います。\n\nThis bottle contains one liter of water.\n→ このボトルには1リットルの水が入っています。\n\nThe box contains old photographs.\n→ 箱には古い写真が入っています。\n\nThe medicine contains alcohol.\n→ その薬にはアルコールが含まれています。\n\n食品や製品の成分についてもよく使われます。\n\nDoes this product contain nuts?\n→ この製品にはナッツが含まれていますか？\n\nThis drink contains no added sugar.\n→ この飲み物には砂糖が添加されていません。\n\nさらに、contain は物理的な容器だけに使うわけではありません。\n\nThe report contains useful information.\n→ その報告書には役立つ情報が含まれています。\n\nThe email contained several important details.\n→ そのメールにはいくつか重要な情報が含まれていました。\n\nこの場合、報告書やメールを一種の「中身を持つもの」として見ています。\n\ninclude との違いは重要です。\n\nThe package includes a charger.\n→ セットの構成品として充電器が含まれている\n\nThe package contains a charger.\n→ 箱・荷物の中に充電器が入っている\n\n同じ物についてどちらも使える場面がありますが、見ている方向が違います。\n\ninclude\n→ 全体を構成する一部として見る\n\ncontain\n→ 中に入っている内容として見る\n\nという違いです。\n\nたとえば、\n\nThe ticket includes admission to the museum.\n→ チケットには博物館の入場料も含まれています。\n\nとは言えますが、入場料がチケットの「中身」として物理的に入っているわけではないので、ここでは include が自然です。\n\n一方、\n\nThe bottle contains juice.\n→ ボトルにはジュースが入っています。\n\nでは、ジュースをボトルの中身として見ているので contain が自然です。\n\ncontain の中心にあるのは、「あるものの内側に、中身として収めている」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "fail",
+        "meanings": [
+          {
+            "meaning": "動詞 失敗する／〜できない",
+            "en": "A: Did the printer work after you restarted it?\nB: No, it failed to connect to the network again.",
+            "ja": "A：再起動したあと、プリンター動いた？\nB：ううん、またネットワークに接続できなかった。"
+          }
+        ],
+        "wordNote": "fail は、「うまくいかない」「目的を達成できない」という意味を表します。\n\nA: Did the printer work after you restarted it?\nB: No, it failed to connect to the network again.\n\nA：再起動したあと、プリンター動いた？\nB：ううん、またネットワークに接続できなかった。\n\nこの例では、\n\nfail to connect\n\nで、\n\n「接続しようとしたが、できなかった」\n\nという意味になっています。\n\nfail は単独で、\n\n失敗する\nうまくいかない\n\nという意味でも使えます。\n\nThe plan failed.\n→ その計画は失敗しました。\n\nThe experiment failed.\n→ その実験はうまくいきませんでした。\n\nしかし、非常によく使われるのが、\n\nfail to + 動詞\n\nです。\n\nこれは、\n\n〜できない\n〜しそこなう\n〜しない\n\nという意味になります。\n\nHe failed to notice the mistake.\n→ 彼はその間違いに気づきませんでした。\n\nThe engine failed to start.\n→ エンジンは始動しませんでした。\n\nShe failed to answer the question.\n→ 彼女はその質問に答えられませんでした。\n\nここで大切なのは、fail to do が必ずしも「一生懸命やったけれど失敗した」という強い意味になるとは限らないことです。\n\nHe failed to reply.\n\nなら、\n\n返信しようとして失敗した\n\nというより、\n\n「結果として返信しなかった」\n\nという意味になることもあります。\n\nまた、試験などでは、\n\nfail an exam\n→ 試験に落ちる\n\nという使い方もあります。\n\nI failed the driving test.\n→ 運転免許の試験に落ちました。\n\n反対は、\n\npass the test\n→ 試験に受かる\n\nです。\n\nfail の中心にあるのは、\n\n「期待された結果・必要な結果に届かない」\n\nという感覚です。\n\n計画が失敗する場合でも、機械が動かない場合でも、人が何かをできなかった場合でも、この感覚が共通しています。"
+      },
+      {
+        "pos": "verb",
+        "word": "succeed",
+        "meanings": [
+          {
+            "meaning": "動詞 成功する／うまくいく",
+            "en": "A: Did you manage to remove the old password?\nB: Yeah, I finally succeeded in resetting the account.",
+            "ja": "A：古いパスワード、消せた？\nB：うん、やっとアカウントのリセットに成功したよ。"
+          }
+        ],
+        "wordNote": "succeed は、「しようとしたことがうまくいく」「成功する」という意味を表します。\n\nA: Did you manage to remove the old password?\nB: Yeah, I finally succeeded in resetting the account.\n\nA：古いパスワード、消せた？\nB：うん、やっとアカウントのリセットに成功したよ。\n\nsucceed は単独でも使えます。\n\nThe project succeeded.\n→ そのプロジェクトは成功しました。\n\nI hope you succeed.\n→ 成功するといいね。\n\nしかし、「何をすることに成功したのか」を続ける場合は、\n\nsucceed in + 名詞・動名詞\n\nという形をよく使います。\n\nShe succeeded in finding the missing document.\n→ 彼女はなくなっていた書類を見つけることに成功しました。\n\nWe succeeded in reducing the cost.\n→ 私たちは費用を減らすことに成功しました。\n\nつまり、\n\nsucceed in doing\n\n→ 〜することに成功する\n\nです。\n\nsucceed to do\n\nとは通常言わないので、in を含めて覚えると安全です。\n\nまた、\n\nmanage to do\n\nも「どうにか〜することができる」という意味で、似た場面に使えます。\n\nWe managed to finish on time.\n→ なんとか時間どおりに終えました。\n\nWe succeeded in finishing on time.\n→ 時間どおりに終えることに成功しました。\n\nmanage to は「苦労はしたが、なんとかできた」という感じが出やすく、succeed in は「試みたことが成功した」という結果に焦点があります。\n\nそして achieve との違いも大切です。\n\nShe succeeded.\n→ 彼女は成功しました。\n\nShe achieved her goal.\n→ 彼女は目標を達成しました。\n\nsucceed は、人や計画などが「成功する」ことを表します。\n\nachieve は、目標や成果などを「達成する」ことを表します。\n\nsucceed の中心にあるのは、\n\n「試みたことが、望んだ結果にたどり着く」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "achieve",
+        "meanings": [
+          {
+            "meaning": "動詞 達成する／成し遂げる",
+            "en": "A: What are you hoping to achieve this year?\nB: I want to reach a level where I can speak confidently at work.",
+            "ja": "A：今年は何を達成したい？\nB：仕事で自信を持って話せるレベルまで行きたい。"
+          }
+        ],
+        "wordNote": "achieve は、「目標・成果・結果などを努力して達成する」ことを表します。\n\nA: What are you hoping to achieve this year?\nB: I want to reach a level where I can speak confidently at work.\n\nA：今年は何を達成したい？\nB：仕事で自信を持って話せるレベルまで行きたい。\n\nachieve の後ろには、\n\ngoal\nresult\nsuccess\nlevel\nbalance\n\nなど、「到達したいもの」がよく来ます。\n\nachieve a goal\n→ 目標を達成する\n\nachieve good results\n→ 良い結果を出す\n\nachieve success\n→ 成功を収める\n\nachieve a high level of accuracy\n→ 高い正確性を達成する\n\nのように使います。\n\nachieve は他動詞なので、\n\nachieve + 目的語\n\nという形になります。\n\nWe achieved our goal.\n→ 私たちは目標を達成しました。\n\nそのため、\n\nachieve in doing\n\nのように succeed と同じ形にはしません。\n\nsucceed と achieve は日本語ではどちらも「成功する」「達成する」と訳されることがありますが、文の作り方が違います。\n\nThey succeeded.\n→ 彼らは成功しました。\n\nThey succeeded in solving the problem.\n→ 彼らはその問題を解くことに成功しました。\n\nThey achieved their goal.\n→ 彼らは目標を達成しました。\n\nつまり、\n\nsucceed\n→ 人・計画などが成功する\n\nachieve\n→ 目標・成果などを達成する\n\nと考えると分かりやすくなります。\n\nachieve には、単に何かを手に入れるというより、\n\n努力や過程を経て、目指していた地点まで到達する\n\nという感覚があります。\n\nそのため、\n\nachieve a dream\n→ 夢を実現する\n\nachieve independence\n→ 自立を達成する\n\nachieve lasting peace\n→ 持続する平和を実現する\n\nのような抽象的なものにも使われます。\n\nachieve の中心にあるのは、\n\n「目指していた地点・成果まで到達する」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "attempt",
+        "meanings": [
+          {
+            "meaning": "動詞 試みる／〜しようとする",
+            "en": "A: Did anyone attempt to repair the old clock?\nB: Yes, but they couldn’t get it working.",
+            "ja": "A：だれかその古い時計を修理しようとした？\nB：うん、でも動くようにはできなかった。"
+          }
+        ],
+        "wordNote": "attempt は、「難しいことや成功するか分からないことを、実際にやってみようとする」という意味を表します。\n\nA: Did anyone attempt to repair the old clock?\nB: Yes, but they couldn’t get it working.\n\nA：だれかその古い時計を修理しようとした？\nB：うん、でも動くようにはできなかった。\n\nattempt は、\n\nattempt to + 動詞\n\nの形をよく使います。\n\nThey attempted to cross the river.\n→ 彼らは川を渡ろうとしました。\n\nShe attempted to explain the problem.\n→ 彼女はその問題を説明しようとしました。\n\nThe team attempted to rescue the data.\n→ チームはデータを復旧しようとしました。\n\nattempt は、「試みた」ことを表す語なので、その結果成功したかどうかまでは、この単語だけでは分かりません。\n\nThey attempted to repair it.\n→ 修理しようとした。\n\nだけなら、\n\n直ったのか\n直らなかったのか\n\nはまだ不明です。\n\ntry も「やってみる」という意味で非常によく使います。\n\nI tried to open the door.\n→ ドアを開けようとしました。\n\nI attempted to open the door.\n→ ドアを開けようと試みました。\n\n意味は似ていますが、attempt は try より少し硬く、文章・報告・説明などでもよく使われます。\n\n特に、\n\n難しいこと\n危険を伴うこと\n成功するか分からないこと\n\nに挑戦する場面では attempt がよく合います。\n\nattempt は名詞として、\n\nan attempt\n→ 試み\n\nという使い方もあります。\n\nThe first attempt failed.\n→ 最初の試みは失敗しました。\n\nMake another attempt.\n→ もう一度試みてください。\n\n動詞でも名詞でも、\n\n「結果はまだ分からないが、とにかく実行に移してみる」\n\nという感覚が共通しています。\n\nattempt の中心にあるのは、\n\n「成功するかどうかは別として、実際にやってみようとする」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "deserve",
+        "meanings": [
+          {
+            "meaning": "動詞 〜に値する／〜されるにふさわしい",
+            "en": "A: You’ve been working on this project for months.\nB: I know. I think we deserve a proper break.",
+            "ja": "A：このプロジェクト、何か月もやってるよね。\nB：うん。ちゃんと休むくらいの価値はあると思う。"
+          }
+        ],
+        "wordNote": "deserve は、「その人や物の行動・状態を考えると、あるものを受けるだけの理由や価値がある」ことを表します。\n\nA: You’ve been working on this project for months.\nB: I know. I think we deserve a proper break.\n\nA：このプロジェクト、何か月もやってるよね。\nB：うん。ちゃんと休むくらいの価値はあると思う。\n\nこの deserve は、\n\nこれだけ働いたのだから、きちんと休むだけの理由がある\n\nという意味です。\n\ndeserve + 名詞\n\nの形をよく使います。\n\nYou deserve a break.\n→ あなたには休むだけの価値があります。／休んで当然です。\n\nShe deserves praise.\n→ 彼女は称賛されるに値します。\n\nThe issue deserves attention.\n→ その問題は注意を向ける価値があります。\n\ndeserve は、良いものについてだけ使うわけではありません。\n\nHe deserves criticism.\n→ 彼は批判されても仕方ありません。\n\nThat behavior deserves punishment.\n→ その行動は罰せられるに値します。\n\nのように、悪い結果や評価についても使えます。\n\n大切なのは、\n\n「その人・物には、それを受けるだけの理由がある」\n\nということです。\n\nまた、\n\ndeserve to + 動詞\n\nという形もよく使います。\n\nYou deserve to know the truth.\n→ あなたには真実を知る権利があります。／真実を知って当然です。\n\nShe deserves to be recognized.\n→ 彼女は評価されて当然です。\n\nEveryone deserves to be treated with respect.\n→ 誰もが敬意をもって扱われるべきです。\n\n日本語では deserve を一語できれいに訳すのが難しいことがあります。\n\n〜に値する\n〜して当然だ\n〜されるだけの価値がある\n〜を受けるにふさわしい\n\nなど、場面によって自然な訳が変わります。\n\nたとえば、\n\nYou deserve better.\n\nは直訳すると「あなたはもっと良いものに値する」ですが、実際には、\n\nもっと良い扱いを受けていいはずだ\nもっと良い状況であるべきだ\n\nという意味で使われます。\n\ndeserve の中心にあるのは、\n\n「これまでの行動や状況を考えれば、それを受けるだけの理由がある」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "fit",
+        "meanings": [
+          {
+            "meaning": "動詞 サイズ・形が合う／ぴったり合う",
+            "en": "A: Do these shoes fit you properly?\nB: Yeah, they’re comfortable even with thick socks.",
+            "ja": "A：この靴、ちゃんとサイズ合ってる？\nB：うん、厚手の靴下でも履きやすいよ。"
+          },
+          {
+            "meaning": "動詞 適合する／ふさわしい",
+            "en": "A: Do you think this table will fit in the corner?\nB: Yes, there should be just enough space.",
+            "ja": "A：このテーブル、あの角に収まると思う？\nB：うん、ちょうど入るくらいのスペースはありそう。"
+          }
+        ],
+        "wordNote": "fit は、「大きさ・形・条件などが、あるものにうまく合う」ことを表します。\n\nA: Do these shoes fit you properly?\nB: Yeah, they’re comfortable even with thick socks.\n\nA：この靴、ちゃんとサイズ合ってる？\nB：うん、厚手の靴下でも履きやすいよ。\n\nこの fit は、\n\n靴の大きさや形が、その人の足に合う\n\nという意味です。\n\nThese shoes fit me.\n→ この靴は私に合います。\n\nThis jacket doesn’t fit me anymore.\n→ このジャケットはもう私には合いません。\n\nThe ring fits perfectly.\n→ その指輪はぴったり合います。\n\nのように、服・靴・アクセサリーなどのサイズについてよく使います。\n\nここで大切なのは、日本語では「私に合う」と言いますが、英語では、\n\nThe shoes fit me.\n\nのように、\n\n物 + fit + 人\n\nという形になることです。\n\nfit には、物がある場所にうまく収まるという使い方もあります。\n\nA: Do you think this table will fit in the corner?\nB: Yes, there should be just enough space.\n\nA：このテーブル、あの角に収まると思う？\nB：うん、ちょうど入るくらいのスペースはありそう。\n\nThe table fits in the corner.\n→ そのテーブルは角にうまく収まります。\n\nWill this box fit in the car?\n→ この箱、車に入る？\n\nEverything should fit in one bag.\n→ 全部一つのバッグに収まるはずです。\n\nここでも中心にあるのは、\n\n「大きさや形が、その空間にうまく合う」\n\nという感覚です。\n\nさらに fit は、物理的な大きさだけでなく、条件・特徴・状況などが合う場合にも使えます。\n\nThe description fits him perfectly.\n→ その特徴は彼にぴったり当てはまります。\n\nThis plan fits our needs.\n→ この計画は私たちの必要に合っています。\n\nThe job fits her skills well.\n→ その仕事は彼女の技能によく合っています。\n\nつまり、\n\n服が人に合う\n物が場所に収まる\n特徴が人に当てはまる\n条件が目的に合う\n\nという使い方は、すべて\n\n「形や条件が、相手にうまく合う」\n\nという感覚でつながっています。\n\nまた、\n\nfit A with B\n\nで、\n\n「AにBを取り付ける・備え付ける」\n\nという使い方もあります。\n\nThe room was fitted with new lights.\n→ その部屋には新しい照明が取り付けられました。\n\nこの使い方は少し枝が広がりますが、「必要なものが合うように取り付けられる」と考えると、中心の感覚から大きく離れてはいません。\n\nfit の中心にあるのは、「形・大きさ・条件が、ある場所や相手にうまく合う」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "weigh",
+        "meanings": [
+          {
+            "meaning": "動詞 重さが〜ある",
+            "en": "A: How much does your dog weigh?\nB: About twelve kilos. He’s heavier than he looks.",
+            "ja": "A：犬、何キロあるの？\nB：12キロくらい。見た目より重いんだよ。"
+          },
+          {
+            "meaning": "動詞 重さを量る",
+            "en": "A: Could you weigh these apples for me?\nB: Sure. They’re just under two kilos.",
+            "ja": "A：このりんご、重さ量ってもらえる？\nB：もちろん。2キロ弱だね。"
+          }
+        ],
+        "wordNote": "weigh には、大きく分けて、\n\n「重さが〜ある」\n\nと、\n\n「重さを量る」\n\nという二つの使い方があります。\n\nまず、「重さが〜ある」という使い方です。\n\nA: How much does your dog weigh?\nB: About twelve kilos. He’s heavier than he looks.\n\nA：犬、何キロあるの？\nB：12キロくらい。見た目より重いんだよ。\n\nこの weigh は、\n\n「重さを量る」という動作を表しているわけではありません。\n\nMy dog weighs twelve kilos.\n→ うちの犬は12キロあります。\n\nThe package weighs five kilos.\n→ その荷物は5キロあります。\n\nThe baby weighed three kilos at birth.\n→ その赤ちゃんは出生時に3キロありました。\n\nのように、\n\n主語そのものの重さがどれくらいあるのか\n\nを表します。\n\nこの形では、\n\n主語 + weigh + 重さ\n\nとなります。\n\nつまり、\n\nMy dog weighs twelve kilos.\n\nでは、犬が何かを量っているわけでも、今その場で体重計に乗せられているわけでもありません。\n\n単に、\n\n「その犬の重さは12キロである」\n\nと言っています。\n\n一方、weigh には本当に「重さを量る」という使い方もあります。\n\nA: Could you weigh these apples for me?\nB: Sure. They’re just under two kilos.\n\nA：このりんご、重さ量ってもらえる？\nB：もちろん。2キロ弱だね。\n\nWe weighed the apples.\n→ りんごの重さを量りました。\n\nPlease weigh the package before sending it.\n→ 発送する前に荷物の重さを量ってください。\n\nThe nurse weighed the baby.\n→ 看護師が赤ちゃんの体重を量りました。\n\nここでは、\n\nweigh + 量るもの\n\nという形になっています。\n\n比べると、\n\nThe apples weigh two kilos.\n→ りんごは2キロある。\n\nWe weighed the apples.\n→ 私たちはりんごの重さを量った。\n\nとなります。\n\n同じ weigh でも、\n\n主語自身の重さを述べる\n→ 重さが〜ある\n\n誰かが何かの重さを調べる\n→ 重さを量る\n\nという違いがあります。\n\nさらに、\n\nweigh A against B\n\nのように、「二つのことを比較して慎重に考える」という比喩的な使い方もあります。\n\nWe need to weigh the benefits against the risks.\n→ 利点と危険性を比較して慎重に考える必要があります。\n\nこれは、天秤で重さを比べるように、二つの要素を比べる感覚から生まれた使い方です。\n\nweigh の中心にあるのは、「重さを基準に、そのものの程度を知る」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "gain",
+        "meanings": [
+          {
+            "meaning": "動詞 得る／身につける",
+            "en": "A: Did working abroad help you much?\nB: Definitely. I gained a lot of confidence speaking English.",
+            "ja": "A：海外で働いた経験、かなり役に立った？\nB：うん。英語を話す自信がかなりついたよ。"
+          },
+          {
+            "meaning": "動詞 増す／増える",
+            "en": "A: Why did the cyclist slow down at first?\nB: He was saving energy before gaining speed on the downhill section.",
+            "ja": "A：その自転車選手、最初どうして速度落としてたの？\nB：下りでスピードを上げる前に体力を温存してたんだよ。"
+          }
+        ],
+        "wordNote": "gain は、「何かを得る」「以前より増える」という意味を表します。\n\nまず、経験・知識・自信などを得る使い方があります。\n\nA: Did working abroad help you much?\nB: Definitely. I gained a lot of confidence speaking English.\n\nA：海外で働いた経験、かなり役に立った？\nB：うん。英語を話す自信がかなりついたよ。\n\ngain confidence\n→ 自信をつける\n\ngain experience\n→ 経験を積む\n\ngain knowledge\n→ 知識を得る\n\ngain trust\n→ 信頼を得る\n\nのように使います。\n\nここでの gain は、単に物を受け取るというより、\n\n時間や経験を通して、自分の側に何かが増えていく\n\nという感じがあります。\n\nそのため、\n\nI gained a lot of experience from the project.\n→ そのプロジェクトで多くの経験を積みました。\n\nShe gradually gained confidence.\n→ 彼女は徐々に自信をつけました。\n\nのような表現によく合います。\n\ngain には、量・速度・体重などが増えるという使い方もあります。\n\ngain weight\n→ 体重が増える\n\ngain speed\n→ 速度を増す\n\ngain strength\n→ 力を増す\n\nのように使います。\n\nA: Why did the cyclist slow down at first?\nB: He was saving energy before gaining speed on the downhill section.\n\nA：その自転車選手、最初どうして速度落としてたの？\nB：下りでスピードを上げる前に体力を温存してたんだよ。\n\nこの gain では、\n\nそれまでより速度が増える\n\nという意味です。\n\ngain と get は、どちらも「得る」と訳されることがあります。\n\nget は非常に広く日常的に使える語ですが、gain は、\n\n経験\n知識\n自信\n支持\n利益\n速度\n体重\n\nなどが、ある過程を通して増えたり手に入ったりするときによく使われます。\n\nまた、\n\ngain access to ...\n\nという表現もよく使います。\n\ngain access to the system\n→ システムへアクセスできるようになる\n\ngain access to information\n→ 情報を利用できるようになる\n\nという意味です。\n\ngain の中心にあるのは、「以前はなかったものが、自分の側に加わる・増える」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "reduce",
+        "meanings": [
+          {
+            "meaning": "動詞 減らす／減少させる",
+            "en": "A: How did you reduce the electricity bill?\nB: We replaced the old lights and stopped leaving devices on overnight.",
+            "ja": "A：どうやって電気代減らしたの？\nB：古い照明を替えて、機器を一晩中つけっぱなしにするのをやめたよ。"
+          }
+        ],
+        "wordNote": "reduce は、「量・程度・大きさ・数などを、今より少なくする」ことを表します。\n\nA: How did you reduce the electricity bill?\nB: We replaced the old lights and stopped leaving devices on overnight.\n\nA：どうやって電気代減らしたの？\nB：古い照明を替えて、機器を一晩中つけっぱなしにするのをやめたよ。\n\nこの reduce は、\n\n電気代を以前より少なくする\n\nという意味です。\n\nreduce costs\n→ 費用を減らす\n\nreduce waste\n→ ごみ・無駄を減らす\n\nreduce risk\n→ 危険性を減らす\n\nreduce traffic\n→ 交通量を減らす\n\nreduce the amount of sugar\n→ 砂糖の量を減らす\n\nのように使います。\n\nreduce の後ろには、\n\n「減らされるもの」\n\nが来ることが多くあります。\n\nWe reduced the price.\n→ 私たちは価格を下げました。\n\nThe new system reduced waiting time.\n→ 新しいシステムによって待ち時間が短くなりました。\n\nExercise can reduce stress.\n→ 運動はストレスを減らすことがあります。\n\nという形です。\n\nまた、\n\nreduce A to B\n\nで、\n\n「AをBまで減らす」\n\nという使い方があります。\n\nThey reduced the price to 500 yen.\n→ 価格を500円まで下げました。\n\nWe reduced the number of pages to ten.\n→ ページ数を10ページまで減らしました。\n\n一方、\n\nreduce A by B\n\nなら、\n\n「AをBだけ減らす」\n\nという意味になります。\n\nThey reduced the price by 500 yen.\n→ 価格を500円下げました。\n\nこの二つは重要です。\n\nto 500 yen\n→ 最終的に500円になった\n\nby 500 yen\n→ 500円分下がった\n\nという違いがあります。\n\nreduce は decrease と近い意味ですが、reduce は特に、\n\n誰かが意図的に何かを減らす\n\nという場面でよく使われます。\n\nreduce costs\nreduce waste\nreduce emissions\n\nのような表現がその例です。\n\nreduce の中心にあるのは、「ある量や程度を、今より小さくする」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "increase",
+        "meanings": [
+          {
+            "meaning": "動詞 増える",
+            "en": "A: Has the number of visitors increased this year?\nB: Yes, especially during the summer.",
+            "ja": "A：今年、来場者数増えた？\nB：うん、特に夏に増えたよ。"
+          },
+          {
+            "meaning": "動詞 増やす",
+            "en": "A: Why did they increase the number of buses?\nB: The morning service was getting too crowded.",
+            "ja": "A：どうしてバスの本数増やしたの？\nB：朝の便が混みすぎるようになってたんだ。"
+          }
+        ],
+        "wordNote": "increase は、「量・数・程度などが増える」と「何かを増やす」の両方に使えます。\n\nまず、「増える」という使い方です。\n\nA: Has the number of visitors increased this year?\nB: Yes, especially during the summer.\n\nA：今年、来場者数増えた？\nB：うん、特に夏に増えたよ。\n\nこの文では、\n\nthe number of visitors\n\nそのものが増えています。\n\nThe price increased.\n→ 価格が上がりました。\n\nSales increased last month.\n→ 先月、売上が増えました。\n\nThe population is increasing.\n→ 人口が増えています。\n\nのように、\n\n増えるもの自身が主語\n\nになります。\n\n一方、increase は「何かを増やす」という意味でも使えます。\n\nA: Why did they increase the number of buses?\nB: The morning service was getting too crowded.\n\nA：どうしてバスの本数増やしたの？\nB：朝の便が混みすぎるようになってたんだ。\n\nここでは、\n\nthey\n→ 増やした人たち\n\nthe number of buses\n→ 増やされたもの\n\nです。\n\nThey increased the price.\n→ 彼らは価格を上げました。\n\nWe need to increase production.\n→ 生産量を増やす必要があります。\n\nThe company increased its staff.\n→ 会社は従業員を増やしました。\n\nとなります。\n\n比べると、\n\nThe price increased.\n→ 価格が上がった。\n\nThey increased the price.\n→ 彼らが価格を上げた。\n\nという違いです。\n\nincrease は、自動詞と他動詞の両方で使えるため、\n\n「何が増えたのか」\n「誰かが何を増やしたのか」\n\nを見ると分かりやすくなります。\n\nまた、increase でも、\n\nincrease to ...\n\nと、\n\nincrease by ...\n\nの違いが重要です。\n\nThe price increased to 2,000 yen.\n→ 価格は2,000円まで上がりました。\n\nThe price increased by 500 yen.\n→ 価格は500円上がりました。\n\nto\n→ 増えたあとの到達点\n\nby\n→ どれだけ増えたか\n\nを表します。\n\nこれは reduce と同じ考え方です。\n\nreduce to 500 yen\n→ 500円まで減らす\n\nreduce by 500 yen\n→ 500円分減らす\n\nincrease to 2,000 yen\n→ 2,000円まで増える\n\nincrease by 500 yen\n→ 500円分増える\n\nと並べると整理しやすくなります。\n\nincrease と gain は、どちらも「増える」と訳されることがあります。\n\ngain speed\n→ 速度を増す\n\nincrease the speed\n→ 速度を上げる\n\nのように似た場面もあります。\n\nただし gain は、「何かが自分の側に加わる・獲得される」という感覚があり、\n\ngain experience\ngain confidence\ngain weight\n\nなどによく使われます。\n\nincrease は、数・量・程度そのものが大きくなることを幅広く表します。\n\nincrease の中心にあるのは、「数・量・程度が、以前より大きくなる」という感覚です。"
+      },
+ 
      
      
     ]

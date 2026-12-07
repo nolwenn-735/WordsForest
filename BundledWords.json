@@ -1,4 +1,5 @@
 [
+    
   {
     "word": "apple",
     "meaning": "りんご",
@@ -2145,11 +2146,6 @@
     "pos": "verb"
   },
   {
-    "word": "include",
-    "meaning": "含む",
-    "pos": "verb"
-  },
-  {
     "word": "mark",
     "meaning": "印をつける",
     "pos": "verb"
@@ -3437,6 +3433,105 @@
     "meaning": "ブロックする",
     "pos": "verb"
   },
+  {
+    "word": "exist",
+    "meaning": "動詞 存在する／実在する",
+    "pos": "verb"
+  },
+  {
+    "word": "remain",
+    "meaning": "動詞 残る／〜のままでいる",
+    "pos": "verb"
+  },
+  {
+    "word": "appear",
+    "meaning": "動詞 現れる／〜のように見える",
+    "pos": "verb"
+  },
+  {
+    "word": "include",
+    "meaning": "動詞 含む／含める",
+    "pos": "verb"
+  },
+  {
+    "word": "contain",
+    "meaning": "動詞 含む／中に入っている",
+    "pos": "verb"
+  },
+  {
+    "word": "fail",
+    "meaning": "動詞 失敗する／〜できない",
+    "pos": "verb"
+  },
+  {
+    "word": "succeed",
+    "meaning": "動詞 成功する／うまくいく",
+    "pos": "verb"
+  },
+  {
+    "word": "achieve",
+    "meaning": "動詞 達成する／成し遂げる",
+    "pos": "verb"
+  },
+  {
+    "word": "attempt",
+    "meaning": "動詞 試みる／〜しようとする",
+    "pos": "verb"
+  },
+  {
+    "word": "deserve",
+    "meaning": "動詞 〜に値する／〜されるにふさわしい",
+    "pos": "verb"
+  },
+  {
+    "word": "fit",
+    "meaning": "動詞 サイズ・形が合う／ぴったり合う",
+    "pos": "verb"
+  },
+  {
+    "word": "fit",
+    "meaning": "動詞 適合する／ふさわしい",
+    "pos": "verb"
+  },
+  {
+    "word": "weigh",
+    "meaning": "動詞 重さが〜ある",
+    "pos": "verb"
+  },
+  {
+    "word": "weigh",
+    "meaning": "動詞 重さを量る",
+    "pos": "verb"
+  },
+  {
+    "word": "gain",
+    "meaning": "動詞 得る／身につける",
+    "pos": "verb"
+  },
+  {
+    "word": "gain",
+    "meaning": "動詞 増す／増える",
+    "pos": "verb"
+  },
+  {
+    "word": "reduce",
+    "meaning": "動詞 減らす／減少させる",
+    "pos": "verb"
+  },
+  {
+    "word": "increase",
+    "meaning": "動詞 増える",
+    "pos": "verb"
+  },
+  {
+    "word": "increase",
+    "meaning": "動詞 増やす",
+    "pos": "verb"
+  },
+  
+  
+  
+  
   
   
 
@@ -9722,6 +9817,31 @@
     "pos": "others"
   },
   {
+    "word": "what",
+    "meaning": "疑問代名詞/形容詞 何／どんな",
+    "pos": "others"
+  },
+  {
+    "word": "who",
+    "meaning": "疑問代名詞 だれ",
+    "pos": "others"
+  },
+  {
+    "word": "whom",
+    "meaning": "疑問代名詞 だれを／だれに",
+    "pos": "others"
+  },
+  {
+    "word": "whose",
+    "meaning": "疑問代名詞/形容詞 だれの",
+    "pos": "others"
+  },
+  {
+    "word": "which",
+    "meaning": "疑問代名詞/形容詞 どちら／どの",
+    "pos": "others"
+  },
+  {
     "word": "when",
     "meaning": "疑問副詞 いつ",
     "pos": "others"
@@ -9734,6 +9854,31 @@
   {
     "word": "when",
     "meaning": "関係副詞 〜する時",
+    "pos": "others"
+  },
+  {
+    "word": "where",
+    "meaning": "疑問副詞 どこで／どこへ",
+    "pos": "others"
+  },
+  {
+    "word": "why",
+    "meaning": "疑問副詞 なぜ／どうして",
+    "pos": "others"
+  },
+  {
+    "word": "how",
+    "meaning": "疑問副詞 どのように／どうやって",
+    "pos": "others"
+  },
+  {
+    "word": "beneath",
+    "meaning": "前置詞 〜の下に／〜より下に",
+    "pos": "others"
+  },
+  {
+    "word": "upon",
+    "meaning": "前置詞 〜の上に／〜するとすぐに",
     "pos": "others"
   },
   {
