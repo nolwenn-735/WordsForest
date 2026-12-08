@@ -1244,6 +1244,15 @@ final class HomeworkStore: ObservableObject {
             renamedCount += 1
         }
         
+        if migrateBundledMeaningRename(
+            word: "doubt",
+            pos: .verb,
+            from: "疑う",
+            to: "動詞 疑う／〜とは思わない"
+        ) {
+            renamedCount += 1
+        }
+        
         
         
         // ---------------------------------------------------------
