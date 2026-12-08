@@ -11282,6 +11282,325 @@
         "wordNote": "limitation は、何かができる範囲や、使える範囲に限りがあることを表します。\n\n機械の性能、制度、時間、予算、人の能力など、さまざまなものについて使われます。\n\n例えば、製品やサービスにできないことがある場合には、「限界」「制約」という意味になります。\n\nOne limitation of this camera is that it can't record in 4K.\n→ このカメラの制約の一つは、4K動画を撮影できないことです。\n\na limitation of ... は「〜の限界」「〜の制約」という意味です。\n\nまた、時間や予算などの制約についても使えます。\n\nWe have to work within the limitations of our budget.\n→ 予算の制約の範囲内で進めなければなりません。\n\nwithin the limitations of ... は「〜の制約の範囲内で」という意味です。\n\n一方、人について使う場合には、その人の能力や知識などに限界があることを表します。\n\nI know my limitations.\n→ 自分の能力の限界はわかっています。\n\nこの表現は、単に「自分はできない」と否定的に言うのではなく、自分ができることとできないことを理解しているという意味でも使われます。\n\nIt's important to recognize your limitations.\n→ 自分の限界を理解することは大切です。\n\nここで、似た単語の restriction と比べてみましょう。\n\nrestriction は、規則や条件などによって、何かをできる範囲が制限されることに重点があります。\n\n一方、limitation は、能力や性能、条件などによって、もともとできる範囲に限界があることを表す場合によく使われます。\n\nThere are restrictions on what you can bring into the building.\n→ 建物に持ち込めるものには制限があります。\n\nThe device has several technical limitations.\n→ その機器にはいくつかの技術的な制約があります。\n\n両者は意味が重なる場合もありますが、規則による制限なのか、性能や条件による限界なのかを考えると区別しやすくなります。\n\nlimitation は可算名詞としてよく使われ、a limitation、limitations のように数えられます。\n\n動詞は limit で、「制限する」という意味です。\n\nThe app limits the number of files you can upload.\n→ そのアプリではアップロードできるファイル数が制限されています。\n\nまた、形容詞 limited は「限られた」「制限された」という意味です。\n\nWe have limited time.\n→ 時間が限られています。"
       },
 
+      {
+        "word": "onion",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "タマネギ",
+            "en": "A: I hate cutting onions. They always make me cry!\nB: Try soaking them in water first. It might help.",
+            "ja": "A：タマネギを切るの嫌だな。いつも涙が出るんだもの！\nB：先に水に浸けてみたら？ 少しはましかもしれないよ。"
+          }
+        ]
+      },
+      {
+        "word": "potato",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "ジャガイモ",
+            "en": "A: Could you dice the potatoes for the soup?\nB: Sure. How small should I cut them?",
+            "ja": "A：スープ用にジャガイモをさいの目に切ってくれる？\nB：いいよ。どのくらい小さく切ればいい？"
+          }
+        ]
+      },
+      {
+        "word": "tomato",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "トマト",
+            "en": "A: Did you know tomatoes originally came from the Andes?\nB: Really? I thought they came from Europe!",
+            "ja": "A：トマトはもともとアンデス地方のものだったって知ってた？\nB：本当？ ヨーロッパ原産だと思ってた！"
+          }
+        ]
+      },
+      {
+        "word": "cabbage",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "キャベツ",
+            "en": "A: Could you shred the cabbage for the salad?\nB: Sure. Do you want it really thin?",
+            "ja": "A：サラダ用にキャベツを千切りにしてくれる？\nB：いいよ。かなり細く切る？"
+          }
+        ]
+      },
+
+      {
+        "word": "napa cabbage",
+        "pos": "noun",
+        "meanings": [],
+        "wordNote": "白菜はアメリカ英語ではnapa cabbageと呼ばれます。Chinese cabbageという名前もありますが、こちらは白菜以外の中国系の葉物野菜を指す場合もあります。イギリス英語ではChinese leafという呼び方も使われます。"
+      },
+      {
+        "word": "kabocha",
+        "pos": "noun",
+        "meanings": [],
+        "wordNote": "日本でよく食べる、濃い緑色の皮とオレンジ色の果肉を持つカボチャは、英語ではkabochaやkabocha squashと呼ばれます。pumpkinもカボチャ類を指す言葉ですが、英語圏ではオレンジ色の大きなカボチャを思い浮かべる人も多いため、日本のカボチャを具体的に伝えるならkabocha squashが便利です。"
+      },
+      {
+        "word": "daikon",
+        "pos": "noun",
+        "meanings": [],
+        "wordNote": "日本の大根は英語でもdaikonと呼ばれます。daikon radishという言い方もあります。radishは一般にラディッシュなどのダイコン類を指す言葉なので、日本の大根をはっきり伝えたいときはdaikonが便利です。"
+      },
+      {
+        "word": "eggplant",
+        "pos": "noun",
+        "meanings": [],
+        "wordNote": "ナスはアメリカ英語ではeggplant、イギリス英語ではaubergineと呼ばれます。eggplantという名前は、昔の一部の品種に白くて卵に似た実があったことに由来します。"
+      },
+      {
+        "word": "cucumber",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "キュウリ",
+            "en": "A: Could you slice the cucumber for the salad?\nB: Sure. Thin slices or thick ones?",
+            "ja": "A：サラダ用にキュウリを輪切りにしてくれる？\nB：いいよ。薄く切る？ それとも厚め？"
+          }
+        ]
+      },
+
+      {
+        "word": "spinach",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "ホウレンソウ",
+            "en": "A: Could you rinse the spinach and drain it?\nB: Sure. Should I put it in this bowl?",
+            "ja": "A：ホウレンソウを水ですすいで、水気を切ってくれる？\nB：いいよ。このボウルに入れればいい？"
+          }
+        ]
+      },
+      {
+        "word": "lettuce",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "レタス",
+            "en": "A: Could you tear the lettuce into bite-sized pieces?\nB: Sure. Is this for the salad?",
+            "ja": "A：レタスを一口大にちぎってくれる？\nB：いいよ。サラダ用？"
+          }
+        ]
+      },
+      {
+        "word": "garlic",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "ニンニク",
+            "en": "A: Could you mince two cloves of garlic?\nB: Sure. Is this fine enough?",
+            "ja": "A：ニンニクを2片、みじん切りにしてくれる？\nB：いいよ。これくらい細かければ大丈夫？"
+          }
+        ]
+      },
+      {
+        "word": "vegetable",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "野菜",
+            "en": "A: What vegetables should we put in the soup?\nB: How about carrots, onions, and potatoes?",
+            "ja": "A：スープにはどんな野菜を入れようか？\nB：ニンジンとタマネギとジャガイモはどう？"
+          }
+        ]
+      },
+      {
+        "word": "fruit",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "果物",
+            "en": "A: Should we buy some fruit for breakfast?\nB: Yes. Let's get some bananas and strawberries.",
+            "ja": "A：朝食用に果物を買おうか？\nB：うん。バナナとイチゴを買おうよ。"
+          },
+          {
+            "meaning": "果実",
+            "en": "A: Is a tomato really a fruit?\nB: Yes. Botanically speaking, it develops from a flower.",
+            "ja": "A：トマトって本当に果実なの？\nB：そうだよ。植物学的には花から発達するんだ。"
+          },
+          {
+            "meaning": "成果",
+            "en": "A: All those years of practice finally paid off!\nB: Yes. You're seeing the fruits of your hard work.",
+            "ja": "A：長年練習してきた甲斐がついにあったね！\nB：そうだね。努力の成果が表れているんだよ。"
+          }
+        ],
+        "wordNote": "fruitは食べ物としての「果物」だけでなく、植物学的な「果実」も表します。また、the fruits of one's labor（努力の成果）のように、比喩的に「成果」を表すこともあります。食べ物のfruitは集合的に使うことが多く、I eat fruit every day.（毎日果物を食べます）のように通常は不可算扱いです。一方、種類や個々の果実を表すとき、また「成果」という意味ではfruitsという複数形も使われます。"
+      },
+      {
+        "word": "grape",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "ブドウ",
+            "en": "A: Would you like some grapes?\nB: Yes, please. They look really sweet!",
+            "ja": "A：ブドウを少し食べる？\nB：うん、ありがとう。すごく甘そう！"
+          }
+        ],
+        "wordNote": "ブドウを食べ物として話すときは、grapesという複数形がよく使われます。Would you like some grapes?（ブドウを少し食べますか？）のように言います。一粒を指すときはa grape、一房ならa bunch of grapesです。"
+      },
+      {
+        "word": "strawberry",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "イチゴ",
+            "en": "A: We picked so many strawberries! Shall we make some jam?\nB: Great idea! We can give some to our neighbors.",
+            "ja": "A：イチゴをたくさん摘んだね！ ジャムを作ろうか？\nB：いいね！ ご近所にも少しおすそ分けできるね。"
+          }
+        ]
+      },
+      {
+        "word": "peach",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "モモ",
+            "en": "A: These peaches are really ripe. Should we eat them today?\nB: Let's slice them and serve them with yogurt.",
+            "ja": "A：このモモ、すごく熟してるね。今日食べた方がいいかな？\nB：薄く切ってヨーグルトと一緒に出そうよ。"
+          }
+        ]
+      },
+      {
+        "word": "persimmon",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "カキ",
+            "en": "A: Have you ever tried a persimmon?\nB: Yes! They're really sweet when they're ripe.",
+            "ja": "A：柿を食べたことある？\nB：あるよ！ 熟すとすごく甘いよね。"
+          }
+        ],
+        "wordNote": "persimmonは柿を表す英語です。日本の柿もpersimmonと呼ばれ、Japanese persimmonという言い方もあります。英語圏では日本ほど身近でない地域もあるため、食べたことがあるか尋ねる会話にも使えます。"
+      },
+      {
+        "word": "cherry",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "サクランボ",
+            "en": "A: These cherries look delicious! Where did you get them?\nB: At the farmers' market this morning.",
+            "ja": "A：このサクランボ、おいしそう！ どこで買ったの？\nB：今朝、ファーマーズマーケットで買ったんだ。"
+          },
+          {
+            "meaning": "桜の木",
+            "en": "A: The cherry blossoms are beautiful this year!\nB: They really are. Let's take a walk under the trees.",
+            "ja": "A：今年の桜の花、きれいだね！\nB：本当にね。木の下を散歩しようよ。"
+          }
+        ],
+        "wordNote": "cherryは果物の「サクランボ」のほか、桜の木を指すこともあります。桜の花はcherry blossom、桜の木はcherry treeと表すと明確です。花が咲いている様子を話すときは、The cherry blossoms are in full bloom.（桜が満開です）のように言えます。"
+      },
+      {
+        "word": "leek",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "西洋ネギ／リーキ",
+            "en": "A: What are you making with those leeks?\nB: Potato and leek soup. It's one of my favorites.",
+            "ja": "A：そのリーキで何を作ってるの？\nB：ジャガイモとリーキのスープだよ。大好きな料理の一つなんだ。"
+          }
+        ],
+        "wordNote": "leekは西洋ネギの一種で、日本の長ネギとは異なります。一般に太い白い茎のような部分と平たい葉が特徴です。日本の長ネギを説明するときにはJapanese leekという呼び方も使われますが、植物として同じものを指すわけではありません。"
+      },
+      {
+        "word": "negi",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "長ネギ／ネギ",
+            "en": "A: What's the green topping on this ramen?\nB: It's chopped negi, a type of Japanese green onion.",
+            "ja": "A：このラーメンにのっている緑色の具は何？\nB：刻んだネギだよ。日本のネギの一種なんだ。"
+          }
+        ],
+        "wordNote": "negiは日本語由来の呼び方で、日本料理の文脈では英語でも使われることがあります。ただし、negiは長ネギだけでなく青ネギなども含む広い言葉です。長ネギを具体的に説明するときはJapanese long onionやJapanese leekという表現も使えます。"
+      },
+      {
+        "word": "broth",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "だし汁／スープの煮汁",
+            "en": "A: This ramen broth is so rich! What is it made from?\nB: Pork bones. They've been simmered for hours.",
+            "ja": "A：このラーメンのスープ、すごく濃厚だね！ 何から作ってるの？\nB：豚骨だよ。何時間も煮込んであるんだ。"
+          }
+        ],
+        "wordNote": "brothは肉や野菜などを煮出して作る汁を指します。ラーメンのスープを説明するときにもよく使われます。stockも似た言葉ですが、料理では主にスープやソースのベースとなるだしを指します。日本のだしは英語でもdashiと呼ばれることがあり、説明するときはJapanese soup stockという表現も便利です。"
+      },
+      {
+        "word": "seaweed",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "海藻",
+            "en": "A: Is that seaweed in your soup?\nB: Yes, it's wakame. We use it in miso soup a lot.",
+            "ja": "A：スープに入っているのは海藻？\nB：そう、ワカメだよ。味噌汁によく使うんだ。"
+          }
+        ],
+        "wordNote": "seaweedは海藻の総称で、ワカメや昆布、海苔などを広く指します。日本料理の文脈ではwakame、kombu、noriといった日本語由来の名前も英語で使われます。"
+      },
+      {
+        "word": "sesame",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "ゴマ",
+            "en": "A: What are you sprinkling over the noodles?\nB: Toasted sesame seeds. They add a nice nutty flavor.",
+            "ja": "A：麺の上に何を振りかけてるの？\nB：いりゴマだよ。香ばしい風味が加わるんだ。"
+          }
+        ],
+        "wordNote": "sesameはゴマを指し、粒を表すときはsesame seedsと言います。toasted sesame seedsはいりゴマ、sesame oilはゴマ油です。料理ではnutty flavorという表現が使われ、ナッツのような香ばしい風味を表します。"
+      },
+      {
+        "word": "bonito flakes",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "鰹節（削り節）",
+            "en": "A: What's that stuff moving on top of that pancake thing?!\nB: Those are bonito flakes. They're fluttering in the rising heat. And that pancake thing is called okonomiyaki!",
+            "ja": "A：あのパンケーキみたいなやつの上でユラユラ動いてるのは何！？\nB：鰹節だよ。立ち上る熱気でひらひら揺れてるんだ。それと、あのパンケーキみたいなやつはお好み焼きっていうんだよ！"
+          }
+        ],
+        "wordNote": "bonito flakesは鰹節を薄く削ったものです。お好み焼きやたこ焼きなど、熱い料理にのせると、立ち上る熱気による空気の動きで薄い削り節が揺れることがあります。鰹節は出汁の材料としても使われます。"
+      },
+      {
+        "word": "kelp",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "昆布などの大型褐藻",
+            "en": "A: What gives this soup its deep, savory flavor?\nB: We use kombu, a type of kelp, to make the stock.",
+            "ja": "A：このスープの深いうま味は何から出ているの？\nB：昆布を使って出汁を取ってるんだ。昆布はケルプの一種だよ。"
+          }
+        ],
+        "wordNote": "kelpは昆布を含む大型の褐藻類を広く指す言葉です。日本料理で使う昆布は英語でもkombuと呼ばれます。昆布出汁を具体的に説明するときはkombu stockやkombu dashiという表現が便利です。"
+      },
+      {
+        "word": "shiitake mushroom",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "シイタケ",
+            "en": "A: Why are you soaking those dried shiitake mushrooms?\nB: I'm rehydrating them. We can use the soaking liquid for the soup, too.",
+            "ja": "A：どうしてその干しシイタケを水に浸してるの？\nB：水で戻してるんだよ。戻し汁もスープに使えるんだ。"
+          }
+        ],
+        "wordNote": "shiitake mushroomはシイタケを指します。干しシイタケはdried shiitake mushroomsと呼び、水で戻すことはrehydrateと表現できます。戻し汁にはうま味成分が含まれているため、出汁として料理に利用できます。"
+      },
+      {
+        "word": "weekday",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "平日",
+            "en": "A: What days do you go to work?\nB: I work on weekdays, Monday through Friday. I have weekends off.",
+            "ja": "A：何曜日に仕事に行ってるの？\nB：月曜から金曜まで平日は働いてるよ。週末は休みなんだ。"
+          }
+        ]
+      },
+
+      
 
      
      

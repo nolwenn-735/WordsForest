@@ -1190,6 +1190,323 @@
     "pos": "noun"
   },
 
+  {
+    "word": "carrot",
+    "meaning": "ニンジン",
+    "pos": "noun"
+  },
+  {
+    "word": "onion",
+    "meaning": "タマネギ",
+    "pos": "noun"
+  },
+  {
+    "word": "potato",
+    "meaning": "ジャガイモ",
+    "pos": "noun"
+  },
+  {
+    "word": "tomato",
+    "meaning": "トマト",
+    "pos": "noun"
+  },
+  {
+    "word": "cabbage",
+    "meaning": "キャベツ",
+    "pos": "noun"
+  },
+  {
+    "word": "napa cabbage",
+    "meaning": "白菜",
+    "pos": "noun"
+  },
+  {
+    "word": "kabocha",
+    "meaning": "カボチャ",
+    "pos": "noun"
+  },
+  {
+    "word": "daikon",
+    "meaning": "大根",
+    "pos": "noun"
+  },
+  {
+    "word": "eggplant",
+    "meaning": "ナス",
+    "pos": "noun"
+  },
+  {
+    "word": "cucumber",
+    "meaning": "キュウリ",
+    "pos": "noun"
+  },
+  {
+    "word": "spinach",
+    "meaning": "ホウレンソウ",
+    "pos": "noun"
+  },
+  {
+    "word": "broccoli",
+    "meaning": "ブロッコリー",
+    "pos": "noun"
+  },
+  {
+    "word": "lettuce",
+    "meaning": "レタス",
+    "pos": "noun"
+  },
+  {
+    "word": "garlic",
+    "meaning": "ニンニク",
+    "pos": "noun"
+  },
+  {
+    "word": "sweet potato",
+    "meaning": "サツマイモ",
+    "pos": "noun"
+  },
+  {
+    "word": "vegetable",
+    "meaning": "野菜",
+    "pos": "noun"
+  },
+  {
+    "word": "fruit",
+    "meaning": "果物",
+    "pos": "noun"
+  },
+  {
+    "word": "fruit",
+    "meaning": "果実",
+    "pos": "noun"
+  },
+  {
+    "word": "fruit",
+    "meaning": "成果",
+    "pos": "noun"
+  },
+  {
+    "word": "banana",
+    "meaning": "バナナ",
+    "pos": "noun"
+  },
+  {
+    "word": "orange",
+    "meaning": "オレンジ",
+    "pos": "noun"
+  },
+  {
+    "word": "grape",
+    "meaning": "ブドウ",
+    "pos": "noun"
+  },
+  {
+    "word": "strawberry",
+    "meaning": "イチゴ",
+    "pos": "noun"
+  },
+  {
+    "word": "peach",
+    "meaning": "モモ",
+    "pos": "noun"
+  },
+  {
+    "word": "pear",
+    "meaning": "ナシ",
+    "pos": "noun"
+  },
+  {
+    "word": "persimmon",
+    "meaning": "カキ",
+    "pos": "noun"
+  },
+  {
+    "word": "plum",
+    "meaning": "スモモ／プラム",
+    "pos": "noun"
+  },
+  {
+    "word": "cherry",
+    "meaning": "サクランボ",
+    "pos": "noun"
+  },
+  {
+    "word": "cherry",
+    "meaning": "桜の木",
+    "pos": "noun"
+  },
+  {
+    "word": "fig",
+    "meaning": "イチジク",
+    "pos": "noun"
+  },
+  {
+    "word": "leek",
+    "meaning": "西洋ネギ／リーキ",
+    "pos": "noun"
+  },
+  {
+    "word": "negi",
+    "meaning": "長ネギ／ネギ",
+    "pos": "noun"
+  },
+  {
+    "word": "broth",
+    "meaning": "だし汁／スープの煮汁",
+    "pos": "noun"
+  },
+  {
+    "word": "seaweed",
+    "meaning": "海藻",
+    "pos": "noun"
+  },
+  {
+    "word": "sesame",
+    "meaning": "ゴマ",
+    "pos": "noun"
+  },
+  {
+    "word": "bonito flakes",
+    "meaning": "鰹節（削り節）",
+    "pos": "noun"
+  },
+  {
+    "word": "kelp",
+    "meaning": "昆布などの大型褐藻",
+    "pos": "noun"
+  },
+  {
+    "word": "shiitake mushroom",
+    "meaning": "シイタケ",
+    "pos": "noun"
+  },
+  {
+    "word": "miso",
+    "meaning": "味噌",
+    "pos": "noun"
+  },
+  {
+    "word": "tofu",
+    "meaning": "豆腐",
+    "pos": "noun"
+  },
+  {
+    "word": "month",
+    "meaning": "月／1か月",
+    "pos": "noun"
+  },
+  {
+    "word": "January",
+    "meaning": "1月",
+    "pos": "noun"
+  },
+  {
+    "word": "February",
+    "meaning": "2月",
+    "pos": "noun"
+  },
+  {
+    "word": "March",
+    "meaning": "3月",
+    "pos": "noun"
+  },
+  {
+    "word": "April",
+    "meaning": "4月",
+    "pos": "noun"
+  },
+  {
+    "word": "May",
+    "meaning": "5月",
+    "pos": "noun"
+  },
+  {
+    "word": "June",
+    "meaning": "6月",
+    "pos": "noun"
+  },
+  {
+    "word": "July",
+    "meaning": "7月",
+    "pos": "noun"
+  },
+  {
+    "word": "August",
+    "meaning": "8月",
+    "pos": "noun"
+  },
+  {
+    "word": "September",
+    "meaning": "9月",
+    "pos": "noun"
+  },
+  {
+    "word": "October",
+    "meaning": "10月",
+    "pos": "noun"
+  },
+  {
+    "word": "November",
+    "meaning": "11月",
+    "pos": "noun"
+  },
+  {
+    "word": "December",
+    "meaning": "12月",
+    "pos": "noun"
+  },
+  {
+    "word": "Sunday",
+    "meaning": "日曜日",
+    "pos": "noun"
+  },
+  {
+    "word": "Monday",
+    "meaning": "月曜日",
+    "pos": "noun"
+  },
+  {
+    "word": "Tuesday",
+    "meaning": "火曜日",
+    "pos": "noun"
+  },
+  {
+    "word": "Wednesday",
+    "meaning": "水曜日",
+    "pos": "noun"
+  },
+  {
+    "word": "Thursday",
+    "meaning": "木曜日",
+    "pos": "noun"
+  },
+  {
+    "word": "Friday",
+    "meaning": "金曜日",
+    "pos": "noun"
+  },
+  {
+    "word": "Saturday",
+    "meaning": "土曜日",
+    "pos": "noun"
+  },
+  {
+    "word": "week",
+    "meaning": "週／1週間",
+    "pos": "noun"
+  },
+  {
+    "word": "weekday",
+    "meaning": "平日",
+    "pos": "noun"
+  },
+  {
+    "word": "weekend",
+    "meaning": "週末",
+    "pos": "noun"
+  },
+
+
   
   
   
