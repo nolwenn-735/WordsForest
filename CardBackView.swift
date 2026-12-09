@@ -1,5 +1,7 @@
 //  CardBackView.swift新仕様対応11/27デザイン版//(2025/12/07)(12/17複数意味対応）（2026/01/15書出し、編集、両対応）
 //
+//CardBackView.swift
+//
 
 import SwiftUI
 import AVFoundation
@@ -20,8 +22,12 @@ struct CardBackView: View {
     @AppStorage(DefaultsKeys.usageMode)
     private var usageMode: UsageMode = .classroom
 
-    @State private var speechSlow = false      // ゆっくり
-    @State private var speakBoth  = true       // 英＋日
+    @AppStorage("flashcardSpeechSlow")
+    private var speechSlow: Bool = false       // ゆっくり：全カード共通
+
+    @AppStorage("flashcardSpeakBoth")
+    private var speakBoth: Bool = true         // 英＋日：全カード共通
+
     @State private var showingEditor = false   // 例文編集シート
     @State private var showingMemoDestination = false
 
