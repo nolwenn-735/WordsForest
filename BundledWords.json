@@ -1554,12 +1554,22 @@
   },
   {
     "word": "run",
-    "meaning": "運営する",
+    "meaning": "動詞 走る",
     "pos": "verb"
   },
   {
     "word": "run",
-    "meaning": "走る",
+    "meaning": "動詞 運営する／経営する",
+    "pos": "verb"
+  },
+  {
+    "word": "run",
+    "meaning": "動詞 動く／作動する",
+    "pos": "verb"
+  },
+  {
+    "word": "run",
+    "meaning": "動詞 実行する／動かす",
     "pos": "verb"
   },
   {
@@ -3950,6 +3960,177 @@
     "meaning": "動詞 取っておく／確保する",
     "pos": "verb"
   },
+  {
+    "word": "raise",
+    "meaning": "動詞 上げる／高める",
+    "pos": "verb"
+  },
+  {
+    "word": "raise",
+    "meaning": "動詞 提起する／持ち出す",
+    "pos": "verb"
+  },
+  {
+    "word": "lay",
+    "meaning": "動詞 置く／横たえる",
+    "pos": "verb"
+  },
+  {
+    "word": "lay",
+    "meaning": "動詞 卵を産む",
+    "pos": "verb"
+  },
+  {
+    "word": "lift",
+    "meaning": "動詞 持ち上げる／持ち上がる",
+    "pos": "verb"
+  },
+  {
+    "word": "lower",
+    "meaning": "動詞 下げる／低くする",
+    "pos": "verb"
+  },
+  {
+    "word": "spread",
+    "meaning": "動詞 広げる／塗る",
+    "pos": "verb"
+  },
+  {
+    "word": "spread",
+    "meaning": "動詞 広がる／広まる",
+    "pos": "verb"
+  },
+  {
+    "word": "affect",
+    "meaning": "動詞 影響を与える／作用する",
+    "pos": "verb"
+  },
+  {
+    "word": "occur",
+    "meaning": "動詞 起こる／生じる",
+    "pos": "verb"
+  },
+  {
+    "word": "occur",
+    "meaning": "動詞 ふと思い浮かぶ",
+    "pos": "verb"
+  },
+  {
+    "word": "maintain",
+    "meaning": "動詞 維持する／保つ",
+    "pos": "verb"
+  },
+  {
+    "word": "maintain",
+    "meaning": "動詞 〜だと主張し続ける",
+    "pos": "verb"
+  },
+  {
+    "word": "recover",
+    "meaning": "動詞 回復する",
+    "pos": "verb"
+  },
+  {
+    "word": "recover",
+    "meaning": "動詞 取り戻す／回収する",
+    "pos": "verb"
+  },
+  {
+    "word": "owe",
+    "meaning": "動詞 借りている／支払う義務がある",
+    "pos": "verb"
+  },
+  {
+    "word": "owe",
+    "meaning": "動詞 〜のおかげである／〜に負っている",
+    "pos": "verb"
+  },
+  {
+    "word": "determine",
+    "meaning": "動詞 決定する／左右する",
+    "pos": "verb"
+  },
+  {
+    "word": "determine",
+    "meaning": "動詞 突き止める／判断する",
+    "pos": "verb"
+  },
+  {
+    "word": "confirm",
+    "meaning": "動詞 確認する／確かめる",
+    "pos": "verb"
+  },
+  {
+    "word": "confirm",
+    "meaning": "動詞 確定する／正式に決める",
+    "pos": "verb"
+  },
+  {
+    "word": "approve",
+    "meaning": "動詞 承認する",
+    "pos": "verb"
+  },
+  {
+    "word": "approve",
+    "meaning": "動詞 賛成する／よいと認める",
+    "pos": "verb"
+  },
+  {
+    "word": "refuse",
+    "meaning": "動詞 断る／拒否する",
+    "pos": "verb"
+  },
+  {
+    "word": "recommend",
+    "meaning": "動詞 勧める／推薦する",
+    "pos": "verb"
+  },
+  {
+    "word": "operate",
+    "meaning": "動詞 操作する／作動する",
+    "pos": "verb"
+  },
+  {
+    "word": "operate",
+    "meaning": "動詞 運営する／営業する",
+    "pos": "verb"
+  },
+  {
+    "word": "connect",
+    "meaning": "動詞 つなぐ／接続する",
+    "pos": "verb"
+  },
+  {
+    "word": "attach",
+    "meaning": "動詞 取り付ける／くっつける",
+    "pos": "verb"
+  },
+  {
+    "word": "attach",
+    "meaning": "動詞 添付する",
+    "pos": "verb"
+  },
+  {
+    "word": "transfer",
+    "meaning": "動詞 移す／移動させる",
+    "pos": "verb"
+  },
+  {
+    "word": "transfer",
+    "meaning": "動詞 転送する／送金する",
+    "pos": "verb"
+  },
+  {
+    "word": "release",
+    "meaning": "動詞 解放する／放つ",
+    "pos": "verb"
+  },
+  {
+    "word": "release",
+    "meaning": "動詞 公開する／発売する",
+    "pos": "verb"
+  },
+  
   
   
   
