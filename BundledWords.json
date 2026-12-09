@@ -519,6 +519,11 @@
     "pos": "noun"
   },
   {
+    "word": "test",
+    "meaning": "検査",
+    "pos": "noun"
+  },
+  {
     "word": "bathroom",
     "meaning": "浴室",
     "pos": "noun"
@@ -1505,6 +1510,287 @@
     "meaning": "週末",
     "pos": "noun"
   },
+  {
+    "word": "shoulder",
+    "meaning": "肩",
+    "pos": "noun"
+  },
+  {
+    "word": "elbow",
+    "meaning": "ひじ",
+    "pos": "noun"
+  },
+  {
+    "word": "wrist",
+    "meaning": "手首",
+    "pos": "noun"
+  },
+  {
+    "word": "knee",
+    "meaning": "ひざ",
+    "pos": "noun"
+  },
+  {
+    "word": "ankle",
+    "meaning": "足首",
+    "pos": "noun"
+  },
+  {
+    "word": "forehead",
+    "meaning": "額／おでこ",
+    "pos": "noun"
+  },
+  {
+    "word": "eyebrow",
+    "meaning": "眉毛",
+    "pos": "noun"
+  },
+  {
+    "word": "eyelid",
+    "meaning": "まぶた",
+    "pos": "noun"
+  },
+  {
+    "word": "cheek",
+    "meaning": "頬／ほっぺた",
+    "pos": "noun"
+  },
+  {
+    "word": "chin",
+    "meaning": "あご（先端）",
+    "pos": "noun"
+  },
+  {
+    "word": "chest",
+    "meaning": "胸／胸部",
+    "pos": "noun"
+  },
+  {
+    "word": "waist",
+    "meaning": "腰（くびれの部分）",
+    "pos": "noun"
+  },
+  {
+    "word": "hip",
+    "meaning": "腰の側面／股関節周辺",
+    "pos": "noun"
+  },
+  {
+    "word": "back",
+    "meaning": "背中",
+    "pos": "noun"
+  },
+  {
+    "word": "belly",
+    "meaning": "お腹／腹部",
+    "pos": "noun"
+  },
+  {
+    "word": "nail",
+    "meaning": "爪",
+    "pos": "noun"
+  },
+  {
+    "word": "nail",
+    "meaning": "釘",
+    "pos": "noun"
+  },
+  {
+    "word": "palm",
+    "meaning": "手のひら",
+    "pos": "noun"
+  },
+  {
+    "word": "thumb",
+    "meaning": "親指（手）",
+    "pos": "noun"
+  },
+  {
+    "word": "finger",
+    "meaning": "指（手の指）",
+    "pos": "noun"
+  },
+  {
+    "word": "heel",
+    "meaning": "かかと",
+    "pos": "noun"
+  },
+  {
+    "word": "toe",
+    "meaning": "足の指／つま先",
+    "pos": "noun"
+  },
+  {
+    "word": "nail",
+    "meaning": "爪",
+    "pos": "noun"
+  },
+  {
+    "word": "nail",
+    "meaning": "釘",
+    "pos": "noun"
+  },
+  {
+    "word": "bone",
+    "meaning": "骨",
+    "pos": "noun"
+  },
+  {
+    "word": "muscle",
+    "meaning": "筋肉",
+    "pos": "noun"
+  },
+  {
+    "word": "joint",
+    "meaning": "関節",
+    "pos": "noun"
+  },
+  {
+    "word": "blood",
+    "meaning": "血液／血",
+    "pos": "noun"
+  },
+  {
+    "word": "nerve",
+    "meaning": "神経",
+    "pos": "noun"
+  },
+  {
+    "word": "heart",
+    "meaning": "心臓",
+    "pos": "noun"
+  },
+  {
+    "word": "lung",
+    "meaning": "肺",
+    "pos": "noun"
+  },
+  {
+    "word": "stomach",
+    "meaning": "胃",
+    "pos": "noun"
+  },
+  {
+    "word": "liver",
+    "meaning": "肝臓",
+    "pos": "noun"
+  },
+  {
+    "word": "kidney",
+    "meaning": "腎臓",
+    "pos": "noun"
+  },
+  {
+    "word": "hospital",
+    "meaning": "病院",
+    "pos": "noun"
+  },
+  {
+    "word": "clinic",
+    "meaning": "診療所／クリニック",
+    "pos": "noun"
+  },
+  {
+    "word": "diagnosis",
+    "meaning": "診断",
+    "pos": "noun"
+  },
+  {
+    "word": "prescription",
+    "meaning": "処方箋",
+    "pos": "noun"
+  },
+  {
+    "word": "injection",
+    "meaning": "注射",
+    "pos": "noun"
+  },
+  {
+    "word": "IV drip",
+    "meaning": "点滴",
+    "pos": "noun"
+  },
+  {
+    "word": "appointment",
+    "meaning": "予約（診察など）",
+    "pos": "noun"
+  },
+  {
+    "word": "vaccine",
+    "meaning": "ワクチン",
+    "pos": "noun"
+  },
+  {
+    "word": "pharmacy",
+    "meaning": "薬局",
+    "pos": "noun"
+  },
+  {
+    "word": "patient",
+    "meaning": "患者",
+    "pos": "noun"
+  },
+  {
+    "word": "symptom",
+    "meaning": "症状",
+    "pos": "noun"
+  },
+  {
+    "word": "treatment",
+    "meaning": "治療",
+    "pos": "noun"
+  },
+  {
+    "word": "surgery",
+    "meaning": "手術",
+    "pos": "noun"
+  },
+ {
+   "word": "brain",
+   "meaning": "脳",
+   "pos": "noun"
+ },
+ {
+   "word": "intestine",
+   "meaning": "腸",
+   "pos": "noun"
+ },
+ {
+   "word": "bladder",
+   "meaning": "膀胱",
+   "pos": "noun"
+ },
+ {
+   "word": "pancreas",
+   "meaning": "膵臓",
+   "pos": "noun"
+ },
+ {
+   "word": "spleen",
+   "meaning": "脾臓",
+   "pos": "noun"
+ },
+ {
+   "word": "examination",
+   "meaning": "診察／検査",
+   "pos": "noun"
+ },
+ {
+   "word": "scan",
+   "meaning": "画像検査／スキャン",
+   "pos": "noun"
+ },
+ {
+   "word": "X-ray",
+   "meaning": "X線／レントゲン検査",
+   "pos": "noun"
+ },
+ {
+   "word": "anesthesia",
+   "meaning": "麻酔",
+   "pos": "noun"
+ },
+
 
 
   

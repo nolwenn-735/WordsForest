@@ -11599,7 +11599,718 @@
           }
         ]
       },
+      {
+        "word": "shoulder",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "肩",
+            "en": "A: My shoulders are really stiff after sitting at my desk all day.\nB: You should take a break and stretch a little.",
+            "ja": "A：一日中机に向かっていたら、肩がすごく凝っちゃった。\nB：少し休憩してストレッチした方がいいよ。"
+          }
+        ]
+      },
+      {
+        "word": "elbow",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "ひじ",
+            "en": "A: What happened to your elbow?\nB: I bumped it against the doorframe. It still hurts!",
+            "ja": "A：ひじ、どうしたの？\nB：ドア枠にぶつけちゃったんだ。まだ痛いよ！"
+          }
+        ]
+      },
+      {
+        "word": "wrist",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "手首",
+            "en": "A: Why are you holding your wrist like that?\nB: I twisted it when I fell off my bike.",
+            "ja": "A：どうしてそんなふうに手首を押さえてるの？\nB：自転車から転んだときにひねっちゃったんだ。"
+          }
+        ]
+      },
+      {
+        "word": "knee",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "ひざ",
+            "en": "A: Why are you limping?\nB: I hurt my knee while playing basketball yesterday.",
+            "ja": "A：どうして足を引きずってるの？\nB：昨日バスケットボールをしていて、ひざを痛めたんだ。"
+          }
+        ]
+      },
+      {
+        "word": "ankle",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "足首",
+            "en": "A: Why is your ankle so swollen?\nB: I sprained it while running down the stairs.",
+            "ja": "A：どうしてそんなに足首が腫れてるの？\nB：階段を駆け下りているときに捻挫しちゃったんだ。"
+          }
+        ]
+      },
+      {
+        "word": "forehead",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "額／おでこ",
+            "en": "A: You look a little pale. Are you feeling okay?\nB: I'm not sure. My forehead feels really hot.",
+            "ja": "A：ちょっと顔色が悪いね。大丈夫？\nB：よく分からないんだ。おでこがすごく熱い感じがする。"
+          }
+        ]
+      },
+      {
+        "word": "eyebrow",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "眉毛",
+            "en": "A: Why did you raise your eyebrows when you saw the price?\nB: Because I couldn't believe how expensive it was!",
+            "ja": "A：値段を見たとき、どうして眉毛を上げたの？\nB：あまりにも高くて信じられなかったからだよ！"
+          }
+        ]
+      },
+      {
+        "word": "eyelid",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "まぶた",
+            "en": "A: Your eyelid looks swollen. What happened?\nB: I think an insect bit me while I was sleeping.",
+            "ja": "A：まぶたが腫れてるみたい。どうしたの？\nB：寝ている間に虫に刺されたみたいなんだ。"
+          }
+        ]
+      },
+      {
+        "word": "cheek",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "頬／ほっぺた",
+            "en": "A: Your cheeks are really red. Did you get sunburned?\nB: Yeah, I forgot to put on sunscreen before going hiking.",
+            "ja": "A：頬がすごく赤いね。日焼けしたの？\nB：うん。ハイキングに行く前に日焼け止めを塗るのを忘れちゃった。"
+          }
+        ]
+      },
+      {
+        "word": "chin",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "あご（先端）",
+            "en": "A: What happened to your chin? There's a bruise on it.\nB: I slipped in the bathroom and hit it on the sink.",
+            "ja": "A：あご、どうしたの？ あざができてるよ。\nB：浴室で滑って、洗面台にぶつけちゃったんだ。"
+          }
+        ]
+      },
+      {
+        "word": "lip",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "唇",
+            "en": "A: My lips are so dry that they're starting to crack.\nB: You should put on some lip balm before you go outside.",
+            "ja": "A：唇がすごく乾燥して、ひび割れ始めてるんだ。\nB：外に出る前にリップクリームを塗った方がいいよ。"
+          }
+        ]
+      },
+      {
+        "word": "tongue",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "舌",
+            "en": "A: Ouch! I burned my tongue on that hot tea!\nB: I told you to let it cool down first!",
+            "ja": "A：痛っ！ あの熱いお茶で舌をやけどしちゃった！\nB：先に少し冷ました方がいいって言ったのに！"
+          }
+        ]
+      },
+      {
+        "word": "tooth",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "歯",
+            "en": "A: I have a terrible toothache. I couldn't sleep last night.\nB: You should make an appointment with the dentist as soon as possible.",
+            "ja": "A：歯がものすごく痛くて、昨夜は眠れなかったんだ。\nB：できるだけ早く歯医者の予約を取った方がいいよ。"
+          }
+        ],
+        "wordNote": "toothは「歯」を表し、複数形はteethです。歯が痛いときはMy tooth hurts.やI have a toothache.と言えます。歯を磨くことはbrush one's teeth、虫歯はcavityと表現します。"
+      },
+      {
+        "word": "gum",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "歯茎",
+            "en": "A: My gums bleed every time I brush my teeth.\nB: You should tell your dentist about that.",
+            "ja": "A：歯を磨くたびに歯茎から血が出るんだ。\nB：それは歯医者さんに相談した方がいいよ。"
+          }
+        ],
+        "wordNote": "gumは「歯茎」の意味ではgumsと複数形で使うことがよくあります。歯茎が腫れることはswollen gums、歯茎から血が出ることはbleeding gumsと表現できます。なお、gumには「ガム」という別の意味もあります。"
+      },
+      {
+        "word": "jaw",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "あご／顎",
+            "en": "A: My jaw hurts whenever I chew something hard.\nB: You should get it checked by a dentist.",
+            "ja": "A：硬いものをかむと、いつもあごが痛むんだ。\nB：歯医者さんで診てもらった方がいいよ。"
+          }
+        ],
+        "wordNote": "jawは、あごの骨や顎の部分を指す語です。chinが顔の前に突き出た「あご先」を指すのに対し、jawはかむ動作に関わる部分を表します。上あごはupper jaw、下あごはlower jawといいます。"
+      },
+      {
+        "word": "chest",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "胸／胸部",
+            "en": "A: I feel a tightness in my chest, and it's getting harder to breathe.\nB: That sounds serious. Let's call an ambulance right now.",
+            "ja": "A：胸が締め付けられる感じがして、息もしづらくなってきた。\nB：それは深刻そうだね。すぐに救急車を呼ぼう。"
+          }
+        ],
+        "wordNote": "chestは胸部全体を指し、胸の痛みはchest pain、胸の圧迫感はtightness in the chestと表現します。胸の痛みや圧迫感に息苦しさが伴う場合は、緊急の対応が必要になることがあります。"
+      },
+      {
+        "word": "waist",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "腰（くびれの部分）",
+            "en": "A: These jeans fit my legs, but they're too tight around the waist.\nB: Why don't you try the next size up?",
+            "ja": "A：このジーンズ、脚はちょうどいいんだけど、ウエストがきつすぎるんだ。\nB：ひとつ上のサイズを試してみたら？"
+          }
+        ],
+        "wordNote": "waistは体のくびれにあたる「腰」を指し、服のサイズや体形について話すときによく使います。腰痛の「腰」は通常waistではなくlower backを使い、I have lower back pain.のように表現します。"
+      },
+      {
+        "word": "hip",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "腰の側面／股関節周辺",
+            "en": "A: Why are you walking so slowly?\nB: I slipped on the ice and landed on my hip. It really hurts.",
+            "ja": "A：どうしてそんなにゆっくり歩いてるの？\nB：氷で滑って腰の横を打っちゃったんだ。すごく痛いよ。"
+          }
+        ],
+        "wordNote": "hipは腰の側面や股関節周辺を指します。転んで腰の横を打った場合はland on one's hip、股関節が痛む場合はhip painと表現できます。左右の腰の張り出した部分をまとめて指すときはhipsと複数形になることもあります。"
+      },
+      {
+        "word": "back",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "背中",
+            "en": "A: What's wrong? You look like you're in pain.\nB: I hurt my lower back lifting a heavy box yesterday.",
+            "ja": "A：どうしたの？ 痛そうだね。\nB：昨日、重い箱を持ち上げたときに腰を痛めちゃったんだ。"
+          }
+        ],
+        "wordNote": "backは背中全体を指します。日本語の「腰が痛い」は英語ではMy lower back hurts.やI have lower back pain.と表現するのが自然です。背中の上部はupper back、腰にあたる下部はlower backと区別できます。"
+      },
+      {
+        "word": "belly",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "お腹／腹部",
+            "en": "A: My belly hurts. I think I ate too much at dinner.\nB: You did go back for a third helping!",
+            "ja": "A：お腹が痛い。夕食を食べすぎたみたい。\nB：だって3回もおかわりしてたじゃない！"
+          }
+        ],
+        "wordNote": "bellyは日常的な「お腹」を表す語です。stomachも会話ではお腹を指すことがありますが、解剖学的には胃を意味します。医療の場面ではabdomen（腹部）という語も使われます。belly buttonは「おへそ」です。"
+      },
+      {
+        "word": "palm",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "手のひら",
+            "en": "A: What happened to your palm? It's all scraped up!\nB: I tripped on the sidewalk and put my hand out to break my fall.",
+            "ja": "A：手のひら、どうしたの？ すごく擦りむけてるよ！\nB：歩道でつまずいて、転ぶときにとっさに手をついたんだ。"
+          }
+        ],
+        "wordNote": "palmは手のひらを指します。手の甲はback of the handといいます。転びそうになって手をつく動作はput one's hand out to break one's fallと表現できます。なお、palmには「ヤシの木」という別の意味もあります。"
+      },
+      {
+        "word": "thumb",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "親指（手）",
+            "en": "A: Why is your thumb so swollen?\nB: I jammed it trying to catch a basketball yesterday.",
+            "ja": "A：親指、どうしてそんなに腫れてるの？\nB：昨日バスケットボールをキャッチしようとして、突き指しちゃったんだ。"
+          }
+        ],
+        "wordNote": "thumbは手の親指を指します。英語では親指をほかの4本のfingerと区別して呼ぶことがよくあります。突き指することはjam one's fingerやjam one's thumbと表現できます。また、thumbs upは親指を立てるしぐさで、賛成や承認などを表します。"
+      },
+      {
+        "word": "finger",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "指（手の指）",
+            "en": "A: Be careful with that knife! You might cut your finger.\nB: Don't worry. I'm keeping my fingers away from the blade.",
+            "ja": "A：その包丁、気をつけて！ 指を切っちゃうかもしれないよ。\nB：大丈夫。刃に指が近づかないようにしてるから。"
+          }
+        ],
+        "wordNote": "fingerは手の「指」を表しますが、日常的には親指をthumbとして区別し、fingerは残りの4本を指すことがよくあります。ただし、fingerが親指を含む広い意味で使われる場合もあります。人差し指はindex finger、中指はmiddle finger、薬指はring finger、小指はlittle fingerといいます。足の指はfingerではなくtoeを使います。"
+      },
+      {
+        "word": "heel",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "かかと",
+            "en": "A: Why are you walking like that? Are your feet hurting?\nB: Yeah, I wore my new shoes today, and I got a blister on my heel.",
+            "ja": "A：どうしてそんな歩き方してるの？ 足が痛いの？\nB：うん。今日、新しい靴を履いてきたら、かかとに靴擦れができちゃったんだ。"
+          }
+        ],
+        "wordNote": "heelは足の「かかと」を指します。靴擦れでできる水ぶくれはblisterといい、get a blister on one's heelで「かかとに靴擦れができる」と表現できます。靴のかかと部分やヒールもheelと呼び、high heelsは「ハイヒール」です。"
+      },
+      {
+        "word": "toe",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "足の指／つま先",
+            "en": "A: Ouch! I just stubbed my little toe on the table leg!\nB: That must hurt! Are you okay?",
+            "ja": "A：痛っ！ テーブルの脚に足の小指をぶつけちゃった！\nB：それは痛そう！ 大丈夫？"
+          }
+        ],
+        "wordNote": "toeは足の指を指します。足の親指はbig toe、小指はlittle toeといいます。家具などに足の指を強くぶつけることはstub one's toeと表現します。なお、日本語の「つま先」は足の指を含む足の先端部分を指すこともあり、英語では文脈によってtoesやthe front of the footなどを使い分けます。"
+      },
+      {
+        "word": "nail",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "爪",
+            "en": "A: Ouch! I caught my finger in the door, and my nail really hurts!\nB: Let me see. Is it bleeding?",
+            "ja": "A：痛っ！ ドアに指を挟んじゃって、爪がすごく痛い！\nB：ちょっと見せて。血は出てる？"
+          },
+          {
+            "meaning": "釘",
+            "en": "A: How are you going to hang that picture on the wall?\nB: I'll hammer a nail into the wall and hang it there.",
+            "ja": "A：その絵、どうやって壁に掛けるの？\nB：壁に釘を打って、そこに掛けるよ。"
+          }
+        ],
+        "wordNote": "nailは「爪」と「釘」という異なる意味を持ちます。体の爪について話すときは、手の爪をfingernail、足の爪をtoenailと区別できます。釘の意味では、hammer a nail into the wall（壁に釘を打つ）のように使います。なお、nailは動詞として「釘で打ち付ける」という意味でも使われます。"
+      },
+      {
+        "word": "bone",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "骨",
+            "en": "A: How did you break your arm?\nB: I fell off my bike and broke a bone in my forearm.",
+            "ja": "A：どうして腕を骨折したの？\nB：自転車から転んで、前腕の骨を折っちゃったんだ。"
+          }
+        ],
+        "wordNote": "boneは「骨」を表します。骨折することはbreak a boneやfracture a boneと表現できます。broken boneは「折れた骨」、fractureは名詞で「骨折」を意味します。なお、boneは数えられる名詞で、複数形はbonesです。"
+      },
+      {
+        "word": "muscle",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "筋肉",
+            "en": "A: Why are you having trouble walking down the stairs?\nB: My leg muscles are really sore after yesterday's workout.",
+            "ja": "A：どうして階段を下りるのがそんなに大変なの？\nB：昨日のトレーニングで脚の筋肉がすごく痛いんだ。"
+          }
+        ],
+        "wordNote": "muscleは「筋肉」を表します。運動後の筋肉痛はsore musclesやmuscle sorenessと表現できます。筋肉を傷めたり無理に伸ばしたりすることはstrain a muscle、筋肉がつることはget a muscle crampといいます。"
+      },
+      {
+        "word": "joint",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "関節",
+            "en": "A: Are your joints still stiff in the morning?\nB: Yeah, especially my fingers. It takes a while before I can move them comfortably.",
+            "ja": "A：朝はまだ関節がこわばるの？\nB：うん、特に指がね。楽に動かせるようになるまで少し時間がかかるんだ。"
+          }
+        ],
+        "wordNote": "jointは骨と骨がつながる「関節」を表します。関節痛はjoint pain、関節のこわばりはjoint stiffnessといいます。ひざやひじ、手首なども関節です。なお、jointには「接合部」や「継ぎ目」という意味もあります。"
+      },
+      {
+        "word": "blood",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "血液／血",
+            "en": "A: There's blood on your hand! What happened?\nB: I cut my finger while chopping vegetables. Could you get me a bandage?",
+            "ja": "A：手に血がついてるよ！ どうしたの？\nB：野菜を刻んでいて指を切っちゃったんだ。ばんそうこうを取ってくれる？"
+          }
+        ],
+        "wordNote": "bloodは「血液」や「血」を表し、通常は数えられない名詞として使います。出血することはbleed、血圧はblood pressure、血液検査はblood testといいます。血が出ている状態はI'm bleeding.と表現できます。"
+      },
+      {
+        "word": "nerve",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "神経",
+            "en": "A: Why do your fingers keep going numb?\nB: The doctor said a nerve might be getting compressed in my wrist.",
+            "ja": "A：どうして指が何度もしびれるの？\nB：手首の神経が圧迫されているかもしれないって、お医者さんに言われたんだ。"
+          }
+        ],
+        "wordNote": "nerveは体の「神経」を表します。神経痛はnerve pain、神経が圧迫されることはnerve compressionといいます。go numbは「感覚がなくなる」「しびれる」という意味で、神経に関する症状を説明するときに役立ちます。なお、nerveには「度胸」や「神経の図太さ」という比喩的な意味もあります。"
+      },
 
+      {
+        "word": "heart",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "心臓",
+            "en": "A: How did your health checkup go?\nB: They found an irregular heartbeat, so I have to see a heart specialist next week.",
+            "ja": "A：健康診断、どうだった？\nB：不整脈が見つかって、来週心臓の専門医に診てもらうことになったんだ。"
+          }
+        ],
+        "wordNote": "heartは「心臓」を表します。心拍はheartbeat、心拍数はheart rate、不整脈はirregular heartbeatやarrhythmiaといいます。心臓発作はheart attack、心臓病はheart diseaseです。heartには「心」や「気持ち」という意味もありますが、今回は臓器としての意味を登録しています。"
+      },
+      {
+        "word": "lung",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "肺",
+            "en": "A: I heard your grandfather was admitted to the hospital. Is he okay?\nB: He has pneumonia, but the doctors say he's responding well to treatment.",
+            "ja": "A：おじいさんが入院したって聞いたけど、大丈夫？\nB：肺炎なんだけど、治療の効果は順調に出ているって先生たちが言ってるよ。"
+          }
+        ],
+        "wordNote": "lungは「肺」を表し、左右の肺をまとめて指すときはlungsと複数形にします。肺炎はpneumonia、肺がんはlung cancerといいます。入院することはbe admitted to the hospital、治療が効いていることはrespond well to treatmentと表現できます。"
+      },
+      {
+        "word": "stomach",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "胃",
+            "en": "A: Have you been taking those painkillers on an empty stomach?\nB: Yeah, and now my stomach hurts. I should ask the pharmacist about it.",
+            "ja": "A：その痛み止め、空腹のまま飲んでたの？\nB：うん。それで今、胃が痛いんだ。薬剤師さんに相談した方がよさそうだね。"
+          }
+        ],
+        "wordNote": "stomachは臓器としての「胃」を表します。日常会話では「お腹」全体を指すこともあり、stomachacheは「腹痛」を意味します。空腹時に薬を飲むことはtake medicine on an empty stomachと表現できます。「この薬は食後に飲むことになっている」はI'm supposed to take this medicine after meals. と表現できます。"
+
+      },
+      {
+        "word": "liver",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "肝臓",
+            "en": "A: How did your grandfather's surgery go?\nB: It went well. The surgeons removed a tumor from his liver, and he's recovering in the hospital.",
+            "ja": "A：おじいさんの手術、どうだった？\nB：うまくいったよ。外科医の先生たちが肝臓の腫瘍を取り除いて、今は病院で回復中なんだ。"
+          }
+        ],
+        "wordNote": "liverは「肝臓」を表します。肝機能はliver function、肝臓病はliver diseaseといいます。手術はsurgery、腫瘍はtumor、腫瘍を取り除くことはremove a tumorと表現できます。また、liverには食材としての「レバー」という意味もあります。"
+      },
+      {
+        "word": "kidney",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "腎臓",
+            "en": "A: Why did you have to go to the emergency room last night?\nB: I had terrible pain in my side. It turned out to be a kidney stone.",
+            "ja": "A：昨夜どうして救急外来に行くことになったの？\nB：脇腹がものすごく痛くなったんだ。調べてもらったら腎結石だったんだよ。"
+          }
+        ],
+        "wordNote": "kidneyは「腎臓」を表し、左右の腎臓をまとめて指すときはkidneysと複数形にします。腎結石はkidney stone、腎機能はkidney function、腎不全はkidney failureといいます。腎結石では脇腹や背中に強い痛みが出ることがあります。"
+      },
+      {
+        "word": "hospital",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "病院",
+            "en": "A: Are you going to the hospital after work?\nB: Yeah, I'm going to visit my grandfather. He's recovering from surgery.",
+            "ja": "A：仕事のあと、病院に行くの？\nB：うん、おじいちゃんのお見舞いに行くんだ。手術後で回復中なんだよ。"
+          }
+        ],
+        "wordNote": "hospitalは「病院」を表します。入院することはbe admitted to the hospital、退院することはbe discharged from the hospitalと表現できます。入院患者はinpatient、外来患者はoutpatientといいます。"
+      },
+      {
+        "word": "clinic",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "診療所／クリニック",
+            "en": "A: Where do you usually go when you have a cold?\nB: There's a small clinic near my house. I usually go there.",
+            "ja": "A：風邪をひいたとき、いつもどこに行くの？\nB：家の近くに小さなクリニックがあるから、いつもそこに行くよ。"
+          }
+        ],
+        "wordNote": "clinicは「診療所」や「クリニック」を表します。一般にhospitalより規模の小さい医療施設を指すことが多く、眼科はeye clinic、歯科はdental clinicと表現できます。"
+      },
+      {
+        "word": "diagnosis",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "診断",
+            "en": "A: Did you get the results of your tests?\nB: Yes. The doctor confirmed the diagnosis, and I'm starting treatment next week.",
+            "ja": "A：検査結果は出たの？\nB：うん。先生が診断を確定して、来週から治療を始めることになったんだ。"
+          }
+        ],
+        "wordNote": "diagnosisは医師などによる「診断」を表します。複数形はdiagnosesです。診断を受けることはreceive a diagnosis、診断を確定することはconfirm a diagnosisと表現できます。動詞はdiagnoseで、be diagnosed with diabetesなら「糖尿病と診断される」という意味です。"
+      },
+      {
+        "word": "prescription",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "処方箋",
+            "en": "A: Did the doctor give you a prescription?\nB: Yes. I need to take it to the pharmacy and pick up my medicine.",
+            "ja": "A：先生から処方箋はもらった？\nB：うん。薬局に持っていって薬を受け取らなきゃ。"
+          }
+        ],
+        "wordNote": "prescriptionは「処方箋」を表します。処方箋をもらうことはget a prescription、処方薬はprescription medicineやprescription medicationといいます。処方箋なしで買える市販薬はover-the-counter medicineと表現します。"
+      },
+      {
+        "word": "injection",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "注射",
+            "en": "A: Are you nervous about getting an injection?\nB: A little. I know it'll be over quickly, but I really don't like needles.",
+            "ja": "A：注射を受けるの、緊張してる？\nB：ちょっとね。すぐ終わるのは分かってるけど、針が本当に苦手なんだ。"
+          }
+        ],
+        "wordNote": "injectionは「注射」を表します。注射を受けることはget an injectionといいます。日常会話ではshotもよく使われ、予防接種はvaccination、ワクチンの注射はvaccine shotなどと表現できます。注射針はneedleです。"
+      },
+      {
+        "word": "IV drip",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "点滴",
+            "en": "A: Why did you have to stay at the hospital for so long?\nB: I was dehydrated, so they gave me fluids through an IV drip.",
+            "ja": "A：どうしてそんなに長く病院にいたの？\nB：脱水状態だったから、点滴で水分を補給してもらったんだ。"
+          }
+        ],
+        "wordNote": "IV dripは「点滴」を表します。IVはintravenous（静脈内の）の略です。点滴を受けることはbe put on an IV dripやreceive fluids through an IVと表現できます。会話ではIVだけで点滴や静脈内投与を指すこともあります。"
+      },
+      {
+        "word": "appointment",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "予約（診察など）",
+            "en": "A: Can you still make it to your doctor's appointment on Friday?\nB: No, I have to work late. I'll call the clinic and reschedule it.",
+            "ja": "A：金曜日の診察予約には予定どおり行けそう？\nB：ううん、残業になっちゃった。クリニックに電話して予約を変更するよ。"
+          }
+        ],
+        "wordNote": "appointmentは医師との診察や仕事上の面会など、日時を決めた「予約」や「約束」を表します。予約を取ることはmake an appointment、予約を変更することはreschedule an appointment、予約をキャンセルすることはcancel an appointmentといいます。"
+      },
+      {
+        "word": "vaccine",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "ワクチン",
+            "en": "A: Have you gotten your flu shot yet this year?\nB: Not yet. I'm planning to get the vaccine next week.",
+            "ja": "A：今年はもうインフルエンザの予防接種を受けた？\nB：まだだよ。来週ワクチンを打ってもらう予定なんだ。"
+          }
+        ],
+        "wordNote": "vaccineは「ワクチン」を表し、予防接種を受けることはget vaccinated、予防接種そのものはvaccinationといいます。日常会話では注射による予防接種をshotと呼ぶことも多く、インフルエンザの予防接種はflu shotと表現します。get a flu shotは「インフルエンザの予防接種を受ける」という意味です。"
+      },
+      {
+        "word": "pharmacy",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "薬局",
+            "en": "A: Did you pick up your medicine after your appointment?\nB: Not yet. The pharmacy was crowded, so I'm going back later.",
+            "ja": "A：診察のあと、薬は受け取った？\nB：まだなんだ。薬局が混んでいたから、あとでまた行くよ。"
+          }
+        ],
+        "wordNote": "pharmacyは「薬局」を表します。薬剤師はpharmacist、処方薬はprescription medicineといいます。薬を受け取ることはpick up one's medicine、処方箋に基づいて薬を調剤してもらうことはget a prescription filledと表現できます。"
+      },
+      {
+        "word": "patient",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "患者",
+            "en": "A: Why is the waiting room so crowded today?\nB: There are a lot of patients waiting to see a famous doctor.",
+            "ja": "A：今日はどうして待合室がこんなに混んでるの？\nB：有名な先生の診察を待っている患者さんがたくさんいるんだよ。"
+          }
+        ],
+        "wordNote": "patientは名詞で「患者」を表します。入院患者はinpatient、外来患者はoutpatientといいます。see a doctorは「医師の診察を受ける」という意味です。なお、patientは形容詞として「忍耐強い」という意味でも使われます。"
+      },
+      {
+        "word": "symptom",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "症状",
+            "en": "A: What symptoms have you been having?\nB: I've had a fever and a sore throat since Monday.",
+            "ja": "A：どんな症状が出ていますか？\nB：月曜日から熱とのどの痛みが続いています。"
+          }
+        ],
+        "wordNote": "symptomは病気などの「症状」を表し、複数の症状について話すときはsymptomsといいます。have symptomsは「症状がある」、develop symptomsは「症状が現れる」、symptoms get worseは「症状が悪化する」という意味です。"
+      },
+      {
+        "word": "treatment",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "治療",
+            "en": "A: Is the treatment helping with your knee pain?\nB: Yes, it's getting better. I can walk without much pain now.",
+            "ja": "A：ひざの痛み、治療の効果は出てる？\nB：うん、よくなってきてるよ。今はあまり痛まずに歩けるんだ。"
+          }
+        ],
+        "wordNote": "treatmentは病気やけがに対する「治療」を表します。治療を受けることはreceive treatment、治療を始めることはstart treatment、治療の効果が出ることはrespond to treatmentと表現できます。treatmentには、人への「扱い」や「待遇」という意味もあります。"
+      },
+      {
+        "word": "surgery",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "手術",
+            "en": "A: How is your aunt doing after her surgery?\nB: She's recovering well. The doctor says she might be able to go home this weekend.",
+            "ja": "A：おばさん、手術のあと具合はどう？\nB：順調に回復してるよ。今週末には退院できるかもしれないって先生が言ってる。"
+          }
+        ],
+        "wordNote": "surgeryは「手術」を表します。手術を受けることはhave surgeryやundergo surgery、手術後の回復はrecovery after surgeryといいます。外科医はsurgeon、外科はsurgeryまたはsurgical departmentなどと表現します。"
+      },
+      {
+        "word": "brain",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "脳",
+            "en": "A: Did the doctors check your brain after you hit your head?\nB: Yes. They examined me for a concussion and told me what symptoms to watch for.",
+            "ja": "A：頭を打ったあと、お医者さんに脳を調べてもらった？\nB：うん。脳震盪がないか診察して、どんな症状に注意すればいいか教えてくれたよ。"
+          }
+        ],
+        "wordNote": "brainは「脳」を表します。脳震盪はconcussion、脳腫瘍はbrain tumor、脳の損傷はbrain injuryといいます。脳の検査ではCT scanやMRI scanなどの画像検査が行われることもあります。brainには「頭脳」や「知力」という意味もあります。"
+      },
+      {
+        "word": "intestine",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "腸",
+            "en": "A: What did the doctor say was causing your stomach pain?\nB: They think I have inflammation in my intestines, so I need some more tests.",
+            "ja": "A：腹痛の原因は何だって先生は言ってた？\nB：腸に炎症があるみたいで、もう少し検査が必要なんだって。"
+          }
+        ],
+        "wordNote": "intestineは「腸」を表し、日常的にはintestinesと複数形で使われることも多い語です。小腸はsmall intestine、大腸はlarge intestineといいます。腸の炎症はintestinal inflammation、腸閉塞はintestinal obstructionと表現できます。"
+      },
+      {
+        "word": "bladder",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "膀胱",
+            "en": "A: Did you find out why it hurts when you urinate?\nB: Yes. The doctor said I have a bladder infection and prescribed antibiotics.",
+            "ja": "A：排尿するときに痛む原因、分かった？\nB：うん。膀胱炎だって診断されて、抗生物質を処方されたよ。"
+          }
+        ],
+        "wordNote": "bladderは「膀胱」を表します。膀胱炎はbladder infectionやcystitisといい、尿路感染症はurinary tract infection（UTI）と表現します。排尿することはurinate、日常会話ではpeeという語も使われます。"
+      },
+      {
+        "word": "pancreas",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "膵臓",
+            "en": "A: What does the pancreas have to do with blood sugar?\nB: It produces insulin, which helps regulate blood sugar levels.",
+            "ja": "A：膵臓って血糖値とどう関係しているの？\nB：血糖値の調節を助けるインスリンを作っているんだよ。"
+          }
+        ],
+        "wordNote": "pancreasは「膵臓」を表します。膵臓は消化に関わる酵素や、血糖値を調節するホルモンを作る臓器です。膵炎はpancreatitis、膵臓がんはpancreatic cancerといいます。pancreaticは「膵臓の」という意味の形容詞です。"
+      },
+      {
+        "word": "spleen",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "脾臓",
+            "en": "A: I heard your cousin had surgery after the car accident. What happened?\nB: His spleen was badly injured, but the surgeons were able to repair it.",
+            "ja": "A：いとこが交通事故のあと手術したって聞いたけど、何があったの？\nB：脾臓にひどい損傷を受けたんだけど、外科医の先生たちが修復できたんだ。"
+          }
+        ],
+        "wordNote": "spleenは「脾臓」を表します。脾臓は血液中の古くなった赤血球の処理や免疫機能に関わる臓器です。脾臓の損傷はspleen injury、脾臓の摘出はremoval of the spleenやsplenectomyといいます。"
+      },
+      {
+        "word": "examination",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "診察／検査",
+            "en": "A: What did the doctor say during your examination?\nB: She checked my throat and listened to my lungs. She said I should get some rest.",
+            "ja": "A：診察のとき、お医者さんは何て言ってた？\nB：のどを診て、肺の音を聴いてくれたよ。少し休養を取った方がいいって。"
+          }
+        ],
+        "wordNote": "examinationは医師による「診察」や体の「検査」を表します。身体診察はphysical examination、健康診断はmedical examinationやhealth checkupといいます。examinationには学校の「試験」という意味もあり、短くexamと呼ぶこともあります。"
+      },
+      {
+        "word": "test",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "テスト",
+            "en": "A: How did your English test go?\nB: Pretty well, I think. I finished all the questions, but I wasn't sure about the last one.",
+            "ja": "A：英語のテスト、どうだった？\nB：結構できたと思う。全部の問題を解いたけど、最後の1問は自信がなかったんだ。"
+          },
+          {
+            "meaning": "検査",
+            "en": "A: Have you gotten the results of your blood test yet?\nB: Yes. Everything came back normal, so that's a relief.",
+            "ja": "A：血液検査の結果はもう出た？\nB：うん。全部正常だったから、ほっとしたよ。"
+          }
+        ],
+        "wordNote": "testは学校の「テスト」や「試験」だけでなく、医療の「検査」にも使われます。学校ではtake a test（テストを受ける）、pass a test（テストに合格する）、fail a test（テストに落ちる）などの表現がよく使われます。医療ではblood test（血液検査）、urine test（尿検査）、allergy test（アレルギー検査）などがあります。検査を受けることはhave a testやget tested、検査結果はtest resultsと表現できます。"
+      },
+
+      {
+        "word": "scan",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "画像検査／スキャン",
+            "en": "A: Why did the doctor order a CT scan?\nB: They want to take a closer look at my lungs.",
+            "ja": "A：どうして先生はCT検査を指示したの？\nB：肺をもっと詳しく調べたいんだって。"
+          }
+        ],
+        "wordNote": "scanは体の内部などを調べる「画像検査」や「スキャン」を表します。CT検査はCT scan、MRI検査はMRI scanといいます。検査を受けることはhave a scan、検査を指示することはorder a scanと表現できます。scanには書類や写真を読み取る「スキャン」という意味もあります。"
+      },
+      {
+        "word": "X-ray",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "X線／レントゲン検査",
+            "en": "A: Did the X-ray show anything wrong with your ankle?\nB: Luckily, there was no fracture. The doctor said it was a sprain.",
+            "ja": "A：足首のレントゲンで何か異常は見つかった？\nB：幸い骨折はなかったよ。捻挫だって先生が言ってた。"
+          }
+        ],
+        "wordNote": "X-rayは「X線」を表し、日常会話ではX線を使った「レントゲン検査」や「レントゲン写真」も指します。レントゲンを撮ってもらうことはget an X-rayやhave an X-rayといいます。骨折はfracture、捻挫はsprainです。"
+      },
+      {
+        "word": "anesthesia",
+        "pos": "noun",
+        "meanings": [
+          {
+            "meaning": "麻酔",
+            "en": "A: Will I be awake during the surgery?\nB: No, you'll be under general anesthesia, so you'll be asleep during the procedure.",
+            "ja": "A：手術中は意識があるんですか？\nB：いいえ、全身麻酔をかけるので、処置の間は眠った状態になります。"
+          }
+        ],
+        "wordNote": "anesthesiaは「麻酔」を表します。全身麻酔はgeneral anesthesia、局所麻酔はlocal anesthesiaといいます。麻酔をかけられた状態はbe under anesthesiaと表現できます。麻酔科医はanesthesiologistといいます。"
+      },
+
+
+      
       
 
      
