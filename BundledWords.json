@@ -4416,7 +4416,261 @@
     "meaning": "動詞 公開する／発売する",
     "pos": "verb"
   },
-  
+  {
+    "word": "appeal",
+    "meaning": "動詞 訴える／呼びかける",
+    "pos": "verb"
+  },
+  {
+    "word": "appeal",
+    "meaning": "動詞 魅力がある／心を引く",
+    "pos": "verb"
+  },
+  {
+    "word": "argue",
+    "meaning": "動詞 議論する／言い争う",
+    "pos": "verb"
+  },
+  {
+    "word": "argue",
+    "meaning": "動詞 〜だと主張する",
+    "pos": "verb"
+  },
+  {
+    "word": "boast",
+    "meaning": "動詞 自慢する／誇る",
+    "pos": "verb"
+  },
+  {
+    "word": "encourage",
+    "meaning": "動詞 励ます／勇気づける",
+    "pos": "verb"
+  },
+  {
+    "word": "encourage",
+    "meaning": "動詞 促す／勧める",
+    "pos": "verb"
+  },
+  {
+    "word": "ignore",
+    "meaning": "動詞 無視する／気に留めない",
+    "pos": "verb"
+  },
+  {
+    "word": "burst",
+    "meaning": "破裂する、破裂させる",
+    "pos": "verb"
+  },
+  {
+    "word": "burst",
+    "meaning": "突然〜し始める",
+    "pos": "verb"
+  },
+  {
+    "word": "burst",
+    "meaning": "勢いよく飛び出す、入ってくる",
+    "pos": "verb"
+  },
+  {
+    "word": "drown",
+    "meaning": "動詞 溺れる",
+    "pos": "verb"
+  },
+  {
+    "word": "float",
+    "meaning": "動詞 浮く／浮かぶ",
+    "pos": "verb"
+  },
+  {
+    "word": "float",
+    "meaning": "動詞 浮かべる",
+    "pos": "verb"
+  },
+  {
+    "word": "flow",
+    "meaning": "動詞 流れる",
+    "pos": "verb"
+  },
+  {
+    "word": "freeze",
+    "meaning": "動詞 凍る",
+    "pos": "verb"
+  },
+  {
+    "word": "freeze",
+    "meaning": "動詞 凍らせる／冷凍する",
+    "pos": "verb"
+  },
+  {
+    "word": "sink",
+    "meaning": "動詞 沈む",
+    "pos": "verb"
+  },
+  {
+    "word": "sink",
+    "meaning": "動詞 沈める",
+    "pos": "verb"
+  },
+  {
+    "word": "disappear",
+    "meaning": "動詞 消える／見えなくなる",
+    "pos": "verb"
+  },
+  {
+    "word": "lack",
+    "meaning": "動詞 欠いている／不足している",
+    "pos": "verb"
+  },
+  {
+    "word": "occupy",
+    "meaning": "動詞 占める／ふさぐ",
+    "pos": "verb"
+  },
+  {
+    "word": "occupy",
+    "meaning": "動詞 使用する／入っている",
+    "pos": "verb"
+  },
+  {
+    "word": "possess",
+    "meaning": "動詞 所有する／持っている",
+    "pos": "verb"
+  },
+  {
+    "word": "possess",
+    "meaning": "動詞 能力・性質などを備えている",
+    "pos": "verb"
+  },
+  {
+    "word": "decrease",
+    "meaning": "動詞 減る／減少する",
+    "pos": "verb"
+  },
+  {
+    "word": "decrease",
+    "meaning": "動詞 減らす／減少させる",
+    "pos": "verb"
+  },
+  {
+    "word": "swell",
+    "meaning": "動詞 腫れる／膨らむ",
+    "pos": "verb"
+  },
+  {
+    "word": "flash",
+    "meaning": "動詞 光る／一瞬光を放つ",
+    "pos": "verb"
+  },
+  {
+    "word": "flash",
+    "meaning": "動詞 一瞬見せる／素早く見せる",
+    "pos": "verb"
+  },
+  {
+    "word": "reflect",
+    "meaning": "動詞 反射する／映す",
+    "pos": "verb"
+  },
+  {
+    "word": "reflect",
+    "meaning": "動詞 反映する／表す",
+    "pos": "verb"
+  },
+  {
+    "word": "reflect",
+    "meaning": "動詞 〜についてよく考える／振り返る",
+    "pos": "verb"
+  },
+  {
+    "word": "settle",
+    "meaning": "動詞 落ち着く／静まる",
+    "pos": "verb"
+  },
+  {
+    "word": "settle",
+    "meaning": "動詞 解決する／決着をつける",
+    "pos": "verb"
+  },
+  {
+    "word": "settle",
+    "meaning": "動詞 定住する／住み着く",
+    "pos": "verb"
+  },
+  {
+    "word": "announce",
+    "meaning": "動詞 発表する／知らせる",
+    "pos": "verb"
+  },
+  {
+    "word": "broadcast",
+    "meaning": "動詞 放送する／配信する",
+    "pos": "verb"
+  },
+  {
+    "word": "report",
+    "meaning": "動詞 報告する／届け出る",
+    "pos": "verb"
+  },
+  {
+    "word": "report",
+    "meaning": "動詞 報道する／伝える",
+    "pos": "verb"
+  },
+  {
+    "word": "publish",
+    "meaning": "動詞 出版する",
+    "pos": "verb"
+  },
+  {
+    "word": "publish",
+    "meaning": "動詞 公開する／掲載する",
+    "pos": "verb"
+  },
+  {
+    "word": "represent",
+    "meaning": "動詞 代表する／代理を務める",
+    "pos": "verb"
+  },
+  {
+    "word": "represent",
+    "meaning": "動詞 表す／示す",
+    "pos": "verb"
+  },
+  {
+    "word": "complain",
+    "meaning": "動詞 不満を言う／苦情を言う",
+    "pos": "verb"
+  },
+  {
+    "word": "demand",
+    "meaning": "動詞 強く要求する",
+    "pos": "verb"
+  },
+  {
+    "word": "demand",
+    "meaning": "動詞 必要とする／要求する",
+    "pos": "verb"
+  },
+  {
+    "word": "request",
+    "meaning": "動詞 依頼する／要請する",
+    "pos": "verb"
+  },
+  {
+    "word": "reply",
+    "meaning": "動詞 返事をする／返信する",
+    "pos": "verb"
+  },
+  {
+    "word": "warn",
+    "meaning": "動詞 警告する／注意する",
+    "pos": "verb"
+  },
+  {
+    "word": "warn",
+    "meaning": "動詞 〜しないよう警告する",
+    "pos": "verb"
+  },
   
   
   
