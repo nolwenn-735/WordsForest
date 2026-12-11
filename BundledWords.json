@@ -4671,8 +4671,211 @@
     "meaning": "動詞 〜しないよう警告する",
     "pos": "verb"
   },
-  
-  
+  {
+    "word": "describe",
+    "meaning": "動詞 説明する／描写する",
+    "pos": "verb"
+  },
+  {
+    "word": "relate",
+    "meaning": "動詞 関連づける／関係させる",
+    "pos": "verb"
+  },
+  {
+    "word": "relate",
+    "meaning": "動詞 共感する／自分にも当てはまると感じる",
+    "pos": "verb"
+  },
+  {
+    "word": "refer",
+    "meaning": "動詞 言及する／参照する",
+    "pos": "verb"
+  },
+  {
+    "word": "refer",
+    "meaning": "動詞 紹介する／回す",
+    "pos": "verb"
+  },
+  {
+    "word": "remind",
+    "meaning": "動詞 思い出させる",
+    "pos": "verb"
+  },
+  {
+    "word": "remind",
+    "meaning": "動詞 〜するよう念を押す／思い出させる",
+    "pos": "verb"
+  },
+  {
+    "word": "communicate",
+    "meaning": "動詞 意思を伝え合う／コミュニケーションを取る",
+    "pos": "verb"
+  },
+  {
+    "word": "communicate",
+    "meaning": "動詞 情報・考えなどを伝える",
+    "pos": "verb"
+  },
+  {
+    "word": "contact",
+    "meaning": "動詞 連絡する／接触する",
+    "pos": "verb"
+  },
+  {
+    "word": "interrupt",
+    "meaning": "動詞 話を遮る／邪魔をする",
+    "pos": "verb"
+  },
+  {
+    "word": "respond",
+    "meaning": "動詞 返答する／応答する",
+    "pos": "verb"
+  },
+  {
+    "word": "respond",
+    "meaning": "動詞 反応する／対応する",
+    "pos": "verb"
+  },
+  {
+    "word": "shout",
+    "meaning": "動詞 叫ぶ／大声で言う",
+    "pos": "verb"
+  },
+  {
+    "word": "behave",
+    "meaning": "動詞 振る舞う／行儀よくする",
+    "pos": "verb"
+  },
+  {
+    "word": "blame",
+    "meaning": "動詞 責める／〜のせいにする",
+    "pos": "verb"
+  },
+  {
+    "word": "offend",
+    "meaning": "動詞 気分を害する／怒らせる",
+    "pos": "verb"
+  },
+  {
+    "word": "praise",
+    "meaning": "動詞 褒める／称賛する",
+    "pos": "verb"
+  },
+  {
+    "word": "punish",
+    "meaning": "動詞 罰する／処罰する",
+    "pos": "verb"
+  },
+  {
+    "word": "introduce",
+    "meaning": "動詞 紹介する",
+    "pos": "verb"
+  },
+  {
+    "word": "introduce",
+    "meaning": "動詞 導入する／取り入れる",
+    "pos": "verb"
+  },
+  {
+    "word": "propose",
+    "meaning": "動詞 提案する",
+    "pos": "verb"
+  },
+  {
+    "word": "propose",
+    "meaning": "動詞 結婚を申し込む",
+    "pos": "verb"
+  },
+  {
+    "word": "direct",
+    "meaning": "動詞 案内する／方向を示す",
+    "pos": "verb"
+  },
+  {
+    "word": "direct",
+    "meaning": "動詞 指揮する／監督する",
+    "pos": "verb"
+  },
+  {
+    "word": "permit",
+    "meaning": "動詞 許可する",
+    "pos": "verb"
+  },
+  {
+    "word": "assist",
+    "meaning": "動詞 手伝う／援助する",
+    "pos": "verb"
+  },
+  {
+    "word": "comfort",
+    "meaning": "動詞 慰める／安心させる",
+    "pos": "verb"
+  },
+  {
+    "word": "forgive",
+    "meaning": "動詞 許す",
+    "pos": "verb"
+  },
+  {
+    "word": "bow",
+    "meaning": "動詞 お辞儀をする／頭を下げる",
+    "pos": "verb"
+  },
+  {
+    "word": "nod",
+    "meaning": "動詞 うなずく",
+    "pos": "verb"
+  },
+  {
+    "word": "approach",
+    "meaning": "動詞 近づく／接近する",
+    "pos": "verb"
+  },
+  {
+    "word": "approach",
+    "meaning": "動詞 話しかける／働きかける",
+    "pos": "verb"
+  },
+  {
+    "word": "rush",
+    "meaning": "動詞 急ぐ／急いで行く",
+    "pos": "verb"
+  },
+  {
+    "word": "rush",
+    "meaning": "動詞 急いで進める／急かす",
+    "pos": "verb"
+  },
+  {
+    "word": "slide",
+    "meaning": "動詞 滑る／滑って動く",
+    "pos": "verb"
+  },
+  {
+    "word": "slide",
+    "meaning": "動詞 滑らせる",
+    "pos": "verb"
+  },
+  {
+    "word": "slip",
+    "meaning": "動詞 滑る／足を滑らせる",
+    "pos": "verb"
+  },
+  {
+    "word": "slip",
+    "meaning": "動詞 そっと入れる／滑り込ませる",
+    "pos": "verb"
+  },
+  {
+    "word": "swing",
+    "meaning": "動詞 揺れる／揺らす",
+    "pos": "verb"
+  },
+  {
+    "word": "swing",
+    "meaning": "動詞 大きく振る／勢いよく動かす",
+    "pos": "verb"
+  },
   
   
   
