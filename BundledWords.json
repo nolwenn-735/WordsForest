@@ -2820,6 +2820,31 @@
     "pos": "verb"
   },
   {
+    "word": "brush",
+    "meaning": "ブラシをかける／とかす",
+    "pos": "verb"
+  },
+  {
+    "word": "wipe",
+    "meaning": "拭く／ぬぐう",
+    "pos": "verb"
+  },
+  {
+    "word": "rub",
+    "meaning": "こする／さする",
+    "pos": "verb"
+  },
+  {
+    "word": "polish",
+    "meaning": "磨く／つやを出す",
+    "pos": "verb"
+  },
+  {
+    "word": "sweep",
+    "meaning": "掃く",
+    "pos": "verb"
+  },
+  {
     "word": "change",
     "meaning": "変える／変更する",
     "pos": "verb"
@@ -3103,6 +3128,11 @@
   {
     "word": "relax",
     "meaning": "くつろぐ",
+    "pos": "verb"
+  },
+  {
+    "word": "relax",
+    "meaning": "力を抜く／緊張をほぐす",
     "pos": "verb"
   },
   {
@@ -4876,6 +4906,128 @@
     "meaning": "動詞 大きく振る／勢いよく動かす",
     "pos": "verb"
   },
+  {
+    "word": "awake",
+    "meaning": "動詞 目を覚ます／目覚める",
+    "pos": "verb"
+  },
+  {
+    "word": "breathe",
+    "meaning": "動詞 呼吸する／息をする",
+    "pos": "verb"
+  },
+  {
+    "word": "cough",
+    "meaning": "動詞 せきをする",
+    "pos": "verb"
+  },
+  {
+    "word": "weep",
+    "meaning": "動詞 泣く／涙を流す",
+    "pos": "verb"
+  },
+  {
+    "word": "dig",
+    "meaning": "掘る",
+    "pos": "verb"
+  },
+  {
+    "word": "drill",
+    "meaning": "穴をあける／穴を掘る",
+    "pos": "verb"
+  },
+  {
+    "word": "bury",
+    "meaning": "埋める／埋葬する",
+    "pos": "verb"
+  },
+  {
+    "word": "pile",
+    "meaning": "積み重ねる／積み上げる",
+    "pos": "verb"
+  },
+  {
+    "word": "pursue",
+    "meaning": "追いかける／追跡する",
+    "pos": "verb"
+  },
+  {
+    "word": "pursue",
+    "meaning": "追求する／目指して取り組む",
+    "pos": "verb"
+  },
+  {
+    "word": "pour",
+    "meaning": "注ぐ／つぐ",
+    "pos": "verb"
+  },
+  {
+    "word": "cast",
+    "meaning": "投げる／放つ",
+    "pos": "verb"
+  },
+  {
+    "word": "cast",
+    "meaning": "影・光などを投げかける",
+    "pos": "verb"
+  },
+  {
+    "word": "bend",
+    "meaning": "曲がる／曲げる",
+    "pos": "verb"
+  },
+  {
+    "word": "crush",
+    "meaning": "押しつぶす／砕く",
+    "pos": "verb"
+  },
+  {
+    "word": "crack",
+    "meaning": "ひびが入る／ひびを入れる",
+    "pos": "verb"
+  },
+  {
+    "word": "crack",
+    "meaning": "割る／割れ目を入れる",
+    "pos": "verb"
+  },
+  {
+    "word": "bind",
+    "meaning": "縛る／結びつける",
+    "pos": "verb"
+  },
+  {
+    "word": "bind",
+    "meaning": "拘束する／義務づける",
+    "pos": "verb"
+  },
+  {
+    "word": "knit",
+    "meaning": "編む",
+    "pos": "verb"
+  },
+  {
+    "word": "grip",
+    "meaning": "しっかり握る／つかむ",
+    "pos": "verb"
+  },
+  {
+    "word": "wrap",
+    "meaning": "包む／巻く",
+    "pos": "verb"
+  },
+  {
+    "word": "hang",
+    "meaning": "掛ける／つるす",
+    "pos": "verb"
+  },
+  {
+    "word": "hang",
+    "meaning": "ぶら下がる／垂れ下がる",
+    "pos": "verb"
+  },
+  
+  
   
   
   
