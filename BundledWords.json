@@ -3176,6 +3176,11 @@
     "pos": "verb"
   },
   {
+    "word": "freeze",
+    "meaning": "凍らせる／冷凍する",
+    "pos": "verb"
+  },
+  {
     "word": "melt",
     "meaning": "溶ける",
     "pos": "verb"
@@ -4521,16 +4526,7 @@
     "meaning": "動詞 流れる",
     "pos": "verb"
   },
-  {
-    "word": "freeze",
-    "meaning": "動詞 凍る",
-    "pos": "verb"
-  },
-  {
-    "word": "freeze",
-    "meaning": "動詞 凍らせる／冷凍する",
-    "pos": "verb"
-  },
+
   {
     "word": "sink",
     "meaning": "動詞 沈む",

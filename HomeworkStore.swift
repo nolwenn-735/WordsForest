@@ -1271,13 +1271,29 @@ final class HomeworkStore: ObservableObject {
             renamedCount += 1
         }
         
-        
+        if migrateBundledMeaningRename(
+            word: "freeze",
+            pos: .verb,
+            from: "動詞 凍らせる／冷凍する",
+            to: "凍らせる／冷凍する"
+        ) {
+            renamedCount += 1
+        }
         
         // ---------------------------------------------------------
         // 3. 「別meaningではなく言い換え」だった旧meaningを統合
         // ---------------------------------------------------------
 
         var collapsedCount = 0
+        
+        if collapseBundledMeaning(
+            word: "freeze",
+            pos: .verb,
+            from: "動詞 凍る",
+            into: "凍る"
+        ) {
+            collapsedCount += 1
+        }
 
         if collapseBundledMeaning(
             word: "disposable",
