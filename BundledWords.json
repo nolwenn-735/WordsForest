@@ -5026,9 +5026,201 @@
     "meaning": "ぶら下がる／垂れ下がる",
     "pos": "verb"
   },
-  
-  
-  
+  {
+    "word": "lean",
+    "meaning": "寄りかかる／もたれる",
+    "pos": "verb"
+  },
+  {
+    "word": "lean",
+    "meaning": "傾く／傾ける",
+    "pos": "verb"
+  },
+  {
+    "word": "mount",
+    "meaning": "登る／乗る",
+    "pos": "verb"
+  },
+  {
+    "word": "mount",
+    "meaning": "取り付ける／設置する",
+    "pos": "verb"
+  },
+  {
+    "word": "crash",
+    "meaning": "衝突する／ぶつかる",
+    "pos": "verb"
+  },
+  {
+    "word": "crash",
+    "meaning": "異常終了する／クラッシュする",
+    "pos": "verb"
+  },
+  {
+    "word": "chase",
+    "meaning": "追いかける",
+    "pos": "verb"
+  },
+  {
+    "word": "advance",
+    "meaning": "前進する／進む",
+    "pos": "verb"
+  },
+  {
+    "word": "advance",
+    "meaning": "進歩する／進展する",
+    "pos": "verb"
+  },
+  {
+    "word": "lock",
+    "meaning": "鍵をかける／ロックする",
+    "pos": "verb"
+  },
+  {
+    "word": "surround",
+    "meaning": "取り囲む／囲む",
+    "pos": "verb"
+  },
+  {
+    "word": "hide",
+    "meaning": "隠す／隠れる",
+    "pos": "verb"
+  },
+  {
+    "word": "escape",
+    "meaning": "逃げる／脱出する",
+    "pos": "verb"
+  },
+  {
+    "word": "escape",
+    "meaning": "免れる／逃れる",
+    "pos": "verb"
+  },
+  {
+    "word": "guard",
+    "meaning": "守る／警護する",
+    "pos": "verb"
+  },
+  {
+    "word": "guard",
+    "meaning": "見張る／監視する",
+    "pos": "verb"
+  },
+  {
+    "word": "add",
+    "meaning": "加える／追加する",
+    "pos": "verb"
+  },
+  {
+    "word": "add",
+    "meaning": "足す／加算する",
+    "pos": "verb"
+  },
+  {
+    "word": "divide",
+    "meaning": "分ける／分割する",
+    "pos": "verb"
+  },
+  {
+    "word": "divide",
+    "meaning": "割る／除算する",
+    "pos": "verb"
+  },
+  {
+    "word": "separate",
+    "meaning": "分ける／離す",
+    "pos": "verb"
+  },
+  {
+    "word": "split",
+    "meaning": "分ける／分担する",
+    "pos": "verb"
+  },
+  {
+    "word": "split",
+    "meaning": "裂ける／割れる",
+    "pos": "verb"
+  },
+  {
+    "word": "measure",
+    "meaning": "測る／計る",
+    "pos": "verb"
+  },
+  {
+    "word": "measure",
+    "meaning": "寸法・長さなどが〜ある",
+    "pos": "verb"
+  },
+  {
+    "word": "arrange",
+    "meaning": "並べる／整える",
+    "pos": "verb"
+  },
+  {
+    "word": "arrange",
+    "meaning": "手配する／段取りをつける",
+    "pos": "verb"
+  },
+  {
+    "word": "complete",
+    "meaning": "完成させる／完了する",
+    "pos": "verb"
+  },
+  {
+    "word": "control",
+    "meaning": "操作する／制御する",
+    "pos": "verb"
+  },
+  {
+    "word": "control",
+    "meaning": "抑える／管理する",
+    "pos": "verb"
+  },
+  {
+    "word": "deal",
+    "meaning": "対処する／扱う",
+    "pos": "verb"
+  },
+  {
+    "word": "deal",
+    "meaning": "商う／取り扱う",
+    "pos": "verb"
+  },
+  {
+    "word": "design",
+    "meaning": "設計する／デザインする",
+    "pos": "verb"
+  },
+  {
+    "word": "examine",
+    "meaning": "詳しく調べる／検査する",
+    "pos": "verb"
+  },
+  {
+    "word": "observe",
+    "meaning": "観察する／注意して見る",
+    "pos": "verb"
+  },
+  {
+    "word": "glance",
+    "meaning": "ちらっと見る",
+    "pos": "verb"
+  },
+  {
+    "word": "select",
+    "meaning": "選ぶ／選び出す",
+    "pos": "verb"
+  },
+  {
+    "word": "prove",
+    "meaning": "証明する",
+    "pos": "verb"
+  },
+  {
+    "word": "prove",
+    "meaning": "〜だと分かる／判明する",
+    "pos": "verb"
+  },
   
   
 

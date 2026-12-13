@@ -19747,7 +19747,377 @@
           }
         ],
         "wordNote": "hang は、「上の一点で支えて、下の部分を自由に垂らす」という感覚を持つ動詞です。\n\nWhere should I put the wet towels?\n→ 濡れたタオル、どこに置けばいい？\n\nHang them outside if it’s still sunny.\n→ まだ晴れてるなら外に干しておいて。\n\nhang a towel\n→ タオルを掛ける／干す\n\nhang a coat\n→ コートを掛ける\n\nhang a picture\n→ 絵を掛ける\n\nのように使います。\n\n動きのイメージとしては、\n\n「ぶらーん」\n\nです。\n\n上の一点は固定されていますが、下側は重力で垂れています。\n\nhang something on ...\n→ 何かを〜に掛ける\n\nHang your coat on the hook.\n→ コートをフックに掛けて。\n\nという形で使います。\n\nhang は自動詞として、「ぶら下がる／垂れ下がる」という意味にもなります。\n\nWhat’s that hanging from the tree branch?\n→ 木の枝からぶら下がっているあれは何？\n\nThe lamp hangs from the ceiling.\n→ ランプが天井から下がっています。\n\nという形です。\n\nつまり、\n\nhang the towel\n→ タオルを掛ける\n\nThe towel is hanging outside.\n→ タオルが外に掛かっている\n\nのように、他動詞と自動詞の両方で使えます。\n\nput と比べると、\n\nput\n→ 物をある場所に置く\n\nhang\n→ 上から支えて垂らすように置く\n\nという違いがあります。\n\nPut the bag on the chair.\n→ バッグを椅子の上に置いて。\n\nHang the bag on the hook.\n→ バッグをフックに掛けて。\n\nとなります。\n\nhang up も非常によく使います。\n\nhang up your coat\n→ コートを掛ける\n\nhang up the phone\n→ 電話を切る\n\nという意味があります。\n\n電話の hang up は、昔の電話機で受話器を掛けて通話を終えたことから来ています。\n\nhang の中心にあるのは、\n\n「上の一点で支え、下をぶらーんと垂らす」\n\nという感覚です。"
-      }
+      },
+      {
+        "pos": "verb",
+        "word": "lean",
+        "meanings": [
+          {
+            "meaning": "寄りかかる／もたれる",
+            "en": "A: Are you okay standing there?\nB: Yeah. I’m just leaning against the wall for a minute.",
+            "ja": "A：そこで立ってて大丈夫？\nB：うん。ちょっと壁にもたれてるだけ。"
+          },
+          {
+            "meaning": "傾く／傾ける",
+            "en": "A: Why is that young tree leaning to one side?\nB: The wind’s been pushing it in the same direction for days.",
+            "ja": "A：あの若い木、どうして片側に傾いてるの？\nB：何日も同じ方向から風に押されてるんだよ。"
+          }
+        ],
+        "wordNote": "lean は、「まっすぐ立っているものが、支えを使ったり重心をずらしたりして斜めになる」という感覚を持つ動詞です。\n\nI’m just leaning against the wall for a minute.\n→ ちょっと壁にもたれているだけです。\n\nlean against ...\n→ 〜にもたれる／〜に寄りかかる\n\nlean against the wall\n→ 壁にもたれる\n\nlean against the railing\n→ 手すりに寄りかかる\n\nのように使います。\n\n動きのイメージとしては、\n\n「すーっ」\n\nと全体が斜めになり、どこかへ重みを預ける感じです。\n\nHe leaned against the wall.\n→ 彼は壁にもたれました。\n\nこの場合、\n\n自分の体重を壁へ少し預ける\n→ 体全体が斜めになる\n\nという動きです。\n\nlean は「傾く」という意味でも使います。\n\nWhy is that young tree leaning to one side?\n→ あの若い木、どうして片側に傾いているの？\n\nThe tree is leaning to the left.\n→ その木は左へ傾いています。\n\nという形です。\n\nまた、何かを斜めに立てかけるときにも使えます。\n\nLean the ladder against the wall.\n→ はしごを壁に立てかけて。\n\nここでは、\n\nはしごをまっすぐ立てる\n→ 壁へ向けて斜めにする\n→ 壁に支えてもらう\n\nという動きです。\n\nbend と似ていますが、違いがあります。\n\nlean\n→ 全体が斜めになる\n\nbend\n→ 物そのものの形が曲がる\n\nという違いです。\n\nThe pole is leaning.\n→ 棒全体が斜めになっています。\n\nThe pole is bent.\n→ 棒そのものが曲がっています。\n\nと考えると分かりやすくなります。\n\nlean の中心にあるのは、\n\n「形をぐにっと曲げるのではなく、全体をすーっと斜めにして重みを預ける」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "mount",
+        "meanings": [
+          {
+            "meaning": "登る／乗る",
+            "en": "A: How do I get onto the horse safely?\nB: Put your left foot in the stirrup, then mount from this side.",
+            "ja": "A：安全に馬に乗るにはどうすればいい？\nB：左足を鐙にかけて、こっち側から乗るといいよ。"
+          },
+          {
+            "meaning": "取り付ける／設置する",
+            "en": "A: Where should we put the new monitor?\nB: Let’s mount it on the wall above the desk.",
+            "ja": "A：新しいモニター、どこにつけようか？\nB：机の上の壁に取り付けよう。"
+          }
+        ],
+        "wordNote": "mount は、「低いところから上へ乗る／あるものを所定の位置へ取り付ける」という感覚を持つ動詞です。\n\nPut your left foot in the stirrup, then mount from this side.\n→ 左足を鐙にかけて、こちら側から馬に乗ります。\n\nmount a horse\n→ 馬に乗る\n\nmount a bicycle\n→ 自転車にまたがる\n\nのように使います。\n\nこの意味では、\n\n「よいしょ」\n\nと、地面より少し高い位置へ体を持ち上げて乗るイメージがあります。\n\nget on と似ていますが、\n\nget on\n→ 日常的な「乗る」\n\nmount\n→ 馬・自転車などにまたがる、または高い位置へ乗る\n\nという違いがあります。\n\n日常会話では get on のほうが広く使われますが、馬に乗る動作や説明文などでは mount がよく使われます。\n\nmount には、「取り付ける／設置する」という非常に重要な意味もあります。\n\nA: Where should we put the new monitor?\nB: Let’s mount it on the wall above the desk.\n\nA：新しいモニター、どこにつけようか？\nB：机の上の壁に取り付けよう。\n\nmount something on ...\n→ 何かを〜に取り付ける\n\nmount a monitor on the wall\n→ モニターを壁に取り付ける\n\nmount a camera on a tripod\n→ カメラを三脚に取り付ける\n\nのように使います。\n\nこの場合の動きのイメージは、\n\n「カチッ」\n\nと、何かを決められた位置へ固定する感じです。\n\n単に置くのではなく、\n\n支持する場所を決める\n→ そこへ固定する\n→ その位置で使える状態にする\n\nというところまで含みます。\n\ninstall と似ることがあります。\n\ninstall\n→ 機器・設備などを使える状態に設置する\n\nmount\n→ 物を台・壁・支柱などへ固定する\n\nという違いです。\n\ninstall a monitor\n→ モニターを設置する\n\nmount a monitor on the wall\n→ モニターを壁に固定して取り付ける\n\nとなります。\n\nmount の中心にあるのは、\n\n「何かを上の位置へ乗せたり、支えとなる場所へ固定したりする」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "crash",
+        "meanings": [
+          {
+            "meaning": "衝突する／ぶつかる",
+            "en": "A: What made that loud noise outside?\nB: A bicycle crashed into the fence, but the rider seems okay.",
+            "ja": "A：外の大きな音、何だったの？\nB：自転車が柵にぶつかったみたい。でも乗ってた人は大丈夫そう。"
+          },
+          {
+            "meaning": "異常終了する／クラッシュする",
+            "en": "A: Why did you lose the changes you made?\nB: The app crashed before I could save them.",
+            "ja": "A：変更した内容、どうして消えちゃったの？\nB：保存する前にアプリがクラッシュしたんだ。"
+          }
+        ],
+        "wordNote": "crash は、「勢いよくぶつかって、大きな衝撃や音が生じる」という感覚を持つ動詞です。\n\nA bicycle crashed into the fence.\n→ 自転車が柵にぶつかりました。\n\ncrash into ...\n→ 〜に激しく衝突する\n\ncrash into a wall\n→ 壁に衝突する\n\ncrash into another vehicle\n→ 別の車両に衝突する\n\nのように使います。\n\n音や動きのイメージとしては、\n\n「ガシャッ」\n\nという感じです。\n\n単に touch や hit するのではなく、\n\n勢いがある\n→ 激しくぶつかる\n→ 大きな衝撃や音が出る\n\nというイメージがあります。\n\nhit と比べると、\n\nhit\n→ ぶつかる／当てるという広い意味\n\ncrash\n→ 強い勢いで衝突する\n\nという違いがあります。\n\nThe ball hit the window.\n→ ボールが窓に当たりました。\n\nThe car crashed into the wall.\n→ 車が壁に激突しました。\n\nとなります。\n\ncrash は、コンピュータやアプリが突然正常に動かなくなる場合にも使います。\n\nThe app crashed before I could save the changes.\n→ 変更を保存する前にアプリがクラッシュしました。\n\nThe computer crashed.\n→ コンピュータが異常終了しました。\n\nThe program keeps crashing.\n→ そのプログラムが何度もクラッシュします。\n\nという形です。\n\nここでも、\n\n正常に進んでいたもの\n→ ガシャッと流れが壊れる\n→ 動作が突然止まる\n\nという物理的な crash のイメージが残っています。\n\nfreeze との違いもあります。\n\nfreeze\n→ 画面やアプリが固まって反応しなくなる\n\ncrash\n→ アプリやプログラム自体が異常終了する\n\nという違いです。\n\nスマホやパソコンの画面が固まっているならfreeze寄り、アプリが突然落ちたならcrash寄りです。\n\ncrash の中心にあるのは、\n\n「勢いよくガシャッとぶつかり、それまでの正常な状態が壊れる」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "chase",
+        "meanings": [
+          {
+            "meaning": "追いかける",
+            "en": "A: Why is the dog running across the yard like that?\nB: He’s chasing a ball that rolled behind the shed.",
+            "ja": "A：あの犬、どうして庭をあんな勢いで走ってるの？\nB：物置の後ろに転がったボールを追いかけてるんだよ。"
+          }
+        ],
+        "wordNote": "chase は、「目の前で動いている人・動物・物などを、捕まえたり追いついたりするために追いかける」という感覚を持つ動詞です。\n\nHe’s chasing a ball that rolled behind the shed.\n→ 物置の後ろに転がったボールを追いかけています。\n\nchase a ball\n→ ボールを追いかける\n\nchase a dog\n→ 犬を追いかける\n\nchase someone\n→ 人を追いかける\n\nのように使います。\n\n動きのイメージとしては、\n\n「ダッ！」\n\nと、対象が動いたのを見てすぐ後を追う感じです。\n\n犬がボールを見つけて、\n\nボールが転がる\n→ ダッと走り出す\n→ 後ろから追う\n\nという映像を思い浮かべると分かりやすくなります。\n\npursue と意味が近いですが、使われ方が少し違います。\n\nchase\n→ 目の前の動く対象を直接追いかける\n\npursue\n→ 目的を持って対象を追跡し続ける\n\nという違いがあります。\n\nThe dog chased the ball.\n→ 犬がボールを追いかけました。\n\nThe police pursued the vehicle.\n→ 警察がその車両を追跡しました。\n\nchase のほうが動きが直接的で、日常的です。\n\npursue は長く追跡したり、計画的に追ったりする場面でも使いやすい語です。\n\nchase には比喩的な使い方もあります。\n\nchase a dream\n→ 夢を追いかける\n\nchase success\n→ 成功を追い求める\n\nという表現があります。\n\nただし、目標については pursue のほうが、\n\n「継続的にその目標へ向かって取り組む」\n\nという少し落ち着いた表現になります。\n\nchase の中心にあるのは、\n\n「動いていく対象を見て、ダッとその後ろを追う」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "advance",
+        "meanings": [
+          {
+            "meaning": "前進する／進む",
+            "en": "A: Has the wildfire reached the road yet?\nB: Not yet, but it’s advancing slowly from the north.",
+            "ja": "A：山火事、もう道路まで来た？\nB：まだ。でも北からゆっくり近づいてきてる。"
+          },
+          {
+            "meaning": "進歩する／進展する",
+            "en": "A: Has the research made much progress this year?\nB: Yes. The technology has advanced much faster than expected.",
+            "ja": "A：今年、その研究かなり進んだ？\nB：うん。技術は予想よりずっと速く進歩してるよ。"
+          }
+        ],
+        "wordNote": "advance は、「現在いる位置や段階から、さらに前へ進む」という感覚を持つ動詞です。\n\nThe wildfire is advancing slowly from the north.\n→ 山火事は北からゆっくり前進しています。\n\nadvance toward ...\n→ 〜へ向かって前進する\n\nadvance slowly\n→ ゆっくり前進する\n\nadvance further\n→ さらに進む\n\nのように使います。\n\n動きのイメージとしては、\n\n「じわじわ」\n\nと、前方へ距離を詰めていく感じです。\n\nrush のように急いで走る必要はありません。\n\n一歩ずつでも、\n\n現在地\n→ その先\n→ さらにその先\n\nと前へ進んでいけば advance です。\n\nmove forward と似ています。\n\nmove forward\n→ 前へ動く／物事を前へ進める\n\nadvance\n→ より先の位置・段階へ進む\n\nという違いがあります。\n\nadvance には、技術・研究・知識などが「進歩する／進展する」という意味もあります。\n\nThe technology has advanced much faster than expected.\n→ その技術は予想よりずっと速く進歩しました。\n\ntechnology advances\n→ 技術が進歩する\n\nresearch advances\n→ 研究が進展する\n\nknowledge advances\n→ 知識が進歩する\n\nのように使います。\n\nここでも、\n\n今の段階\n→ 一つ先の段階\n→ さらに高度な段階\n\nと進むイメージがあります。\n\nprogress と似ています。\n\nprogress\n→ 物事が進歩・進展すること全般\n\nadvance\n→ より先の段階、高い水準へ進む\n\nという違いがあります。\n\nThe project is progressing well.\n→ プロジェクトは順調に進んでいます。\n\nMedical technology has advanced rapidly.\n→ 医療技術は急速に進歩しました。\n\nという使い分けができます。\n\nadvance は名詞としても使います。\n\nan advance in technology\n→ 技術上の進歩\n\nscientific advances\n→ 科学上の進歩\n\nin advance\n→ 前もって\n\nという表現があります。\n\nin advance は、\n\n時間的に「前へ出しておく」\n\nというイメージから、\n\n「事前に」\n\nという意味になっています。\n\nadvance の中心にあるのは、\n\n「現在の位置や段階から、じわじわと一つ先へ進む」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "lock",
+        "meanings": [
+          {
+            "meaning": "鍵をかける／ロックする",
+            "en": "A: Are we ready to leave?\nB: Almost. Let’s lock the back door first.",
+            "ja": "A：もう出られる？\nB：もう少し。先に裏口に鍵をかけよう。"
+          }
+        ],
+        "wordNote": "lock は、「鍵や仕組みを使って、勝手に開いたり動いたりできない状態にする」という感覚を持つ動詞です。\n\nA: Are we ready to leave?\nB: Almost. Let’s lock the back door first.\n\nA：もう出られる？\nB：もう少し。先に裏口に鍵をかけよう。\n\nlock the door\n→ ドアに鍵をかける\n\nlock the window\n→ 窓をロックする\n\nlock the gate\n→ 門に鍵をかける\n\nのように使います。\n\n動きのイメージとしては、\n\n「カチッ」\n\nです。\n\n開けたり動かしたりできる状態から、\n\nカチッ\n→ 固定される\n→ 勝手には開けられない\n\nという変化があります。\n\nlock はスマホやパソコンでもよく使います。\n\nlock your phone\n→ スマホをロックする\n\nlock the screen\n→ 画面をロックする\n\nという形です。\n\nclose とは違います。\n\nclose\n→ 閉める\n\nlock\n→ 閉めたものを勝手に開けられないよう固定する\n\nという違いがあります。\n\nClose the door.\n→ ドアを閉めて。\n\nLock the door.\n→ ドアに鍵をかけて。\n\nとなります。\n\n反対は unlock です。\n\nunlock the door\n→ ドアの鍵を開ける\n\nunlock your phone\n→ スマホのロックを解除する\n\nとなります。\n\nlock の中心にあるのは、\n\n「カチッと固定して、自由に開いたり動いたりできなくする」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "surround",
+        "meanings": [
+          {
+            "meaning": "取り囲む／囲む",
+            "en": "A: How should we keep people away from the wet paint?\nB: Let’s surround the area with cones until it dries.",
+            "ja": "A：ペンキが乾くまで人が近づかないようにどうしようか？\nB：乾くまで、その場所をコーンで囲んでおこう。"
+          }
+        ],
+        "wordNote": "surround は、「あるものの周囲を、別のものがぐるっと取り囲む」という感覚を持つ動詞です。\n\nA: How should we keep people away from the wet paint?\nB: Let’s surround the area with cones until it dries.\n\nA：ペンキが乾くまで人が近づかないようにどうしようか？\nB：乾くまで、その場所をコーンで囲んでおこう。\n\nsurround A with B\n→ AをBで囲む\n\nsurround the area with cones\n→ その場所をコーンで囲む\n\nsurround the house with trees\n→ 家の周囲を木で囲む\n\nのように使います。\n\n動きのイメージとしては、\n\n「ぐるっと」\n\nです。\n\n一方向だけに何かがあるのではなく、\n\n前\n横\n後ろ\n反対側\n\nというように、周囲から取り囲む感じです。\n\nThe house is surrounded by trees.\n→ その家は木々に囲まれています。\n\nという受動態も非常によく使います。\n\nsurround A with B\n→ AをBで囲む\n\nA is surrounded by B\n→ AはBに囲まれている\n\nという組み合わせで覚えると便利です。\n\ncircle と似ることがありますが、\n\ncircle\n→ 円を描くように回る／囲む\n\nsurround\n→ 周囲を取り囲んだ状態にする\n\nという違いがあります。\n\nまた、surround は人にも使えます。\n\nThe reporters surrounded the actor.\n→ 記者たちがその俳優を取り囲みました。\n\nsurround の中心にあるのは、\n\n「対象のまわりを、ぐるっと四方から囲む」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "hide",
+        "meanings": [
+          {
+            "meaning": "隠す／隠れる",
+            "en": "A: Where did you put Olivia’s present?\nB: I hid it on the top shelf so she wouldn’t see it.",
+            "ja": "A：オリヴィアのプレゼント、どこに置いたの？\nB：見つからないように一番上の棚に隠したよ。"
+          }
+        ],
+        "wordNote": "hide は、「人の目から見えなくする、または自分が見えない場所へ入る」という感覚を持つ動詞です。\n\nA: Where did you put Olivia’s present?\nB: I hid it on the top shelf so she wouldn’t see it.\n\nA：オリヴィアのプレゼント、どこに置いたの？\nB：見つからないように一番上の棚に隠したよ。\n\nhide something\n→ 何かを隠す\n\nhide a present\n→ プレゼントを隠す\n\nhide the key\n→ 鍵を隠す\n\nのように使います。\n\n一方、自分自身が見えない場所へ入る場合にも hide を使います。\n\nhide behind the curtain\n→ カーテンの後ろに隠れる\n\nhide under the table\n→ テーブルの下に隠れる\n\nという形です。\n\n動きのイメージとしては、\n\n「すっ」\n\nと視界の外へ入る感じです。\n\nつまり hide には、\n\n何かを見えなくする\n→ 隠す\n\n自分が見えない場所へ入る\n→ 隠れる\n\nという両方があります。\n\ncover と似ることがありますが、\n\ncover\n→ 上から覆う\n\nhide\n→ 見つからないよう見えなくする\n\nという違いがあります。\n\nYou can cover the box with a cloth.\n→ 箱に布をかぶせることができます。\n\nYou can hide the box behind the sofa.\n→ 箱をソファーの後ろに隠すことができます。\n\nとなります。\n\nhide には、物だけでなく情報や感情を隠す使い方もあります。\n\nhide the truth\n→ 真実を隠す\n\nhide your feelings\n→ 感情を隠す\n\nという形です。\n\nここでも、\n\n見えていたもの\n→ 見えない状態にする\n\nという基本イメージは同じです。\n\nhide の中心にあるのは、\n\n「人の目に入らない状態にする」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "escape",
+        "meanings": [
+          {
+            "meaning": "逃げる／脱出する",
+            "en": "A: How did the cat get out of the room?\nB: It escaped through the open window.",
+            "ja": "A：猫、どうやって部屋から出たの？\nB：開いてた窓から逃げたみたい。"
+          },
+          {
+            "meaning": "免れる／逃れる",
+            "en": "A: Did the town get much damage from the storm?\nB: Fortunately, it escaped the worst of it.",
+            "ja": "A：その町、嵐の被害は大きかったの？\nB：幸い、一番ひどい被害は免れたよ。"
+          }
+        ],
+        "wordNote": "escape は、「閉じ込められている場所や危険な状況などから外へ抜け出す」という感覚を持つ動詞です。\n\nA: How did the cat get out of the room?\nB: It escaped through the open window.\n\nA：猫、どうやって部屋から出たの？\nB：開いてた窓から逃げたみたい。\n\nescape from ...\n→ 〜から逃げる／脱出する\n\nescape from the building\n→ 建物から脱出する\n\nescape from the room\n→ 部屋から抜け出す\n\nという形で使います。\n\n動きのイメージとしては、\n\n「するっ」\n\nと、閉じ込めていた範囲の外へ抜ける感じです。\n\nrun away と似ていますが、少し違います。\n\nrun away\n→ その場から走って逃げる\n\nescape\n→ 閉じ込められた場所や危険な状況などから抜け出す\n\nという違いがあります。\n\nA dog ran away from its owner.\n→ 犬が飼い主のところから逃げていきました。\n\nThe cat escaped from the room.\n→ 猫が部屋から逃げ出しました。\n\nとなります。\n\nescape は、実際の場所だけでなく、被害や悪い状況を「免れる」という意味にも使われます。\n\nA: Did the town get much damage from the storm?\nB: Fortunately, it escaped the worst of it.\n\nA：その町、嵐の被害は大きかったの？\nB：幸い、一番ひどい被害は免れたよ。\n\nescape injury\n→ けがを免れる\n\nescape damage\n→ 被害を免れる\n\nescape the worst of something\n→ 〜の最悪の部分を免れる\n\nという形です。\n\nここでは、\n\n悪い状況の中に入りそうになる\n→ その範囲から外へ抜ける\n→ 被害を受けずに済む\n\nというイメージがあります。\n\navoid とも似ています。\n\navoid\n→ そもそも近づかないよう避ける\n\nescape\n→ 危険や問題に入りかけたり巻き込まれたりした状態から抜ける\n\nという違いがあります。\n\nescape の中心にあるのは、\n\n「閉じ込めている範囲や危険な状況から、するっと外へ抜け出す」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "guard",
+        "meanings": [
+          {
+            "meaning": "守る／警護する",
+            "en": "A: Who’s looking after the equipment while everyone’s inside?\nB: Ken is guarding it until we come back.",
+            "ja": "A：みんな中にいる間、機材は誰が見てるの？\nB：戻るまでケンが守ってるよ。"
+          },
+          {
+            "meaning": "見張る／監視する",
+            "en": "A: Should we leave the bags here while we go to the front desk?\nB: I’ll stay and guard them.",
+            "ja": "A：受付に行く間、バッグここに置いておく？\nB：ぼくが残って見てるよ。"
+          }
+        ],
+        "wordNote": "guard は、「大切な人や物のそばにいて、危険や問題が起きないよう見張りながら守る」という感覚を持つ動詞です。\n\nA: Who’s looking after the equipment while everyone’s inside?\nB: Ken is guarding it until we come back.\n\nA：みんな中にいる間、機材は誰が見てるの？\nB：戻るまでケンが守ってるよ。\n\nguard the entrance\n→ 入口を警備する\n\nguard the equipment\n→ 機材を見張って守る\n\nguard a building\n→ 建物を警備する\n\nのように使います。\n\nguard では、\n\nその場にいる\n→ 周囲に注意を向ける\n→ 問題が起きたら対応する\n\nという流れがあります。\n\nそのため、動きそのものより、\n\n「そこにいて、目を離さず守る」\n\nという状態のイメージが重要です。\n\nA: Should we leave the bags here while we go to the front desk?\nB: I’ll stay and guard them.\n\nA：受付に行く間、バッグここに置いておく？\nB：ぼくが残って見てるよ。\n\nのように、物を見張っておく場合にも使えます。\n\nprotect と非常に近い語ですが、違いがあります。\n\nprotect\n→ 危険・損害・攻撃などから守る\n\nguard\n→ そばについて見張りながら守る\n\nという違いです。\n\nWear gloves to protect your hands.\n→ 手を守るために手袋をしてください。\n\nSomeone is guarding the entrance.\n→ 誰かが入口を見張っています。\n\nとなります。\n\nつまり protect は、\n\n危険から守ることそのもの\n\nに重点があります。\n\n一方 guard は、\n\nその場所や対象に注意を向け続けること\n\nに重点があります。\n\nguard には「警戒する」という方向への広がりもあります。\n\nguard against mistakes\n→ ミスが起きないよう警戒する\n\nguard against infection\n→ 感染を防ぐよう警戒する\n\nという表現があります。\n\nまた guard は名詞として、\n\na security guard\n→ 警備員\n\nという形でも非常によく使われます。\n\nguard の中心にあるのは、\n\n「その場を離れず、周囲に注意を向けながら大切なものを守る」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "add",
+        "meanings": [
+          {
+            "meaning": "加える／追加する",
+            "en": "A: The soup tastes a little plain. What should we do?\nB: Let’s add a little salt and taste it again.",
+            "ja": "A：スープ、ちょっと味が薄いね。どうしようか？\nB：塩を少し足して、もう一回味見しよう。"
+          },
+          {
+            "meaning": "足す／加算する",
+            "en": "A: What do you get when you add these two numbers?\nB: I think I get 48. Is that right?",
+            "ja": "A：この2つの数字を足すといくつになる？\nB：48だと思うけど、合ってる？"
+          }
+        ],
+        "wordNote": "add は、「今あるものに、さらに何かを加える」という感覚を持つ動詞です。\n\nA: The soup tastes a little plain. What should we do?\nB: Let’s add a little salt and taste it again.\n\nA：スープ、ちょっと味が薄いね。どうしようか？\nB：塩を少し足して、もう一回味見しよう。\n\nadd A to B\n→ AをBに加える\n\nadd salt to the soup\n→ スープに塩を加える\n\nadd some milk to the coffee\n→ コーヒーに牛乳を少し加える\n\nのように使います。\n\n動きのイメージとしては、\n\n「ちょい足し」\n\nです。\n\nすでに何かがあるところへ、\n\n今あるもの\n＋ もう一つ\n→ 全体が少し増える\n\nという感じです。\n\nadd には、数字を「足す」という意味もあります。\n\nA: What do you get when you add these two numbers?\nB: I think I get 48. Is that right?\n\nA：この2つの数字を足すといくつになる？\nB：48だと思うけど、合ってる？\n\nadd two numbers\n→ 2つの数字を足す\n\nadd A and B\n→ AとBを足す\n\nadd them together\n→ それらを足し合わせる\n\nという形です。\n\n料理の add と算数の add は一見違うように見えますが、中心のイメージは同じです。\n\n塩をスープに加える\n→ 今あるものにさらに加える\n\n3に5を足す\n→ 今ある数にさらに数を加える\n\nというつながりです。\n\nadd up もよく使います。\n\nadd up the numbers\n→ 数字を合計する\n\nThe numbers add up to 100.\n→ その数字を合計すると100になります。\n\nまた、話や説明に何かを付け加える場合にも使います。\n\nCan I add one more thing?\n→ もう一つ付け加えてもいい？\n\nShe added that the schedule might change.\n→ 彼女は予定が変わる可能性もあると付け加えました。\n\nadd の中心にあるのは、\n\n「今あるものに、さらに一つ加えて全体を増やす」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "divide",
+        "meanings": [
+          {
+            "meaning": "分ける／分割する",
+            "en": "A: How should we divide the cake among six people?\nB: Maybe we could cut it in half first, then divide each half into three pieces.",
+            "ja": "A：このケーキ、6人でどう分けようか？\nB：まず半分に切って、それぞれを3等分するとうまくいくかな。"
+          },
+          {
+            "meaning": "割る／除算する",
+            "en": "A: Is this really the right amount for each person?\nB: If that’s what you got by dividing the total by four, it should be right.",
+            "ja": "A：1人分の金額って、本当にこれで合ってる？\nB：合計を4で割ってその金額になったなら、たぶん大丈夫だよ。"
+          }
+        ],
+        "wordNote": "divide は、「一つの全体を、いくつかの部分に分ける」という感覚を持つ動詞です。\n\nA: How should we divide the cake among six people?\nB: Maybe we could cut it in half first, then divide each half into three pieces.\n\nA：このケーキ、6人でどう分けようか？\nB：まず半分に切って、それぞれを3等分するとうまくいくかな。\n\ndivide A into B\n→ AをBに分ける\n\ndivide the cake into six pieces\n→ ケーキを6つに分ける\n\ndivide the class into groups\n→ クラスをグループに分ける\n\nのように使います。\n\n動きのイメージとしては、\n\n一つの全体\n→ 区切る\n→ いくつかの部分になる\n\nという感じです。\n\ndivide は、「割る」という計算にも使います。\n\nA: Is this really the right amount for each person?\nB: If that’s what you got by dividing the total by four, it should be right.\n\nA：1人分の金額って、本当にこれで合ってる？\nB：合計を4で割ってその金額になったなら、たぶん大丈夫だよ。\n\ndivide A by B\n→ AをBで割る\n\ndivide 100 by 4\n→ 100を4で割る\n\nという形です。\n\nここでも、\n\n100という一つの量\n→ 4つの同じ大きさの部分に分ける\n→ 1つ分が25になる\n\nという考え方なので、物を分ける divide と計算の divide は同じイメージです。\n\ndivide には、人や意見などを「分断する」という意味もあります。\n\nThe issue divided the group.\n→ その問題でグループの意見が分かれました。\n\nという形です。\n\ndivide の中心にあるのは、\n\n「一つだった全体に区切りを入れ、いくつかの部分へ分ける」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "separate",
+        "meanings": [
+          {
+            "meaning": "分ける／離す",
+            "en": "A: Should these white shirts go in with the dark clothes?\nB: Better not. Let’s separate them before washing.",
+            "ja": "A：この白いシャツ、濃い色の服と一緒に入れていい？\nB：やめとこう。洗う前に分けよう。"
+          }
+        ],
+        "wordNote": "separate は、「一緒になっているもの同士を離して、それぞれ別の状態にする」という感覚を持つ動詞です。\n\nA: Should these white shirts go in with the dark clothes?\nB: Better not. Let’s separate them before washing.\n\nA：この白いシャツ、濃い色の服と一緒に入れていい？\nB：やめとこう。洗う前に分けよう。\n\nseparate A from B\n→ AをBから分ける／離す\n\nseparate the whites from the dark clothes\n→ 白い衣類を濃い色の衣類から分ける\n\nseparate the two pieces\n→ 2つの部分を離す\n\nのように使います。\n\n動きのイメージとしては、\n\n「すっ」\n\nと、くっついていたものの間に距離を作る感じです。\n\n一緒になっている\n→ 離す\n→ 別々になる\n\nという流れです。\n\ndivide と似ていますが、少し違います。\n\ndivide\n→ 一つの全体をいくつかの部分に分ける\n\nseparate\n→ 一緒になっているもの同士を離す\n\nという違いがあります。\n\ndivide the cake into six pieces\n→ 一つのケーキを6つに分ける\n\nseparate the white clothes from the dark clothes\n→ 一緒に置かれている白い服と濃い色の服を分ける\n\nとなります。\n\nseparate は自動詞として、「離れる／別々になる」という意味でも使います。\n\nThe two pieces separated easily.\n→ その2つの部分は簡単に離れました。\n\nThe group separated at the station.\n→ そのグループは駅で別れました。\n\nという形です。\n\nseparate の中心にあるのは、\n\n「一緒になっていたものの間に距離を作り、別々の状態にする」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "split",
+        "meanings": [
+          {
+            "meaning": "分ける／分担する",
+            "en": "A: How should we handle the work for tomorrow?\nB: Let’s split it. I’ll do the slides, and you can check the data.",
+            "ja": "A：明日の作業、どう分けようか？\nB：分担しよう。ぼくがスライドを作るから、データを確認してくれる？"
+          },
+          {
+            "meaning": "裂ける／割れる",
+            "en": "A: The board split near the edge when I tightened the screw!\nB: Don’t use it like that. Let’s replace it with another one.",
+            "ja": "A：ねじを締めたら板の端の近くが割れちゃった！\nB：そのまま使わないで、別のに取り替えよう。"
+          }
+        ],
+        "wordNote": "split は、「一つのものを二つ以上に分けたり、役割や費用などを分担したりする」という感覚を持つ動詞です。\n\nA: How should we handle the work for tomorrow?\nB: Let’s split it. I’ll do the slides, and you can check the data.\n\nA：明日の作業、どう分けようか？\nB：分担しよう。ぼくがスライドを作るから、データを確認してくれる？\n\nsplit the work\n→ 作業を分担する\n\nsplit the bill\n→ 勘定を分ける／割り勘にする\n\nsplit the cost\n→ 費用を分担する\n\nのように使います。\n\n動きのイメージとしては、\n\n一つのもの\n→ 二つ以上に分かれる\n\nという感じです。\n\nsplit は、物が「裂ける／割れる」という意味にも使います。\n\nA: The board split near the edge when I tightened the screw!\nB: Don’t use it like that. Let’s replace it with another one.\n\nA：ねじを締めたら板の端の近くが割れちゃった！\nB：そのまま使わないで、別のに取り替えよう。\n\nこの場合のイメージは、\n\n「ぱきっ」\n「ぴしっ」\n\nです。\n\n一枚だったものに割れ目が入り、\n\n一つ\n→ 境目ができる\n→ 二つに分かれようとする\n\nという感じです。\n\nsplit と divide は似ていますが、使われ方に違いがあります。\n\ndivide\n→ 全体を区切って複数の部分に分ける\n\nsplit\n→ 一つのものを分ける／負担や役割を分担する\n\nという違いがあります。\n\ndivide the cake into six equal pieces\n→ ケーキを6等分する\n\nsplit the bill four ways\n→ 勘定を4人で分ける\n\nという使い分けができます。\n\nsplit は人の集団にも使えます。\n\nThe group split into two teams.\n→ グループが2つのチームに分かれました。\n\nまた、\n\nsplit up\n→ 別れる／分かれる\n\nという形もよく使います。\n\nLet’s split up and look for it.\n→ 手分けして探そう。\n\nという日常的な使い方があります。\n\nsplit の中心にあるのは、\n\n「一つだったものを分けて、それぞれ別の部分や担当にする」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "measure",
+        "meanings": [
+          {
+            "meaning": "測る／計る",
+            "en": "A: Will this shelf fit between the cabinets?\nB: Let’s measure the space first before we move anything.",
+            "ja": "A：この棚、棚と棚の間に入るかな？\nB：何か動かす前に、まず幅を測ろう。"
+          },
+          {
+            "meaning": "寸法・長さなどが〜ある",
+            "en": "A: How wide is the table?\nB: It measures about 120 centimeters across.",
+            "ja": "A：そのテーブル、幅どのくらい？\nB：だいたい120センチあるよ。"
+          }
+        ],
+        "wordNote": "measure は、「長さ・大きさ・量などを基準と比べて、数値として確かめる」という感覚を持つ動詞です。\n\nA: Will this shelf fit between the cabinets?\nB: Let’s measure the space first before we move anything.\n\nA：この棚、棚と棚の間に入るかな？\nB：何か動かす前に、まず幅を測ろう。\n\nmeasure the length\n→ 長さを測る\n\nmeasure the width\n→ 幅を測る\n\nmeasure the height\n→ 高さを測る\n\nmeasure the temperature\n→ 温度を測る\n\nのように使います。\n\n動きのイメージとしては、\n\n「基準を当てる → 数字を読む」\n\nです。\n\nメジャーや定規なら、\n\n端を合わせる\n→ 反対側まで見る\n→ 数値を確認する\n\nという動きになります。\n\nmeasure は weigh と似ることがありますが、\n\nmeasure\n→ 長さ・大きさ・量などを測る広い語\n\nweigh\n→ 重さを量る\n\nという違いがあります。\n\nmeasure the table\n→ テーブルの寸法を測る\n\nweigh the package\n→ 荷物の重さを量る\n\nとなります。\n\nmeasure には、「寸法・長さなどが〜ある」という使い方もあります。\n\nA: How wide is the table?\nB: It measures about 120 centimeters across.\n\nA：そのテーブル、幅どのくらい？\nB：だいたい120センチあるよ。\n\nThe room measures five meters by four meters.\n→ その部屋は5メートル×4メートルあります。\n\nThe table measures 120 centimeters across.\n→ そのテーブルは幅120センチあります。\n\nという形です。\n\nこの場合の measure は、\n\n「測る」\n\nという動作ではなく、\n\n「測ってみると、その数値になる」\n\nという意味です。\n\nまた、抽象的なものにも使えます。\n\nmeasure progress\n→ 進歩の度合いを測る\n\nmeasure performance\n→ 成果や性能を測る\n\nという形です。\n\nつまり、目に見える長さだけでなく、\n\n基準を決める\n→ 比較する\n→ どの程度なのか確かめる\n\nという考え方にも広がります。\n\nmeasure の中心にあるのは、\n\n「基準と比べて、どのくらいなのかを数値や程度として確かめる」\n\nという感覚です。\n\nまた、divide / separate / split はどれも日本語では「分ける」になりやすいですが、見ている場面が違います。\n\ndivide\n→ 一つの全体に区切りを入れて、いくつかの部分へ分ける\n\nseparate\n→ 一緒になっているもの同士を離して、別々にする\n\nsplit\n→ 一つのものを分けたり、仕事・費用などを分担したりする\n\nという違いです。\n\ndivide a cake into six pieces\n→ ケーキを6つに分ける\n\nseparate white clothes from dark clothes\n→ 白い服と濃い色の服を分ける\n\nsplit the work between two people\n→ 2人で仕事を分担する\n\nと並べると違いが見えやすくなります。"
+      },
+      {
+        "pos": "verb",
+        "word": "arrange",
+        "meanings": [
+          {
+            "meaning": "並べる／整える",
+            "en": "A: These photos look a little crowded on the wall. How should we arrange them?\nB: Let’s put the larger ones in the center and leave a little space around them.",
+            "ja": "A：この写真、壁に並べるとちょっと窮屈だね。どう配置しようか？\nB：大きいのを真ん中にして、周りに少し間を空けよう。"
+          },
+          {
+            "meaning": "手配する／段取りをつける",
+            "en": "A: We’ll need a larger room if everyone comes.\nB: I’ll arrange one for the afternoon and send everyone the details.",
+            "ja": "A：全員来るなら、もっと広い部屋が必要だね。\nB：午後に使える部屋を手配して、みんなに詳細を送るよ。"
+          }
+        ],
+        "wordNote": "arrange は、「物や予定などを、目的に合う位置・順序・状態へ整える」という感覚を持つ動詞です。\n\nA: These photos look a little crowded on the wall. How should we arrange them?\nB: Let’s put the larger ones in the center and leave a little space around them.\n\nA：この写真、壁に並べるとちょっと窮屈だね。どう配置しようか？\nB：大きいのを真ん中にして、周りに少し間を空けよう。\n\narrange the photos\n→ 写真を並べる／配置する\n\narrange the furniture\n→ 家具を配置する\n\narrange the flowers\n→ 花を生ける／配置する\n\nのように使います。\n\n動きのイメージとしては、\n\n「ばらばら → すっすっと位置を整える」\n\nという感じです。\n\nただ物を置くだけではなく、\n\nどこに置けばいいか考える\n→ 順序や位置を決める\n→ 全体として整った状態にする\n\nというところまで含みます。\n\nput と比べると、\n\nput\n→ 物をある場所に置く\n\narrange\n→ 複数のものを位置や順序を考えて整える\n\nという違いがあります。\n\nPut the books on the shelf.\n→ 本を棚に置いて。\n\nArrange the books by size.\n→ 本を大きさ順に並べて。\n\nとなります。\n\narrange には、「手配する／段取りをつける」という重要な意味もあります。\n\nA: We’ll need a larger room if everyone comes.\nB: I’ll arrange one for the afternoon and send everyone the details.\n\nA：全員来るなら、もっと広い部屋が必要だね。\nB：午後に使える部屋を手配して、みんなに詳細を送るよ。\n\narrange a meeting\n→ 会議を設定する\n\narrange transportation\n→ 交通手段を手配する\n\narrange accommodation\n→ 宿泊先を手配する\n\narrange for someone to do something\n→ 誰かが〜するよう手配する\n\nという形でも使います。\n\n物を並べる arrange と予定を手配する arrange は、\n\n必要なものがばらばらにある\n→ 必要な位置・順序・時間へ整える\n→ うまく機能する状態にする\n\nという共通したイメージを持っています。\n\narrange の中心にあるのは、\n\n「ばらばらなものを、目的に合う形へ整える」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "complete",
+        "meanings": [
+          {
+            "meaning": "完成させる／完了する",
+            "en": "A: Are we ready to send the report?\nB: Almost. I need to complete the final check, then it can go out.",
+            "ja": "A：レポート、もう送れる？\nB：もう少し。最後の確認を終えたら送れるよ。"
+          }
+        ],
+        "wordNote": "complete は、「必要な部分をすべてそろえて、欠けたところのない完成した状態にする」という感覚を持つ動詞です。\n\nA: Are we ready to send the report?\nB: Almost. I need to complete the final check, then it can go out.\n\nA：レポート、もう送れる？\nB：もう少し。最後の確認を終えたら送れるよ。\n\ncomplete the work\n→ 作業を完了する\n\ncomplete a form\n→ 書類の記入を完了する\n\ncomplete the final check\n→ 最終確認を終える\n\ncomplete the project\n→ プロジェクトを完成させる\n\nのように使います。\n\nイメージとしては、\n\n一部がまだ残っている\n→ 必要なものを埋める\n→ 全部そろって完成\n\nという流れです。\n\nfinish と非常に近いですが、少し見ているところが違います。\n\nfinish\n→ 作業や行動を終える\n\ncomplete\n→ 必要なものをすべて満たして完成状態にする\n\nという違いがあります。\n\nI finished reading the book.\n→ その本を読み終えました。\n\nI completed the application form.\n→ 申込書をすべて記入し終えました。\n\nという使い分けができます。\n\ncomplete は形容詞としても使われます。\n\na complete set\n→ 完全にそろった一式\n\nThe report is complete.\n→ レポートは完成しています。\n\nという形です。\n\nここでも、\n\n必要なものが全部そろっている\n\nという中心イメージは同じです。\n\ncomplete の中心にあるのは、\n\n「欠けている部分をすべて満たして、完成した状態にする」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "control",
+        "meanings": [
+          {
+            "meaning": "操作する／制御する",
+            "en": "A: Can we slow this fan down without turning it off?\nB: Yeah. This dial controls the speed.",
+            "ja": "A：この扇風機、止めずにもう少し遅くできる？\nB：うん。このダイヤルで速度を調整できるよ。"
+          },
+          {
+            "meaning": "抑える／管理する",
+            "en": "A: The room keeps getting too warm in the afternoon.\nB: Let’s close the blinds earlier and see if that helps control the temperature.",
+            "ja": "A：午後になると部屋が暑くなりすぎるね。\nB：もっと早めにブラインドを閉めて、温度を抑えられるか試してみよう。"
+          }
+        ],
+        "wordNote": "control は、「物事が勝手な方向へ行かないよう、自分が望む範囲に収めて動かす」という感覚を持つ動詞です。\n\nA: Can we slow this fan down without turning it off?\nB: Yeah. This dial controls the speed.\n\nA：この扇風機、止めずにもう少し遅くできる？\nB：うん。このダイヤルで速度を調整できるよ。\n\ncontrol the speed\n→ 速度を制御する\n\ncontrol the machine\n→ 機械を操作する\n\ncontrol the movement\n→ 動きを制御する\n\nのように使います。\n\nイメージとしては、\n\n勝手に動く\n→ 手元で調整する\n→ 望む範囲に収める\n\nという感じです。\n\noperate と似ることがあります。\n\noperate\n→ 機械などを操作して動かす\n\ncontrol\n→ 動き・速度・状態などを思いどおりの範囲に保つ\n\nという違いがあります。\n\noperate a machine\n→ 機械を操作する\n\ncontrol the speed of the machine\n→ 機械の速度を制御する\n\nとなります。\n\ncontrol は、温度・費用・感情などにも使います。\n\nA: The room keeps getting too warm in the afternoon.\nB: Let’s close the blinds earlier and see if that helps control the temperature.\n\nA：午後になると部屋が暑くなりすぎるね。\nB：もっと早めにブラインドを閉めて、温度を抑えられるか試してみよう。\n\ncontrol the temperature\n→ 温度を調整する／抑える\n\ncontrol costs\n→ 費用を抑える\n\ncontrol your emotions\n→ 感情を抑える\n\ncontrol the spread of something\n→ 〜の広がりを抑える\n\nのように使います。\n\nつまり control は、\n\n機械をこちらの指示どおり動かす\n\n場合にも、\n\n増えすぎたり強くなりすぎたりするものを抑える\n\n場合にも使えます。\n\n名詞としても非常によく使われます。\n\nremote control\n→ リモコン\n\ntemperature control\n→ 温度調節\n\nunder control\n→ 制御されている／問題なく管理されている\n\nout of control\n→ 制御不能の\n\nという表現があります。\n\ncontrol の中心にあるのは、\n\n「物事を放っておかず、自分が扱える範囲に収める」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "deal",
+        "meanings": [
+          {
+            "meaning": "対処する／扱う",
+            "en": "A: We’ve got three customer complaints about the same delivery problem.\nB: Let’s deal with those first and check what caused it afterward.",
+            "ja": "A：同じ配送トラブルについて苦情が3件来てるよ。\nB：まずそれに対応して、そのあと原因を確認しよう。"
+          },
+          {
+            "meaning": "商う／取り扱う",
+            "en": "A: What kind of products does that company deal in?\nB: Mostly refurbished computers and other business equipment.",
+            "ja": "A：あの会社はどんな商品を扱ってるの？\nB：主に整備済みのコンピュータや業務用機器だよ。"
+          }
+        ],
+        "wordNote": "deal は、「ある問題・相手・仕事などと向き合い、それを処理したり関係を持ったりする」という感覚を持つ動詞です。\n\n特に重要なのが deal with です。\n\nA: We’ve got three customer complaints about the same delivery problem.\nB: Let’s deal with those first and check what caused it afterward.\n\nA：同じ配送トラブルについて苦情が3件来てるよ。\nB：まずそれに対応して、そのあと原因を確認しよう。\n\ndeal with a problem\n→ 問題に対処する\n\ndeal with a complaint\n→ 苦情に対応する\n\ndeal with a difficult situation\n→ 難しい状況に対処する\n\ndeal with customers\n→ 顧客に対応する\n\nのように使います。\n\ndeal with のイメージは、\n\n問題や案件が目の前に来る\n→ 放置せず引き受ける\n→ 必要な対応をする\n\nという感じです。\n\nhandle と近い語です。\n\nhandle\n→ 仕事・問題などを引き受けて処理する\n\ndeal with\n→ 問題・状況・人などと向き合って対応する\n\nという違いがあります。\n\nCan you handle this request?\n→ この依頼を処理できますか？\n\nWe need to deal with this problem today.\n→ 今日この問題に対処する必要があります。\n\nとなります。\n\n一方、商売で「〜を扱う」という場合には deal in を使います。\n\nA: What kind of products does that company deal in?\nB: Mostly refurbished computers and other business equipment.\n\nA：あの会社はどんな商品を扱ってるの？\nB：主に整備済みのコンピュータや業務用機器だよ。\n\ndeal in electronics\n→ 電子機器を商う\n\ndeal in antiques\n→ 骨董品を扱う\n\ndeal in used books\n→ 古本を扱う\n\nのように使います。\n\nここで重要なのは、\n\ndeal with\n→ 問題・人・状況などを扱う／対処する\n\ndeal in\n→ 商品・品目などを商う／取り扱う\n\nという違いです。\n\nさらに、deal in と carry はどちらも日本語では「扱う」と訳せますが、見ているところが違います。\n\ndeal in\n→ その店・会社が、どのような商品や分野を商売として扱っているか\n\ncarry\n→ その店が、ある商品・ブランド・種類などを商品として取り扱っているか\n\nという違いがあります。\n\nThe company deals in refurbished computers and office equipment.\n→ その会社は整備済みコンピュータやオフィス機器を取り扱っています。\n\nThey deal in antiques.\n→ その店は骨董品を商っています。\n\nのように deal in は、その企業や店が「何を商いにしているのか」を説明するときに向いています。\n\n一方、実際に店へ行って商品を探している場面では carry がよく使われます。\n\nDo you carry this type of cable?\n→ こういうタイプのケーブルは扱っていますか？\n\nDo you carry this brand?\n→ このブランドは扱っていますか？\n\nつまり、\n\ndeal in\n→ 「この会社は何を商っている会社？」\n\ncarry\n→ 「この店ではこれを商品として扱ってる？」\n\nという視点の違いがあります。\n\nさらに、店頭では stock と have もよく使います。\n\nstock は「在庫として置いている」という意味が強い語です。\n\nDo you stock this model?\n→ このモデルは在庫として扱っていますか？\n\nWe normally stock it, but we’re out at the moment.\n→ 普段は置いていますが、今は在庫切れです。\n\ncarry が「その商品を取り扱っているか」を見るのに対して、stock は「商品として在庫を置いているか」に少し重点があります。\n\nhave はもっと日常的で、その場で「ありますか？」と聞くときに非常に使いやすい表現です。\n\nDo you have this shade?\n→ この色ありますか？\n\nDo you have this in a smaller size?\n→ これのもっと小さいサイズありますか？\n\nたとえば化粧品売り場で特定のリップの色を探しているなら、\n\nDo you have this shade?\n→ この色ありますか？\n\nが自然です。\n\n一方、家電店で「こういう種類のケーブル自体を扱っているか」を尋ねるなら、\n\nDo you carry this type of cable?\n→ こういうタイプのケーブルは扱っていますか？\n\nが使えます。\n\n整理すると、\n\ndeal in\n→ 商売・業種として何を扱うか\n\ncarry\n→ 店としてその商品・種類・ブランドを取り扱っているか\n\nstock\n→ その商品を在庫として置いているか\n\nhave\n→ 今ここにその商品・色・サイズなどがあるか\n\nという違いがあります。\n\n日本語では全部「扱っていますか？」「ありますか？」になりやすいので、単語そのものよりも「誰が、どの立場から、何を確認しているのか」で考えると使い分けやすくなります。\n\ndeal は名詞としても非常によく使います。\n\na good deal\n→ 良い取引／お買い得\n\nmake a deal\n→ 取引・合意をする\n\nIt’s a deal.\n→ それで決まりです。\n\nという表現があります。\n\ndeal の中心にあるのは、\n\n「何かを自分の扱う対象として引き受け、対応したり取引したりする」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "design",
+        "meanings": [
+          {
+            "meaning": "設計する／デザインする",
+            "en": "A: The shelf looks good, but will it hold all those heavy books?\nB: It should. I designed it with extra support underneath.",
+            "ja": "A：その棚いい感じだけど、あんなに重い本を全部置いて大丈夫？\nB：大丈夫なはず。下に補強が入るように設計したんだ。"
+          }
+        ],
+        "wordNote": "design は、「目的を実現するために、形・構造・仕組みなどをあらかじめ考えて作る」という感覚を持つ動詞です。\n\nA: The shelf looks good, but will it hold all those heavy books?\nB: It should. I designed it with extra support underneath.\n\nA：その棚いい感じだけど、あんなに重い本を全部置いて大丈夫？\nB：大丈夫なはず。下に補強が入るように設計したんだ。\n\ndesign a building\n→ 建物を設計する\n\ndesign a system\n→ システムを設計する\n\ndesign an app\n→ アプリを設計する\n\ndesign a logo\n→ ロゴをデザインする\n\nのように使います。\n\n日本語の「デザイン」からは見た目を考えることを連想しやすいですが、英語の design はもっと広い語です。\n\n見た目を考える\n→ どう使うか考える\n→ 必要な構造を考える\n→ 目的に合う形へまとめる\n\nというところまで含みます。\n\n今回の棚なら、\n\n重い本を置きたい\n→ どれくらいの強度が必要か考える\n→ 下に補強を入れる\n→ その構造で作る\n\nという流れ全体が design です。\n\ndraw とも違います。\n\ndraw\n→ 絵や線を描く\n\ndesign\n→ 目的や機能を考えて形・仕組みを計画する\n\nという違いがあります。\n\nSomeone can draw a chair without designing one.\n→ 椅子の絵を描くことは、椅子を設計することとは別です。\n\nということです。\n\ndesign は be designed to ... の形でも非常によく使われます。\n\nThis bag is designed to protect a laptop.\n→ このバッグはノートパソコンを保護するよう設計されています。\n\nThe system is designed to reduce energy use.\n→ そのシステムはエネルギー使用量を減らすよう設計されています。\n\nという形です。\n\nここでは、\n\n何のために作られているのか\n\nを表します。\n\ndesign の中心にあるのは、\n\n「目的から逆算して、必要な形・構造・仕組みを考える」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "examine",
+        "meanings": [
+          {
+            "meaning": "詳しく調べる／検査する",
+            "en": "A: The screen keeps flickering. Should we replace it?\nB: Not yet. Let’s examine the cable and the connector first.",
+            "ja": "A：画面がずっとちらつくね。交換したほうがいいかな？\nB：まだいいと思う。まずケーブルと接続部分を詳しく調べよう。"
+          }
+        ],
+        "wordNote": "examine は、「状態・原因・問題などを知るために、対象を細かく詳しく調べる」という感覚を持つ動詞です。\n\nA: The screen keeps flickering. Should we replace it?\nB: Not yet. Let’s examine the cable and the connector first.\n\nA：画面がずっとちらつくね。交換したほうがいいかな？\nB：まだいいと思う。まずケーブルと接続部分を詳しく調べよう。\n\nexamine the cable\n→ ケーブルを詳しく調べる\n\nexamine the damage\n→ 損傷を詳しく調べる\n\nexamine the evidence\n→ 証拠を詳しく調べる\n\nのように使います。\n\nイメージとしては、\n\n「じーっ」\n\nと、細かいところまで目を向ける感じです。\n\n単に見るだけではなく、\n\n何か問題がある\n→ 細部を確認する\n→ 原因や状態を判断する\n\nという流れがあります。\n\nlook at と比べると、\n\nlook at\n→ 見る\n\nexamine\n→ 理由や状態を知るために詳しく調べる\n\nという違いがあります。\n\nLook at this cable.\n→ このケーブルを見て。\n\nExamine the cable for damage.\n→ ケーブルに損傷がないか詳しく調べて。\n\nとなります。\n\nexamine は医療でもよく使います。\n\nThe doctor examined my knee.\n→ 医師が私の膝を診察しました。\n\nexamine a patient\n→ 患者を診察する\n\nという形です。\n\nここでも、\n\nただ見る\n→ 状態を詳しく確認する\n→ 問題がないか判断する\n\nという基本イメージは同じです。\n\nexamine の中心にあるのは、\n\n「何かを判断するために、細部までじっくり調べる」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "observe",
+        "meanings": [
+          {
+            "meaning": "観察する／注意して見る",
+            "en": "A: The leaves started turning yellow after we moved the plant.\nB: Let’s observe it for a few days before we change anything else.",
+            "ja": "A：この植物、場所を移してから葉が黄色くなってきたね。\nB：ほかに何か変える前に、数日様子を観察してみよう。"
+          }
+        ],
+        "wordNote": "observe は、「対象に注意を向け、様子や変化をしばらく見続ける」という感覚を持つ動詞です。\n\nA: The leaves started turning yellow after we moved the plant.\nB: Let’s observe it for a few days before we change anything else.\n\nA：この植物、場所を移してから葉が黄色くなってきたね。\nB：ほかに何か変える前に、数日様子を観察してみよう。\n\nobserve the plant\n→ 植物を観察する\n\nobserve the changes\n→ 変化を観察する\n\nobserve someone’s behavior\n→ 人の行動を観察する\n\nのように使います。\n\nイメージとしては、\n\n「じっと見守る」\n\nという感じです。\n\n今すぐ答えを出すのではなく、\n\n見る\n→ 時間がたつ\n→ また見る\n→ 変化や特徴に気づく\n\nという流れがあります。\n\nexamine と似ていますが、違いがあります。\n\nexamine\n→ 細部を詳しく調べ、状態や原因を確かめる\n\nobserve\n→ 注意して見ながら、様子や変化を捉える\n\nという違いです。\n\nexamine a damaged cable\n→ 壊れている箇所を詳しく調べる\n\nobserve a plant for several days\n→ 数日間、植物の変化を観察する\n\nとなります。\n\nwatch とも似ています。\n\nwatch\n→ 動いているものなどを意識して見る\n\nobserve\n→ 注意深く見て、特徴・変化・行動などを捉える\n\nという違いがあります。\n\nobserve は、研究や実験でもよく使われます。\n\nobserve the results\n→ 結果を観察する\n\nobserve how something changes\n→ 何かがどう変化するか観察する\n\nという形です。\n\nobserve の中心にあるのは、\n\n「対象に注意を向け続け、そこに現れる変化や特徴を捉える」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "glance",
+        "meanings": [
+          {
+            "meaning": "ちらっと見る",
+            "en": "A: I’m about to send this email. Could you glance at it first?\nB: Sure. Give me a second.",
+            "ja": "A：このメール今から送るんだけど、先にちょっと見てくれる？\nB：いいよ。ちょっと待って。"
+          }
+        ],
+        "wordNote": "glance は、「ほんの短い時間だけ、ちらっと見る」という感覚を持つ動詞です。\n\nA: I’m about to send this email. Could you glance at it first?\nB: Sure. Give me a second.\n\nA：このメール今から送るんだけど、先にちょっと見てくれる？\nB：いいよ。ちょっと待って。\n\nglance at ...\n→ 〜をちらっと見る\n\nglance at the screen\n→ 画面をちらっと見る\n\nglance at the clock\n→ 時計をちらっと見る\n\nglance at the message\n→ メッセージをさっと見る\n\nのように使います。\n\n動きのイメージは、\n\n「ちらっ」\n\nです。\n\n視線を向ける\n→ すぐ確認する\n→ また視線を戻す\n\nという短い動きです。\n\nlook at と比べると、\n\nlook at\n→ 見るという一般的な表現\n\nglance at\n→ ごく短時間だけ見る\n\nという違いがあります。\n\nI looked at the report.\n→ レポートを見ました。\n\nI glanced at the report.\n→ レポートをちらっと見ました。\n\nとなります。\n\nglance と examine を比べると、ほぼ反対方向です。\n\nglance\n→ ちらっと短時間見る\n\nexamine\n→ じっくり細部まで調べる\n\nという違いがあります。\n\nglance は名詞としてもよく使います。\n\ntake a glance at ...\n→ 〜をちらっと見る\n\nat a glance\n→ 一目で／ひと目見ただけで\n\nという表現があります。\n\nI could tell at a glance that something was wrong.\n→ 一目見ただけで何かおかしいと分かりました。\n\nglance の中心にあるのは、\n\n「必要な情報だけ取るように、ちらっと短く視線を向ける」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "select",
+        "meanings": [
+          {
+            "meaning": "選ぶ／選び出す",
+            "en": "A: Which photos should we use on the first page?\nB: Let’s select the three clearest ones and compare them side by side.",
+            "ja": "A：最初のページ、どの写真を使おうか？\nB：いちばん見やすい3枚を選んで、並べて比べよう。"
+          }
+        ],
+        "wordNote": "select は、「複数の候補の中から、条件や目的に合うものを選び出す」という感覚を持つ動詞です。\n\nA: Which photos should we use on the first page?\nB: Let’s select the three clearest ones and compare them side by side.\n\nA：最初のページ、どの写真を使おうか？\nB：いちばん見やすい3枚を選んで、並べて比べよう。\n\nselect a photo\n→ 写真を選ぶ\n\nselect an option\n→ 選択肢を選ぶ\n\nselect a file\n→ ファイルを選択する\n\nselect the best candidates\n→ 最も適した候補を選ぶ\n\nのように使います。\n\nイメージとしては、\n\n候補がいくつかある\n→ 条件を見る\n→ その中から選び出す\n\nという流れです。\n\nchoose と非常に近いですが、少しニュアンスが違います。\n\nchoose\n→ 選ぶという一般的な語\n\nselect\n→ 複数の候補を比べ、条件に合うものを選び出す\n\nという違いがあります。\n\nChoose whichever one you like.\n→ 好きなものをどれでも選んで。\n\nSelect three photos for the front page.\n→ 最初のページに使う写真を3枚選んで。\n\nとなります。\n\nselect はアプリや機械の画面でも非常によく使います。\n\nSelect a file.\n→ ファイルを選択してください。\n\nSelect your language.\n→ 言語を選択してください。\n\nSelect an option from the menu.\n→ メニューから項目を選択してください。\n\nという形です。\n\nselect の中心にあるのは、\n\n「候補を見比べて、目的に合うものを選び出す」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "prove",
+        "meanings": [
+          {
+            "meaning": "証明する",
+            "en": "A: The supplier says we never made the payment.\nB: This receipt should prove that we did.",
+            "ja": "A：仕入れ先は、うちが支払ってないって言ってるよ。\nB：この領収書が、支払った証拠になるはずだよ。"
+          },
+          {
+            "meaning": "〜だと分かる／判明する",
+            "en": "A: Did the cheaper material work for the outdoor signs?\nB: No. It proved too fragile in cold weather, so we switched back.",
+            "ja": "A：屋外の看板、安い素材でも大丈夫だった？\nB：ううん。寒いと壊れやすすぎるって分かったから、元の素材に戻したよ。"
+          }
+        ],
+        "wordNote": "prove は、「証拠や事実によって、あることが正しいと明らかにする」という感覚を持つ動詞です。\n\nA: The supplier says we never made the payment.\nB: This receipt should prove that we did.\n\nA：仕入れ先は、うちが支払ってないって言ってるよ。\nB：この領収書が、支払った証拠になるはずだよ。\n\nprove something\n→ 何かを証明する\n\nprove that ...\n→ 〜ということを証明する\n\nprove your identity\n→ 身元を証明する\n\nprove a point\n→ 自分の主張が正しいことを示す\n\nのように使います。\n\nイメージとしては、\n\n主張がある\n→ 証拠を出す\n→ 正しいと確認できる\n\nという流れです。\n\nshow と似ていますが、\n\nshow\n→ 見せる／示す\n\nprove\n→ 証拠によって正しいと確かめる\n\nという違いがあります。\n\nThe photo shows the damage.\n→ 写真には損傷が写っています。\n\nThe photo proves that the damage was already there.\n→ その写真によって、損傷がすでにあったことが証明されます。\n\nとなります。\n\nprove には、「結果として〜だと分かる／判明する」という使い方もあります。\n\nA: Did the cheaper material work for the outdoor signs?\nB: No. It proved too fragile in cold weather, so we switched back.\n\nA：屋外の看板、安い素材でも大丈夫だった？\nB：ううん。寒いと壊れやすすぎるって分かったから、元の素材に戻したよ。\n\nprove + adjective\n→ 結果として〜だと分かる\n\nprove useful\n→ 役に立つと分かる\n\nprove difficult\n→ 難しいと分かる\n\nprove effective\n→ 効果的だと分かる\n\nprove unreliable\n→ 信頼できないと分かる\n\nのように使います。\n\nこの prove では、誰かが意識的に「証明する」とは限りません。\n\n実際に使ってみる\n→ 結果が出る\n→ 本当の性質が分かる\n\nという流れです。\n\nThe plan proved effective.\n→ その計画は効果的だと分かりました。\n\nThe task proved harder than expected.\n→ その作業は予想より難しいことが分かりました。\n\nという形です。\n\nprove の二つの意味は、\n\n証拠によって正しさが分かる\n→ 実際の結果によって性質が分かる\n\nというところでつながっています。\n\nprove の中心にあるのは、\n\n「事実や結果によって、それが本当だとはっきり分かる」\n\nという感覚です。\n\nまた、examine / observe / glance はすべて「見る」に関係しますが、見る時間と目的が違います。\n\nexamine\n→ 原因や状態を知るために、細部までじっくり調べる\n\nobserve\n→ 注意を向けながら、様子や変化をしばらく見る\n\nglance\n→ 必要な情報だけ取るように、ちらっと短く見る\n\nという違いです。\n\nexamine the cable\n→ ケーブルの状態を詳しく調べる\n\nobserve the plant for a few days\n→ 数日間、植物の変化を観察する\n\nglance at the email\n→ メールをちらっと見る\n\nと並べると、違いが見えやすくなります。\n\n動きのイメージなら、\n\nexamine\n→ 「じーっ」\n\nobserve\n→ 「じっと見守る」\n\nglance\n→ 「ちらっ」\n\nです。\n\n同じ「見る」でも、何のために見るのか、どれくらいの時間見るのかを考えると選びやすくなります。"
+      },
       
       
       
