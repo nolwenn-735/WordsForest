@@ -20118,9 +20118,366 @@
         ],
         "wordNote": "prove は、「証拠や事実によって、あることが正しいと明らかにする」という感覚を持つ動詞です。\n\nA: The supplier says we never made the payment.\nB: This receipt should prove that we did.\n\nA：仕入れ先は、うちが支払ってないって言ってるよ。\nB：この領収書が、支払った証拠になるはずだよ。\n\nprove something\n→ 何かを証明する\n\nprove that ...\n→ 〜ということを証明する\n\nprove your identity\n→ 身元を証明する\n\nprove a point\n→ 自分の主張が正しいことを示す\n\nのように使います。\n\nイメージとしては、\n\n主張がある\n→ 証拠を出す\n→ 正しいと確認できる\n\nという流れです。\n\nshow と似ていますが、\n\nshow\n→ 見せる／示す\n\nprove\n→ 証拠によって正しいと確かめる\n\nという違いがあります。\n\nThe photo shows the damage.\n→ 写真には損傷が写っています。\n\nThe photo proves that the damage was already there.\n→ その写真によって、損傷がすでにあったことが証明されます。\n\nとなります。\n\nprove には、「結果として〜だと分かる／判明する」という使い方もあります。\n\nA: Did the cheaper material work for the outdoor signs?\nB: No. It proved too fragile in cold weather, so we switched back.\n\nA：屋外の看板、安い素材でも大丈夫だった？\nB：ううん。寒いと壊れやすすぎるって分かったから、元の素材に戻したよ。\n\nprove + adjective\n→ 結果として〜だと分かる\n\nprove useful\n→ 役に立つと分かる\n\nprove difficult\n→ 難しいと分かる\n\nprove effective\n→ 効果的だと分かる\n\nprove unreliable\n→ 信頼できないと分かる\n\nのように使います。\n\nこの prove では、誰かが意識的に「証明する」とは限りません。\n\n実際に使ってみる\n→ 結果が出る\n→ 本当の性質が分かる\n\nという流れです。\n\nThe plan proved effective.\n→ その計画は効果的だと分かりました。\n\nThe task proved harder than expected.\n→ その作業は予想より難しいことが分かりました。\n\nという形です。\n\nprove の二つの意味は、\n\n証拠によって正しさが分かる\n→ 実際の結果によって性質が分かる\n\nというところでつながっています。\n\nprove の中心にあるのは、\n\n「事実や結果によって、それが本当だとはっきり分かる」\n\nという感覚です。\n\nまた、examine / observe / glance はすべて「見る」に関係しますが、見る時間と目的が違います。\n\nexamine\n→ 原因や状態を知るために、細部までじっくり調べる\n\nobserve\n→ 注意を向けながら、様子や変化をしばらく見る\n\nglance\n→ 必要な情報だけ取るように、ちらっと短く見る\n\nという違いです。\n\nexamine the cable\n→ ケーブルの状態を詳しく調べる\n\nobserve the plant for a few days\n→ 数日間、植物の変化を観察する\n\nglance at the email\n→ メールをちらっと見る\n\nと並べると、違いが見えやすくなります。\n\n動きのイメージなら、\n\nexamine\n→ 「じーっ」\n\nobserve\n→ 「じっと見守る」\n\nglance\n→ 「ちらっ」\n\nです。\n\n同じ「見る」でも、何のために見るのか、どれくらいの時間見るのかを考えると選びやすくなります。"
       },
-      
-      
-      
+      {
+        "pos": "verb",
+        "word": "grab",
+        "wordNote": "grab の中心には、「手をすばやく伸ばして、ぱっとつかむ」という感覚があります。hold が「持っている」、grip が「ぎゅっと力を入れてしっかり握る」ことを表すのに対して、grab はつかむまでの動きが速いのが特徴です。\n\nThe papers are blowing away. Grab those by the door.\n→ 紙が飛んでいきそう。ドアのそばのをさっとつかんで。\n\n人や物を急につかむ場合にも使います。\n\nHe grabbed my arm before I stepped into the road.\n→ 道に出そうになったとき、彼がさっと腕をつかんだ。\n\nこの「すばやく手に入れる」という感覚から、日常会話では食事や飲み物などについてもとてもよく使います。\n\nLet’s grab a coffee before the meeting.\n→ 会議の前にちょっとコーヒーを飲もう。\n\nWe can grab lunch near the station.\n→ 駅の近くでさっと昼ごはんを食べよう。\n\ngrab a bite は「軽く何か食べる」、grab a seat は「さっと席を取る」という意味です。ここでも、ゆっくり時間をかけるというより「手早く確保する」という grab の感覚が残っています。\n\nhold は「持っている」、grip は「ぎゅっと握って離さない」、grab は「ぱっと手を伸ばしてつかむ」とイメージすると使い分けやすくなります。",
+        "meanings": [
+          {
+            "meaning": "さっとつかむ／ひっつかむ",
+            "en": "A: The papers are starting to blow away!\nB: Grab the ones by the door. I’ll get the rest.",
+            "ja": "A：紙が飛んでいきそう！\nB：ドアのそばのをさっとつかんで。残りはこっちで取るよ。"
+          },
+          {
+            "meaning": "さっと取る／ちょっと〜しに行く",
+            "en": "A: We still have twenty minutes before the train.\nB: Perfect. Let’s grab a coffee across the street.",
+            "ja": "A：電車までまだ20分あるよ。\nB：ちょうどいいね。向かいでちょっとコーヒー飲もうよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "see",
+        "wordNote": "see の基本は、「視界に入って見える、認識できる」です。自分から意識して視線を向ける look や、ある程度の時間じっと見る watch とは少し違います。\n\nCan you see the sign from here?\n→ ここからあの看板見える？\n\nこの see は、「見ようとして見る」というより「見えるかどうか」を表しています。\n\nlook は、自分から視線を向ける動作です。\n\nLook at this photo.\n→ この写真を見て。\n\nwatch は、動きや変化のあるものをある程度続けて見るときによく使います。\n\nWe watched the game together.\n→ 一緒に試合を見た。\n\nsee には「人に会う」という意味もあります。特に予定を決めて人に会う場面や、医師などの専門家に会う場面でよく使われます。\n\nI’m seeing my dentist at two.\n→ 2時に歯医者の予定です。\n\n日本語では普通「歯医者さんに会う」とは言わず、「歯医者の予定がある」「診てもらう」などと訳す方が自然です。\n\nsee はさらに、「見える」ことから「内容が頭の中で見えて分かる」という意味にも広がります。\n\nI see.\n→ なるほど。／分かった。\n\nI see what you mean.\n→ 言いたいことは分かるよ。\n\nsee の中心にあるのは、目でも頭でも「認識できる」という感覚です。",
+        "meanings": [
+          {
+            "meaning": "見える",
+            "en": "A: Can you see the sign from here?\nB: Barely. I can see the shape, but I can’t read the words.",
+            "ja": "A：ここからあの看板見える？\nB：ぎりぎり。形は見えるけど、文字までは読めない。"
+          },
+          {
+            "meaning": "会う／面会する",
+            "en": "A: Are you free after lunch?\nB: Not today. I’m seeing my dentist at two.",
+            "ja": "A：昼ごはんのあと時間ある？\nB：今日は無理。2時に歯医者の予定なんだ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "forget",
+        "wordNote": "forget は「覚えていたことが頭から抜ける」「するべきことを思い出せない」という意味です。\n\n日常では forget + 名詞 の形でよく使います。\n\nDon’t forget your umbrella.\n→ 傘を忘れないでね。\n\n特に大切なのが forget to do と forget doing の違いです。\n\nforget to do は、「するべきことを忘れて、実際にしなかった」という意味です。\n\nI forgot to lock the door.\n→ ドアの鍵をかけるのを忘れた。\n\nこの場合、鍵はかけていません。\n\n一方、forget doing は、「実際にはしたが、そのこと自体を覚えていない」という意味です。\n\nI forgot locking the door.\n→ ドアの鍵をかけたことを忘れていた。\n\nこちらでは、鍵をかける行為そのものはすでに行っています。\n\nremember にも同じ対比があります。\n\nRemember to send the file.\n→ ファイルを送るのを忘れないで。\n\nI remember sending the file.\n→ ファイルを送ったことを覚えている。\n\nforget about ～ は「～のことを忘れる」「もう気にしない」という意味で使います。\n\nForget about the mistake and try again.\n→ その失敗のことは忘れて、もう一度やってみよう。\n\nforget は単に日本語の「忘れる」を覚えるだけでなく、「これからすることを忘れたのか」「したことを覚えていないのか」を区別すると使いやすくなります。",
+        "meanings": [
+          {
+            "meaning": "忘れる",
+            "en": "A: Did you lock the back door before we left?\nB: I think so, but now you’ve made me wonder if I forgot.",
+            "ja": "A：出る前に裏口の鍵かけた？\nB：かけたと思うけど、そう言われたら忘れたか不安になってきた。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "be",
+        "wordNote": "be は英語の文を支える非常に基本的な動詞で、主語が「何者なのか」「どんな状態なのか」「どこにいる・あるのか」などを表します。am、is、are、was、were などは be の形が変化したものです。\n\nbe の大きな役割は、主語とその説明をつなぐことです。\n\nKevin is an architect.\n→ ケヴィンは建築士です。\n\nこの文では Kevin が「何者なのか、どんな立場の人なのか」を示しています。このように be + 名詞 で、人やものの属性・立場・分類を表すことができます。\n\nThey are high school students doing work experience here this week.\n→ 彼らは今週ここで職業体験をしている高校生です。\n\nThis is a rechargeable battery.\n→ これは充電式の電池です。\n\nbe + 形容詞 では、主語がどんな状態にあるかを表します。\n\nAre you cold?\n→ 寒い？\n\nI’m tired today.\n→ 今日は疲れています。\n\nまた、be は人やものがどこにいる・あるかを表すときにも使います。\n\nAva is in the meeting room.\n→ エイヴァは会議室にいます。\n\nThe spare batteries are in the top drawer.\n→ 予備の電池は一番上の引き出しにあります。\n\n日本語の「いる」を見たときに、必ず stay を使うわけではありません。\n\nMia is at home.\n→ ミアは家にいる。\n\nこれは単にミアの現在の場所を述べています。\n\nMia is staying at home today.\n→ ミアは今日は家にいることにしている。／家にとどまっている。\n\nstay には「その場所にとどまる、滞在する」という意味があります。単に「どこにいるか」を言うだけなら be を使うのが基本です。\n\nまた、日本語の「～がいる／ある」を見たからといって、いつも There is / are を使うわけでもありません。\n\nThere’s a dog by the gate.\n→ 門のところに犬がいるよ。\n\nThere is / are は、会話や文章の中にまだ登場していなかった人やものを「こんなものがあるよ」「こんな人がいるよ」と新しく話題に出すときによく使います。\n\nその犬が一度話題に登場したあとなら、\n\nThe dog is under the bench.\n→ その犬はベンチの下にいるよ。\n\nのように be を使って、その犬について説明できます。\n\nつまり、日本語の「いる／ある」だけを見て stay や There is / are を機械的に選ぶのではなく、「単に場所を言っているのか」「その場所にとどまるのか」「新しい人やものを初めて話題に出しているのか」を考えることが大切です。\n\nbe は「～である」だけではなく、存在、状態、属性、場所をつなぐ英語の基本動詞です。",
+        "meanings": [
+          {
+            "meaning": "be動詞　〜である",
+            "en": "A: Who should I ask about the building plans?\nB: Kevin is an architect. He can probably help you.",
+            "ja": "A：建物の設計について誰に聞けばいい？\nB：ケヴィンは建築士だから、たぶん相談に乗ってくれるよ。"
+          },
+          {
+            "meaning": "いる",
+            "en": "A: Where’s Ava? We’re about to start.\nB: She’s in the meeting room setting up the projector.",
+            "ja": "A：エイヴァどこ？ もう始めるよ。\nB：会議室にいるよ。プロジェクターを準備してる。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "finish",
+        "wordNote": "finish の中心は、「進めていたことを最後までやって終える」です。\n\nfinish + 名詞 で、「仕事・宿題・食事などを終える」と言えます。\n\nI need to finish this report today.\n→ 今日このレポートを終わらせないといけない。\n\n動作を続ける場合は finish doing の形を使います。\n\nI just need to finish checking the last two pages.\n→ あと2ページ確認し終えればいい。\n\nfinish の後ろには動名詞を置くのが基本で、finish to do とはしません。\n\nfinish with ～ は、「～を使い終える」「～の用が済む」という意味で日常会話でもよく使います。\n\nHave you finished with the scissors?\n→ そのハサミ、もう使い終わった？\n\nYes, you can use them now.\n→ うん、もう使っていいよ。\n\nfinish up は、残っている作業などを最後まで片付けて終える感じです。\n\nLet’s finish up here and go home.\n→ ここを片付けて終わりにして、帰ろう。\n\nfinish と end はどちらも「終わる／終える」と訳されますが、finish は「進めていた作業や行動を最後までやり切る」という感覚が強く、end は出来事や期間などが「終わりになる」ことを表す場面でも広く使われます。\n\nI finished the report.\n→ レポートを仕上げた。\n\nThe meeting ended at five.\n→ 会議は5時に終わった。\n\nfinish は、「最後のところまで進めて完了する」という感覚をつかむと使いやすくなります。",
+        "meanings": [
+          {
+            "meaning": "終える",
+            "en": "A: Can we send the files before lunch?\nB: Yes. I just need to finish checking the last two pages.",
+            "ja": "A：昼までにファイル送れそう？\nB：うん。あと2ページ確認し終えれば送れるよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "repeat",
+        "wordNote": "repeat の中心には、「同じことをもう一度する」という感覚があります。行動・作業・出来事などを繰り返す場合にも、言葉をもう一度言う場合にも使えます。\n\nWe repeated the test with the previous settings.\n→ 前の設定でもう一度テストしました。\n\nこのように、同じ手順や作業をもう一度行う場合に repeat を使えます。\n\nrepeat は「言ったことをもう一度言う」という意味でもよく使います。\n\nCould you repeat that?\n→ もう一度言ってもらえますか？\n\nSorry, could you repeat the last part?\n→ すみません、最後のところをもう一度言ってもらえますか？\n\n英語を聞き取れなかったときにもそのまま使える、とても実用的な表現です。\n\nrepeat と again は似ていますが、役割が違います。repeat は「同じことを繰り返す」という動詞で、again は「もう一度」という副詞です。\n\nPlease repeat the sentence.\n→ その文をもう一度言ってください。\n\nPlease say the sentence again.\n→ その文をもう一度言ってください。\n\n意味は近くても、文の作り方が違います。\n\nrepeat は、「一度行われたことを、そのままもう一度行う」という感覚をつかむと使いやすくなります。",
+        "meanings": [
+          {
+            "meaning": "繰り返す／反復する",
+            "en": "A: The same error keeps showing up after the update.\nB: Then let’s repeat the test with the previous settings and compare the results.",
+            "ja": "A：アップデートのあと、同じエラーが何度も出るね。\nB：じゃあ前の設定でもう一度テストして、結果を比べてみよう。"
+          },
+          {
+            "meaning": "もう一度言う／繰り返して言う",
+            "en": "A: Sorry, the announcement was too fast.\nB: No problem. I’ll repeat the last part more slowly.",
+            "ja": "A：ごめん、案内が速すぎて聞き取れなかった。\nB：大丈夫。最後のところをもう少しゆっくり言い直すね。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "perform",
+        "wordNote": "perform の中心には、「決められたことや役割を実際に行う」という感覚があります。\n\n舞台では、音楽・演劇・ダンスなどを人前で演じたり演奏したりする意味で使います。\n\nOur group is performing three songs at the school festival.\n→ 私たちのグループは、学校祭で3曲演奏します。\n\nperform は舞台だけの単語ではありません。仕事や技術的な作業、検査などを「実施する」という意味でもよく使われます。\n\nThey’re performing a safety inspection before restarting the machine.\n→ 機械を再稼働する前に安全点検を行っています。\n\nperform a task\n→ 作業を行う\n\nperform a test\n→ 試験・検査を行う\n\nperform an operation\n→ 手術を行う\n\nのように使えます。\n\ndo も「する」という非常に広い意味を持ちますが、perform は「ある役割・手順・任務として実行する」という少し改まった響きがあります。\n\nShe did the job well.\n→ 彼女はその仕事をうまくやった。\n\nShe performed the task accurately.\n→ 彼女はその作業を正確に遂行した。\n\nまた、perform well / badly のように、「どの程度うまく働く・成果を出すか」を表すこともあります。\n\nThe new system performed well during the test.\n→ 新しいシステムはテスト中うまく機能しました。\n\nperform の中心は、舞台でも仕事でも「求められていることを実際に行う」です。",
+        "meanings": [
+          {
+            "meaning": "演じる／演奏する",
+            "en": "A: Are you going on stage?\nB: Yes. Our group is performing three songs at the school festival.",
+            "ja": "A：ステージに出るの？\nB：うん。学校祭で3曲演奏するんだ。"
+          },
+          {
+            "meaning": "行う／実施する",
+            "en": "A: Why is the machine offline this morning?\nB: They’re performing a safety inspection before restarting it.",
+            "ja": "A：今朝、この機械どうして止まってるの？\nB：再稼働する前に安全点検をしてるんだって。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "produce",
+        "wordNote": "produce の中心には、「何かを作り出し、外に出す」という感覚があります。\n\n工場や会社などが製品を生産・製造する場合によく使います。\n\nThe factory can produce twice as many units with the new line.\n→ その工場は新しいラインなら約2倍の製品を生産できます。\n\nmake も「作る」ですが、produce は特に、ある過程を通して製品・物質・成果などを生み出す場面でよく使われます。\n\nThis factory produces medical equipment.\n→ この工場では医療機器を製造しています。\n\nproduce は工業製品だけでなく、自然現象や生物が何かを生み出す場合にも使えます。\n\nPlants use light to produce energy.\n→ 植物は光を利用してエネルギーを作り出します。\n\nThe reaction produces heat.\n→ その反応によって熱が生じます。\n\nまた、結果や効果を「生み出す」という抽象的な使い方もあります。\n\nThe changes produced better results.\n→ その変更によって、より良い結果が得られました。\n\nmake は非常に広い「作る」、manufacture は主に工業的に製造すること、produce は「過程の結果として何かを生み出す」と考えると整理しやすくなります。\n\nproduce の中心は、「材料・働き・過程から、何かが形になって出てくる」です。",
+        "meanings": [
+          {
+            "meaning": "生産する／製造する",
+            "en": "A: Can this factory handle a larger order next month?\nB: Yes. They can produce about twice as many units with the new line.",
+            "ja": "A：この工場、来月もっと大きな注文に対応できる？\nB：うん。新しいラインなら今の約2倍生産できるよ。"
+          },
+          {
+            "meaning": "生み出す／作り出す",
+            "en": "A: Why do these plants grow better near the window?\nB: They get more light, which helps them produce more energy.",
+            "ja": "A：どうしてこの植物、窓の近くだとよく育つの？\nB：光を多く受けられるから、より多くのエネルギーを作れるんだよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "invent",
+        "wordNote": "invent の中心には、「それまで存在していなかったものを頭の中から作り出す」という感覚があります。\n\n新しい道具・機械・方法などを考え出す場合に使います。\n\nWe might have to invent a simple holder for these boxes.\n→ この箱用に簡単な固定具を考案した方がよさそうです。\n\ninvent a device\n→ 装置を発明する\n\ninvent a new method\n→ 新しい方法を考案する\n\nのように使えます。\n\ndiscover との違いも大切です。\n\ninvent は、それまでなかったものを「作り出す」ことです。\n\ndiscover は、すでに存在していたものを「発見する」ことです。\n\nPeople invented the telephone.\n→ 人々が電話を発明した。\n\nScientists discovered a new species.\n→ 科学者たちが新しい種を発見した。\n\ninvent は、事実ではない話・理由・言い訳などを頭の中で作り出す場合にも使えます。\n\nHe may have invented that story to avoid the meeting.\n→ 彼は会議を避けるために、その話を作ったのかもしれません。\n\ninvent an excuse\n→ 言い訳を作る\n\ninvent a story\n→ 話を作り上げる\n\n日常会話では make up a story / make up an excuse も非常によく使います。invent を使うと、「本当には存在しない内容を考えて作った」という点が強く意識されます。\n\n発明でも作り話でも、invent の芯は同じです。\n\n「まだ存在していなかったものを、頭の中から作り出す」が invent の中心です。",
+        "meanings": [
+          {
+            "meaning": "発明する／考案する",
+            "en": "A: How can we stop the boxes from sliding in the van?\nB: We might have to invent a simple holder for them.",
+            "ja": "A：車の中で箱が滑らないように、どうしたらいいかな？\nB：簡単な固定具を考案した方がよさそうだね。"
+          },
+          {
+            "meaning": "作り話をする／でっち上げる",
+            "en": "A: Did he really miss the train again?\nB: I’m not sure. He may have invented that story to avoid the meeting.",
+            "ja": "A：本当にまた電車に乗り遅れたの？\nB：分からない。会議を避けるために、その話を作ったのかもしれない。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "translate",
+        "wordNote": "translate は、「ある言語で表された内容を、別の言語で伝えられる形に移す」という意味です。\n\ntranslate A into B の形で、「AをBに訳す」と表せます。\n\nLet’s translate the important parts into Japanese too.\n→ 大事なところは日本語にも訳しましょう。\n\nCan you translate this email into English?\n→ このメールを英語に訳してもらえますか？\n\n元の言語も示したい場合は、translate from A into B の形を使えます。\n\nShe translated the document from French into English.\n→ 彼女はその文書をフランス語から英語に翻訳しました。\n\nここで into を使うのは、「別の言語の形へ移す」という方向を表しているからです。\n\ntranslate と interpret はどちらも日本語では「訳す」と関係しますが、基本的な役割には違いがあります。\n\ntranslate は、文章・文書などを別の言語へ翻訳する場合によく使います。\n\ninterpret は、会話・スピーチ・会議などで、話された内容をその場で別の言語へ伝える「通訳」によく使います。\n\nShe translated the report into Japanese.\n→ 彼女はその報告書を日本語に翻訳しました。\n\nHe interpreted for us during the meeting.\n→ 彼は会議中、私たちのために通訳してくれました。\n\n実際の使われ方には重なる部分もありますが、学習の最初は「translate は翻訳、interpret は通訳」と整理すると分かりやすくなります。\n\ntranslate は、単語を一つずつ別の言語へ置き換えるだけではありません。元の内容が、別の言語でも自然に伝わるように移すことが大切です。\n\ntranslate の中心は、「同じ内容を別の言語の形へ移す」です。",
+        "meanings": [
+          {
+            "meaning": "訳す／翻訳する",
+            "en": "A: Should we send the instructions in English only?\nB: No, let’s translate the important parts into Japanese too.",
+            "ja": "A：説明書、英語だけで送る？\nB：いや、大事なところは日本語にも訳そう。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "hire",
+        "wordNote": "hire の中心には、「人を仕事に迎え入れる」という感覚があります。会社や店などが、新しく働く人を採用するときによく使います。\n\nWe need to hire two more people before Saturday.\n→ 土曜日までにあと2人採用する必要があります。\n\nhire someone\n→ 人を雇う／採用する\n\nhire new staff\n→ 新しいスタッフを採用する\n\nのように使います。\n\nhire と employ はどちらも「雇う」と訳されますが、焦点が少し違います。\n\nhire は、「採用する、雇い入れる」という始まりの場面に向いています。\n\nThey hired three new engineers last month.\n→ 先月、新しく3人の技術者を採用しました。\n\n一方、employ は「人を雇用している」という状態を表す場合によく使います。\n\nThe company employs about 200 people.\n→ その会社は約200人を雇用しています。\n\nつまり、hire は「新しく仕事に迎え入れる」、employ は「雇用して働いてもらっている」と考えると違いが見えやすくなります。",
+        "meanings": [
+          {
+            "meaning": "雇う／採用する",
+            "en": "A: Are we still short of staff for the weekend?\nB: Yes. We may need to hire two more people before Saturday.",
+            "ja": "A：週末のスタッフ、まだ足りない？\nB：うん。土曜日までにあと2人採用した方がよさそう。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "employ",
+        "wordNote": "employ には、大きく二つの使い方があります。\n\n一つ目は、「人を雇用する」です。\n\nThey now employ more than fifty people.\n→ その会社では現在50人以上を雇っています。\n\nこの意味では、人を継続的に雇っている状態を表す場面でよく使われます。\n\nhire が「採用する」という入口に焦点を当てるのに対して、employ は「雇用している」という関係そのものに焦点があります。\n\nThe company hired ten people this year.\n→ その会社は今年10人を採用しました。\n\nThe company employs more than 300 people.\n→ その会社では300人以上を雇用しています。\n\n二つ目は、「方法・技術・手段などを用いる」です。\n\nThey employed a different material for the walls.\n→ 壁には別の素材を用いました。\n\nemploy a method\n→ 方法を用いる\n\nemploy a technique\n→ 技術を用いる\n\nemploy a strategy\n→ 戦略を用いる\n\nのように使えます。\n\nこの employ には、「何かをある目的のために働かせる」という共通した感覚があります。\n\n人を employ する場合は、その人に仕事をしてもらいます。方法や技術を employ する場合は、それを目的達成のための手段として使います。\n\n日常会話では単純に use と言う方が自然な場面も多く、employ は文章や仕事上の説明などで少し改まった表現としてよく使われます。",
+        "meanings": [
+          {
+            "meaning": "雇う／雇用する",
+            "en": "A: Is that a small family business?\nB: Not anymore. They now employ more than fifty people.",
+            "ja": "A：あそこって小さな家族経営の会社？\nB：もうそうでもないよ。今は50人以上を雇ってる。"
+          },
+          {
+            "meaning": "用いる／活用する",
+            "en": "A: How did they reduce the noise in this room?\nB: They employed a different material for the walls.",
+            "ja": "A：この部屋、どうやって騒音を減らしたの？\nB：壁に別の素材を使ったんだって。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "dismiss",
+        "wordNote": "dismiss の中心には、「そこから外す、退ける」という感覚があります。\n\n人について使うと、「解雇する」という意味になります。\n\nThe company dismissed the manager after repeated safety violations.\n→ 会社は安全規則への度重なる違反を理由に、そのマネージャーを解雇しました。\n\ndismiss は fire と意味が近いですが、fire は日常会話でもよく使われる直接的な表現です。\n\nHe was fired.\n→ 彼は解雇された。\n\ndismiss は、会社の説明・報道・正式な文書などでも使われる、やや改まった表現です。\n\ndismiss は、人だけでなく、意見・懸念・苦情などを「退ける」「取り合わない」という意味でも使います。\n\nAt first, they dismissed the complaint as a minor issue.\n→ 最初、彼らはその苦情を大した問題ではないとして取り合いませんでした。\n\ndismiss an idea\n→ 考えを退ける\n\ndismiss a concern\n→ 懸念を取り合わない\n\ndismiss a complaint\n→ 苦情を退ける\n\nのように使えます。\n\ndismiss A as B の形もよく使われます。\n\nThey dismissed the report as inaccurate.\n→ 彼らはその報告書を不正確だとして退けました。\n\n人を dismiss すると、その人を職やその場から外します。考えを dismiss すると、その考えを検討の対象から外します。\n\nどちらにも「もうここには置いておかない」という共通した感覚があります。",
+        "meanings": [
+          {
+            "meaning": "解雇する",
+            "en": "A: Why did the company dismiss the manager?\nB: Apparently, he had ignored the safety rules several times.",
+            "ja": "A：どうして会社はそのマネージャーを解雇したの？\nB：どうやら何度も安全規則を無視していたらしいよ。"
+          },
+          {
+            "meaning": "退ける／取り合わない",
+            "en": "A: Did they investigate the complaint?\nB: At first they dismissed it as a minor issue, but later they changed their mind.",
+            "ja": "A：その苦情、ちゃんと調べたの？\nB：最初は大した問題じゃないと取り合わなかったけど、あとで考えを変えたよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "graduate",
+        "wordNote": "graduate は、「学校などの課程を修了して卒業する」という意味です。\n\nWhat are you planning to do after you graduate?\n→ 卒業したら何をする予定ですか？\n\n学校名や学校の種類を続けるときは、graduate from ～ の形が基本です。\n\nShe graduated from high school last year.\n→ 彼女は去年高校を卒業しました。\n\nHe graduated from university in 2025.\n→ 彼は2025年に大学を卒業しました。\n\n日本語の「大学を卒業する」につられて、graduate university としたくなることがありますが、graduate from university のように from を使う形をまず覚えておくと安全です。\n\ngraduate は、「ある場所を離れる」というより、「決められた課程を終えて次の段階へ進む」ことを表します。\n\ngraduate from high school\n→ 高校を卒業する\n\ngraduate from college\n→ 大学を卒業する\n\ngraduate from a training program\n→ 研修課程を修了する\n\nのように使えます。\n\n名詞の graduate は「卒業生」という意味にもなります。\n\nShe is a recent graduate.\n→ 彼女は最近卒業したばかりです。\n\n動詞と名詞で形が同じなので、文の中での役割を見ることが大切です。",
+        "meanings": [
+          {
+            "meaning": "卒業する",
+            "en": "A: What are you planning to do after you graduate?\nB: I’d like to work for a few years before going back to school.",
+            "ja": "A：卒業したらどうする予定？\nB：何年か働いてから、また学校に戻りたいな。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "grant",
+        "wordNote": "grant の中心には、「権限を持つ側が、正式に認めて与える」という感覚があります。\n\n単に物を手渡す give とは違い、許可・権利・資金・機会などを正式に与える場面でよく使われます。\n\nThe university granted her enough money to continue the project.\n→ 大学は彼女に研究を続けるのに十分な資金を支給しました。\n\ngrant someone something の形で、grant someone permission は「人に許可を与える」、grant someone access は「人に利用権限を与える」、grant someone a visa は「人にビザを認める」という意味になります。\n\ngrant something to someone の形も使えます。\n\nAccess was granted to the research team.\n→ その研究チームに利用権限が与えられました。\n\n特によく使うのが grant permission と grant access です。\n\nThe department granted them permission to use the records.\n→ 学部は彼らにその資料を使用する許可を与えました。\n\nOnly registered users are granted access to this area.\n→ 登録された利用者だけがこの区域へのアクセスを許可されます。\n\ngive は非常に広く「与える」と言えます。\n\nShe gave me a book.\n→ 彼女は本をくれました。\n\n一方、grant は「与える側に、それを認める権限がある」という場面に向いています。\n\nThe court granted permission.\n→ 裁判所が許可を認めました。\n\nThe university granted funding.\n→ 大学が資金を支給しました。\n\nThe system granted access.\n→ システムがアクセスを許可しました。\n\nこのように grant は、「お願いされたものを渡す」というより、「正式に認め、その権利や許可を成立させる」という感覚を持つ動詞です。\n\ngrant からできた granted は、いくつかの決まった表現でも使われます。特に重要なのが take ～ for granted です。\n\ntake ～ for granted\n→ ～を当然のものと思う／～が当然あるものとして扱う\n\nこの表現では動詞は take で、granted は take と組み合わさった決まった表現の一部です。\n\nDon’t take your friends for granted.\n→ 友達がいてくれることを当たり前だと思わないで。\n\nWe often take clean water for granted.\n→ きれいな水が使えることを、私たちはつい当たり前だと思ってしまいます。\n\ngrant にある「認める」という感覚から、take A for granted は「Aを、当然そうであるものとして認めて受け取る」というところにつながっています。実際の意味は「ありがたさや重要さを意識せず、あって当然だと思う」となることが多い表現です。\n\nまた、文の最初に Granted, ... と置くと、「確かに～ではある」「なるほど～ではある」という意味で使われます。\n\nGranted, it’s expensive, but it should last for years.\n→ 確かに高いけれど、何年も使えるはずです。\n\nこの Granted, ... には、「その点は認める」という感覚があります。そのうえで but などを続けて、別の見方を示すことがよくあります。\n\ntake ～ for granted や Granted, ... は、granted を単独の新しい単語として覚えるより、grant から広がった関連表現としてまとめて覚えるとつながりが見えやすくなります。",
+        "meanings": [
+          {
+            "meaning": "与える／認める",
+            "en": "A: Did the university approve her research funding?\nB: Yes. They granted her enough money to continue the project.",
+            "ja": "A：大学は彼女の研究費を認めたの？\nB：うん。研究を続けるのに十分な資金が支給されたよ。"
+          },
+          {
+            "meaning": "許可する／承認する",
+            "en": "A: Can outside researchers use these records?\nB: Only if the department grants them permission first.",
+            "ja": "A：外部の研究者もこの資料を使えるの？\nB：先に学部から許可を得た場合だけだよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "export",
+        "wordNote": "export の中心には、「中にあるものを外へ出す」という感覚があります。\n\n国から商品を外へ送り出すときは、「輸出する」という意味になります。\n\nThey export more than half of their products to other countries.\n→ その会社は製品の半分以上を海外へ輸出しています。\n\nexport goods\n→ 商品を輸出する\n\nexport cars\n→ 自動車を輸出する\n\nexport food products\n→ 食品を輸出する\n\nのように使えます。\n\nexport は、コンピュータやアプリでもよく使われます。この場合は、データを別のファイル形式などで「外へ書き出す」という意味です。\n\nExport the video as an MP4.\n→ 動画をMP4として書き出してください。\n\nYou can export the data as a CSV file.\n→ データをCSVファイルとして書き出せます。\n\n国の場合もデータの場合も、export の中心は同じです。\n\n「ある場所・仕組みの中にあるものを、外へ出す」と考えると分かりやすくなります。\n\n反対の動きは import です。\n\nexport\n→ 外へ出す\n\nimport\n→ 外から中へ入れる\n\nという向きの違いを意識すると、貿易でもコンピュータでも整理しやすくなります。",
+        "meanings": [
+          {
+            "meaning": "輸出する",
+            "en": "A: Does this company sell most of its products in Japan?\nB: No. They export more than half of them to other countries.",
+            "ja": "A：この会社の商品って、ほとんど日本国内で売ってるの？\nB：いや、半分以上を海外に輸出してるよ。"
+          },
+          {
+            "meaning": "書き出す／エクスポートする",
+            "en": "A: How should I send you the edited video?\nB: Export it as an MP4 and upload that file.",
+            "ja": "A：編集した動画、どうやって送ればいい？\nB：MP4で書き出して、そのファイルをアップして。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "import",
+        "wordNote": "import の中心には、「外にあるものを中へ入れる」という感覚があります。\n\n外国から商品などを国内へ入れる場合は、「輸入する」という意味になります。\n\nThe store imports these oranges from Australia in winter.\n→ その店は冬にこのオレンジをオーストラリアから輸入しています。\n\nimport food\n→ 食品を輸入する\n\nimport equipment\n→ 機器を輸入する\n\nimport goods from another country\n→ 外国から商品を輸入する\n\nのように使えます。\n\nimport は、コンピュータやアプリでもよく使われます。\n\nYou can import the contacts from the old file.\n→ 古いファイルから連絡先を取り込めます。\n\nImport the photos into the app.\n→ 写真をアプリに取り込んでください。\n\nこの場合も、「外にあるデータを、今使っているアプリやファイルの中へ入れる」という感覚です。\n\nexport と import は反対方向の動きを表します。\n\nExport the file.\n→ ファイルを書き出す。\n\nImport the file.\n→ ファイルを取り込む。\n\nどちらも単にIT用語として丸暗記するより、「外へ出す」「中へ入れる」という方向で覚えると、貿易の意味とも自然につながります。",
+        "meanings": [
+          {
+            "meaning": "輸入する",
+            "en": "A: Are these oranges grown locally?\nB: No, the store imports them from Australia in winter.",
+            "ja": "A：このオレンジ、地元で採れたもの？\nB：ううん。冬はオーストラリアから輸入してるんだって。"
+          },
+          {
+            "meaning": "取り込む／インポートする",
+            "en": "A: Do I have to enter all these contacts again?\nB: No. You can import them from the old file.",
+            "ja": "A：この連絡先、全部もう一度入力しないといけない？\nB：ううん。古いファイルから取り込めるよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "supply",
+        "wordNote": "supply の中心には、「必要とされているものを、使えるように届ける」という感覚があります。\n\n水・電気・食料・材料などを、必要としている人や場所へ供給する場合によく使います。\n\nA local company is supplying us with extra bottles of water.\n→ 地元の会社が追加の水を提供してくれます。\n\nsupply 人 with 物 の形で、\n\nThey supplied us with water.\n→ 彼らは私たちに水を供給しました。\n\nThe hotel supplies guests with towels.\n→ そのホテルは宿泊客にタオルを用意しています。\n\nのように使えます。\n\nsupply 物 to 人・場所 の形もあります。\n\nThey supply water to several villages.\n→ 彼らはいくつかの村に水を供給しています。\n\nThe company supplies parts to car manufacturers.\n→ その会社は自動車メーカーに部品を供給しています。\n\nprovide も「提供する」という意味ですが、supply は特に「必要な物資などを、足りるように届ける」という感覚が強い語です。\n\nprovide は、物だけでなく情報・機会・サービスなどにも広く使えます。\n\nThe website provides useful information.\n→ そのウェブサイトは役立つ情報を提供しています。\n\nsupply は、水・電気・部品・食料など、必要量を確保して届ける場面で特によく使われます。\n\nelectricity supply\n→ 電力供給\n\nwater supply\n→ 水の供給\n\nfood supplies\n→ 食料品・食料の備蓄\n\nのように、名詞でもよく見かけます。\n\nsupply は、「必要なものが途切れないように届ける」という感覚を持つと使いやすくなります。",
+        "meanings": [
+          {
+            "meaning": "供給する／提供する",
+            "en": "A: Do we have enough water for the whole event?\nB: Yes. A local company is supplying us with extra bottles tomorrow.",
+            "ja": "A：イベント中ずっと足りるだけの水ある？\nB：うん。明日、地元の会社が追加のボトルを提供してくれるよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "seek",
+        "wordNote": "seek は、「必要なものや望んでいるものを求める、探し求める」という意味です。\n\nlook for よりも少し改まった表現で、物を探すだけでなく、助言・援助・情報・許可などを求める場面でよく使われます。\n\nWe should seek advice from someone who knows this system better.\n→ このシステムに詳しい人に助言を求めた方がいいと思います。\n\nseek advice\n→ 助言を求める\n\nseek help\n→ 助けを求める\n\nseek information\n→ 情報を求める\n\nseek permission\n→ 許可を求める\n\nseek treatment\n→ 治療を受けようとする／治療を求める\n\nのように使えます。\n\nlook for は、日常的に「何かを探す」ときに広く使います。\n\nI’m looking for my phone.\n→ スマホを探しています。\n\nseek は、単に目の前の物を探すというより、「必要なものを得ようとする」「望む結果に向かって求める」という感じがあります。\n\nまた、seek to do の形で、「～しようとする」「～することを目指す」という意味にもなります。\n\nThe project seeks to reduce waste.\n→ そのプロジェクトは廃棄物の削減を目指しています。\n\nThe company is seeking to improve safety.\n→ その会社は安全性の向上を目指しています。\n\nseek の中心には、「必要なもの・望むものに向かって動く」という感覚があります。",
+        "meanings": [
+          {
+            "meaning": "求める／探し求める",
+            "en": "A: The problem keeps coming back. What should we do next?\nB: I think we should seek advice from someone who knows this system better.",
+            "ja": "A：この問題、何度も再発するね。次どうしよう？\nB：このシステムに詳しい人に助言を求めた方がいいと思う。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "attract",
+        "wordNote": "attract の中心には、「何かをこちらへ引き寄せる」という感覚があります。\n\n人の興味や注意を引きつける場合にも、物理的に物を引き寄せる場合にも使えます。\n\nTheir fresh bread attracts people from all over the neighborhood.\n→ 焼きたてのパンに引かれて、近所中から人がやって来ます。\n\nattract customers\n→ 客を呼び込む\n\nattract visitors\n→ 訪問者を引きつける\n\nattract attention\n→ 注目を集める\n\nattract interest\n→ 関心を引く\n\nのように使えます。\n\n人が何かに引かれる場合は、be attracted to ～ の形もよく使います。\n\nMany people are attracted to the area because of its quiet streets and old buildings.\n→ 静かな通りや古い建物に引かれて、多くの人がその地域を訪れます。\n\nattract は、物理的な力についても使います。\n\nMagnets attract certain metals such as iron.\n→ 磁石は鉄のような特定の金属を引き寄せます。\n\nここでも中心は同じです。\n\n磁石が金属を引き寄せる場合は、実際に物が近づいてきます。\n\n店や場所が人を attract する場合は、人の興味が引かれて、その場所へ近づいてきます。\n\n広告が attention を attract する場合は、人の注意がそちらへ向きます。\n\nつまり attract は、物でも人でも注意でも、「何かを自分の方へ引っぱってくる」という感覚です。\n\n反対に、何かに「引かれる」と言いたいときは be attracted to ～ がよく使われます。\n\nI was attracted to the simple design.\n→ そのシンプルなデザインに引かれました。\n\nattract の「引き寄せる」と be attracted to の「引きつけられる」をセットで覚えておくと使いやすくなります。",
+        "meanings": [
+          {
+            "meaning": "引きつける／魅了する",
+            "en": "A: Why is that small bakery always so busy?\nB: Their fresh bread attracts people from all over the neighborhood.",
+            "ja": "A：あの小さいパン屋、なんでいつもあんなに混んでるの？\nB：焼きたてのパンに引かれて、近所中から人が来るんだよ。"
+          },
+          {
+            "meaning": "引き寄せる",
+            "en": "A: Why are all those small pieces sticking to the magnet?\nB: Because magnets attract certain metals such as iron.",
+            "ja": "A：どうして小さい金属片が全部磁石にくっつくの？\nB：磁石は鉄みたいな特定の金属を引き寄せるからだよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "adopt",
+        "wordNote": "adopt の中心には、「外にあったものを、自分たちのものとして受け入れる」という感覚があります。\n\n方針・方法・制度・考え方などを取り入れる場合に、adopt をよく使います。\n\nWe should adopt the new naming rules for all new files.\n→ 今後の新しいファイルには、新しい命名ルールを取り入れた方がよさそうです。\n\nadopt a policy\n→ 方針を採用する\n\nadopt a method\n→ 方法を採用する\n\nadopt an approach\n→ やり方・考え方を取り入れる\n\nadopt a system\n→ 制度・仕組みを導入する\n\nのように使えます。\n\nadopt は、人や動物を家族として迎える場合にも使います。\n\nThey adopted a child.\n→ 彼らは子どもを養子に迎えました。\n\nWe’re planning to adopt a dog from a local shelter.\n→ 近くの保護施設から犬を1匹引き取る予定です。\n\n方針を adopt する場合も、子どもや動物を adopt する場合も、「外にあったものを、自分の側へ受け入れる」という感覚が共通しています。\n\n日本語では「採用する」「取り入れる」「養子にする」「引き取る」と訳し分けますが、英語では同じ adopt が使われます。\n\nadopt の中心は、「選んで、自分たちのものとして受け入れる」です。",
+        "meanings": [
+          {
+            "meaning": "採用する／取り入れる",
+            "en": "A: The current filing system is getting hard to manage.\nB: Then maybe we should adopt the new naming rules for all new files.",
+            "ja": "A：今のファイル整理、だんだん管理しづらくなってきたね。\nB：じゃあ今後の新しいファイルには、新しい命名ルールを取り入れた方がいいかも。"
+          },
+          {
+            "meaning": "養子にする／引き取る",
+            "en": "A: Are you still thinking about getting a dog?\nB: Yes. We’re planning to adopt one from a local shelter.",
+            "ja": "A：まだ犬を飼おうと思ってる？\nB：うん。近くの保護施設から1匹引き取る予定だよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "cancel",
+        "wordNote": "cancel は、「予定されていたことを、行わないことにする」という意味です。\n\nイベント・予約・注文・予定などを取り消すときによく使います。\n\nLet’s cancel the event before people start traveling here.\n→ みんながこちらに向かう前に、イベントを中止しましょう。\n\ncancel a reservation\n→ 予約を取り消す\n\ncancel an appointment\n→ 予定・予約をキャンセルする\n\ncancel an order\n→ 注文を取り消す\n\ncancel a flight\n→ 飛行機の運航を取りやめる\n\ncancel an event\n→ イベントを中止する\n\nのように使えます。\n\ncancel と delay / postpone の違いは大切です。\n\ncancel は、「その予定をやらないことにする」です。\n\nThe concert was canceled.\n→ コンサートは中止になりました。\n\n一方、delay や postpone は、「やる予定は残っているが、後ろの時間へずらす」という意味です。\n\nThe concert was postponed until next week.\n→ コンサートは来週まで延期されました。\n\nつまり、cancel は「やめる」、delay / postpone は「後でやる」という違いがあります。\n\n予約・注文・イベントなどで cancel を見たら、「予定そのものを消す」という感覚を持つと分かりやすくなります。",
+        "meanings": [
+          {
+            "meaning": "取り消す／中止する",
+            "en": "A: The weather forecast is getting worse. Should we still hold the outdoor event?\nB: No, let’s cancel it before people start traveling here.",
+            "ja": "A：天気予報、どんどん悪くなってるね。屋外イベント、予定どおりやる？\nB：いや、みんながこちらに向かう前に中止しよう。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "delay",
+        "wordNote": "delay は動詞として、「予定より後にする」「何かの進行を遅らせる」という意味です。\n\nThe missing part will delay the repair until tomorrow.\n→ 部品が届いていないため、修理は明日まで遅れることになります。\n\ndelay the meeting\n→ 会議を遅らせる\n\ndelay the project\n→ プロジェクトを遅らせる\n\ndelay the shipment\n→ 発送を遅らせる\n\nのように使えます。\n\ndelay doing の形で、「～するのを先延ばしにする」という使い方もあります。\n\nDon’t delay making a decision too long.\n→ 決断をあまり長く先延ばしにしないでください。\n\nWords’ Forest には、名詞の delay「遅延／遅れ」もあります。\n\nThe snow delayed the train.\n→ 雪で電車が遅れました。\n\nThere was a delay because of the snow.\n→ 雪のため遅延がありました。\n\n上の文では delay が動詞、下の文では名詞です。\n\nどちらにも、「予定されていた時間や進行が後ろへずれる」という共通した感覚があります。\n\ncancel との違いも重要です。\n\nWe canceled the meeting.\n→ 会議を中止しました。\n\nWe delayed the meeting.\n→ 会議を遅らせました。\n\ncancel では会議そのものを行いませんが、delay では会議を行う予定は残っています。\n\npostpone も「延期する」という意味ですが、postpone は特に、予定を別の時刻・日付へ移す場面でよく使われます。delay は、予定だけでなく交通・作業・配送など、進行そのものが遅れる場合にも広く使えます。\n\ndelay の中心は、「なくすのではなく、予定より後ろへずらす」です。",
+        "meanings": [
+          {
+            "meaning": "遅らせる／延期する",
+            "en": "A: The replacement part hasn’t arrived yet. Can we start the repair?\nB: Not safely. We’ll have to delay the work until tomorrow.",
+            "ja": "A：交換部品まだ届いてないけど、修理始められる？\nB：安全にはできないね。明日まで作業を延期するしかないよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "struggle",
+        "wordNote": "struggle の中心には、「うまくいかないものにぶつかりながら、何とか前へ進もうとする」という感覚があります。\n\n単に「難しい」と感じるだけではなく、実際に苦労しながら取り組んでいる様子を表します。\n\nI’m still struggling to find some of the settings.\n→ 設定のいくつかがまだどこにあるのか分からなくて苦戦しています。\n\nstruggle to do の形で、「～するのに苦労する」と表せます。\n\nI struggled to open the jar.\n→ その瓶を開けるのに苦労しました。\n\nShe struggled to understand the instructions.\n→ 彼女は説明を理解するのに苦労しました。\n\nWe’re struggling to finish the work on time.\n→ 私たちは時間どおりに作業を終えるのに苦戦しています。\n\nstruggle with ～ の形もよく使います。\n\nI’m struggling with this zipper.\n→ このファスナー、なかなかうまくいきません。\n\nHe’s struggling with the new software.\n→ 彼は新しいソフトの操作に苦戦しています。\n\nShe struggled with the decision.\n→ 彼女はその決断に悩みました。\n\nstruggle は、物理的な作業だけでなく、勉強・仕事・判断・理解などにも広く使えます。\n\nhave difficulty ～ing も「～するのが難しい」という意味ですが、struggle には「難しい状況の中で、何とかしようとしている」という動きがより感じられます。\n\nI had difficulty finding the setting.\n→ その設定を見つけるのが難しかったです。\n\nI struggled to find the setting.\n→ その設定を見つけようとして苦戦しました。\n\n後者の方が、「探しているけれど、なかなか見つからない」という過程が見えやすくなります。\n\nPC やアプリの設定について、\n\nI’m struggling to find where that setting is.\n→ その設定がどこにあるのか分からなくて苦戦しています。\n\nのようにも自然に使えます。\n\nstruggle の中心は、「簡単には進まないが、それでも何とかしようとしている」です。",
+        "meanings": [
+          {
+            "meaning": "苦労する／苦戦する",
+            "en": "A: Is the new software working out?\nB: Mostly, but I’m still struggling to find some of the settings.",
+            "ja": "A：新しいソフト、使えてる？\nB：だいたいは。でも設定のいくつかがまだどこにあるか分からなくて苦戦してる。"
+          }
+        ]
+      },
+  
+   
     ]
 
 

@@ -1809,6 +1809,11 @@
     "pos": "verb"
   },
   {
+    "word": "be",
+    "meaning": "いる",
+    "pos": "verb"
+  },
+  {
     "word": "call",
     "meaning": "呼ぶ",
     "pos": "verb"
@@ -2157,6 +2162,11 @@
   {
     "word": "see",
     "meaning": "見える",
+    "pos": "verb"
+  },
+  {
+    "word": "see",
+    "meaning": "会う／面会する",
     "pos": "verb"
   },
   {
@@ -5217,9 +5227,168 @@
     "meaning": "〜だと分かる／判明する",
     "pos": "verb"
   },
+  {
+    "word": "grab",
+    "meaning": "さっとつかむ／ひっつかむ",
+    "pos": "verb"
+  },
+  {
+    "word": "grab",
+    "meaning": "さっと取る／ちょっと〜しに行く",
+    "pos": "verb"
+  },
+  {
+    "word": "repeat",
+    "meaning": "繰り返す／反復する",
+    "pos": "verb"
+  },
+  {
+    "word": "repeat",
+    "meaning": "もう一度言う／繰り返して言う",
+    "pos": "verb"
+  },
+  {
+    "word": "perform",
+    "meaning": "演じる／演奏する",
+    "pos": "verb"
+  },
+  {
+    "word": "perform",
+    "meaning": "行う／実施する",
+    "pos": "verb"
+  },
+  {
+    "word": "produce",
+    "meaning": "生産する／製造する",
+    "pos": "verb"
+  },
+  {
+    "word": "produce",
+    "meaning": "生み出す／作り出す",
+    "pos": "verb"
+  },
+  {
+    "word": "invent",
+    "meaning": "発明する／考案する",
+    "pos": "verb"
+  },
+  {
+    "word": "invent",
+    "meaning": "作り話をする／でっち上げる",
+    "pos": "verb"
+  },
+  {
+    "word": "translate",
+    "meaning": "訳す／翻訳する",
+    "pos": "verb"
+  },
+  {
+    "word": "hire",
+    "meaning": "雇う／採用する",
+    "pos": "verb"
+  },
+  {
+    "word": "employ",
+    "meaning": "雇う／雇用する",
+    "pos": "verb"
+  },
+  {
+    "word": "employ",
+    "meaning": "用いる／活用する",
+    "pos": "verb"
+  },
+  {
+    "word": "dismiss",
+    "meaning": "解雇する",
+    "pos": "verb"
+  },
+  {
+    "word": "dismiss",
+    "meaning": "退ける／取り合わない",
+    "pos": "verb"
+  },
+  {
+    "word": "graduate",
+    "meaning": "卒業する",
+    "pos": "verb"
+  },
+  {
+    "word": "grant",
+    "meaning": "与える／認める",
+    "pos": "verb"
+  },
+  {
+    "word": "grant",
+    "meaning": "許可する／承認する",
+    "pos": "verb"
+  },
+  {
+    "word": "export",
+    "meaning": "輸出する",
+    "pos": "verb"
+  },
+  {
+    "word": "export",
+    "meaning": "書き出す／エクスポートする",
+    "pos": "verb"
+  },
+  {
+    "word": "import",
+    "meaning": "輸入する",
+    "pos": "verb"
+  },
+  {
+    "word": "import",
+    "meaning": "取り込む／インポートする",
+    "pos": "verb"
+  },
+  {
+    "word": "supply",
+    "meaning": "供給する／提供する",
+    "pos": "verb"
+  },
+  {
+    "word": "seek",
+    "meaning": "求める／探し求める",
+    "pos": "verb"
+  },
+  {
+    "word": "attract",
+    "meaning": "引きつける／魅了する",
+    "pos": "verb"
+  },
+  {
+    "word": "attract",
+    "meaning": "引き寄せる",
+    "pos": "verb"
+  },
+  {
+    "word": "adopt",
+    "meaning": "採用する／取り入れる",
+    "pos": "verb"
+  },
+  {
+    "word": "adopt",
+    "meaning": "養子にする／引き取る",
+    "pos": "verb"
+  },
+  {
+    "word": "cancel",
+    "meaning": "取り消す／中止する",
+    "pos": "verb"
+  },
+  {
+    "word": "delay",
+    "meaning": "遅らせる／延期する",
+    "pos": "verb"
+  },
+  {
+    "word": "struggle",
+    "meaning": "苦労する／苦戦する",
+    "pos": "verb"
+  },
   
   
-
   
   
   
