@@ -10072,7 +10072,143 @@
           ],
           "wordNote": "personally は、「一般的な意見ではなく、自分自身の考えや好みとして述べること」を表します。\n\n日本語では、\n\n個人的には\n自分としては\n\nなどと訳されます。\n\nPersonally, I like the simpler design.\n→ 個人的には、シンプルな方のデザインが好きです。\n\nPersonally, I’d choose the window seat.\n→ 自分なら窓側の席を選びます。\n\npersonally を使うと、「これは誰にでも当てはまる話ではなく、自分自身の意見です」と示すことができます。\n\nそのため、意見や好みを少しやわらかく述べたいときにも便利です。\n\nPersonally, I think the first option is better.\n→ 個人的には、最初の案の方がよいと思います。\n\nin my opinion と意味が近いですが、\n\nin my opinion\n→ 「自分の意見では」と明示する表現\n\npersonally\n→ 「自分としては」と、より話し手自身の好みや判断に焦点を置きやすい\n\nという傾向があります。\n\nIn my opinion, the rule should be changed.\n→ 私の意見では、その規則は変えるべきです。\n\nPersonally, I prefer the older version.\n→ 個人的には、以前のバージョンの方が好みです。\n\nまた、\n\nI personally checked it.\n→ 私自身がそれを確認しました。\n\nのように、「自分自身で」という意味になることもあります。\n\nこの場合は意見ではなく、「ほかの人ではなく自分が直接した」ということを強調しています。\n\npersonally の中心にあるのは、「一般論から少し離れて、自分自身に焦点を当てる」という感覚です。"
         },
-        
+ 
+ {
+   "word": "accidentally",
+   "pos": "adv",
+   "meanings": [
+     {
+       "meaning": "うっかり／誤って",
+       "en": "A: Why did you send me the same email twice?\nB: Sorry, I accidentally sent it again while checking the attachment.",
+       "ja": "A：どうして同じメールを2回送ってきたの？\nB：ごめん、添付ファイルを確認しているときに、うっかりもう一度送信しちゃったんだ。"
+     }
+   ],
+   "wordNote": "accidentallyは「意図せずに何かをしてしまう」という意味の副詞です。単に偶然の出来事を表すだけでなく、操作ミスや不注意によって予期しない結果になったときにもよく使われます。\n\nI accidentally deleted the file.\n→ うっかりそのファイルを削除してしまいました。\n\nI accidentally left my wallet at home.\n→ うっかり財布を家に置いてきてしまいました。\n\naccidentallyとby accidentは、どちらも「偶然に／誤って」という意味で使えます。\n\nI opened the wrong document by accident.\n→ 間違った書類をうっかり開いてしまいました。\n\n一方、deliberatelyやon purposeは「わざと／意図的に」という意味で、accidentallyとは対照的です。\n\nI didn't do it on purpose.\n→ わざとやったんじゃないよ。\n\n失敗した理由を説明したり、相手に誤解されたくないときにも役立つ表現です。"
+ },
+ {
+   "word": "meanwhile",
+   "pos": "adv",
+   "meanings": [
+     {
+       "meaning": "その間に／一方で",
+       "en": "A: I'll put the vegetables in the oven. What should I do next?\nB: Meanwhile, you can prepare the salad. I'll set the table.",
+       "ja": "A：野菜をオーブンに入れるね。次は何をしたらいい？\nB：その間にサラダを準備してくれる？私はテーブルの用意をするよ。"
+     }
+   ],
+   "wordNote": "meanwhileは、ある出来事が進んでいる「その間に」、別の出来事も進んでいることを表す副詞です。二つの出来事が同じ時間帯に起きていることを示します。\n\nThe rice is cooking. Meanwhile, let's make the soup.\n→ ご飯を炊いている間に、スープを作ろう。\n\nこのように、料理や作業を並行して進める場面で便利です。\n\nmeanwhileには、別の場所や人の状況を紹介する「一方で」という使い方もあります。\n\nThe children were playing outside. Meanwhile, their parents were preparing dinner.\n→ 子どもたちは外で遊んでいました。一方、両親は夕食を準備していました。\n\nwhileは接続詞として二つの節を結びます。\n\nWhile the rice is cooking, let's make the soup.\n→ ご飯を炊いている間に、スープを作ろう。\n\n一方、meanwhileは独立した文の冒頭などに置き、前の文と時間的なつながりを作ります。\n\nin the meantimeも「その間に」という意味で使われ、日常会話ではmeanwhileと置き換えられる場合が多い表現です。"
+ },
+ {
+   "word": "roughly",
+   "pos": "adv",
+   "meanings": [
+     {
+       "meaning": "おおよそ／大ざっぱに",
+       "en": "A: Do you know how wide the bookshelf is?\nB: Roughly 80 centimeters, but we should measure it before buying anything.",
+       "ja": "A：その本棚の幅がどのくらいか分かる？\nB：おおよそ80センチかな。でも何か買う前に測った方がいいね。"
+     },
+     {
+       "meaning": "乱暴に／手荒に",
+       "en": "A: Please don't handle that teddy bear roughly. It's an antique, and the fabric is fragile.\nB: Got it. I'll make sure to handle it gently.",
+       "ja": "A：そのテディベア、手荒に扱わないでね。アンティークで生地が傷みやすいから。\nB：分かった。そっと扱うようにするね。"
+     }
+   ],
+   "wordNote": "roughlyには、大きく分けて「おおよそ／大ざっぱに」と「乱暴に／手荒に」という二つの使い方があります。どちらにも、細かなところまで丁寧に扱わないという感覚があります。\n\n数字や数量について使う場合は、正確な値ではなく、大まかな見積もりを表します。\n\nThe trip takes roughly three hours.\n→ その移動にはおよそ3時間かかります。\n\napproximatelyも「およそ」という意味ですが、roughlyは比較的くだけた言い方で、大まかな見積もりであることを感じさせます。approximatelyは数値や測定結果を説明するときにもよく使われる、やや改まった表現です。\n\nroughly speakingは「大ざっぱに言えば」という意味です。\n\nRoughly speaking, we need twice as much space.\n→ 大ざっぱに言えば、今の2倍のスペースが必要です。\n\n一方、人や物に対する動作を表す場合は、「乱暴に／手荒に」という意味になります。\n\nHe grabbed my arm roughly.\n→ 彼は私の腕を乱暴につかみました。\n\nDon't handle the glassware roughly.\n→ ガラス製品を手荒に扱わないでください。\n\nこの意味ではgently（優しく／そっと）やcarefully（注意深く）が対照的な表現になります。\n\nHandle it gently.\n→ それをそっと扱ってください。\n\nまた、roughlyと似た形のroughは形容詞で、「ざらざらした」「でこぼこの」「荒っぽい」などの意味があります。\n\nroughlyは、何を修飾しているかによって意味が変わります。数字や数量なら「おおよそ」、物の扱い方や人への接し方なら「乱暴に」と考えると、文脈から意味を判断しやすくなります。"
+ },
+ {
+   "word": "temporarily",
+   "pos": "adv",
+   "meanings": [
+     {
+       "meaning": "一時的に",
+       "en": "A: Why isn't the elevator working?\nB: It's temporarily out of service. We can use the stairs or the elevator on the other side.",
+       "ja": "A：どうしてエレベーターが動いてないの？\nB：一時的に使用停止になってるんだ。階段か反対側のエレベーターを使えるよ。"
+     }
+   ],
+   "wordNote": "temporarilyは「一時的に」という意味で、ある状態や行動が限られた期間だけ続くことを表します。ずっとそのままではなく、あとで元に戻ったり、状況が変わったりすることが前提にあります。\n\nThe store is temporarily closed for repairs.\n→ その店は修理のため一時休業しています。\n\nI'm temporarily working from home.\n→ 今は一時的に在宅勤務をしています。\n\ntemporarilyの反対に近い表現はpermanently（永久に／恒久的に）です。\n\nThe road is temporarily closed.\n→ その道路は一時的に通行止めです。\n\nThe road is permanently closed.\n→ その道路は恒久的に閉鎖されています。\n\nまた、for nowは「今のところ」という意味で、現在の判断や状況を表します。一方、temporarilyは、その状態が一時的なものであることを明確に示します。\n\ntemporarily unavailable（一時的に利用できない）、temporarily out of service（一時的に使用停止中）などは、施設やサービスの案内でもよく見かける表現です。"
+ },
+ {
+   "word": "specifically",
+   "pos": "adv",
+   "meanings": [
+     {
+       "meaning": "具体的に／特に",
+       "en": "A: The manager asked us to improve the presentation, but what exactly needs changing?\nB: Specifically, she wants us to shorten the introduction and make the charts easier to read.",
+       "ja": "A：マネージャーにプレゼンを改善するよう言われたけど、具体的にどこを変える必要があるの？\nB：具体的には、導入部分を短くして、グラフをもっと見やすくしてほしいんだって。"
+     }
+   ],
+   "wordNote": "specificallyは、漠然とした説明をさらに絞り込み、「具体的に／特に」と示す副詞です。何について話しているのか、どの部分を指しているのかを明確にするときに使います。\n\nWhat specifically do you need help with?\n→ 具体的に何を手伝ってほしいの？\n\nI'm looking for a book about birds, specifically seabirds.\n→ 鳥についての本を探しています。特に海鳥についての本です。\n\nespeciallyも「特に」という意味ですが、especiallyは多くのものの中で何かを強調するときによく使います。\n\nI like fruit, especially peaches.\n→ 果物が好きです。特に桃が好きです。\n\n一方、specificallyは対象や条件を明確に絞り込む働きがあります。\n\nI need information about this species, specifically its breeding habits.\n→ この種についての情報が必要です。具体的には繁殖習性についてです。\n\nmore specifically（さらに具体的に言うと）やnot specifically（特にそうとは限らない／特定していない）も便利な表現です。説明が曖昧なときにCan you be more specific?（もう少し具体的に説明してくれる？）と尋ねることもできます。"
+ },
+ 
+ {
+   "word": "once",
+   "pos": "adv",
+   "meanings": [
+     {
+       "meaning": "一度／一回",
+       "en": "A: Have you ever tried making homemade pasta?\nB: Only once. It took longer than I expected, but it was worth it.",
+       "ja": "A：手作りパスタに挑戦したことある？\nB：一度だけね。思ったより時間がかかったけど、作った甲斐があったよ。"
+     },
+     {
+       "meaning": "かつて／以前は",
+       "en": "A: Have you always enjoyed cooking?\nB: Not at all. I once hated cooking, but now I make dinner almost every night.",
+       "ja": "A：昔から料理が好きだったの？\nB：全然。以前は料理が大嫌いだったけど、今ではほとんど毎晩夕食を作ってるよ。"
+     }
+   ],
+   "wordNote": "onceは「一度／一回」という回数を表すほか、「かつて／以前は」という過去の状態を表す副詞としても使われます。\n\n回数を表す場合はtwice（2回）、three times（3回）などと同じ働きをします。\n\nI've only been there once.\n→ そこには一度しか行ったことがありません。\n\nonce a week（週に1回）、once a month（月に1回）、once a year（年に1回）のように、頻度を表すこともできます。\n\n「かつて／以前は」のonceは、過去のある時期にはそうだったことを表します。現在との違いを説明するときによく使われます。\n\nMy grandfather once worked as a carpenter.\n→ 祖父はかつて大工として働いていました。\n\nThis area was once covered with forests, but now it's mostly farmland.\n→ この地域はかつて森林に覆われていましたが、今では大部分が農地です。\n\nused toも過去と現在の違いを表せますが、onceは過去の事実や状態を述べるのに使い、used toは過去の習慣や継続的な状態を表します。\n\nI used to walk to school every day.\n→ 昔は毎日歩いて学校に通っていました。\n\nまた、onceには接続詞として「いったん～すると／～したら」という使い方もあります。\n\nOnce you get used to it, it's easy.\n→ いったん慣れれば簡単です。\n\nこの用法ではonceの後ろに主語と動詞を含む節が続きます。副詞としてのonceとは文の中での働きが異なります。"
+ },
+
+ {
+   "word": "seldom",
+   "pos": "adv",
+   "meanings": [
+     {
+       "meaning": "めったに～ない",
+       "en": "A: Do you still watch TV in the evenings?\nB: Seldom. I usually listen to podcasts or read instead.",
+       "ja": "A：今でも夜はテレビを見る？\nB：めったに見ないね。たいてい代わりにポッドキャストを聴いたり、本を読んだりしてるよ。"
+     }
+   ],
+   "wordNote": "seldomは「めったに～ない」という意味の頻度を表す副詞です。ある行動が起こる回数が非常に少ないことを示します。\n\nI seldom eat out on weekdays.\n→ 平日はめったに外食しません。\n\nrarelyもほぼ同じ意味ですが、seldomは日常会話ではやや改まった響きがあり、rarelyの方がよく使われます。\n\nseldom自体に否定的な意味が含まれるため、通常はnotを重ねません。\n\nShe seldom complains.\n→ 彼女はめったに不満を言いません。\n\n頻度の目安として、always（いつも）、usually（たいてい）、often（よく）、sometimes（ときどき）、rarely / seldom（めったに～ない）、never（決して～ない）という並びを覚えておくと便利です。\n\nまた、seldomは一般動詞の前、be動詞の後ろに置くのが基本です。\n\nHe is seldom late.\n→ 彼が遅刻することはめったにありません。"
+ },
+ {
+   "word": "regularly",
+   "pos": "adv",
+   "meanings": [
+     {
+       "meaning": "定期的に／規則正しく",
+       "en": "A: How do you keep your houseplants so healthy?\nB: I check the soil regularly and water them only when they need it.",
+       "ja": "A：どうやって観葉植物をそんなに元気に育ててるの？\nB：定期的に土の状態を確認して、必要なときだけ水をあげてるんだ。"
+     }
+   ],
+   "wordNote": "regularlyは「定期的に／規則正しく」という意味の副詞です。ある行動を一定の間隔で繰り返したり、習慣として継続したりすることを表します。\n\nI exercise regularly.\n→ 定期的に運動しています。\n\nPlease back up your files regularly.\n→ ファイルは定期的にバックアップしてください。\n\nregularlyはoften（よく／頻繁に）と似ていますが、oftenは回数が多いことに注目し、regularlyは繰り返しの間隔や習慣性に注目します。\n\n例えば、I often visit my grandparents. は「祖父母をよく訪ねます」という意味ですが、I visit my grandparents regularly. は「定期的に祖父母を訪ねています」という意味になります。\n\nregularlyは、健康管理、学習、機械の点検、データのバックアップなど、継続的な管理が必要な場面でよく使われます。\n\n形容詞regularには「規則的な／定期的な」のほか、「いつもの／通常の」という意味もあります。"
+ },
+ {
+   "word": "constantly",
+   "pos": "adv",
+   "meanings": [
+     {
+       "meaning": "絶えず／しょっちゅう",
+       "en": "A: Is something wrong with your phone?\nB: The screen keeps freezing, and I'm constantly having to restart it.",
+       "ja": "A：スマホ、何か調子悪いの？\nB：画面が何度も固まって、そのたびに再起動しなきゃいけないんだ。"
+     }
+   ],
+   "wordNote": "constantlyは「絶えず／しょっちゅう」という意味の副詞です。ある状態が途切れず続いている場合と、同じことが非常に頻繁に繰り返される場合の両方に使います。\n\nThe temperature is constantly changing.\n→ 気温が絶えず変化しています。\n\nHe's constantly checking his phone.\n→ 彼はしょっちゅうスマホを確認しています。\n\nalwaysも「いつも」という意味ですが、constantlyは継続や繰り返しの多さを強調します。特に、何度も起こることに対する不満や困惑を表す場合にもよく使われます。\n\nThe neighbors are constantly making noise.\n→ 隣人がしょっちゅう騒音を立てています。\n\n一方、constantlyは必ずしも否定的な意味ではありません。\n\nShe's constantly learning new things.\n→ 彼女は絶えず新しいことを学んでいます。\n\n形容詞constantは「絶え間ない／一定の」という意味で、constant pressure（絶え間ない圧力）、constant temperature（一定の温度）などにも使われます。"
+ },
+ {
+   "word": "beforehand",
+   "pos": "adv",
+   "meanings": [
+     {
+       "meaning": "前もって／事前に",
+       "en": "A: Do we need to reserve a table for Saturday evening?\nB: Yes, it's a popular restaurant. Let's book one beforehand.",
+       "ja": "A：土曜日の夜、レストランの席を予約しておいた方がいいかな？\nB：うん、人気のお店だからね。前もって予約しておこう。"
+     }
+   ],
+   "wordNote": "beforehandは「前もって／事前に」という意味の副詞です。ある出来事や予定よりも前に、必要な準備や手続きを済ませておくことを表します。\n\nPlease let me know beforehand if you can't attend.\n→ 出席できない場合は事前に知らせてください。\n\nI prepared all the documents beforehand.\n→ 必要な書類をすべて前もって準備しました。\n\nbeforehandとin advanceはどちらも「事前に」という意味で、多くの場面で置き換えられます。\n\nYou should buy the tickets in advance.\n→ チケットは前もって購入した方がいいですよ。\n\nbeforeは前置詞や接続詞としても使われますが、beforehandは副詞なので、後ろに名詞や節を直接続けることはできません。\n\nbefore the meeting（会議の前に）\n\nbeforehand（事前に）\n\n例えば、Please read the report beforehand.（事前に報告書を読んでおいてください）のように、何に先立つ準備なのかが文脈から分かるときに自然に使えます。"
+ },
+
+
+ 
+ 
  
  
  
@@ -12062,6 +12198,7 @@
         ],
         "wordNote": "diagnosisは医師などによる「診断」を表します。複数形はdiagnosesです。診断を受けることはreceive a diagnosis、診断を確定することはconfirm a diagnosisと表現できます。動詞はdiagnoseで、be diagnosed with diabetesなら「糖尿病と診断される」という意味です。"
       },
+      
       {
         "word": "prescription",
         "pos": "noun",
@@ -12145,18 +12282,6 @@
           }
         ],
         "wordNote": "patientは名詞で「患者」を表します。入院患者はinpatient、外来患者はoutpatientといいます。see a doctorは「医師の診察を受ける」という意味です。なお、patientは形容詞として「忍耐強い」という意味でも使われます。"
-      },
-      {
-        "word": "symptom",
-        "pos": "noun",
-        "meanings": [
-          {
-            "meaning": "症状",
-            "en": "A: What symptoms have you been having?\nB: I've had a fever and a sore throat since Monday.",
-            "ja": "A：どんな症状が出ていますか？\nB：月曜日から熱とのどの痛みが続いています。"
-          }
-        ],
-        "wordNote": "symptomは病気などの「症状」を表し、複数の症状について話すときはsymptomsといいます。have symptomsは「症状がある」、develop symptomsは「症状が現れる」、symptoms get worseは「症状が悪化する」という意味です。"
       },
       {
         "word": "treatment",
@@ -20475,7 +20600,7 @@
             "ja": "A：新しいソフト、使えてる？\nB：だいたいは。でも設定のいくつかがまだどこにあるか分からなくて苦戦してる。"
           }
         ]
-      },
+      }
   
    
     ]

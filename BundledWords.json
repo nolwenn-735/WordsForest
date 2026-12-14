@@ -1621,16 +1621,6 @@
     "pos": "noun"
   },
   {
-    "word": "nail",
-    "meaning": "爪",
-    "pos": "noun"
-  },
-  {
-    "word": "nail",
-    "meaning": "釘",
-    "pos": "noun"
-  },
-  {
     "word": "bone",
     "meaning": "骨",
     "pos": "noun"
@@ -1728,11 +1718,6 @@
   {
     "word": "patient",
     "meaning": "患者",
-    "pos": "noun"
-  },
-  {
-    "word": "symptom",
-    "meaning": "症状",
     "pos": "noun"
   },
   {
@@ -5731,11 +5716,6 @@
     "word": "wide",
     "meaning": "幅の広い",
     "pos": "adj"
-  },
-  {
-    "word": "early",
-    "meaning": "早く／早めに",
-    "pos": "adv"
   },
   {
     "word": "important",
@@ -10898,16 +10878,6 @@
     "pos": "adv"
   },
   {
-    "word": "almost",
-    "meaning": "ほとんど",
-    "pos": "adv"
-  },
-  {
-    "word": "almost",
-    "meaning": "もう少しで",
-    "pos": "adv"
-  },
-  {
     "word": "ever",
     "meaning": "これまでに／いつか／一度でも",
     "pos": "adv"
@@ -11199,6 +11169,92 @@
     "pos": "adv"
   },
  
+ {
+   "word": "accidentally",
+   "meaning": "うっかり／誤って",
+   "pos": "adv"
+ },
+ {
+   "word": "meanwhile",
+   "meaning": "その間に／一方で",
+   "pos": "adv"
+ },
+ {
+   "word": "roughly",
+   "meaning": "おおよそ／大ざっぱに",
+   "pos": "adv"
+ },
+ {
+   "word": "roughly",
+   "meaning": "乱暴に／手荒に",
+   "pos": "adv"
+ },
+ {
+   "word": "temporarily",
+   "meaning": "一時的に",
+   "pos": "adv"
+ },
+ {
+   "word": "specifically",
+   "meaning": "具体的に／特に",
+   "pos": "adv"
+ },
+ {
+   "word": "once",
+   "meaning": "一度／一回",
+   "pos": "adv"
+ },
+ {
+   "word": "once",
+   "meaning": "かつて／以前は",
+   "pos": "adv"
+ },
+ {
+   "word": "seldom",
+   "meaning": "めったに～ない",
+   "pos": "adv"
+ },
+ {
+   "word": "regularly",
+   "meaning": "定期的に／規則正しく",
+   "pos": "adv"
+ },
+ {
+   "word": "constantly",
+   "meaning": "絶えず／しょっちゅう",
+   "pos": "adv"
+ },
+ {
+   "word": "beforehand",
+   "meaning": "前もって／事前に",
+   "pos": "adv"
+ },
+ {
+   "word": "initially",
+   "meaning": "最初は／当初は",
+   "pos": "adv"
+ },
+ {
+   "word": "afterwards",
+   "meaning": "その後で／あとで",
+   "pos": "adv"
+ },
+ {
+   "word": "nowadays",
+   "meaning": "最近では／今日では",
+   "pos": "adv"
+ },
+ {
+   "word": "shortly",
+   "meaning": "まもなく／すぐに",
+   "pos": "adv"
+ },
+ {
+   "word": "simultaneously",
+   "meaning": "同時に",
+   "pos": "adv"
+ },
+
  
  
  
