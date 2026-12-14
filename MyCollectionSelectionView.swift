@@ -4,6 +4,10 @@
 //
 //  Created by Nami .T on 2025/11/04.→2026/12/05 bug fixed
 //
+//
+//  MyCollectionSelectionView.swift
+//  WordsForest
+//
 
 import SwiftUI
 
@@ -13,86 +17,156 @@ struct MyCollectionSelectionView: View {
     @Binding var selectedIDs: Set<UUID>
     let onStart: ([WordCard]) -> Void
     @Environment(\.dismiss) private var dismiss
+
     private let maxPick = 5
-    
+
     var body: some View {
         let collection = store.collectionFavorites
         let availableIDs = Set(collection.map(\.id))
         let validSelectedIDs = selectedIDs.intersection(availableIDs)
 
-        VStack(spacing: 12) {
-            // ヘッダ
-            VStack(spacing: 4) {
-                Text("💗 My Collection から 5つ選んでね")
-                    .font(.title3).bold()
-                Text("選択中：\(validSelectedIDs.count) / \(maxPick)")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-            }
-            .padding(.top, 8)
-            
-            // 単語リスト
-            List(collection) { card in
-                Button { toggle(card.id, availableIDs: availableIDs) } label: {
-                    HStack {
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text(card.word).font(.headline)
-                            Text("\(card.pos.jaTitle)　\(card.meanings.joined(separator: " / "))")
+        ScrollViewReader { proxy in
+            VStack(spacing: 12) {
+
+                // MARK: - ヘッダ
+
+                VStack(spacing: 2) {
+                    Text("💗 My Collection から 5つ選んでね")
+                        .font(.title3)
+                        .bold()
+
+                    ZStack {
+                        Text("選択中：\(validSelectedIDs.count) / \(maxPick)")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+
+                        HStack {
+                            Spacer()
+
+                            AlphabetJumpControl(
+                                words: collection.map { $0.word }
+                            ) { letter in
+                                jumpToInitial(
+                                    letter,
+                                    in: collection,
+                                    proxy: proxy
+                                )
+                            }
+                        }
+                    }
+                    .frame(height: 44)
+                }
+                .padding(.top, 4)
+
+                // MARK: - 単語リスト
+
+                List(collection) { card in
+                    Button {
+                        toggle(
+                            card.id,
+                            availableIDs: availableIDs
+                        )
+                    } label: {
+                        HStack {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(card.word)
+                                    .font(.headline)
+
+                                Text(
+                                    "\(card.pos.jaTitle)　\(card.meanings.joined(separator: " / "))"
+                                )
                                 .font(.caption)
                                 .foregroundStyle(.secondary)
+                            }
+
+                            Spacer()
+
+                            Image(
+                                systemName: validSelectedIDs.contains(card.id)
+                                    ? "checkmark.circle.fill"
+                                    : "circle"
+                            )
+                            .foregroundStyle(
+                                validSelectedIDs.contains(card.id)
+                                    ? Color.pink
+                                    : Color.secondary
+                            )
                         }
-                        Spacer()
-                        Image(systemName: validSelectedIDs.contains(card.id) ? "checkmark.circle.fill" : "circle")
-                            .foregroundStyle(validSelectedIDs.contains(card.id) ? Color.pink : Color.secondary)
+                        .contentShape(Rectangle())
                     }
-                    .contentShape(Rectangle())      // ← 行のどこを押しても反応
+                    .disabled(
+                        validSelectedIDs.count >= maxPick &&
+                        !validSelectedIDs.contains(card.id)
+                    )
+                    .buttonStyle(.plain)
+                    .id(card.id)
                 }
-                .disabled(validSelectedIDs.count >= maxPick && !validSelectedIDs.contains(card.id))
-                .buttonStyle(.plain)
-            }
-            .listStyle(.plain)
-            
-            // 難易度表示（読み取り専用でOK）
-            Text(
-                selectedDifficulty == .easy
-                    ? "難易度：⭐️ 使う文字だけ"
-                    : "難易度：⭐️⭐️ いらない文字1つあり"
-            )
-            .font(.subheadline)
-            .foregroundStyle(.secondary)
-            .padding(.bottom, 4)
-                     
-            // 開始ボタン
-            Button {
-                // 開始直前にも最新の My Collection から選択内容を確定する
-                let latestCollection = store.collectionFavorites
-                selectedIDs.formIntersection(latestCollection.map(\.id))
-                let chosen = latestCollection.filter { selectedIDs.contains($0.id) }
-                guard chosen.count == maxPick else { return }
-                onStart(chosen)
-            } label: {
-                Text("✅ スペリングチャレンジ開始！")
-                    .font(.headline)
-                    .frame(maxWidth: .infinity)
-            }
-            .buttonStyle(.borderedProminent)
-            .disabled(validSelectedIDs.count != maxPick)
-            .opacity(validSelectedIDs.count == maxPick ? 1 : 0.5)
-            .animation(.default, value: validSelectedIDs.count)
-            
-            // キャンセル
-            Button("キャンセル") { dismiss() }
+                .listStyle(.plain)
+
+                // MARK: - 難易度表示
+
+                Text(
+                    selectedDifficulty == .easy
+                        ? "難易度：⭐️ 使う文字だけ"
+                        : "難易度：⭐️⭐️ いらない文字1つあり"
+                )
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
+                .padding(.bottom, 4)
+
+                // MARK: - 開始ボタン
+
+                Button {
+                    // 開始直前にも最新の My Collection から選択内容を確定する
+                    let latestCollection = store.collectionFavorites
+
+                    selectedIDs.formIntersection(
+                        latestCollection.map(\.id)
+                    )
+
+                    let chosen = latestCollection.filter {
+                        selectedIDs.contains($0.id)
+                    }
+
+                    guard chosen.count == maxPick else {
+                        return
+                    }
+
+                    onStart(chosen)
+                } label: {
+                    Text("✅ スペリングチャレンジ開始！")
+                        .font(.headline)
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.borderedProminent)
+                .disabled(validSelectedIDs.count != maxPick)
+                .opacity(
+                    validSelectedIDs.count == maxPick
+                        ? 1
+                        : 0.5
+                )
+                .animation(
+                    .default,
+                    value: validSelectedIDs.count
+                )
+
+                // MARK: - キャンセル
+
+                Button("キャンセル") {
+                    dismiss()
+                }
                 .padding(.bottom, 8)
+            }
+            .padding(.horizontal)
         }
-        .padding(.horizontal)
         .onChange(of: availableIDs, initial: true) { _, newIDs in
             // My Collection から外れた単語は選択状態からも外す
             selectedIDs.formIntersection(newIDs)
         }
-        .navigationTitle("💗 My Collection")        // ★ タイトル（戻るの横）
+        .navigationTitle("💗 My Collection")
         .navigationBarTitleDisplayMode(.inline)
-        .tint(.blue)                                  // ★ 戻る矢印やリンクを青に統一
-        .navigationBarBackButtonHidden(true)   // デフォルトの戻るを隠す
+        .tint(.blue)
+        .navigationBarBackButtonHidden(true)
         .toolbar {
             ToolbarItem(placement: .topBarLeading) {
                 Button {
@@ -102,15 +176,43 @@ struct MyCollectionSelectionView: View {
                         Image(systemName: "chevron.left")
                     }
                 }
-                .tint(.blue)  // ← これで青に統一！
+                .tint(.blue)
             }
         }
     }
-    
-    
-    private func toggle(_ id: UUID, availableIDs: Set<UUID>) {
+
+    // MARK: - A〜Z 頭文字ジャンプ
+
+    private func jumpToInitial(
+        _ letter: String,
+        in collection: [WordCard],
+        proxy: ScrollViewProxy
+    ) {
+        guard let target = collection.first(where: {
+            AlphabetJumpControl.initialLetter(of: $0.word) == letter
+        }) else {
+            return
+        }
+
+        DispatchQueue.main.async {
+            proxy.scrollTo(
+                target.id,
+                anchor: .top
+            )
+        }
+    }
+
+    // MARK: - 選択
+
+    private func toggle(
+        _ id: UUID,
+        availableIDs: Set<UUID>
+    ) {
         selectedIDs.formIntersection(availableIDs)
-        guard availableIDs.contains(id) else { return }
+
+        guard availableIDs.contains(id) else {
+            return
+        }
 
         if selectedIDs.contains(id) {
             selectedIDs.remove(id)
@@ -119,6 +221,3 @@ struct MyCollectionSelectionView: View {
         }
     }
 }
-    
-
-
