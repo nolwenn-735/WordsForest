@@ -2500,7 +2500,7 @@
   },
   {
     "word": "hate",
-    "meaning": "嫌う",
+    "meaning": "強く嫌う／大嫌いである",
     "pos": "verb"
   },
   {
@@ -3118,6 +3118,11 @@
   {
     "word": "regret",
     "meaning": "後悔する",
+    "pos": "verb"
+  },
+  {
+    "word": "regret",
+    "meaning": "残念に思う",
     "pos": "verb"
   },
   {
@@ -5372,9 +5377,168 @@
     "meaning": "苦労する／苦戦する",
     "pos": "verb"
   },
-  
-  
-  
+  {
+    "word": "defend",
+    "meaning": "守る／防御する",
+    "pos": "verb"
+  },
+  {
+    "word": "defend",
+    "meaning": "擁護する／弁護する",
+    "pos": "verb"
+  },
+  {
+    "word": "arrest",
+    "meaning": "逮捕する",
+    "pos": "verb"
+  },
+  {
+    "word": "threaten",
+    "meaning": "脅す／脅迫する",
+    "pos": "verb"
+  },
+  {
+    "word": "threaten",
+    "meaning": "脅かす／危険にさらす",
+    "pos": "verb"
+  },
+  {
+    "word": "oppose",
+    "meaning": "反対する／対抗する",
+    "pos": "verb"
+  },
+  {
+    "word": "rob",
+    "meaning": "強盗する／金品を奪う",
+    "pos": "verb"
+  },
+  {
+    "word": "rob",
+    "meaning": "奪う",
+    "pos": "verb"
+  },
+  {
+    "word": "burn",
+    "meaning": "燃える／燃やす",
+    "pos": "verb"
+  },
+  {
+    "word": "burn",
+    "meaning": "焼く／焦がす",
+    "pos": "verb"
+  },
+  {
+    "word": "destroy",
+    "meaning": "破壊する／壊す",
+    "pos": "verb"
+  },
+  {
+    "word": "remove",
+    "meaning": "取り除く／外す",
+    "pos": "verb"
+  },
+  {
+    "word": "remove",
+    "meaning": "削除する",
+    "pos": "verb"
+  },
+  {
+    "word": "rid",
+    "meaning": "取り除く／なくす",
+    "pos": "verb"
+  },
+  {
+    "word": "steal",
+    "meaning": "盗む",
+    "pos": "verb"
+  },
+  {
+    "word": "admire",
+    "meaning": "尊敬する／感心する",
+    "pos": "verb"
+  },
+  {
+    "word": "admire",
+    "meaning": "見とれる／感嘆して眺める",
+    "pos": "verb"
+  },
+  {
+    "word": "dislike",
+    "meaning": "嫌う／好きではない",
+    "pos": "verb"
+  },
+  {
+    "word": "prefer",
+    "meaning": "より好む／〜の方を好む",
+    "pos": "verb"
+  },
+  {
+    "word": "respect",
+    "meaning": "尊敬する／敬意を払う",
+    "pos": "verb"
+  },
+  {
+    "word": "respect",
+    "meaning": "尊重する",
+    "pos": "verb"
+  },
+  {
+    "word": "guess",
+    "meaning": "推測する／〜だと思う",
+    "pos": "verb"
+  },
+  {
+    "word": "intend",
+    "meaning": "意図する／〜するつもりである",
+    "pos": "verb"
+  },
+  {
+    "word": "wish",
+    "meaning": "願う／望む",
+    "pos": "verb"
+  },
+  {
+    "word": "wish",
+    "meaning": "〜ならいいのにと思う",
+    "pos": "verb"
+  },
+  {
+    "word": "pray",
+    "meaning": "祈る／願う",
+    "pos": "verb"
+  },
+  {
+    "word": "suffer",
+    "meaning": "苦しむ／つらい思いをする",
+    "pos": "verb"
+  },
+  {
+    "word": "suffer",
+    "meaning": "被る／受ける",
+    "pos": "verb"
+  },
+  {
+    "word": "ease",
+    "meaning": "和らげる／軽減する",
+    "pos": "verb"
+  },
+  {
+    "word": "excite",
+    "meaning": "興奮させる／わくわくさせる",
+    "pos": "verb"
+  },
+  {
+    "word": "bore",
+    "meaning": "退屈させる",
+    "pos": "verb"
+  },
+  {
+    "word": "cure",
+    "meaning": "治す／治療して治す",
+    "pos": "verb"
+  },
+ 
+ 
   
   
   {

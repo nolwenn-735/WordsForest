@@ -1280,6 +1280,17 @@ final class HomeworkStore: ObservableObject {
             renamedCount += 1
         }
         
+        if migrateBundledMeaningRename(
+            word: "hate",
+            pos: .verb,
+            from: "嫌う",
+            to: "強く嫌う／大嫌いである"
+        ) {
+            renamedCount += 1
+        }
+        
+        
+        
         // ---------------------------------------------------------
         // 3. 「別meaningではなく言い換え」だった旧meaningを統合
         // ---------------------------------------------------------

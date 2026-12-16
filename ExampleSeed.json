@@ -20600,8 +20600,357 @@
             "ja": "A：新しいソフト、使えてる？\nB：だいたいは。でも設定のいくつかがまだどこにあるか分からなくて苦戦してる。"
           }
         ]
-      }
-  
+      },
+      {
+        "pos": "verb",
+        "word": "defend",
+        "wordNote": "defend の中心には、「外から加えられる攻撃や批判から守る」という感覚があります。\n\n物理的に人・場所・ゴールなどを守る場合に使えます。\n\nWe defended our goal really well in the second half.\n→ 後半はゴールをしっかり守れました。\n\ndefend a country\n→ 国を守る\n\ndefend a city\n→ 都市を守る\n\ndefend the goal\n→ ゴールを守る\n\nのように使えます。\n\ndefend は、物理的な攻撃だけでなく、批判や非難から人・意見・立場を守る場合にも使います。\n\nI wanted to defend our team.\n→ チームをかばいたかったんです。\n\nShe defended her decision.\n→ 彼女は自分の決定を擁護しました。\n\nHe defended his position during the meeting.\n→ 彼は会議で自分の立場を擁護しました。\n\ndefend yourself は、文脈によって「身を守る」と「自分を弁護する」の両方になれます。\n\nHe had to defend himself.\n→ 彼は身を守らなければなりませんでした。\n→ 彼は自分を弁護しなければなりませんでした。\n\nどちらの意味になるかは、周囲の文脈で判断します。\n\nprotect も「守る」という意味ですが、protect は危険や損害から守ることを広く表します。\n\nThis case protects the phone from damage.\n→ このケースはスマホを損傷から守ります。\n\ndefend は、何かに対して「守りに入る」「攻撃や批判に対抗する」という動きがより感じられます。\n\ndefend の中心は、「外から来るものに対して守る」です。",
+        "meanings": [
+          {
+            "meaning": "守る／防御する",
+            "en": "A: How did your team keep the lead until the end?\nB: We defended our goal really well in the second half.",
+            "ja": "A：どうやって最後までリードを守れたの？\nB：後半はゴールをしっかり守れたんだ。"
+          },
+          {
+            "meaning": "擁護する／弁護する",
+            "en": "A: Why did you speak up during the meeting?\nB: I wanted to defend our team. They were being blamed for something they didn’t do.",
+            "ja": "A：どうして会議で意見を言ったの？\nB：チームをかばいたかったんだ。やってもいないことで責められてたから。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "arrest",
+        "wordNote": "arrest は、警察などが法律に基づいて人を「逮捕する」という意味です。\n\nThe police arrested a suspect last night.\n→ 警察は昨夜、容疑者を1人逮捕しました。\n\narrest a suspect\n→ 容疑者を逮捕する\n\narrest someone for theft\n→ 窃盗の疑いで人を逮捕する\n\nbe arrested\n→ 逮捕される\n\nのように使えます。\n\nニュースでは受け身の形も非常によく出てきます。\n\nTwo people were arrested after the incident.\n→ その事件のあと、2人が逮捕されました。\n\nHe was arrested on suspicion of theft.\n→ 彼は窃盗の疑いで逮捕されました。\n\ncatch も「捕まえる」という意味ですが、arrest とは範囲が違います。\n\ncatch は、人を捕まえる以外にも、catch a ball「ボールを捕る」、catch a train「電車に間に合う／電車に乗る」、catch a thief「泥棒を捕まえる」のように幅広く使えます。\n\n一方、arrest は法律上の「逮捕」に意味が限定されています。\n\nThe police caught him.\n→ 警察が彼を捕まえました。\n\nThe police arrested him.\n→ 警察が彼を逮捕しました。\n\n後者では、正式な逮捕手続きが行われたことが明確になります。\n\nニュースで arrest を見たら、「ただ捕まえた」のではなく「法的に逮捕した」と考えると分かりやすくなります。",
+        "meanings": [
+          {
+            "meaning": "逮捕する",
+            "en": "A: Did the police find the person who broke into the shop?\nB: Yes. They arrested a suspect last night.",
+            "ja": "A：警察、店に侵入した人を見つけたの？\nB：うん。昨夜、容疑者を1人逮捕したよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "threaten",
+        "wordNote": "threaten の中心には、「悪いことが起こる可能性を示して、相手や何かを危険な状態に置く」という感覚があります。\n\n人が別の人を脅す場合には、「脅す／脅迫する」という意味になります。\n\nThe sender threatened me.\n→ 送ってきた人に脅されました。\n\nthreaten someone\n→ 人を脅す\n\nthreaten someone with violence\n→ 暴力を使うと人を脅す\n\nのように使えます。\n\nthreaten to do の形もよく使います。\n\nHe threatened to quit.\n→ 彼は辞めると言って脅しました。\n\nThey threatened to cancel the contract.\n→ 彼らは契約を打ち切ると通告しました。\n\nこの場合、実際にその行動をしたかどうかではなく、「そうするぞ」と相手に圧力をかけたことがポイントです。\n\nthreaten は、人による脅迫だけではありません。\n\n自然災害・環境問題・経済問題などが、人や場所の安全・存在を危うくする場合にも使います。\n\nRising water is threatening several homes.\n→ 水位の上昇によって、何軒かの家が危険にさらされています。\n\nPollution threatens wildlife.\n→ 汚染が野生動物を脅かしています。\n\nThe disease threatens local crops.\n→ その病気が地域の作物を脅かしています。\n\nニュースではこの「脅かす」の意味も非常によく出てきます。\n\nthreaten の中心は、「望ましくない結果が迫っている状態を作る」です。",
+        "meanings": [
+          {
+            "meaning": "脅す／脅迫する",
+            "en": "A: Why did you report that message?\nB: Because the sender threatened me and wouldn’t stop contacting me.",
+            "ja": "A：どうしてそのメッセージを通報したの？\nB：送ってきた人に脅されて、その後も連絡が止まらなかったから。"
+          },
+          {
+            "meaning": "脅かす／危険にさらす",
+            "en": "A: Why are people leaving the houses near the river?\nB: Rising water is threatening several homes in the area.",
+            "ja": "A：どうして川の近くの家からみんな避難してるの？\nB：水位が上がって、この辺りの何軒かの家が危険にさらされてるんだ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "oppose",
+        "wordNote": "oppose は、「ある考え・計画・政策・行動などに反対する」という意味です。\n\nSeveral staff members opposed the new schedule.\n→ 何人かのスタッフが新しい勤務表に反対しました。\n\noppose a plan\n→ 計画に反対する\n\noppose a proposal\n→ 提案に反対する\n\noppose a policy\n→ 政策に反対する\n\noppose the decision\n→ その決定に反対する\n\nのように使えます。\n\nここで大切なのは、動詞 oppose の後ろには通常 to を置かないことです。\n\noppose the plan\n→ その計画に反対する\n\nであって、oppose to the plan とは通常言いません。\n\n一方、be opposed to ～ の形では to が必要です。\n\nThey opposed the plan.\n→ 彼らはその計画に反対しました。\n\nThey were opposed to the plan.\n→ 彼らはその計画に反対していました。\n\nこの2つは意味が近いですが、文の形が違います。\n\noppose は「反対する」という動作を直接表す動詞です。\n\nbe opposed to は「反対の立場にある」という状態を表します。\n\nagainst も「反対して」という意味で使えます。\n\nI’m against the proposal.\n→ その提案には反対です。\n\nニュースでは oppose が、政府・政党・住民・団体などの立場を表すときによく使われます。\n\nLocal residents opposed the development plan.\n→ 地元住民はその開発計画に反対しました。\n\noppose の中心は、「ある方向へ進もうとするものに対して、反対側から力をかける」です。",
+        "meanings": [
+          {
+            "meaning": "反対する／対抗する",
+            "en": "A: Did everyone agree with the new schedule?\nB: No. Several staff members opposed it because the shifts became too long.",
+            "ja": "A：新しい勤務表、みんな賛成したの？\nB：いや。勤務時間が長くなったから、何人かのスタッフが反対したよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "rob",
+        "wordNote": "rob の中心には、「人や場所から、そこにあるものを奪う」という感覚があります。\n\n犯罪の文脈では、人・銀行・店などから金品を奪う場合に使います。\n\nSomeone robbed the store just before closing.\n→ 閉店直前に誰かがその店に強盗に入りました。\n\nrob a bank\n→ 銀行強盗をする\n\nrob a store\n→ 店に強盗に入る\n\nrob someone\n→ 人から金品を奪う\n\nのように使えます。\n\nrob と steal の違いは重要です。\n\nrob は、「被害を受ける人や場所」に注目します。\n\nSomeone robbed the bank.\n→ 誰かが銀行に強盗に入りました。\n\nsteal は、「盗まれる物」に注目します。\n\nSomeone stole the money.\n→ 誰かがお金を盗みました。\n\nそのため、rob the money とは通常言わず、steal the money と言います。\n\n逆に、steal the bank とも通常言いません。\n\nニュースでは、The man was arrested for robbing a store.「その男は店に強盗に入ったとして逮捕されました」のように arrest と rob が同じ記事の中に出てくることもあります。\n\nrob には犯罪以外の比喩的な使い方もあります。\n\nrob A of B\n→ AからBを奪う\n\nという形です。\n\nThe cancellation robbed us of our only chance to present the project this month.\n→ その中止によって、今月プロジェクトを発表できる唯一の機会を失いました。\n\nThe noise robbed me of sleep.\n→ その騒音のせいで眠れませんでした。\n\nThe experience robbed him of his confidence.\n→ その経験によって、彼は自信を失いました。\n\nここでも、「本来その人にあったものを取り去る」という感覚は犯罪の rob と共通しています。\n\nrob の中心は、「人・場所・状況から何かを奪い去る」です。",
+        "meanings": [
+          {
+            "meaning": "強盗する／金品を奪う",
+            "en": "A: What happened to the convenience store last night?\nB: Someone robbed it just before closing.",
+            "ja": "A：昨夜、コンビニで何があったの？\nB：閉店直前に強盗に入られたんだ。"
+          },
+          {
+            "meaning": "奪う",
+            "en": "A: Why are you so disappointed about the cancellation?\nB: It robbed us of our only chance to present the project this month.",
+            "ja": "A：中止になったことで、どうしてそんなにがっかりしてるの？\nB：今月プロジェクトを発表できる唯一の機会を失っちゃったから。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "burn",
+        "wordNote": "burn の中心には、「熱や火によって燃える、または何かを燃やす」という感覚があります。\n\nburn は、自動詞として「燃える」、他動詞として「燃やす」の両方に使えます。\n\nThe wood is burning.\n→ 木が燃えています。\n\nThey burned the old documents.\n→ 彼らは古い書類を燃やしました。\n\n同じ burn でも、主語が燃えているものなのか、誰かが何かを燃やしているのかによって意味が変わります。\n\nburn wood\n→ 木を燃やす\n\nburn paper\n→ 紙を燃やす\n\nburn fuel\n→ 燃料を燃やす\n\nのように使えます。\n\n食べ物を焦がしてしまった場合にも burn を使います。\n\nI burned the toast again.\n→ またトーストを焦がしてしまいました。\n\nDon’t burn the onions.\n→ 玉ねぎを焦がさないでください。\n\nこの場合も、「熱を加えすぎて焦げた」という意味で、火や熱とのつながりは同じです。\n\n人の皮膚について使うこともあります。\n\nI burned my hand on the pan.\n→ フライパンで手をやけどしました。\n\nBe careful not to burn yourself.\n→ やけどしないように気をつけてください。\n\nsunburn は「日焼け」、特に皮膚が赤くなったり痛くなったりするような日焼けを表します。\n\nburn の中心は、「熱によって状態が変わる」です。",
+        "meanings": [
+          {
+            "meaning": "燃える／燃やす",
+            "en": "A: Can I put these branches in the fire?\nB: Yes, but make sure they’re dry enough to burn properly.",
+            "ja": "A：この枝、火に入れていい？\nB：うん。でもちゃんと燃えるくらい乾いてるか確認してね。"
+          },
+          {
+            "meaning": "焼く／焦がす",
+            "en": "A: What’s that smell from the kitchen?\nB: I think I burned the toast again.",
+            "ja": "A：キッチンからするこの匂い何？\nB：またトースト焦がしたみたい。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "destroy",
+        "wordNote": "destroy は、「壊して、元の状態や機能を大きく失わせる」という意味です。\n\nThe fire destroyed several buildings.\n→ 火事で何棟かの建物が焼失しました。\n\nThe storm destroyed the bridge.\n→ 嵐で橋が破壊されました。\n\ndestroy a building\n→ 建物を破壊する\n\ndestroy equipment\n→ 機器を壊す\n\ndestroy data\n→ データを破壊する\n\nのように使えます。\n\nbreak も「壊す」という意味ですが、destroy の方が程度が強いことが多いです。\n\nI broke the chair.\n→ 椅子を壊しました。\n\nThe fire destroyed the house.\n→ 火事で家が破壊されました。\n\nbreak では、修理できる程度の故障や破損にも使えます。\n\ndestroy は、「元の形や機能を保てないほど大きく損なう」という感じがあります。\n\nデータにも使えます。\n\nSome of the data seems to have been destroyed.\n→ 一部のデータは壊れてしまったようです。\n\ndestroy evidence\n→ 証拠を破棄する\n\ndestroy records\n→ 記録を破棄する\n\nのように、物理的な物だけでなく、情報や記録についても使われます。\n\ndestroy の中心は、「元の状態を保てないほど壊す」です。",
+        "meanings": [
+          {
+            "meaning": "破壊する／壊す",
+            "en": "A: Can any of the files be recovered after the crash?\nB: Maybe, but some of the data seems to have been destroyed.",
+            "ja": "A：クラッシュしたあと、ファイルは復旧できそう？\nB：たぶん。でも一部のデータは壊れてしまったみたい。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "remove",
+        "wordNote": "remove の中心には、「ある場所にあるものを、そこから取り去る」という感覚があります。\n\n物理的な物を外したり取り除いたりする場合に使います。\n\nYou need to remove the two screws first.\n→ 先にネジを2本外す必要があります。\n\nremove the cover\n→ カバーを外す\n\nremove a screw\n→ ネジを外す\n\nremove your shoes\n→ 靴を脱ぐ\n\nremove a stain\n→ 汚れを取り除く\n\nのように使えます。\n\nremove は、データや項目などを削除する場合にもよく使います。\n\nLet’s remove the old account before we set up the new one.\n→ 新しいアカウントを設定する前に、古いアカウントを削除しましょう。\n\nremove a file\n→ ファイルを削除する\n\nremove an item from the list\n→ リストから項目を削除する\n\nremove an app\n→ アプリを削除する\n\nのように使えます。\n\ndelete は、特にデータや文字などを「削除する」ときによく使います。\n\nremove はもっと広く、「その場所からなくす」という感覚があります。\n\nRemove the battery.\n→ バッテリーを取り外してください。\n\nDelete the file.\n→ ファイルを削除してください。\n\nremove は物理的な物にもデータにも使えるため、「そこから取り除く」という中心イメージで覚えると分かりやすくなります。",
+        "meanings": [
+          {
+            "meaning": "取り除く／外す",
+            "en": "A: Why isn’t this cover coming off?\nB: You need to remove the two screws first.",
+            "ja": "A：なんでこのカバー外れないんだろ？\nB：先にネジを2本外さないと。"
+          },
+          {
+            "meaning": "削除する",
+            "en": "A: This old account is still showing in the app.\nB: Then let’s remove it before we set up the new one.",
+            "ja": "A：古いアカウント、まだアプリに表示されてるね。\nB：じゃあ新しいのを設定する前に削除しよう。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "rid",
+        "wordNote": "rid は、「不要なものや困っているものを取り除く」という意味です。\n\n特に、get rid of ～ の形で非常によく使われます。\n\nLet’s get rid of the old copies before we organize the rest.\n→ 残りを整理する前に、古いコピーを片づけましょう。\n\nget rid of old clothes\n→ 古い服を処分する\n\nget rid of unnecessary files\n→ 不要なファイルを削除する\n\nget rid of an error\n→ エラーをなくす\n\nget rid of a bad habit\n→ 悪い習慣をなくす\n\nのように使えます。\n\nget rid of ～ は、単に remove するだけでなく、「もう必要ない、困っているのでなくしたい」という気持ちが含まれることがよくあります。\n\nremove a file\n→ ファイルを取り除く・削除する\n\nget rid of an unnecessary file\n→ 不要なファイルを片づける・削除してしまう\n\nという違いがあります。\n\nrid A of B という少し硬い形もあります。\n\nThis treatment can rid the water of harmful bacteria.\n→ この処理によって、水から有害な細菌を除去できます。\n\nrid A of B\n→ AからBを取り除く\n\nという構造です。\n\nただし、日常会話では get rid of ～ の方がずっとよく使われます。\n\nrid の中心は、「不要なものを取り除いて、その状態から解放する」です。",
+        "meanings": [
+          {
+            "meaning": "取り除く／なくす",
+            "en": "A: We’ve got too many duplicate files in this folder.\nB: Let’s get rid of the old copies before we organize the rest.",
+            "ja": "A：このフォルダ、重複ファイル多すぎない？\nB：残りを整理する前に、古いコピーを片づけよう。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "steal",
+        "wordNote": "steal は、「他人のものを無断で自分のものにする、盗む」という意味です。\n\nSomeone tried to steal my account information.\n→ 誰かが私のアカウント情報を盗もうとしました。\n\nsteal money\n→ お金を盗む\n\nsteal a phone\n→ スマホを盗む\n\nsteal a bicycle\n→ 自転車を盗む\n\nsteal information\n→ 情報を盗む\n\nのように使えます。\n\nrob との違いは重要です。\n\nrob は「被害を受ける人や場所」に注目します。\n\nSomeone robbed the store.\n→ 誰かがその店に強盗に入りました。\n\nsteal は「盗まれる物」に注目します。\n\nSomeone stole the money.\n→ 誰かがお金を盗みました。\n\nつまり、rob a person / bank / store は「人・銀行・店から奪う」、steal money / a phone / information は「お金・スマホ・情報を盗む」という違いがあります。\n\nsteal は、犯罪以外の表現にも広がります。\n\nsteal a glance\n→ ちらっと見る\n\nHe stole a glance at the clock.\n→ 彼は時計をちらっと見ました。\n\nsteal the show\n→ 注目をさらう\n\nThe youngest performer stole the show.\n→ 一番若い出演者が注目をさらいました。\n\nsteal someone’s idea\n→ 人のアイデアを盗む\n\nSomeone stole my idea and presented it as their own.\n→ 誰かが私のアイデアを盗んで、自分のものとして発表しました。\n\nどの使い方にも、「本来そこにあるものを、こっそり自分の方へ持っていく」という感覚があります。\n\nsteal の中心は、「他人のものを無断で持ち去る」です。",
+        "meanings": [
+          {
+            "meaning": "盗む",
+            "en": "A: Why did you change all your passwords?\nB: Someone tried to steal my account information.",
+            "ja": "A：どうしてパスワード全部変えたの？\nB：誰かがアカウント情報を盗もうとしたんだ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "admire",
+        "wordNote": "admire の中心には、「人や物のよいところを見て、すごい、素晴らしいと感じる」という感覚があります。\n\n人の能力・性格・行動などに感心したり、その人を高く評価したりするときに使います。\n\nI really admire the way she handles problems.\n→ 彼女の問題への対処の仕方には本当に感心します。\n\nadmire someone’s courage\n→ 人の勇気に感心する\n\nadmire someone’s work\n→ 人の仕事を高く評価する\n\nadmire the way someone does something\n→ 人の～する姿勢・やり方に感心する\n\nのように使えます。\n\nrespect も「尊敬する」と訳されますが、少し焦点が違います。\n\nadmire は、「その人の能力・性質・行動を見て、すごいと思う」という感情が強い語です。\n\nrespect は、「その人の価値や立場を認め、敬意を持って扱う」という意味が中心です。\n\nI admire her creativity.\n→ 彼女の創造性には感心します。\n\nI respect her judgment.\n→ 彼女の判断を尊重しています。\n\nのように、admire は感嘆、respect は敬意という違いを意識すると分かりやすくなります。\n\nadmire は、人だけでなく、美しい物や景色などを感嘆しながら眺める場合にも使います。\n\nI just want to admire this painting a little longer.\n→ この絵をもう少し眺めていたいんです。\n\nadmire the view\n→ 景色を眺めて感嘆する\n\nadmire a painting\n→ 絵を感嘆しながら眺める\n\nadmire the architecture\n→ 建築を眺めて感心する\n\nこの使い方でも、「よいものを見て、その価値や美しさを感じる」という中心は同じです。\n\nadmire の中心は、「よさを見つけて、すごい・素晴らしいと感じる」です。",
+        "meanings": [
+          {
+            "meaning": "尊敬する／感心する",
+            "en": "A: How does Amelia stay so calm when things go wrong?\nB: I don’t know, but I really admire the way she handles problems.",
+            "ja": "A：アメリアって、問題が起きてもどうしてあんなに落ち着いていられるんだろう？\nB：分からないけど、ああいう問題への対処の仕方、本当に感心するよ。"
+          },
+          {
+            "meaning": "見とれる／感嘆して眺める",
+            "en": "A: Are you ready to leave the museum?\nB: In a minute. I just want to admire this painting a little longer.",
+            "ja": "A：もう博物館出る？\nB：あとちょっと。この絵をもう少し眺めていたいんだ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "dislike",
+        "wordNote": "dislike は、「好きではない」「好まない」という意味です。\n\nI dislike sitting in direct sunlight for too long.\n→ 長い時間、直射日光の中に座っているのは好きではありません。\n\ndislike something\n→ ～を好まない\n\ndislike doing something\n→ ～するのを好まない\n\nの形でよく使います。\n\nShe dislikes crowded places.\n→ 彼女は混雑した場所が好きではありません。\n\nI dislike waiting in long lines.\n→ 長い列で待つのは好きではありません。\n\nhate も「嫌う」という意味ですが、一般に hate の方が感情が強くなります。\n\nI dislike waiting.\n→ 待つのは好きではありません。\n\nI hate waiting.\n→ 待つのが大嫌いです。\n\nただし、日常会話では hate が必ずしも非常に深刻な「憎悪」を表すわけではありません。\n\nI hate getting up early.\n→ 早起きするの、本当に嫌なんです。\n\nのように、日常的な不満にもよく使われます。\n\nそのため、dislike は「好きではない」という比較的穏やかな表現、hate は「本当に嫌だ」という強い気持ちを表す表現として考えると使いやすくなります。",
+        "meanings": [
+          {
+            "meaning": "嫌う／好きではない",
+            "en": "A: Do you want to sit near the window?\nB: I’d rather not. I dislike sitting in direct sunlight for too long.",
+            "ja": "A：窓の近くに座る？\nB：できればやめとく。長いこと直射日光に当たって座るの、好きじゃないんだ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "hate",
+        "wordNote": "hate は、「強く嫌う」「大嫌いである」という意味です。\n\nI hate getting lost when I’m in a hurry.\n→ 急いでいるときに道に迷うのが本当に嫌です。\n\nhate something\n→ ～が大嫌いである\n\nhate doing something\n→ ～するのが嫌である\n\nという形でよく使います。\n\nI hate cold weather.\n→ 寒い天気が大嫌いです。\n\nHe hates waiting.\n→ 彼は待つのが大嫌いです。\n\nhate to do の形もあります。\n\nI hate to interrupt, but we need to leave.\n→ 邪魔したくはないのですが、もう出なければなりません。\n\nこの hate to do は、単純に「～するのが大嫌い」というより、「できればしたくないが、そうしなければならない」という場面でもよく使われます。\n\nI hate to say this, but ...\n→ こんなことは言いたくないのですが……\n\nI hate to bother you, but ...\n→ お邪魔したくないのですが……\n\ndislike より hate の方が通常は感情が強くなります。\n\ndislike\n→ 好きではない\n\nhate\n→ 本当に嫌だ・大嫌いだ\n\nという違いがあります。\n\nhate の中心は、「強い拒否感や嫌悪を感じる」です。",
+        "meanings": [
+          {
+            "meaning": "強く嫌う／大嫌いである",
+            "en": "A: Why do you always check the route before leaving?\nB: Because I hate getting lost when I’m in a hurry.",
+            "ja": "A：どうして出かける前にいつも道順を確認するの？\nB：急いでる時に道に迷うの、本当に嫌なんだ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "prefer",
+        "wordNote": "prefer は、「いくつかの選択肢の中で、こちらの方を好む」という意味です。\n\nI’d prefer to walk if it isn’t raining.\n→ 雨でなければ、歩く方がいいです。\n\n単に like のように「好き」と言うだけでなく、何かと比べて「こちらを選びたい」という感覚があります。\n\nprefer A to B\n→ BよりAを好む\n\nの形をよく使います。\n\nI prefer tea to coffee.\n→ コーヒーより紅茶の方が好きです。\n\nこの形では、比較する相手の前に than ではなく to を使うのがポイントです。\n\nprefer to do\n→ ～する方を好む\n\nという形もあります。\n\nI prefer to work in the morning.\n→ 朝に仕事をする方が好きです。\n\nまた、その場での希望を少し丁寧に伝える場合には would prefer がよく使われます。\n\nI’d prefer to leave early.\n→ できれば早めに出たいです。\n\nWould you prefer to sit inside?\n→ 中に座る方がよろしいですか？\n\nprefer は、単なる好みだけでなく、「選択肢を比べた結果、こちらを選ぶ」という感覚を持っています。\n\nlike\n→ それ自体が好き\n\nprefer\n→ こちらの方が好き\n\nという違いで考えると分かりやすくなります。",
+        "meanings": [
+          {
+            "meaning": "より好む／〜の方を好む",
+            "en": "A: Should we take the bus or walk from the station?\nB: I’d prefer to walk if it isn’t raining. It’s only about fifteen minutes.",
+            "ja": "A：駅からバスにする？それとも歩く？\nB：雨じゃなければ歩く方がいいな。15分くらいだし。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "respect",
+        "wordNote": "respect の中心には、「人や物の価値・立場・考えなどを認め、大切に扱う」という感覚があります。\n\n人を尊敬する場合に使えます。\n\nA: Oliver always wants to imitate everything his dad does, doesn’t he?\nB: Yeah. I think he really respects his dad and wants to be like him.\n\nA：オリバーはお父さんのやること、何でも真似したがるよね。\nB：うん。お父さんをすごく尊敬してて、あんなふうになりたいみたい。\n\nこの例の imitate は「まねする」という意味です。\n\nOliver は父親の行動を imitate したがりますが、その背景にあるのが respect です。\n\n単に動作をまねしているだけではなく、「自分もあんなふうになりたい」と思えるほど価値を認めていることが分かります。\n\nrespect your parents\n→ 両親を尊敬する\n\nrespect a teacher\n→ 先生を尊敬する\n\nrespect someone for their honesty\n→ 正直さを理由に人を尊敬する\n\nのように使えます。\n\nadmire と respect はどちらも「尊敬する」と訳されることがあります。\n\nadmire は、その人の能力や行動を見て「すごい」と感じることに焦点があります。\n\nrespect は、その人の価値や考え方を認め、敬意を持つことに焦点があります。\n\nYou can admire someone without knowing them personally.\n→ 個人的に知らない人に感心することもできます。\n\nrespect は、人だけでなく、権利・意見・選択・規則などを「尊重する」という意味にも使います。\n\nWe should respect their right to make their own choice.\n→ 自分たちで選ぶ権利は尊重した方がいいです。\n\nrespect someone’s opinion\n→ 人の意見を尊重する\n\nrespect someone’s privacy\n→ 人のプライバシーを尊重する\n\nrespect the rules\n→ 規則を守る・尊重する\n\nrespect a decision\n→ 決定を尊重する\n\nのように使えます。\n\n「尊敬する」と「尊重する」は日本語では別の言葉になりますが、英語の respect ではどちらも、「その価値や立場を認め、軽く扱わない」という感覚でつながっています。\n\nrespect の中心は、「価値を認め、それにふさわしく扱う」です。",
+        "meanings": [
+          {
+            "meaning": "尊敬する／敬意を払う",
+            "en": "A: Oliver always wants to imitate everything his dad does, doesn’t he?\nB: Yeah. I think he really respects his dad and wants to be like him.",
+            "ja": "A：オリバーはお父さんのやること、何でも真似したがるよね。\nB：うん。お父さんをすごく尊敬してて、あんなふうになりたいみたい。"
+          },
+          {
+            "meaning": "尊重する",
+            "en": "A: Do we have to agree with every decision they make?\nB: No, but we should respect their right to make their own choice.",
+            "ja": "A：あの人たちの決定に全部賛成しなきゃいけないの？\nB：いや。でも自分たちで選ぶ権利は尊重した方がいいよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "guess",
+        "wordNote": "guess の中心には、「確かな情報がない状態で、こうではないかと考える」という感覚があります。\n\n答えを推測するときにも、日常会話で「たぶん〜だと思う」とやわらかく意見を言うときにも使います。\n\nI guess so.\n→ たぶんそうだと思います。\n\nguess the answer\n→ 答えを推測する\n\nCan you guess what happened?\n→ 何が起きたか当てられる？\n\nのように使えます。\n\nI think ... と I guess ... は似ていますが、I guess ... の方が「確信はないけれど、たぶん」という感じが出やすくなります。\n\nI think he’ll come.\n→ 彼は来ると思います。\n\nI guess he’ll come.\n→ たぶん彼は来るんじゃないかな。\n\nまた、Guess what? は日常会話でよく使われる表現です。\n\nGuess what?\n→ ねえ、聞いて。／何だと思う？\n\n実際に答えを当ててもらう場合だけでなく、これから面白いことや新しい情報を話す前の呼びかけにも使われます。\n\nguess の中心は、「確実には分からないところから答えを考える」です。",
+        "meanings": [
+          {
+            "meaning": "推測する／〜だと思う",
+            "en": "A: Do you think the package will arrive today?\nB: I guess so. The tracking page says it’s already nearby.",
+            "ja": "A：荷物、今日届くと思う？\nB：たぶんね。追跡ページではもう近くまで来てるみたい。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "intend",
+        "wordNote": "intend は、「あることをする意思や意図を持っている」という意味です。\n\nWe intend to test the new version with a small group first.\n→ まず少人数で新しいバージョンを試すつもりです。\n\nintend to do\n→ 〜するつもりである／〜しようと意図する\n\nの形をよく使います。\n\nI intend to finish this today.\n→ 今日これを終わらせるつもりです。\n\nThey intend to open another office next year.\n→ 彼らは来年もう一つ事務所を開く予定です。\n\nplan to do も「〜する予定だ」という意味ですが、少し焦点が違います。\n\nplan は、具体的な予定や計画があることに焦点があります。\n\nintend は、「そうする意思・意図がある」という点に焦点があります。\n\nWe plan to move in April.\n→ 4月に引っ越す計画です。\n\nWe intend to improve the system.\n→ システムを改善する意向です。\n\nintend は、be intended for 〜 の形でもよく使われます。\n\nThis guide is intended for beginners.\n→ このガイドは初心者向けです。\n\nThis room is intended for small meetings.\n→ この部屋は少人数の会議用です。\n\nこの場合は、「その目的のために作られている・用意されている」という意味です。\n\nintend の中心は、「ある目的や方向を頭の中で決めている」です。",
+        "meanings": [
+          {
+            "meaning": "意図する／〜するつもりである",
+            "en": "A: Are you going to replace the whole system at once?\nB: No. We intend to test the new version with a small group first.",
+            "ja": "A：システム全部を一度に入れ替える予定？\nB：いや。まず少人数で新しいバージョンを試すつもりだよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "wish",
+        "wordNote": "wish は、「こうなればいいのに」「こうであってほしい」と願うことを表します。\n\n人の幸運や成功などを願う場合にも使えます。\n\nWe wish you all the best in your new job.\n→ 新しい仕事でのご活躍を願っています。\n\nwish someone luck\n→ 人の幸運を願う\n\nwish someone success\n→ 人の成功を願う\n\nwish someone a happy birthday\n→ 人の誕生日を祝う\n\nのような形があります。\n\nwish にはもう一つ、とても大切な使い方があります。\n\n現実はそうではないけれど、「そうだったらいいのに」と願う場合です。\n\nA: The last train leaves at eleven? That’s earlier than I expected.\nB: I know. I wish it ran a little later.\n\nA：終電11時なの？思ったより早いね。\nB：ね。もう少し遅くまで走ってたらいいのに。\n\nここで ran が過去形になっていることが重要です。\n\nI wish it ran a little later.\n\nの ran は、「昔は遅くまで走っていた」という過去の時間を表しているのではありません。\n\n話しているのは現在の終電についてです。\n\n実際の状況は、\n\nThe last train doesn’t run later.\n→ 終電はそれより遅くまでは走りません。\n\nです。\n\nしかし話し手は、「実際はそうではないけれど、もっと遅くまで走ってくれたらいいのに」と思っています。\n\n英語では、このように現在の現実とは違うことを wish の後ろで願うとき、動詞を過去形にして現実から距離を置きます。\n\nI wish I had more time.\n→ もっと時間があればいいのに。\n\n実際には、今あまり時間がありません。\n\nI wish this room was bigger.\n→ この部屋がもっと広ければいいのに。\n\n実際には、今この部屋はそれほど広くありません。\n\nI wish I knew the answer.\n→ 答えが分かればいいのに。\n\n実際には、今答えが分かりません。\n\nこの過去形は、「過去の話だから過去形」なのではなく、「現在の現実とは違うことを表すための過去形」です。\n\nそのため、I wish it ran a little later. の ran も、時間としては現在について話しています。\n\nhope との違いも大切です。\n\nhope は、これから実際に起こる可能性があることへの期待によく使います。\n\nI hope the train is on time tomorrow.\n→ 明日は電車が時間どおりだといいな。\n\nwish は、現実とは違う状態への願望によく使います。\n\nI wish the trains ran later.\n→ 電車がもっと遅くまで走っていればいいのに。\n\nつまり、hope は「実現する可能性のあることを期待する」、wish + 過去形は「現在の現実とは違うことを、そうならいいのにと思う」という違いがあります。\n\nwish の中心は、「現実とは少し離れたところに、望む状態を思い描く」です。",
+        "meanings": [
+          {
+            "meaning": "願う／望む",
+            "en": "A: What should I write at the end of the message?\nB: You could say, “We wish you all the best in your new job.”",
+            "ja": "A：メッセージの最後、何て書けばいい？\nB：「新しい仕事でのご活躍を願っています」みたいに書けるよ。"
+          },
+          {
+            "meaning": "〜ならいいのにと思う",
+            "en": "A: The last train leaves at eleven? That’s earlier than I expected.\nB: I know. I wish it ran a little later.",
+            "ja": "A：終電11時なの？思ったより早いね。\nB：ね。もう少し遅くまで走ってたらいいのに。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "regret",
+        "wordNote": "regret は、「自分がしたことや、起こったことについて、そうならなければよかったと思う」という意味です。\n\nWords’ Forest にすでにある「後悔する」が基本の意味です。\n\nI regret turning down that job offer.\n→ あの仕事の話を断ったことを後悔しています。\n\nregret doing\n→ 〜したことを後悔する\n\nという形をよく使います。\n\nI regret saying that.\n→ あんなことを言ったのを後悔しています。\n\nShe regrets leaving so early.\n→ 彼女はあんなに早く帰ったことを後悔しています。\n\nregret doing では、doing の内容はすでに起きています。\n\nつまり、I regret saying that. なら、「実際にそう言ってしまい、そのことを今後悔している」ということです。\n\nregret には、「残念に思う」という使い方もあります。\n\n特に、好ましくない情報を丁寧に伝える場面で、regret to inform you that ...「残念ながら〜をお知らせします」という表現がよく使われます。\n\nWe regret to inform you that your application was unsuccessful.\n→ 残念ながら、あなたの申請は通りませんでした。\n\nI regret to say that we cannot accept the proposal.\n→ 残念ながら、その提案を受け入れることはできません。\n\nここでは、regret doing は「すでにしたことを後悔する」、regret to say / inform は「これから伝える好ましくない内容について、残念ながらと述べる」という違いがあります。\n\nregret の中心は、「起きたこと、または伝えなければならないことを、望ましくないと感じる」です。",
+        "meanings": [
+          {
+            "meaning": "後悔する",
+            "en": "A: Why didn’t you take that job offer?\nB: Honestly, I regret turning it down now.",
+            "ja": "A：どうしてあの仕事の話を断ったの？\nB：今となっては、断ったことを本当に後悔してるよ。"
+          },
+          {
+            "meaning": "残念に思う",
+            "en": "A: Did they approve our application?\nB: No. The email says, “We regret to inform you that your application was unsuccessful.”",
+            "ja": "A：申請、承認された？\nB：ううん。「残念ながら、申請は通りませんでした」ってメールに書いてある。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "pray",
+        "wordNote": "pray は、「祈る」「強く願う」という意味で使われます。\n\n結果を自分では直接変えられず、うまくいくことを強く願う場面でも使われます。\n\nWe can only pray that it clears up by morning.\n→ 朝までに晴れてくれることを願うしかありません。\n\npray that ...\n→ 〜であることを強く願う\n\nの形があります。\n\nLet’s pray that the weather improves.\n→ 天気がよくなることを祈りましょう。\n\nI’m praying that everything goes smoothly.\n→ すべて順調にいくことを願っています。\n\npray for 〜 の形もあります。\n\npray for good weather\n→ 良い天気を願う\n\npray for a safe return\n→ 無事に戻れることを祈る\n\nのように使えます。\n\n日常会話では、自分ではもうできることが少なく、「あとはうまくいくことを願うしかない」という気持ちを表す場合にも見かけます。\n\nWe’ve checked everything twice. Now we just pray it works.\n→ 全部2回確認した。あとはうまく動くことを願うだけです。\n\npray の中心は、「自分の力だけでは決められない結果について、強くそうなってほしいと願う」です。",
+        "meanings": [
+          {
+            "meaning": "祈る／願う",
+            "en": "A: The weather looks terrible for tomorrow’s outdoor convention.\nB: I know. We can only pray that it clears up by morning.",
+            "ja": "A：明日の屋外大会、天気かなり悪そうだね。\nB：うん。朝までに晴れてくれることを祈るしかないよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "suffer",
+        "wordNote": "suffer の中心には、「好ましくないことを経験し、それによって苦しむ」という感覚があります。\n\n人が病気・痛み・問題などに苦しんでいる場合には、suffer from ～ の形がよく使われます。\n\nI’ve been suffering from terrible headaches lately.\n→ このところひどい頭痛に悩まされています。\n\nsuffer from headaches\n→ 頭痛に苦しむ\n\nsuffer from back pain\n→ 腰痛に苦しむ\n\nsuffer from stress\n→ ストレスに苦しむ\n\nのように使えます。\n\nsuffer from ～ では、「～が原因となって苦しんでいる」という関係が見えます。\n\nsuffer は、人の苦痛だけでなく、損害や不利益を「受ける」という意味にも使います。\n\nThe shop suffered serious damage to the roof.\n→ その店は屋根に大きな被害を受けました。\n\nsuffer damage\n→ 被害を受ける\n\nsuffer a loss\n→ 損失を被る\n\nsuffer defeat\n→ 敗北を喫する\n\nのような使い方があります。\n\nこの場合、主語が人である必要はありません。\n\nThe company suffered heavy losses.\n→ その会社は大きな損失を被りました。\n\nのように、会社や組織などにも使えます。\n\nsuffer from ～ は「ある問題によって苦しむ」、suffer damage / loss などは「好ましくないものを受ける」と考えると分かりやすくなります。\n\nsuffer の中心は、「望ましくないことを経験し、その影響を受ける」です。",
+        "meanings": [
+          {
+            "meaning": "苦しむ／つらい思いをする",
+            "en": "A: You look exhausted. Are you sleeping okay?\nB: Not really. I’ve been suffering from terrible headaches lately.",
+            "ja": "A：すごく疲れて見えるけど、ちゃんと眠れてる？\nB：あんまり。このところひどい頭痛に悩まされてるんだ。"
+          },
+          {
+            "meaning": "被る／受ける",
+            "en": "A: Was the shop badly affected by the storm?\nB: Yes. It suffered serious damage to the roof.",
+            "ja": "A：あの店、嵐の被害ひどかった？\nB：うん。屋根がかなり大きな被害を受けたよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "ease",
+        "wordNote": "ease の中心には、「強さ・負担・苦しさなどを小さくして、楽な状態へ近づける」という感覚があります。\n\n痛みなどを和らげるときによく使います。\n\nThe warm towel helped ease the pain.\n→ 温かいタオルで痛みが和らぎました。\n\nease the pain\n→ 痛みを和らげる\n\nease tension\n→ 緊張を和らげる\n\nease pressure\n→ 圧力・負担を軽減する\n\nease symptoms\n→ 症状を和らげる\n\nのように使えます。\n\nこの ease は、何かを和らげる他動詞です。\n\n一方で、痛みや緊張そのものを主語にして、「和らぐ」という自動詞としても使えます。\n\nThe pain gradually eased.\n→ 痛みは徐々に和らぎました。\n\nThe tension eased after the meeting.\n→ 会議のあと、緊張が和らぎました。\n\nつまり、\n\nease the pain\n→ 痛みを和らげる\n\nthe pain eases\n→ 痛みが和らぐ\n\nの両方が使えます。\n\nease には、「急に消す」というより、強さを少しずつ下げて楽にする感覚があります。\n\nease の中心は、「重さや強さを減らして、楽にする」です。",
+        "meanings": [
+          {
+            "meaning": "和らげる／軽減する",
+            "en": "A: Is your shoulder still hurting?\nB: A little, but the warm towel helped ease the pain.",
+            "ja": "A：肩、まだ痛い？\nB：少しね。でも温かいタオルで痛みが和らいだよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "excite",
+        "wordNote": "excite は、「人を興奮させる」「わくわくさせる」という意味です。\n\nThat kind of thing really excites her.\n→ そういうことは彼女を本当にわくわくさせます。\n\nThe news excited me.\n→ その知らせは私をわくわくさせました。\n\nここで大切なのが、excite からできる excited と exciting の違いです。\n\n英語では、\n\nexcite\n→ わくわくさせる\n\nexcited\n→ わくわくさせられた状態、つまり「わくわくしている」\n\nexciting\n→ 人をわくわくさせる性質を持つ、つまり「わくわくするような」\n\nという関係があります。\n\nThe news excited me.\n→ その知らせは私をわくわくさせました。\n\nI was excited.\n→ 私はわくわくしていました。\n\nThe news was exciting.\n→ その知らせはわくわくするものでした。\n\nこの3つは同じ出来事を、違う方向から見ています。\n\nThe news was exciting. では、news が「わくわくさせる側」です。\n\nI was excited. では、I が「わくわくさせられた側」です。\n\nそのため、\n\nI’m excited.\n→ わくわくしています。\n\nI’m exciting.\n→ 私は人をわくわくさせる存在です。\n\nとなり、意味が変わります。\n\nこの違いは excite だけの特別なルールではありません。\n\n多くの感情を表す語で、\n\n-ing\n→ その感情を起こさせる側\n\n-ed\n→ その感情を感じている側\n\nという関係が見られます。\n\nThe movie was exciting.\n→ その映画はわくわくするものでした。\n\nWe were excited.\n→ 私たちはわくわくしていました。\n\nつまり、exciting と excited を覚えるときには、日本語訳だけでなく「どちらが感情を起こして、どちらがその影響を受けているか」を見ると分かりやすくなります。\n\nexcite の中心は、「人の中に強い期待や高揚した気持ちを起こす」です。",
+        "meanings": [
+          {
+            "meaning": "興奮させる／わくわくさせる",
+            "en": "A: Why is Chloe checking her phone every five minutes?\nB: The concert tickets go on sale today. That kind of thing really excites her.",
+            "ja": "A：クロエ、なんで5分おきにスマホ見てるの？\nB：今日コンサートのチケットが発売なんだ。そういうの、ほんとにわくわくするみたい。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "bore",
+        "wordNote": "bore は、「人を退屈させる」という意味です。\n\nThe long explanation at the end bored me.\n→ 最後の長い説明で私は退屈しました。\n\n英語では、bore も excite と同じように考えることができます。\n\nbore\n→ 退屈させる\n\nbored\n→ 退屈させられた状態、つまり「退屈している」\n\nboring\n→ 人を退屈させる性質を持つ、つまり「退屈な」\n\nという関係です。\n\nThe lecture bored me.\n→ その講義は私を退屈させました。\n\nI was bored.\n→ 私は退屈していました。\n\nThe lecture was boring.\n→ その講義は退屈でした。\n\nここでも、\n\nboring\n→ 感情を起こさせる側\n\nbored\n→ その感情を感じている側\n\nという違いがあります。\n\nそのため、\n\nI’m bored.\n→ 私は退屈しています。\n\nI’m boring.\n→ 私は人を退屈させる存在です。\n\nでは意味が大きく違います。\n\n日本語ではどちらも「退屈」という言葉が出てくるため混同しやすいですが、英語では「退屈を感じているのか」「退屈を感じさせているのか」を区別します。\n\nThis book is boring.\n→ この本は退屈です。\n\nI’m bored with this book.\n→ この本に退屈しています。\n\nThe lesson was boring.\n→ その授業は退屈でした。\n\nThe students looked bored.\n→ 生徒たちは退屈そうでした。\n\nexciting / excited と boring / bored は同じ仕組みです。\n\nexciting\n→ わくわくさせる\n\nexcited\n→ わくわくしている\n\nboring\n→ 退屈させる\n\nbored\n→ 退屈している\n\nというように、「感情を起こす側」と「感情を受ける側」を見ると整理しやすくなります。\n\nbore の中心は、「人に興味を失わせ、退屈を感じさせる」です。",
+        "meanings": [
+          {
+            "meaning": "退屈させる",
+            "en": "A: Did you enjoy the lecture?\nB: The first half was interesting, but the long explanation at the end bored me.",
+            "ja": "A：講義、面白かった？\nB：前半は面白かったけど、最後の長い説明で退屈しちゃった。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "cure",
+        "wordNote": "cure は、「病気などを治し、その問題がなくなる状態へ持っていく」という意味です。\n\nWill this medicine cure the infection?\n→ この薬で感染症は治りますか？\n\ncure a disease\n→ 病気を治す\n\ncure an infection\n→ 感染症を治す\n\nのように使えます。\n\ntreat も病気についてよく使われますが、cure とは焦点が違います。\n\ntreat は、「治療を行う」ことに焦点があります。\n\nThe doctor treated the infection.\n→ 医師がその感染症を治療しました。\n\nこの文だけでは、感染症が完全に治ったかどうかまでは分かりません。\n\n一方、cure は「治ったという結果」に焦点があります。\n\nThe medicine cured the infection.\n→ その薬によって感染症が治りました。\n\nつまり、\n\ntreat\n→ 治療する\n\ncure\n→ 治して問題をなくす\n\nという違いがあります。\n\nheal も「治る・治す」と訳されることがあります。\n\nheal は、傷や身体の組織などが回復していく場合によく使われます。\n\nThe cut is healing well.\n→ その切り傷は順調に治っています。\n\ncure は、病気や問題そのものがなくなることに焦点があります。\n\ncure someone of ～ という形もあります。\n\nThe treatment cured him of the infection.\n→ その治療で彼の感染症は治りました。\n\nこの形は、病気だけでなく、習慣などについて比喩的に使われることもあります。\n\nNothing could cure him of his habit of checking his phone during dinner.\n→ 夕食中にスマホを見る癖は、どうしても直りませんでした。\n\nこの場合も、「好ましくない状態をなくす」という cure の中心イメージは同じです。\n\ncure の中心は、「問題を治して、その状態から抜け出させる」です。",
+        "meanings": [
+          {
+            "meaning": "治す／治療して治す",
+            "en": "A: Will this medicine cure the infection?\nB: The doctor thinks so, but I still need to take it for a full week.",
+            "ja": "A：この薬で感染症は治るの？\nB：先生は治ると思ってるけど、1週間きちんと飲み続けないといけないんだ。"
+          }
+        ]
+      },
    
     ]
 
