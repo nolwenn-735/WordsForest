@@ -4,6 +4,7 @@
 //  Created by Nami .T on 2025/09/15.→01/20履歴閲覧可能版へ→2026/01/24宿題履歴系
 //
 // HomeworkState.swift
+//
 import SwiftUI
 
 enum CEFRLevel: String, CaseIterable, Hashable {
@@ -218,7 +219,7 @@ final class HomeworkState: ObservableObject {
         
         //✅保存されている古い期間値を現行仕様へ修正
         sanitizeCycleLengthIfNeeded()
-
+        
         // ② HomeworkStateBridge に自分を登録
         if let bridge = HomeworkStateBridge.shared {
             bridge.state = self
@@ -808,7 +809,6 @@ extension HomeworkState {
         }
     }
 }
-
 #if DEBUG
 extension HomeworkState {
 
@@ -827,6 +827,46 @@ extension HomeworkState {
     func debugClearCachedHomeworkOnly() {
         cachedHomework.removeAll()
         restoreRequested = false
+    }
+
+    /// 本番開始前の宿題状態へ戻す（debug用）
+    func debugResetHomeworkToFreshStart() {
+
+        // 履歴
+        debugClearHistory()
+
+        // 取得済みJSONの記録
+        resetImportedIDs()
+
+        // 今回分の表示キャッシュ
+        cachedHomework.removeAll()
+        restoreRequested = false
+        buildRequested = false
+
+        // サイクルを最初へ戻す
+        pairIndex = 0
+        cycleIndex = 0
+
+        // 初期設定
+        setBaseDaysPerCycle(7)
+        totalCount = 24
+        autoAdvanceByDate = false
+
+        // 「宿題なし」の状態から本番開始
+        setNone()
+
+        // 新しい開始点
+        cycleStartDate = Date()
+
+        // 動物ローテも初期位置へ
+        variantNoun = 0
+        variantAdj = 0
+        variantVerb = 0
+        variantAdv = 0
+        variantOthers = 0
+
+        // 画面を確実に更新
+        uiTick += 1
     }
 }
 #endif

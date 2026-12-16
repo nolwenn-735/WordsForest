@@ -33,8 +33,12 @@ struct DebugCenterView: View {
                 Button("キャッシュ（今サイクル表示用）だけ消す") {
                     hw.debugClearCachedHomeworkOnly()
                 }
-            }
 
+                Button("宿題を本番前の初期状態に戻す") {
+                    hw.debugResetHomeworkToFreshStart()
+                }
+            }
+            
             Section("固定パック（危険）") {
                 Button("今回分の固定パックを消去") {
                     HomeworkPackStore.shared.clear(

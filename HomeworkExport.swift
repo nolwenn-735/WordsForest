@@ -2,9 +2,9 @@
 //  HomeworkExport.swift
 //  WordsForest
 //
-//  Created by Nami .T on 2025/12/15.
+//  Created by Nami .T on 2025/12/15. ->2026/01/30複数例文対応版
 //
-// HomeworkExport.swift 2026/01/30複数例文対応版
+// HomeworkExport.swift
 
 import Foundation
 
