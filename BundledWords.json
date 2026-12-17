@@ -5537,8 +5537,82 @@
     "meaning": "治す／治療して治す",
     "pos": "verb"
   },
- 
- 
+  {
+    "word": "rely",
+    "meaning": "頼る／当てにする",
+    "pos": "verb"
+  },
+  {
+    "word": "concern",
+    "meaning": "心配させる／気にかからせる",
+    "pos": "verb"
+  },
+  {
+    "word": "concern",
+    "meaning": "関係する／関わる",
+    "pos": "verb"
+  },
+  {
+    "word": "tend",
+    "meaning": "〜する傾向がある",
+    "pos": "verb"
+  },
+  {
+    "word": "tend",
+    "meaning": "世話をする／手入れする",
+    "pos": "verb"
+  },
+  {
+    "word": "satisfy",
+    "meaning": "満足させる",
+    "pos": "verb"
+  },
+  {
+    "word": "satisfy",
+    "meaning": "満たす／条件を満たす",
+    "pos": "verb"
+  },
+  {
+    "word": "survive",
+    "meaning": "生き延びる／生き残る",
+    "pos": "verb"
+  },
+  {
+    "word": "bark",
+    "meaning": "吠える",
+    "pos": "verb"
+  },
+  {
+    "word": "bathe",
+    "meaning": "入浴する／体を洗う",
+    "pos": "verb"
+  },
+  {
+    "word": "feed",
+    "meaning": "食べ物を与える／餌をやる",
+    "pos": "verb"
+  },
+  {
+    "word": "feed",
+    "meaning": "供給する／送り込む",
+    "pos": "verb"
+  },
+  {
+    "word": "suck",
+    "meaning": "吸う／吸い込む",
+    "pos": "verb"
+  },
+  {
+    "word": "suck",
+    "meaning": "しゃぶる／吸う",
+    "pos": "verb"
+  },
+  {
+    "word": "neglect",
+    "meaning": "怠る／放置する",
+    "pos": "verb"
+  },
+  
   
   
   {

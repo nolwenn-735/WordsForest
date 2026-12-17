@@ -14842,18 +14842,6 @@
       },
       {
         "pos": "verb",
-        "word": "help",
-        "wordNote": null,
-        "meanings": [
-          {
-            "meaning": "助ける",
-            "en": "Can you help me with my homework?",
-            "ja": "宿題を手伝ってもらえる？"
-          }
-        ]
-      },
-      {
-        "pos": "verb",
         "word": "hope",
         "wordNote": null,
         "meanings": [
@@ -20948,6 +20936,175 @@
             "meaning": "治す／治療して治す",
             "en": "A: Will this medicine cure the infection?\nB: The doctor thinks so, but I still need to take it for a full week.",
             "ja": "A：この薬で感染症は治るの？\nB：先生は治ると思ってるけど、1週間きちんと飲み続けないといけないんだ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "rely",
+        "wordNote": "rely は、「自分だけではなく、人や物の力を当てにする」という意味です。\n\nほとんどの場合、rely on ～ の形で使います。\n\nI don’t want to rely on my phone if we lose the signal.\n→ 電波が入らなくなったときに、スマホだけを当てにしたくありません。\n\nrely on someone\n→ 人を頼る\n\nrely on information\n→ 情報を当てにする\n\nrely on technology\n→ 技術に頼る\n\nのように使えます。\n\nYou can rely on me.\n→ 私を頼って大丈夫です。\n\nという表現では、「必要なときに力になってくれると信頼できる」という意味になります。\n\ndepend on ～ も「～に頼る」と訳されます。\n\ndepend on は、「それがなければ成り立たない」「結果がそれによって決まる」という関係にも広く使われます。\n\nSuccess depends on careful preparation.\n→ 成功するかどうかは、十分な準備にかかっています。\n\nrely on は、より「その人や物を頼りにする・当てにする」という意識が強い語です。\n\nI rely on this app for my schedule.\n→ スケジュール管理ではこのアプリを頼りにしています。\n\nrely の中心は、「必要なときに役立つものとして当てにする」です。",
+        "meanings": [
+          {
+            "meaning": "頼る／当てにする",
+            "en": "A: Do we need to print the directions before we leave?\nB: Probably. I don’t want to rely on my phone if we lose the signal.",
+            "ja": "A：出発前に道順を印刷しておいた方がいい？\nB：たぶんね。電波が入らなくなった時にスマホだけを当てにしたくないし。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "concern",
+        "wordNote": "concern には、大きく二つの使い方があります。\n\n一つは、「人を心配させる」です。\n\nHas Ethan been absent all week?\n→ イーサンは今週ずっと休んでいるの？\n\nIt’s starting to concern his teachers.\n→ 先生たちも心配し始めています。\n\nThe delay concerns me.\n→ その遅れが気になります。\n\nこの concern では、出来事や状況が「心配を起こす側」です。\n\nそのため、\n\nThe situation concerns me.\n→ その状況が私を心配させています。\n\nI’m concerned about the situation.\n→ 私はその状況を心配しています。\n\nという関係になります。\n\nexcite / excited と同じように考えることができます。\n\nconcern\n→ 心配させる側\n\nconcerned\n→ 心配している側\n\nです。\n\nbe concerned about ～ は非常によく使われます。\n\nI’m concerned about the cost.\n→ 費用が心配です。\n\nShe’s concerned about her exam results.\n→ 彼女は試験結果を心配しています。\n\nconcern のもう一つの意味は、「関係する／関わる」です。\n\nJust focus on the sections that concern your project.\n→ 自分のプロジェクトに関係する部分を中心に見てください。\n\nThis rule concerns all employees.\n→ この規則はすべての従業員に関係します。\n\nこの使い方では、「ある事柄が何についてのものなのか、誰に関係しているのか」を表します。\n\nas far as ～ is concerned\n→ ～に関する限り\n\nという表現もあります。\n\nAs far as cost is concerned, this option is better.\n→ 費用に関する限り、こちらの方がよいです。\n\nconcern の中心は、「ある人や事柄に関係し、その注意を向けさせる」です。",
+        "meanings": [
+          {
+            "meaning": "心配させる／気にかからせる",
+            "en": "A: Has Ethan been absent all week?\nB: Yes. It’s starting to concern his teachers.",
+            "ja": "A：イーサン、今週ずっと休んでるの？\nB：うん。先生たちも心配し始めてるよ。"
+          },
+          {
+            "meaning": "関係する／関わる",
+            "en": "A: Do I need to read the entire report?\nB: Not necessarily. Just focus on the sections that concern your project.",
+            "ja": "A：レポート全部読まなきゃだめ？\nB：必ずしも。自分のプロジェクトに関係する部分を中心に見ればいいよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "tend",
+        "wordNote": "tend には、「ある方向へ向かいやすい」という感覚があります。\n\n最もよく使われるのが tend to do です。\n\nI tend to keep old copies until I’m sure the new one works.\n→ 新しいものがちゃんと動くと確認できるまで、古いコピーを残す傾向があります。\n\ntend to do\n→ ～する傾向がある／～しがちである\n\nの意味になります。\n\nPeople tend to make more mistakes when they’re tired.\n→ 人は疲れていると、ミスが増える傾向があります。\n\nThis road tends to get crowded in the evening.\n→ この道路は夕方になると混みやすいです。\n\nここでは、「必ずそうなる」という意味ではありません。\n\nalways\n→ いつもそうなる\n\ntend to\n→ そうなる傾向がある\n\nという違いがあります。\n\ntend には、「世話をする／手入れする」という意味もあります。\n\nMy neighbor tends the garden for me.\n→ 近所の人が庭の手入れをしてくれます。\n\ntend a garden\n→ 庭の手入れをする\n\ntend plants\n→ 植物の世話をする\n\ntend animals\n→ 動物の世話をする\n\nのように使えます。\n\nこの意味では、「注意を向けて継続的に世話をする」という感覚があります。\n\ntend to do の「ある方向へ向かいやすい」と、tend something の「注意を向けて世話をする」は、現在では使い方がかなり分かれています。\n\n学習では、\n\ntend to do\n→ ～する傾向がある\n\ntend something\n→ ～の世話をする／手入れをする\n\nとして区別すると分かりやすくなります。",
+        "meanings": [
+          {
+            "meaning": "〜する傾向がある",
+            "en": "A: Why do you save several versions of the same file?\nB: I tend to keep old copies until I’m sure the new one works.",
+            "ja": "A：なんで同じファイルを何世代も残してるの？\nB：新しい方がちゃんと動くと確認できるまで、古いコピーを残す癖があるんだ。"
+          },
+          {
+            "meaning": "世話をする／手入れする",
+            "en": "A: Who takes care of all these plants while you’re away?\nB: My neighbor tends the garden for me.",
+            "ja": "A：留守の間、この植物ぜんぶ誰が世話してるの？\nB：近所の人が庭の手入れをしてくれるんだ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "satisfy",
+        "wordNote": "satisfy の中心には、「必要なものや期待されているものを満たして、足りない状態をなくす」という感覚があります。\n\n人について使うと、「満足させる」という意味になります。\n\nThe new design seems to satisfy most customers.\n→ 新しいデザインで、ほとんどのお客さんは満足しているようです。\n\nsatisfy a customer\n→ 顧客を満足させる\n\nsatisfy someone’s needs\n→ 人の必要を満たす\n\nsatisfy someone’s curiosity\n→ 人の好奇心を満たす\n\nのように使えます。\n\nここから satisfied と satisfying も理解できます。\n\nThe result satisfied me.\n→ その結果は私を満足させました。\n\nI was satisfied with the result.\n→ 私はその結果に満足しました。\n\nThe result was satisfying.\n→ その結果は満足のいくものでした。\n\nつまり、\n\nsatisfying\n→ 満足を生み出す側\n\nsatisfied\n→ 満足を感じている側\n\nという関係です。\n\nexciting / excited、boring / bored と同じ仕組みです。\n\nsatisfy には、「条件・基準などを満たす」という意味もあります。\n\nThe application finally satisfies all the requirements.\n→ その申請は、やっとすべての要件を満たしました。\n\nsatisfy a requirement\n→ 要件を満たす\n\nsatisfy a condition\n→ 条件を満たす\n\nsatisfy the criteria\n→ 基準を満たす\n\nのように使えます。\n\nこの場合も、「必要とされるものを十分に満たす」という中心イメージは同じです。\n\nmeet the requirements も非常によく使われます。\n\nmeet the requirements\n→ 要件を満たす\n\nsatisfy the requirements\n→ 要件を十分に満たす\n\nという形で、どちらも使えます。\n\nsatisfy の中心は、「求められているものを満たして、不足のない状態にする」です。",
+        "meanings": [
+          {
+            "meaning": "満足させる",
+            "en": "A: Were the customers happy with the changes?\nB: Mostly. The new design seems to satisfy most of them.",
+            "ja": "A：変更後、お客さんたちは満足してた？\nB：だいたいは。新しいデザインでほとんどの人は満足してるみたい。"
+          },
+          {
+            "meaning": "満たす／条件を満たす",
+            "en": "A: Can we submit the application now?\nB: Yes. It finally satisfies all the requirements.",
+            "ja": "A：もう申請を出せる？\nB：うん。やっと全部の要件を満たしたよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "survive",
+        "wordNote": "survive は、「危険・困難・大きな変化などを経験しても、なくならずに残る」という意味です。\n\n生き物について使うと、「生き延びる／生き残る」という意味になります。\n\nDid any of the old trees survive the storm?\n→ 古い木は嵐を生き残りましたか？\n\nA few did.\n→ 何本かは生き残りました。\n\nsurvive an accident\n→ 事故から生き延びる\n\nsurvive a storm\n→ 嵐を生き延びる\n\nsurvive a disaster\n→ 災害を生き延びる\n\nのように使えます。\n\nsurvive は、人や動物だけでなく、会社・文化・建物・技術などにも使えます。\n\nThe small business survived the economic downturn.\n→ その小さな会社は景気悪化を乗り切りました。\n\nVery few buildings survived the fire.\n→ 火事を免れて残った建物はごくわずかでした。\n\nまた、日常会話では少し軽い調子で、「大変だったけれど、なんとか乗り切った」という意味でも使います。\n\nI survived the busiest week of the year.\n→ 一年で一番忙しい週をなんとか乗り切りました。\n\nWe survived the move.\n→ 引っ越しをなんとか乗り切りました。\n\nこの場合、生命の危険があったという意味ではありません。\n\n「大変だったけれど、無事に終えた」という少し大げさな表現です。\n\nsurvive は、目的語を直接取ることができます。\n\nsurvive the storm\n\nsurvive the accident\n\nsurvive the week\n\nのように使い、通常 survive from the storm のようにはしません。\n\nsurvive の中心は、「厳しい状況を通り抜けても、なお残る」です。",
+        "meanings": [
+          {
+            "meaning": "生き延びる／生き残る",
+            "en": "A: Did any of the old trees survive the storm?\nB: A few did. The ones near the wall were protected from the strongest wind.",
+            "ja": "A：古い木、嵐を生き残ったの？\nB：何本かはね。壁の近くの木は一番強い風から守られてたんだ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "bark",
+        "wordNote": "bark は、犬などが「吠える」という意味です。\n\nThe dog is barking at the window.\n→ 犬が窓に向かって吠えています。\n\nbark at ～\n→ ～に向かって吠える\n\nの形をよく使います。\n\nThe dog barked at a stranger.\n→ 犬が見知らぬ人に向かって吠えました。\n\nDogs sometimes bark when they hear an unfamiliar sound.\n→ 犬は聞き慣れない音を聞くと吠えることがあります。\n\nbark は、人の話し方について比喩的に使うこともあります。\n\nbark an order\n→ 怒鳴るように命令する\n\nDon’t bark orders at everyone.\n→ みんなに怒鳴るように命令しないでください。\n\nこの場合は、犬の短く強い吠え方から、「ぶっきらぼうに強い調子で言う」という意味へ広がっています。\n\nbark の中心は、「短く強い声を出す」です。",
+        "meanings": [
+          {
+            "meaning": "吠える",
+            "en": "A: Why is the dog barking at the window?\nB: He probably saw someone walking past the house.",
+            "ja": "A：なんで犬、窓に向かって吠えてるの？\nB：たぶん家の前を誰か通るのが見えたんだよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "bathe",
+        "wordNote": "bathe は、「体を洗う」「入浴する」、または人や動物を「入浴させる」という意味です。\n\nDid you bathe the puppy after he got muddy?\n→ 泥だらけになった子犬をお風呂に入れましたか？\n\nbathe a baby\n→ 赤ちゃんをお風呂に入れる\n\nbathe a dog\n→ 犬を洗う\n\nのように、人や動物を目的語に取ることができます。\n\nShe bathed the baby before bedtime.\n→ 彼女は寝る前に赤ちゃんをお風呂に入れました。\n\n自分自身について使うこともできますが、日常会話では take a bath や have a bath も非常によく使われます。\n\nI took a bath before bed.\n→ 寝る前にお風呂に入りました。\n\nbath と bathe の違いにも注意が必要です。\n\nbath\n→ 名詞「入浴・風呂」\n\nbathe\n→ 動詞「入浴する・洗う」\n\nです。\n\n英語の種類や文脈によっては bathe が「海や川などで泳ぐ・水浴びする」という意味で使われることもあります。\n\nThe children were bathing in the sea.\n→ 子どもたちは海で水浴びをしていました。\n\nbathe の中心は、「水を使って体を洗う、または水に入る」です。",
+        "meanings": [
+          {
+            "meaning": "入浴する／体を洗う",
+            "en": "A: Did you bathe the puppy after he got muddy?\nB: Yes, but he tried to escape from the tub twice.",
+            "ja": "A：泥だらけになった子犬、お風呂に入れた？\nB：うん。でも浴槽から2回も逃げようとしたよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "feed",
+        "wordNote": "feed の基本的な意味は、「人や動物に食べ物を与える」です。\n\nHas anyone fed the cat yet?\n→ もう誰か猫にごはんをあげましたか？\n\nfeed the cat\n→ 猫に餌をやる\n\nfeed the baby\n→ 赤ちゃんに食事を与える\n\nfeed the birds\n→ 鳥に餌をやる\n\nのように使います。\n\nfeed は不規則動詞です。\n\nfeed\n→ fed\n→ fed\n\nとなります。\n\nI fed the cat this morning.\n→ 今朝、猫にごはんをあげました。\n\nfeed は、食べ物以外のものを「必要な場所へ送り込む」という意味にも広がります。\n\nThis cable feeds power to the control panel.\n→ このケーブルは制御盤に電力を供給しています。\n\nfeed power to ～\n→ ～へ電力を送る\n\nfeed data into a system\n→ システムへデータを送り込む\n\nfeed information into a database\n→ データベースへ情報を入力する\n\nのように使えます。\n\nここでは、電力やデータを「必要としている場所へ与える」という考え方が、食べ物を与える基本の意味とつながっています。\n\nfeed A into B\n→ AをBへ送り込む\n\nという形もよく見られます。\n\nThe sensor feeds data into the system.\n→ センサーがシステムへデータを送ります。\n\nfeed の中心は、「必要なものを、受け取る側へ送り込む」です。",
+        "meanings": [
+          {
+            "meaning": "食べ物を与える／餌をやる",
+            "en": "A: Has anyone fed the cat yet?\nB: I did. She was waiting beside her bowl.",
+            "ja": "A：もう誰か猫にごはんあげた？\nB：あげたよ。器の横で待ってた。"
+          },
+          {
+            "meaning": "供給する／送り込む",
+            "en": "A: Where does this cable go?\nB: It feeds power to the control panel.",
+            "ja": "A：このケーブル、どこにつながってるの？\nB：制御盤に電力を供給してるんだ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "suck",
+        "wordNote": "suck の中心には、「口や装置などで、内側へ引き込む」という感覚があります。\n\n空気や液体などを吸い込む場合に使います。\n\nThe vacuum cleaner can’t suck in the air properly.\n→ 掃除機がうまく空気を吸い込めません。\n\nsuck in air\n→ 空気を吸い込む\n\nsuck up water\n→ 水を吸い上げる\n\nのように使えます。\n\n掃除機などについては、suck up ～ の形もよく使います。\n\nThe vacuum sucked up the dust.\n→ 掃除機がほこりを吸い取りました。\n\n人については、口で何かを吸ったり、しゃぶったりする意味があります。\n\nThe baby is sucking her thumb.\n→ 赤ちゃんが親指をしゃぶっています。\n\nsuck one’s thumb\n→ 指をしゃぶる\n\nsuck through a straw\n→ ストローで吸う\n\nのように使えます。\n\nつまり、掃除機でも人の口でも、「外にあるものを内側へ引き込む」という中心イメージは同じです。\n\nsuck には、かなり口語的な表現もあります。\n\nThis sucks.\n→ 最悪だ。／ひどいな。\n\nThat really sucks.\n→ それは本当に最悪だね。\n\nこの suck は「吸う」という文字どおりの意味ではありません。\n\n非常にくだけた会話表現で、「ひどい」「嫌だ」「最悪だ」という不満を表します。\n\n親しい会話ではよく見られますが、改まった場面では避ける方が安全です。\n\nsuck の中心は、「何かを内側へ吸い込む」で、そこからさまざまな使い方へ広がっています。",
+        "meanings": [
+          {
+            "meaning": "吸う／吸い込む",
+            "en": "A: Why isn’t the vacuum cleaner picking anything up?\nB: Something may be blocking the tube, so it can’t suck in the air properly.",
+            "ja": "A：なんで掃除機、全然吸わないんだろ？\nB：管のどこかが詰まってて、ちゃんと空気を吸い込めないのかも。"
+          },
+          {
+            "meaning": "しゃぶる／吸う",
+            "en": "A: Why is the baby so quiet all of a sudden?\nB: She’s sucking her thumb again.",
+            "ja": "A：赤ちゃん、急に静かになったね。\nB：また親指しゃぶってるよ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "neglect",
+        "wordNote": "neglect は、「本来するべき世話・注意・管理などを十分にしない」という意味です。\n\nI think the plants were neglected while the owner was away.\n→ 持ち主が留守の間、その植物は十分に世話をされていなかったようです。\n\nneglect a garden\n→ 庭の手入れを怠る\n\nneglect your health\n→ 健康管理を怠る\n\nneglect your duties\n→ 職務を怠る\n\nのように使えます。\n\nneglect には、「単に忘れた」というより、「本来きちんと注意を向けたり世話をしたりするべきなのに、それを十分にしなかった」という感覚があります。\n\n人について使うこともあります。\n\nThe animals had been badly neglected.\n→ その動物たちは十分な世話を受けていませんでした。\n\nneglect to do\n→ ～するのを怠る\n\nという形もあります。\n\nHe neglected to reply to the email.\n→ 彼はメールに返信するのを怠りました。\n\nShe neglected to check the final version.\n→ 彼女は最終版を確認するのを怠りました。\n\nignore も「無視する」と訳されますが、意味は少し違います。\n\nignore\n→ 気づいていても注意を向けない・無視する\n\nneglect\n→ 本来するべき世話・注意・義務を十分に果たさない\n\nという違いがあります。\n\nHe ignored the warning.\n→ 彼は警告を無視しました。\n\nHe neglected his responsibilities.\n→ 彼は自分の責任を果たすことを怠りました。\n\nつまり neglect は、「関心を向ける責任があるのに、それを十分にしない」という場面と特に相性のよい語です。\n\nneglect の中心は、「本来与えるべき注意や世話を与えない」です。",
+        "meanings": [
+          {
+            "meaning": "怠る／放置する",
+            "en": "A: Why are these plants in such bad condition?\nB: I think they were neglected while the owner was away.",
+            "ja": "A：この植物、なんでこんなに弱ってるの？\nB：持ち主が留守の間、ちゃんと世話されてなかったみたい。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "help",
+        "wordNote": "help は、「困っている人や、何かをしようとしている人に力を貸す」という意味です。\n\n単に問題を代わりに解決するだけではなく、相手が目的へ進めるように支えることも help です。\n\nA: How did you manage to finish such a big project?\nB: A friend helped me through every stage.\n\nA：どうやってそんな大きなプロジェクトを完成させたの？\nB：友達が最初から最後までずっと助けてくれたんだ。\n\nhelp someone\n→ 人を助ける\n\nCan you help me?\n→ 手伝ってもらえますか？\n\nのように、人をそのまま目的語にできます。\n\n何を手伝うのかを表す場合は、help someone with ～ をよく使います。\n\nCan you help me with my homework?\n→ 宿題を手伝ってもらえる？\n\nShe helped me with the report.\n→ 彼女はレポートを手伝ってくれました。\n\nまた、help someone do の形で、「人が～するのを助ける」と表せます。\n\nHe helped me fix the computer.\n→ 彼はコンピューターを直すのを手伝ってくれました。\n\nhelp someone to do という形も使えます。\n\nThis guide will help you to understand the system.\n→ このガイドはシステムを理解する助けになります。\n\nhelp someone do と help someone to do はどちらも使われます。\n\nhelp someone through ～ には、「大変な時期や過程を、その人が乗り越えられるよう支える」という意味があります。\n\nShe helped me through a difficult time.\n→ 彼女は大変な時期を乗り越えるのを支えてくれました。\n\nA friend helped me through every stage.\n→ 友達がすべての段階を通して支えてくれました。\n\nここでは、一度だけ手を貸したというより、途中の難しいところも含めて、最後まで進めるよう力を貸したという感じがあります。\n\nhelp は、人だけでなく、物や方法についても使えます。\n\nThis feature helps users find words quickly.\n→ この機能は、利用者が単語をすばやく見つけるのに役立ちます。\n\nA short break might help.\n→ 少し休むとよいかもしれません。\n\nこのように help には、「人を助ける」だけでなく、「何かをしやすくする」「状況をよくする」という広がりがあります。\n\ncan’t help doing という表現もあります。\n\nI couldn’t help laughing.\n→ 笑わずにはいられませんでした。\n\nここでは「助ける」という意味から離れ、「～するのを抑えられない」という定型表現になっています。\n\nhelp の中心は、「相手が一人では進みにくいところに力を加え、前へ進めるようにする」です。",
+        "meanings": [
+          {
+            "meaning": "助ける",
+            "en": "A: How did you manage to finish such a big project?\nB: A friend helped me through every stage.",
+            "ja": "A：どうやってそんな大きなプロジェクトを完成させたの？\nB：友達が最初から最後までずっと助けてくれたんだ。"
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "word": "love",
+        "wordNote": "love は、「人や物、活動などをとても大切に思う」「強い愛着や好意を持つ」という意味です。\n\n恋愛や家族への愛情だけに使う語ではありません。\n\n人、動物、場所、作品、仕事、活動、自分が作っているものなど、さまざまな対象に使えます。\n\nA: Why do you keep working on the app even when it gets difficult?\nB: Because I love what I’m creating, and I want to see it finished.\n\nA：大変な時でも、どうしてそのアプリを作り続けてるの？\nB：自分が作ってるものが大好きだし、ちゃんと完成したところを見たいから。\n\nlove someone\n→ 人を愛する／とても大切に思う\n\nlove something\n→ 何かが大好きである\n\nI love this song.\n→ この曲が大好きです。\n\nShe loves her dog.\n→ 彼女は自分の犬をとても大切にしています。\n\nlove doing の形では、「～することが大好き」という意味になります。\n\nI love reading.\n→ 読書が大好きです。\n\nHe loves cooking for his family.\n→ 彼は家族のために料理をするのが大好きです。\n\nlove to do も使えます。\n\nI love to walk here in the morning.\n→ 朝ここを歩くのが大好きです。\n\nlove doing と love to do は多くの場面で近い意味になりますが、love doing はその活動そのものを楽しんでいることを表すのに自然です。\n\nwould love to do は、日常会話で非常によく使います。\n\nI’d love to see it.\n→ ぜひ見てみたいです。\n\nI’d love to help.\n→ ぜひ手伝いたいです。\n\nここでは「愛する」と直訳するのではなく、「ぜひ～したい」という温かく積極的な希望を表します。\n\nlike と love はどちらも「好き」という方向の語ですが、love の方が強い愛着を表します。\n\nI like this app.\n→ このアプリが好きです。\n\nI love this app.\n→ このアプリが大好きです。\n\nただし、違いは単純な強弱だけではありません。\n\nlove には、「自分にとって大切で、そこに強く心を向けている」という感覚があります。\n\nそのため、love a person、love a place、love a book、love your work、love what you create のように、長く大切にしているものや、自分に深く関わっているものにも自然に使われます。\n\nBecause I love what I’m creating. という文では、「作業が楽しい」というだけではなく、「自分が作っているものそのものを大切に思っている」という気持ちが含まれています。\n\nlove の中心は、「自分にとって大切なものへ、強い愛着を向ける」です。",
+        "meanings": [
+          {
+            "meaning": "愛する",
+            "en": "A: Why do you keep working on the app even when it gets difficult?\nB: Because I love what I’m creating, and I want to see it finished.",
+            "ja": "A：大変な時でも、どうしてそのアプリを作り続けてるの？\nB：自分が作ってるものが大好きだし、ちゃんと完成したところを見たいから。"
           }
         ]
       },
