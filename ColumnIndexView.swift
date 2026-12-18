@@ -1133,15 +1133,13 @@ private struct ColumnSortGlassCapsuleButton: ViewModifier {
 // MARK: - Preview
 // =======================================================
 
+#if DEBUG
 struct ColumnIndexView_Previews: PreviewProvider {
     static var previews: some View {
         NavigationStack {
             ColumnIndexView()
-                .environmentObject(
-                    TeacherMode.preview(
-                        unlocked: true
-                    )
-                )
+                .environmentObject(TeacherMode.preview(unlocked: true))
         }
     }
 }
+#endif

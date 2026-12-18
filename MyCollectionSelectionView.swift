@@ -18,12 +18,20 @@ struct MyCollectionSelectionView: View {
     let onStart: ([WordCard]) -> Void
     @Environment(\.dismiss) private var dismiss
 
+    @State private var isAutoSelection = false
+    @State private var autoSelectedIDs: Set<UUID> = []
+
     private let maxPick = 5
 
     var body: some View {
         let collection = store.collectionFavorites
         let availableIDs = Set(collection.map(\.id))
         let validSelectedIDs = selectedIDs.intersection(availableIDs)
+        let validAutoSelectedIDs = autoSelectedIDs.intersection(availableIDs)
+
+        let selectionCount = isAutoSelection
+            ? validAutoSelectedIDs.count
+            : validSelectedIDs.count
 
         ScrollViewReader { proxy in
             VStack(spacing: 12) {
@@ -36,11 +44,38 @@ struct MyCollectionSelectionView: View {
                         .bold()
 
                     ZStack {
-                        Text("選択中：\(validSelectedIDs.count) / \(maxPick)")
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
+                        Text(
+                            isAutoSelection
+                                ? "自動選択：\(selectionCount) / \(maxPick)"
+                                : "選択中：\(selectionCount) / \(maxPick)"
+                        )
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
 
                         HStack {
+                            Button {
+                                autoSelectWords(from: collection)
+                            } label: {
+                                Text("🎲 単語自動選択")
+                                    .font(.caption)
+                                    .foregroundStyle(.blue)
+                                    .padding(.horizontal, 12)
+                                    .padding(.vertical, 8)
+                                    .background(
+                                        .thinMaterial,
+                                        in: Capsule()
+                                    )
+                                    .overlay {
+                                        Capsule()
+                                            .strokeBorder(
+                                                .white.opacity(0.18),
+                                                lineWidth: 0.5
+                                            )
+                                    }
+                            }
+                            .buttonStyle(.plain)
+                            .disabled(collection.count < maxPick)
+
                             Spacer()
 
                             AlphabetJumpControl(
@@ -95,6 +130,7 @@ struct MyCollectionSelectionView: View {
                         .contentShape(Rectangle())
                     }
                     .disabled(
+                        !isAutoSelection &&
                         validSelectedIDs.count >= maxPick &&
                         !validSelectedIDs.contains(card.id)
                     )
@@ -119,13 +155,20 @@ struct MyCollectionSelectionView: View {
                 Button {
                     // 開始直前にも最新の My Collection から選択内容を確定する
                     let latestCollection = store.collectionFavorites
+                    let latestIDs = Set(latestCollection.map(\.id))
 
-                    selectedIDs.formIntersection(
-                        latestCollection.map(\.id)
-                    )
+                    if isAutoSelection {
+                        autoSelectedIDs.formIntersection(latestIDs)
+                    } else {
+                        selectedIDs.formIntersection(latestIDs)
+                    }
+
+                    let activeSelectedIDs = isAutoSelection
+                        ? autoSelectedIDs
+                        : selectedIDs
 
                     let chosen = latestCollection.filter {
-                        selectedIDs.contains($0.id)
+                        activeSelectedIDs.contains($0.id)
                     }
 
                     guard chosen.count == maxPick else {
@@ -139,15 +182,15 @@ struct MyCollectionSelectionView: View {
                         .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)
-                .disabled(validSelectedIDs.count != maxPick)
+                .disabled(selectionCount != maxPick)
                 .opacity(
-                    validSelectedIDs.count == maxPick
+                    selectionCount == maxPick
                         ? 1
                         : 0.5
                 )
                 .animation(
                     .default,
-                    value: validSelectedIDs.count
+                    value: selectionCount
                 )
 
                 // MARK: - キャンセル
@@ -162,6 +205,13 @@ struct MyCollectionSelectionView: View {
         .onChange(of: availableIDs, initial: true) { _, newIDs in
             // My Collection から外れた単語は選択状態からも外す
             selectedIDs.formIntersection(newIDs)
+            autoSelectedIDs.formIntersection(newIDs)
+
+            if isAutoSelection &&
+                autoSelectedIDs.count != maxPick {
+                isAutoSelection = false
+                autoSelectedIDs.removeAll()
+            }
         }
         .navigationTitle("💗 My Collection")
         .navigationBarTitleDisplayMode(.inline)
@@ -202,17 +252,53 @@ struct MyCollectionSelectionView: View {
         }
     }
 
+    // MARK: - 単語自動選択
+
+    private func autoSelectWords(
+        from collection: [WordCard]
+    ) {
+        guard collection.count >= maxPick else {
+            return
+        }
+
+        let randomCards = collection
+            .shuffled()
+            .prefix(maxPick)
+
+        let randomIDs = Set(
+            randomCards.map(\.id)
+        )
+
+        withAnimation(.default) {
+            selectedIDs.removeAll()
+            autoSelectedIDs = randomIDs
+            isAutoSelection = true
+        }
+    }
+
     // MARK: - 選択
 
     private func toggle(
         _ id: UUID,
         availableIDs: Set<UUID>
     ) {
-        selectedIDs.formIntersection(availableIDs)
-
         guard availableIDs.contains(id) else {
             return
         }
+
+        // 自動選択中に単語をタップしたら、
+        // 自動選択を解除して手動選択を1語目から始める
+        if isAutoSelection {
+            withAnimation(.default) {
+                isAutoSelection = false
+                autoSelectedIDs.removeAll()
+                selectedIDs = Set([id])
+            }
+
+            return
+        }
+
+        selectedIDs.formIntersection(availableIDs)
 
         if selectedIDs.contains(id) {
             selectedIDs.remove(id)
