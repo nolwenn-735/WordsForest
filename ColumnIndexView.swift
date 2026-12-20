@@ -94,7 +94,7 @@ struct ColumnIndexView: View {
     }
 
     var body: some View {
-        ZStack(alignment: .bottomLeading) {
+        ZStack(alignment: .bottomTrailing) {
             Color("othersLavender")
                 .ignoresSafeArea()
 
@@ -120,7 +120,8 @@ struct ColumnIndexView: View {
                     .resizable()
                     .scaledToFit()
                     .frame(width: 120)
-                    .padding(.leading, 16)
+                    .scaleEffect(x: -1, y: 1)
+                    .padding(.trailing, 16)
                     .padding(.bottom, 12)
                     .accessibilityHidden(true)
             }

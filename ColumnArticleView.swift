@@ -4,6 +4,10 @@
 //
 //  Created by Nami .T on 2025/10/24.
 //
+//ColumnArticleView.swift
+// WordsForest
+//
+
 import SwiftUI
 
 /// 🐺 コラム記事 用テンプレ
@@ -21,7 +25,7 @@ struct ColumnArticleView: View {
     
     @Environment(\.dismiss) private var dismiss
     var body: some View {
-        ZStack(alignment: .bottomLeading) {
+        ZStack(alignment: .bottomTrailing) {
             // 背景
             Color("othersPurple")
                 .opacity(0.15)
@@ -70,14 +74,15 @@ struct ColumnArticleView: View {
                 .padding(.top, 90)
             }
             
-            // 🐺 左下ハスキー
+            // 🐺 右下ハスキー
             if showMascots {
                 Image(mascotName)
                     .resizable()
                     .scaledToFit()
                     .frame(width: 140)
+                    .scaleEffect(x: -1, y: 1)
                     .shadow(radius: 8, y: 6)
-                    .padding(.leading, 16)
+                    .padding(.trailing, 16)
                     .padding(.bottom, 0)
                     .accessibilityHidden(true)
             }
