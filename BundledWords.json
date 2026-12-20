@@ -5802,9 +5802,176 @@
     "meaning": "動詞 恥ずかしい思いをさせる／気まずくさせる",
     "pos": "verb"
   },
- 
- 
- 
+  {
+    "word": "enable",
+    "meaning": "動詞 可能にする／できるようにする",
+    "pos": "verb"
+  },
+  {
+    "word": "annoy",
+    "meaning": "動詞 いら立たせる／うんざりさせる",
+    "pos": "verb"
+  },
+  {
+    "word": "apologize",
+    "meaning": "動詞 謝る／わびる",
+    "pos": "verb"
+  },
+  {
+    "word": "promote",
+    "meaning": "動詞 昇進させる",
+    "pos": "verb"
+  },
+  {
+    "word": "promote",
+    "meaning": "動詞 促進する／広める",
+    "pos": "verb"
+  },
+  {
+    "word": "retire",
+    "meaning": "動詞 退職する／引退する",
+    "pos": "verb"
+  },
+  {
+    "word": "retire",
+    "meaning": "動詞 退かせる／使用を終える",
+    "pos": "verb"
+  },
+  {
+    "word": "overcome",
+    "meaning": "動詞 乗り越える／克服する",
+    "pos": "verb"
+  },
+  {
+    "word": "absorb",
+    "meaning": "動詞 吸収する／吸い込む",
+    "pos": "verb"
+  },
+  {
+    "word": "absorb",
+    "meaning": "動詞 理解する／身につける",
+    "pos": "verb"
+  },
+  {
+    "word": "quit",
+    "meaning": "動詞 やめる／辞める",
+    "pos": "verb"
+  },
+  {
+    "word": "wander",
+    "meaning": "動詞 ぶらぶら歩く／さまよう",
+    "pos": "verb"
+  },
+  {
+    "word": "generate",
+    "meaning": "動詞 生み出す／発生させる",
+    "pos": "verb"
+  },
+  {
+    "word": "ban",
+    "meaning": "動詞 禁止する",
+    "pos": "verb"
+  },
+  {
+    "word": "obey",
+    "meaning": "動詞 従う／守る",
+    "pos": "verb"
+  },
+  {
+    "word": "commit",
+    "meaning": "動詞 専念する／約束する",
+    "pos": "verb"
+  },
+  {
+    "word": "commit",
+    "meaning": "動詞 犯す／行う",
+    "pos": "verb"
+  },
+  {
+    "word": "restrict",
+    "meaning": "動詞 制限する／限定する",
+    "pos": "verb"
+  },
+  {
+    "word": "confront",
+    "meaning": "動詞 直面する／立ち向かう",
+    "pos": "verb"
+  },
+  {
+    "word": "illustrate",
+    "meaning": "動詞 説明する／例を示す",
+    "pos": "verb"
+  },
+  {
+    "word": "stimulate",
+    "meaning": "動詞 刺激する／活性化する",
+    "pos": "verb"
+  },
+  {
+    "word": "stimulate",
+    "meaning": "動詞 促す／引き出す",
+    "pos": "verb"
+  },
+  {
+    "word": "assure",
+    "meaning": "動詞 安心させる／保証する",
+    "pos": "verb"
+  },
+  {
+    "word": "cultivate",
+    "meaning": "動詞 栽培する／耕す",
+    "pos": "verb"
+  },
+  {
+    "word": "cultivate",
+    "meaning": "動詞 育てる／培う",
+    "pos": "verb"
+  },
+  {
+    "word": "fulfill",
+    "meaning": "動詞 約束・義務などを果たす",
+    "pos": "verb"
+  },
+  {
+    "word": "fulfill",
+    "meaning": "動詞 実現する／満たす",
+    "pos": "verb"
+  },
+  {
+    "word": "prohibit",
+    "meaning": "動詞 禁止する／禁じる",
+    "pos": "verb"
+  },
+  {
+    "word": "oblige",
+    "meaning": "動詞 義務づける／〜せざるを得なくする",
+    "pos": "verb"
+  },
+  {
+    "word": "grasp",
+    "meaning": "動詞 つかむ／握る",
+    "pos": "verb"
+  },
+  {
+    "word": "grasp",
+    "meaning": "動詞 理解する／把握する",
+    "pos": "verb"
+  },
+  {
+    "word": "collapse",
+    "meaning": "動詞 崩れる／倒れる",
+    "pos": "verb"
+  },
+  {
+    "word": "collapse",
+    "meaning": "動詞 破綻する／崩壊する",
+    "pos": "verb"
+  },
+  {
+    "word": "accuse",
+    "meaning": "動詞 非難する／〜したと責める",
+    "pos": "verb"
+  },
  
   
   
