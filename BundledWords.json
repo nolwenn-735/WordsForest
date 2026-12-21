@@ -1854,6 +1854,11 @@
     "pos": "verb"
   },
   {
+    "word": "fly",
+    "meaning": "飛行機で行く",
+    "pos": "verb"
+  },
+  {
     "word": "write",
     "meaning": "書く",
     "pos": "verb"
@@ -1941,6 +1946,11 @@
     "pos": "verb"
   },
   {
+    "word": "build",
+    "meaning": "築く／高める",
+    "pos": "verb"
+  },
+  {
     "word": "swim",
     "meaning": "泳ぐ",
     "pos": "verb"
@@ -1985,11 +1995,7 @@
     "meaning": "加熱調理する／火を通す",
     "pos": "verb"
   },
-  {
-    "word": "climb",
-    "meaning": "登る",
-    "pos": "verb"
-  },
+ 
   {
     "word": "wait",
     "meaning": "待つ",
@@ -2122,6 +2128,11 @@
   {
     "word": "paint",
     "meaning": "塗る",
+    "pos": "verb"
+  },
+  {
+    "word": "paint",
+    "meaning": "絵の具で描く",
     "pos": "verb"
   },
   {
@@ -2484,6 +2495,12 @@
     "pos": "verb"
   },
   {
+    "word": "show",
+    "meaning": "示す／表す",
+    "pos": "verb"
+  },
+  
+  {
     "word": "teach",
     "meaning": "教える",
     "pos": "verb"
@@ -2506,6 +2523,11 @@
   {
     "word": "jump",
     "meaning": "跳ぶ",
+    "pos": "verb"
+  },
+  {
+    "word": "jump",
+    "meaning": "急に上がる／急増する",
     "pos": "verb"
   },
   {
@@ -2579,6 +2601,16 @@
     "pos": "verb"
   },
   {
+    "word": "climb",
+    "meaning": "登る",
+    "pos": "verb"
+  },
+  {
+    "word": "climb",
+    "meaning": "上昇する／増える",
+    "pos": "verb"
+  },
+  {
     "word": "continue",
     "meaning": "続ける",
     "pos": "verb"
@@ -2586,6 +2618,11 @@
   {
     "word": "happen",
     "meaning": "起こる",
+    "pos": "verb"
+  },
+  {
+    "word": "happen",
+    "meaning": "たまたま〜する",
     "pos": "verb"
   },
   {
@@ -2699,6 +2736,11 @@
     "pos": "verb"
   },
   {
+    "word": "need",
+    "meaning": "〜する必要がある",
+    "pos": "verb"
+  },
+  {
     "word": "remember",
     "meaning": "覚えている",
     "pos": "verb"
@@ -2721,6 +2763,11 @@
   {
     "word": "copy",
     "meaning": "写す",
+    "pos": "verb"
+  },
+  {
+    "word": "copy",
+    "meaning": "コピーする／複製する",
     "pos": "verb"
   },
   {
@@ -2756,6 +2803,11 @@
   {
     "word": "mark",
     "meaning": "印をつける",
+    "pos": "verb"
+  },
+  {
+    "word": "mark",
+    "meaning": "示す／表す",
     "pos": "verb"
   },
   {
@@ -3098,6 +3150,11 @@
   {
     "word": "calm",
     "meaning": "落ち着かせる",
+    "pos": "verb"
+  },
+  {
+    "word": "calm",
+    "meaning": "落ち着く",
     "pos": "verb"
   },
   {
@@ -5972,6 +6029,8 @@
     "meaning": "動詞 非難する／〜したと責める",
     "pos": "verb"
   },
+ 
+ 
  
   
   
