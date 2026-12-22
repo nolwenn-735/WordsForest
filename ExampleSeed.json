@@ -16570,6 +16570,11 @@
         "word": "return",
         "meanings": [
           {
+            "meaning": "戻る",
+            "en": "A: That painting’s back in the front hall.\nB: Yeah. It finally returned after being away for restoration for almost a year.",
+            "ja": "A：あの絵、玄関ホールに戻ってるね。\nB：うん。修復に出てからほぼ一年ぶりに、やっと戻ってきたんだよ。"
+          },
+          {
             "meaning": "戻る／帰る",
             "en": "A: When are you returning from your trip?\nB: Sunday evening, if the flight’s on time.",
             "ja": "A：旅行からいつ戻るの？\nB：飛行機が時間どおりなら、日曜の夕方。"
@@ -16580,7 +16585,7 @@
             "ja": "A：その靴、そのまま使うの？\nB：ううん、小さすぎるから明日返品するよ。"
           }
         ],
-        "wordNote": "return の中心には、「もともといた場所・持ち主・状態へ戻る」という感覚があります。\n\n自分自身が戻るときは、\n\nreturn\n→ 戻る／帰る\n\nという意味になります。\n\nWhen will you return?\n→ いつ戻りますか？\n\nShe returned home late.\n→ 彼女は遅く帰宅しました。\n\nreturn home のように、home の前には通常 to を付けません。\n\n一方、場所によっては、\n\nreturn to ～\n→ ～へ戻る\n\nという形になります。\n\nreturn to work\n→ 仕事に戻る\n\nreturn to Japan\n→ 日本へ戻る\n\nreturn to the hotel\n→ ホテルへ戻る\n\nreturn は、物を元の持ち主や場所へ戻すときにも使います。\n\nreturn a book\n→ 本を返す\n\nreturn the key\n→ 鍵を返す\n\nPlease return the form by Friday.\n→ 金曜日までにその用紙を返してください。\n\n店で商品を返品するときにも同じです。\n\nI’d like to return this.\n→ これを返品したいのですが。\n\nCan I return these shoes?\n→ この靴、返品できますか？\n\nここでも、「商品を元の店へ戻す」という感覚があります。\n\nreturn と give back は意味が近いことがあります。\n\nreturn the book\ngive the book back\n\nどちらも「本を返す」ですが、give back のほうが日常会話的で、return は少し中立的・事務的にも使えます。\n\n注意したいのが、\n\nreturn back\n\nです。\n\nreturn 自体にすでに「戻る」という意味が含まれているので、通常は back を付ける必要がありません。\n\n× return back home\n○ return home\n\n× return back to work\n○ return to work\n\nと考えるとすっきりします。\n\nreturn は、\n\n人が元の場所へ戻る\n物を元の持ち主へ返す\n商品を店へ返品する\n\nと日本語では違って見えますが、すべて「元のところへ戻す／戻る」という一つの感覚からつながっています。"
+        "wordNote": "return の中心には、「もともといた場所・持ち主・状態へ戻る」という感覚があります。\n\nまず、人だけでなく物が元の場所へ戻る場合にも使えます。\n\nThe painting finally returned after being away for restoration for almost a year.\n→ その絵は修復に出てからほぼ一年ぶりに、ようやく戻ってきました。\n\nこの場合、誰かが物を「返す」という動作ではなく、物そのものを主語にして、元の場所へ戻ったことを表しています。\n\n自分自身や人が戻るときは、\n\nreturn\n→ 戻る／帰る\n\nという意味になります。\n\nWhen will you return?\n→ いつ戻りますか？\n\nShe returned home late.\n→ 彼女は遅く帰宅しました。\n\nreturn home のように、home の前には通常 to を付けません。\n\n一方、場所によっては、\n\nreturn to ～\n→ ～へ戻る\n\nという形になります。\n\nreturn to work\n→ 仕事に戻る\n\nreturn to Japan\n→ 日本へ戻る\n\nreturn to the hotel\n→ ホテルへ戻る\n\nreturn は、物を元の持ち主や場所へ戻すときにも使います。\n\nreturn a book\n→ 本を返す\n\nreturn the key\n→ 鍵を返す\n\nPlease return the form by Friday.\n→ 金曜日までにその用紙を返してください。\n\n店で商品を返品するときにも同じです。\n\nI’d like to return this.\n→ これを返品したいのですが。\n\nCan I return these shoes?\n→ この靴、返品できますか？\n\nここでも、「商品を元の店へ戻す」という感覚があります。\n\nreturn と give back は意味が近いことがあります。\n\nreturn the book\ngive the book back\n\nどちらも「本を返す」ですが、give back のほうが日常会話的で、return は少し中立的・事務的にも使えます。\n\n注意したいのが、\n\nreturn back\n\nです。\n\nreturn 自体にすでに「戻る」という意味が含まれているので、通常は back を付ける必要がありません。\n\n× return back home\n○ return home\n\n× return back to work\n○ return to work\n\nと考えるとすっきりします。\n\nreturn は、\n\n物が元の場所へ戻る\n人が元の場所へ戻る／帰る\n物を元の持ち主や店へ返す\n\nと日本語では違って見えますが、すべて「元のところへ戻る／戻す」という一つの感覚からつながっています。"
       },
 
       {
@@ -19546,7 +19551,7 @@
             "ja": "A：夕食のあと何するの？\nB：特に何も。少しくつろいで本でも読むつもり。"
           },
           {
-            "meaning": "動詞 力を抜く／緊張をほぐす",
+            "meaning": "力を抜く／緊張をほぐす",
             "en": "A: My shoulders feel really tense today.\nB: Try lowering them and relaxing your neck.",
             "ja": "A：今日、肩がすごくこってる感じする。\nB：肩を下げて、首の力を抜いてみて。"
           }
@@ -22055,7 +22060,7 @@
           {
             "meaning": "必要とする",
             "en": "A: This room feels empty with just one lamp.\nB: Yeah. It needs something taller in that corner.",
-            "ja": "A：この部屋、照明一つだけだとちょっと寂しいね。\nB：うん。あの角にもう少し背の高いものが必要だね。"
+            "ja": "A：この部屋、照明一つだけだとちょっと寂しいね。\nB：うん。あの角にもう少し背の高いのが必要だね。"
           },
           {
             "meaning": "〜する必要がある",
@@ -22063,7 +22068,7 @@
             "ja": "A：このラベルの名前、薄くなってきてるね。\nB：読めなくなる前に取り替えないとね。"
           }
         ],
-        "wordNote": "need は、「何かが必要である／ないと困る」という意味を持つ動詞です。\n\nneed something\n→ 何かを必要とする\n\nという形が基本です。\n\nThis room needs something taller in that corner.\n→ この部屋、あの角にもう少し背の高いものが必要だね。\n\nneed help\n→ 助けが必要\n\nneed more time\n→ もっと時間が必要\n\nneed a new chair\n→ 新しい椅子が必要\n\nのように使います。\n\nまた、\n\nneed to do\n→ 〜する必要がある\n\nという形は非常によく使います。\n\nWe need to replace this label before it becomes impossible to read.\n→ このラベル、読めなくなる前に取り替えないとね。\n\nneed to check\n→ 確認する必要がある\n\nneed to decide\n→ 決める必要がある\n\nneed to leave\n→ 出発する必要がある\n\nのように使います。\n\n否定形も重要です。\n\ndon’t need to do\n→ 〜する必要はない\n\nYou don’t need to bring anything.\n→ 何も持ってこなくていいよ。\n\nこれは、\n\nしてはいけない\n\nという意味ではありません。\n\n「しなくても大丈夫」\n\nという意味です。\n\nmustn’t と比べると、\n\ndon’t need to\n→ する必要がない\n\nmustn’t\n→ してはいけない\n\nという大きな違いがあります。\n\nYou don’t need to finish it today.\n→ 今日終わらせなくても大丈夫です。\n\nYou mustn’t touch that surface yet.\n→ その表面にはまだ触ってはいけません。\n\nまた、\n\nDo you need ...?\n→ 〜必要？\n\nという形は、相手に何か必要か尋ねるときに非常に実用的です。\n\nDo you need a hand with that box?\n→ その箱、手伝おうか？\n\nneed の中心にあるのは、\n\n「それがないと目的を果たせない／困るので必要である」\n\nという感覚です。"
+        "wordNote": "need は、「何かが必要である／ないと困る」という意味を持つ動詞です。\n\nneed something\n→ 何かを必要とする\n\nという形が基本です。\n\nThis room needs something taller in that corner.\n→ この部屋、あの角にもう少し背の高いのが必要だね。\n\nneed help\n→ 助けが必要\n\nneed more time\n→ もっと時間が必要\n\nneed a new chair\n→ 新しい椅子が必要\n\nのように使います。\n\nまた、\n\nneed to do\n→ 〜する必要がある\n\nという形は非常によく使います。\n\nWe need to replace this label before it becomes impossible to read.\n→ このラベル、読めなくなる前に取り替えないとね。\n\nneed to check\n→ 確認する必要がある\n\nneed to decide\n→ 決める必要がある\n\nneed to leave\n→ 出発する必要がある\n\nのように使います。\n\n否定形も重要です。\n\ndon’t need to do\n→ 〜する必要はない\n\nYou don’t need to bring anything.\n→ 何も持ってこなくていいよ。\n\nこれは、\n\nしてはいけない\n\nという意味ではありません。\n\n「しなくても大丈夫」\n\nという意味です。\n\nmustn’t と比べると、\n\ndon’t need to\n→ する必要がない\n\nmustn’t\n→ してはいけない\n\nという大きな違いがあります。\n\nYou don’t need to finish it today.\n→ 今日終わらせなくても大丈夫です。\n\nYou mustn’t touch that surface yet.\n→ その表面にはまだ触ってはいけません。\n\nまた、\n\nDo you need ...?\n→ 〜必要？\n\nという形は、相手に何か必要か尋ねるときに非常に実用的です。\n\nDo you need a hand with that box?\n→ その箱、手伝おうか？\n\nneed の中心にあるのは、\n\n「それがないと目的を果たせない／困るので必要である」\n\nという感覚です。"
       },
       {
         "pos": "verb",
@@ -22135,7 +22140,295 @@
         ],
         "wordNote": "show は、「相手が見たり分かったりできるようにする」という意味を持つ動詞です。\n\nshow someone something\n→ 人に何かを見せる\n\nという形が非常によく使われます。\n\nDon’t show that photo to anyone.\n→ その写真、誰にも見せないで。\n\nshow something to someone\n→ 何かを人に見せる\n\nという語順も使えます。\n\nShow me the picture.\n→ その写真見せて。\n\nShow the picture to your sister.\n→ その写真を妹に見せて。\n\nつまり、\n\nshow + 人 + 物\n\nshow + 物 + to + 人\n\nの両方が使えます。\n\nまた show は、\n\n物を直接見せる\n\nだけではありません。\n\n情報や結果などが、\n\n何かを示す／表す\n\nという意味にも使われます。\n\nThe pencil marks show how tall we were every summer.\n→ その鉛筆の印を見ると、毎年夏にどれくらい背が伸びたか分かります。\n\nThe results show a clear difference.\n→ 結果は明らかな違いを示しています。\n\nThis map shows the old city boundary.\n→ この地図は昔の市境を示しています。\n\nさらに、\n\nshow someone how to do something\n→ 人に〜のやり方を教える／見せる\n\nという形も非常によく使います。\n\nCan you show me how to use this?\n→ これの使い方を教えてくれる？\n\nここでは、単に物を見せるだけでなく、\n\n実際にやって見せることで分かるようにする\n\nという意味です。\n\ntell と比べると、\n\ntell\n→ 言葉で伝える\n\nshow\n→ 見せたり実演したりして分かるようにする\n\nという違いがあります。\n\nDon’t just tell me. Show me.\n→ 言うだけじゃなくて、やって見せて。\n\nshow の中心にあるのは、\n\n「相手から見える／分かる状態にする」\n\nという感覚です。"
       },
- 
+      {
+        "pos": "verb",
+        "word": "start",
+        "meanings": [
+          {
+            "meaning": "始める",
+            "en": "A: Ruby’s kitchen table is covered in little pots of paint again.\nB: Yeah. She started painting miniature furniture last month.",
+            "ja": "A：またルビーの台所のテーブル、小さい絵の具だらけだね。\nB：うん。先月からミニチュア家具に色を塗り始めたんだよ。"
+          },
+          {
+            "meaning": "始まる",
+            "en": "A: The lights just went down.\nB: Good. The film should start any second now.",
+            "ja": "A：照明、暗くなったね。\nB：よかった。もうすぐ映画始まりそう。"
+          }
+        ],
+        "wordNote": "start は、「何かを始める／何かが始まる」という意味を持つ動詞です。\n\n人が何かを始めるときは、\n\nstart something\n→ 何かを始める\n\nstart doing\n→ 〜し始める\n\nstart to do\n→ 〜し始める\n\nという形で使います。\n\nRuby started painting miniature furniture last month.\n→ ルビーは先月、ミニチュア家具に色を塗り始めました。\n\nstart doing と start to do は、多くの場面で大きな意味の違いなく使えます。\n\nIt started raining.\n→ 雨が降り始めました。\n\nIt started to rain.\n→ 雨が降り始めました。\n\nのように、どちらも自然です。\n\n一方、物事そのものを主語にすると、\n\nstart\n→ 始まる\n\nという意味になります。\n\nThe film should start any second now.\n→ 映画はもうすぐ始まるはずです。\n\nThe meeting starts at ten.\n→ 会議は10時に始まります。\n\nつまり、\n\nI started the meeting.\n→ 私が会議を始めた。\n\nThe meeting started.\n→ 会議が始まった。\n\nのように、\n\n誰かが始める\n物事が始まる\n\nの両方に使える動詞です。\n\nbegin と意味はかなり近いですが、\n\nstart\n→ 日常会話で非常によく使う\n\nbegin\n→ やや改まった場面や文章でもよく使う\n\nという傾向があります。\n\nLet’s start.\n→ 始めよう。\n\nThe ceremony will begin at noon.\n→ 式典は正午に始まります。\n\nstart の中心にあるのは、\n\n「止まっていたものや、まだ始まっていなかったものが動き出す」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "try",
+        "meanings": [
+          {
+            "meaning": "試す",
+            "en": "A: This pen looks strange, but the tip is really smooth.\nB: Let me try it. I’ve been looking for one that doesn’t scratch the paper.",
+            "ja": "A：このペンちょっと変わった形だけど、ペン先すごく滑らかだよ。\nB：使わせて。紙に引っかからないの探してたんだ。"
+          },
+          {
+            "meaning": "〜しようとする",
+            "en": "A: Owen was standing on a chair with a screwdriver again.\nB: He was trying to fix the clock. It’s now somehow five minutes faster.",
+            "ja": "A：オーウェン、またドライバー持って椅子の上に立ってたよ。\nB：時計直そうとしてたんだよ。なぜか今、5分進むようになったけど。"
+          },
+          {
+            "meaning": "試しに〜してみる",
+            "en": "A: This drawer keeps getting stuck halfway.\nB: Try rubbing a little candle wax along the runners.",
+            "ja": "A：この引き出し、途中でいつも引っかかるんだよね。\nB：レールのところにロウを少し塗ってみたら？"
+          }
+        ],
+        "wordNote": "try は、「実際にやってみる／うまくいくか試みる」という意味を持つ動詞です。\n\nまず、\n\ntry something\n→ 何かを試す\n\nという使い方があります。\n\nLet me try that pen.\n→ そのペン、使わせて。\n\n食べ物・道具・方法などを、実際に使ったり経験したりしてみるときによく使います。\n\nTry this cake.\n→ このケーキ食べてみて。\n\nTry the new setting.\n→ 新しい設定を試してみて。\n\n重要なのが、\n\ntry to do\nと\ntry doing\n\nの違いです。\n\ntry to do\n→ 〜しようとする\n\n成功するかどうかは分からないけれど、その行動を実現しようと努力する感覚です。\n\nOwen was trying to fix the clock.\n→ オーウェンは時計を直そうとしていました。\n\nここでは、\n\n時計を直すことを目標にしていた\n\nという意味です。\n\n一方、\n\ntry doing\n→ 試しに〜してみる\n\nは、問題を解決する方法や選択肢として、その行動を実際に試す感覚です。\n\nTry rubbing a little candle wax along the runners.\n→ レールにロウを少し塗ってみて。\n\nつまり、\n\ntry to open the window\n→ 窓を開けようとする\n\ntry opening the window\n→ 試しに窓を開けてみる\n\nという違いがあります。\n\nまた、\n\ntry again\n→ もう一度やってみる\n\nという表現も非常によく使います。\n\nIt didn’t work. Try again.\n→ うまくいかなかったね。もう一回やってみて。\n\ngive it a try\n→ 試してみる\n\nも日常会話でよく使います。\n\nI’ve never made bread before, but I’ll give it a try.\n→ パンを作ったことはないけど、やってみるよ。\n\ntry の中心にあるのは、\n\n「結果がまだ分からないことを、実際にやって確かめる」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "use",
+        "meanings": [
+          {
+            "meaning": "使う",
+            "en": "A: Why is there a wooden chopstick next to your sewing machine?\nB: I use it to push the fabric into corners without hurting my fingers.",
+            "ja": "A：ミシンの横に木の箸があるの、何に使うの？\nB：指を傷めずに布を角まで押し込むのに使ってる。"
+          }
+        ],
+        "wordNote": "use は、「物・道具・方法などを、目的のために使う」という意味を持つ動詞です。\n\nuse something\n→ 何かを使う\n\nという形が基本です。\n\nI use this chopstick to push the fabric into corners.\n→ この箸を使って、布を角まで押し込んでいます。\n\nuse A to do\n→ 〜するためにAを使う\n\nという形は非常によく使います。\n\nShe uses a small brush to clean the keyboard.\n→ 彼女はキーボードを掃除するために小さなブラシを使います。\n\nまた、\n\nuse A for B\n→ BのためにAを使う\n\nという形もあります。\n\nI use this box for storing old photographs.\n→ この箱は古い写真を保管するのに使っています。\n\nさらに、\n\nbe used for\n→ 〜のために使われる\n\nという受け身の形も重要です。\n\nThis tool is used for cutting glass.\n→ この道具はガラスを切るために使われます。\n\nuse と used to は形が似ていますが、別の表現です。\n\nuse\n→ 使う\n\nused to do\n→ 以前はよく〜した／以前は〜だった\n\nI use this notebook every day.\n→ このノートを毎日使います。\n\nI used to write in a diary every night.\n→ 以前は毎晩、日記を書いていました。\n\nused to は、「使う」という意味ではありません。\n\nまた、\n\nuseful\n→ 役に立つ\n\nuseless\n→ 役に立たない\n\nも同じ語からできています。\n\nThis little tool is surprisingly useful.\n→ この小さな道具、意外と便利です。\n\nuse の中心にあるのは、\n\n「何かを、目的を果たすための手段として働かせる」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "wait",
+        "meanings": [
+          {
+            "meaning": "待つ",
+            "en": "A: Ben’s been standing by the oven for ten minutes.\nB: He’s waiting for the cheese to turn brown. Apparently this is serious business.",
+            "ja": "A：ベン、もう10分くらいオーブンの前に立ってるよ。\nB：チーズに焼き色がつくの待ってるんだよ。本人にとっては重大案件らしい。"
+          }
+        ],
+        "wordNote": "wait は、「何かが起こるまで、その場や状態にとどまる」という意味を持つ動詞です。\n\nwait\n→ 待つ\n\nという形でも使えます。\n\nWait here.\n→ ここで待ってて。\n\n何を待っているかを言うときは、\n\nwait for something\n→ 何かを待つ\n\nという形になります。\n\nBen is waiting for the cheese to turn brown.\n→ ベンはチーズに焼き色がつくのを待っています。\n\nwait for someone\n→ 人を待つ\n\nwait for the bus\n→ バスを待つ\n\nwait for the answer\n→ 返事を待つ\n\nのように使います。\n\n動作を待つときには、\n\nwait for someone or something to do\n→ 人や物が〜するのを待つ\n\nという形もよく使います。\n\nWait for the paint to dry.\n→ 絵の具が乾くまで待って。\n\nまた、\n\nwait to do\n→ 〜するのを待つ\n\nという形もあります。\n\nI waited to speak until everyone had finished.\n→ みんなが話し終わるまで、話すのを待ちました。\n\n日常会話で非常によく使うのが、\n\ncan’t wait\n→ 待ちきれない／すごく楽しみ\n\nです。\n\nI can’t wait to see the finished painting.\n→ 完成した絵を見るのが待ちきれない。\n\nここでは本当に「待てない」というより、\n\nとても楽しみにしている\n\nという意味になります。\n\nwait と stay は違います。\n\nwait\n→ 何かが起こるまで待つ\n\nstay\n→ ある場所や状態にとどまる\n\nという違いがあります。\n\nWait here until I come back.\n→ 戻ってくるまでここで待ってて。\n\nStay here tonight.\n→ 今夜はここにいて。\n\nwait の中心にあるのは、\n\n「次の出来事が起こるまで、先へ進まずにいる」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "wake",
+        "meanings": [
+          {
+            "meaning": "目を覚ます",
+            "en": "A: Finn says he wakes up before six every morning now.\nB: By choice? That’s the part I don’t understand.",
+            "ja": "A：フィン、最近毎朝6時前に目が覚めるんだって。\nB：自分から？そこが一番理解できない。"
+          },
+          {
+            "meaning": "起こす",
+            "en": "A: Paige fell asleep on the sofa with her glasses still on.\nB: Don’t wake her yet. I’ll take them off before they end up under her.",
+            "ja": "A：ペイジ、眼鏡かけたままソファで寝ちゃった。\nB：まだ起こさないで。下敷きにする前に眼鏡だけ外しとく。"
+          }
+        ],
+        "wordNote": "wake は、「眠っている状態から意識が戻る／人を眠りから起こす」という意味を持つ動詞です。\n\n自分が目を覚ますときは、\n\nwake\nまたは\nwake up\n\nを使います。\n\nI woke up before six this morning.\n→ 今朝は6時前に目が覚めました。\n\nFinn says he wakes up before six every morning now.\n→ フィンは最近、毎朝6時前に目が覚めると言っています。\n\n日常会話では wake up の形が非常によく使われます。\n\nwake は、人を起こす意味でも使えます。\n\nwake someone\n→ 人を起こす\n\nwake someone up\n→ 人を起こす\n\nという形です。\n\nDon’t wake Paige yet.\n→ まだペイジを起こさないで。\n\nCould you wake me up at seven?\n→ 7時に起こしてくれる？\n\nwake up は、\n\n自分が起きる\n人を起こす\n\nの両方に使えます。\n\nI woke up at seven.\n→ 7時に目が覚めました。\n\nMy dog woke me up at seven.\n→ 犬に7時に起こされました。\n\nget up との違いも重要です。\n\nwake up\n→ 眠りから目が覚める\n\nget up\n→ ベッドや布団から起き上がる\n\nという違いがあります。\n\nI woke up at six, but I didn’t get up until seven.\n→ 6時に目は覚めたけど、起き上がったのは7時でした。\n\nつまり、\n\n目は覚めている\nでもまだ布団の中\n\nという状態もあります。\n\nまた、\n\nawake\n\nは形容詞として、\n\n目が覚めている\n\nという意味でも使われます。\n\nAre you still awake?\n→ まだ起きてる？\n\nwake の中心にあるのは、\n\n「眠っていた意識が戻る／眠っている人の意識を戻す」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "talk",
+        "meanings": [
+          {
+            "meaning": "話す",
+            "en": "A: Jenna and Caleb are still in the kitchen.\nB: They’ve been talking for twenty minutes about whether that old chair is worth repairing.",
+            "ja": "A：ジェナとケイレブ、まだ台所にいるね。\nB：あの古い椅子、直す価値あるかどうかでもう20分話してるよ。"
+          }
+        ],
+        "wordNote": "talk は、「人と話す／会話する」という意味を持つ動詞です。\n\n基本になるのは、\n\ntalk to someone\n→ 人に話しかける／人と話す\n\ntalk with someone\n→ 人と話す\n\ntalk about something\n→ 何かについて話す\n\nという形です。\n\nJenna and Caleb were talking about the old chair.\n→ ジェナとケイレブは、その古い椅子について話していました。\n\ntalk to と talk with は、日常会話ではかなり近い意味で使われます。\n\nI need to talk to Ryan.\n→ ライアンと話さないと。\n\nI was talking with Erin after class.\n→ 授業のあと、エリンと話していました。\n\ntalk は、「会話として言葉をやり取りする」という感覚が強い動詞です。\n\nここで混乱しやすいのが、\n\ntalk\nspeak\nsay\ntell\n\nの違いです。\n\ntalk\n→ 人と会話する\n\nspeak\n→ 言葉を話す／言語を話す／やや改まって話す\n\nsay\n→ 何と言ったか、その言葉の内容に注目する\n\ntell\n→ 誰かに何かを伝える\n\nという違いがあります。\n\nまず talk は、相手とのやり取りを表します。\n\nWe talked for an hour.\n→ 1時間話しました。\n\nWe talked about the problem.\n→ その問題について話しました。\n\nspeak は、言語能力を表すときによく使います。\n\nShe speaks French.\n→ 彼女はフランス語を話します。\n\nまた、\n\nMay I speak to the manager?\n→ 店長さんとお話しできますか。\n\nのように、talk より少し改まった場面でもよく使われます。\n\nsay は、「どんな言葉を口にしたか」が中心です。\n\nShe said, “I can’t find my favorite plushie.”\n→ 彼女は「お気に入りのぬいぐるみが見つからない」と言いました。\n\nShe said that she couldn’t find her favorite plushie.\n→ 彼女はお気に入りのぬいぐるみが見つからないと言いました。\n\nsay の直後に、人をそのまま置くことは普通できません。\n\nShe said me ...\nとは言いません。\n\n人を続けたいときは、\n\nsay something to someone\n→ 人に何かを言う\n\nという形にします。\n\nShe said hello to me.\n→ 彼女は私にこんにちはと言いました。\n\ntell は、「誰かに情報を伝える」という感覚です。\n\ntell someone something\n→ 人に何かを伝える\n\nTell me the truth.\n→ 本当のことを教えて。\n\nShe told me the answer.\n→ 彼女は私に答えを教えてくれました。\n\nまた、\n\ntell someone to do\n→ 人に〜するように言う\n\nという形も非常によく使います。\n\nAlice told Aaron to put the socks in the laundry basket.\n→ アリスはアーロンに、靴下を洗濯かごに入れるよう言いました。\n\nつまり、\n\nWe talked about the trip.\n→ 旅行について話し合った。\n\nShe spoke about the trip.\n→ 旅行について話した。\n\nShe said the trip was fun.\n→ 旅行は楽しかったと言った。\n\nShe told me about the trip.\n→ 私に旅行のことを話してくれた。\n\nというように、注目する部分が少しずつ違います。\n\ntalk の中心にあるのは、\n\n「相手とことばを交わす」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "throw",
+        "meanings": [
+          {
+            "meaning": "投げる",
+            "en": "A: That sock just landed in the fruit bowl.\nB: Aaron tried to throw it into the laundry basket from the sofa.",
+            "ja": "A：その靴下、果物かごに着地したよ。\nB：アーロン、ソファから洗濯かごに投げ入れようとしたんだよ。"
+          }
+        ],
+        "wordNote": "throw は、「手から勢いをつけて何かを投げる」という意味を持つ動詞です。\n\nthrow something\n→ 何かを投げる\n\nが基本です。\n\nAaron tried to throw the sock into the laundry basket.\n→ アーロンは靴下を洗濯かごに投げ入れようとしました。\n\n場所を表す語と組み合わせて、\n\nthrow A into B\n→ AをBの中へ投げ入れる\n\nthrow A onto B\n→ AをBの上へ投げる\n\nという形でも使います。\n\nthrow to someone\nと\nthrow at someone\n\nの違いも大切です。\n\nthrow something to someone\n→ 相手が受け取れるように投げる\n\nThrow me the ball.\n→ ボール投げて。\n\n一方、\n\nthrow something at someone\n→ 人を狙って物を投げつける\n\nという意味になります。\n\nSomeone threw a snowball at me.\n→ 誰かが私めがけて雪玉を投げました。\n\nto は「相手へ渡すように」\nat は「相手を標的にして」\n\nという違いです。\n\nまた、\n\nthrow away\n→ 捨てる\n\nも非常によく使います。\n\nDon’t throw that box away. I still need it.\n→ その箱捨てないで。まだ使うから。\n\nthrow out も「捨てる」という意味でよく使われます。\n\nthrow の中心にあるのは、\n\n「手元にあるものを、勢いをつけて別の場所へ飛ばす」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "cheer",
+        "meanings": [
+          {
+            "meaning": "元気づける",
+            "en": "A: Molly looked crushed when her cake sank in the middle.\nB: We took her out for ice cream to cheer her up.",
+            "ja": "A：モリー、ケーキの真ん中がへこんでかなり落ち込んでたね。\nB：元気づけようと思って、みんなでアイス食べに連れ出したんだ。"
+          },
+          {
+            "meaning": "応援する／声援を送る",
+            "en": "A: Caleb’s sister is running a half marathon on Sunday.\nB: We’re going to wait near the finish line and cheer for her.",
+            "ja": "A：ケイレブのお姉さん、日曜にハーフマラソン走るんだよね。\nB：うん。ゴール近くで待って応援するつもり。"
+          }
+        ],
+        "wordNote": "cheer は、「人を元気づける」または「声を出して応援する」という意味を持つ動詞です。\n\nまず、\n\ncheer someone up\n→ 人を元気づける\n\nという形がよく使われます。\n\nWe took Molly out for ice cream to cheer her up.\n→ モリーを元気づけようと思って、みんなでアイスを食べに連れ出しました。\n\ncheer up は、人が元気を取り戻す意味でも使えます。\n\nCheer up.\n→ 元気出して。\n\nThe good news really cheered him up.\n→ その良い知らせで、彼はかなり元気になりました。\n\n一方、\n\ncheer for someone\n→ 人を応援する／声援を送る\n\nという使い方もあります。\n\nWe’re going to cheer for Caleb’s sister near the finish line.\n→ ゴール近くで、ケイレブのお姉さんを応援する予定です。\n\nスポーツや大会などで、\n\nCome on!\nYou can do it!\n\nのように声をかけて応援する場面です。\n\ncheer は、\n\n落ち込んでいる人の気持ちを上向かせる\n競技中の人を声援で後押しする\n\nという二つの使い方があります。\n\nどちらにも共通しているのは、\n\n「人の気持ちや勢いを上向きにする」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "warm",
+        "meanings": [
+          {
+            "meaning": "暖める／温める",
+            "en": "A: These croissants have gone cold.\nB: I’ll warm them in the oven for a few minutes.",
+            "ja": "A：このクロワッサン、冷めちゃったね。\nB：オーブンで数分温めるよ。"
+          },
+          {
+            "meaning": "暖まる／温まる",
+            "en": "A: The soup’s finally warming up.\nB: Good. I was starting to think that stove had given up.",
+            "ja": "A：やっとスープ温まってきたね。\nB：よかった。あのコンロ、もう仕事放棄したのかと思ったよ。"
+          }
+        ],
+        "wordNote": "warm は、「冷えているものを暖かくする／暖かくなる」という意味を持つ動詞です。\n\n人が何かを暖かくするときは、\n\nwarm something\n→ 何かを暖める／温める\n\nという形になります。\n\nI’ll warm the croissants in the oven.\n→ クロワッサンをオーブンで温めます。\n\nwarm the room\n→ 部屋を暖める\n\nwarm the soup\n→ スープを温める\n\nのように、英語では同じ warm を使います。\n\n一方、物そのものが暖かくなるときは、\n\nwarm\nまたは\nwarm up\n\nを使います。\n\nThe soup is warming up.\n→ スープが温まってきています。\n\nThe room warmed quickly in the afternoon sun.\n→ 午後の日差しで、部屋はすぐ暖まりました。\n\nwarm up は非常によく使われます。\n\nwarm something up\n→ 何かを温める\n\nwarm up\n→ 温まる\n\nという両方の使い方があります。\n\nCan you warm up the soup?\n→ スープ温めてくれる？\n\nThe soup is warming up now.\n→ 今スープ温まってるよ。\n\nまた、人が運動前に体をほぐすことも warm up と言います。\n\nWe warmed up before the race.\n→ レースの前にウォーミングアップをしました。\n\nwarm は、形容詞としてもよく使います。\n\nThe bread is still warm.\n→ パンはまだ温かいです。\n\na warm room\n→ 暖かい部屋\n\nwarm の中心にあるのは、\n\n「冷たい状態から、心地よい暖かさへ近づける／近づく」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "write",
+        "meanings": [
+          {
+            "meaning": "書く",
+            "en": "A: There’s a note on the fridge that says “DO NOT EAT.”\nB: Natalie wrote it after someone finished her cheesecake last time.",
+            "ja": "A：冷蔵庫に「食べるな」ってメモ貼ってある。\nB：前に誰かがナタリーのチーズケーキ全部食べたから書いたんだよ。"
+          }
+        ],
+        "wordNote": "write は、「文字や文章を書く」という意味を持つ動詞です。\n\nwrite something\n→ 何かを書く\n\nが基本です。\n\nNatalie wrote a note and put it on the fridge.\n→ ナタリーはメモを書いて冷蔵庫に貼りました。\n\nwrite a letter\n→ 手紙を書く\n\nwrite an email\n→ メールを書く\n\nwrite a report\n→ レポートを書く\n\nのように、書く内容をそのまま続けられます。\n\n人に手紙やメッセージを書くときは、\n\nwrite to someone\n→ 人に手紙やメッセージを書く\n\nという形を使います。\n\nI wrote to Hannah last week.\n→ 先週ハンナに手紙を書きました。\n\nwrite someone という形も、特にアメリカ英語では使われます。\n\nI’ll write you tomorrow.\n→ 明日連絡するよ。\n\n何について書くかを表すときは、\n\nwrite about something\n→ 何かについて書く\n\nを使います。\n\nShe wrote about her trip to Scotland.\n→ 彼女はスコットランド旅行について書きました。\n\nまた、\n\nwrite down\n→ 書き留める／メモする\n\nも非常によく使います。\n\nWrite down the address before you forget it.\n→ 忘れないうちに住所を書き留めて。\n\nwrite と draw の違いにも注意します。\n\nwrite\n→ 文字や文章を書く\n\ndraw\n→ 絵や線を描く\n\nです。\n\nwrite your name\n→ 名前を書く\n\ndraw a map\n→ 地図を描く\n\nというように使い分けます。\n\nwrite の中心にあるのは、\n\n「言葉や情報を文字として残す」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "sit",
+        "meanings": [
+          {
+            "meaning": "座る",
+            "en": "A: Why is Mason sitting on the floor?\nB: The cat took his chair, and apparently he decided not to negotiate.",
+            "ja": "A：なんでメイソン床に座ってるの？\nB：猫に椅子取られて、どうやら交渉するの諦めたみたい。"
+          }
+        ],
+        "wordNote": "sit は、「座る」という意味の動詞です。\n\nsit\n→ 座っている／座る\n\nが基本です。\n\nMason is sitting on the floor.\n→ メイソンは床に座っています。\n\n座る動作そのものを強く表すときは、\n\nsit down\n→ 座る／腰を下ろす\n\nをよく使います。\n\nPlease sit down.\n→ どうぞ座ってください。\n\nsit と sit down は似ていますが、\n\nsit\n→ 座っている状態も表せる\n\nsit down\n→ 立っている状態から座る動作に注目する\n\nという違いがあります。\n\nHe sat by the window.\n→ 彼は窓のそばに座っていました。\n\nHe sat down by the window.\n→ 彼は窓のそばに腰を下ろしました。\n\nまた、\n\nsit on a chair\n→ 椅子に座る\n\nsit at the table\n→ テーブルにつく\n\nsit next to someone\n→ 人の隣に座る\n\nのようにも使います。\n\nseat との違いにも注意します。\n\nsit\n→ 自分が座る\n\nseat someone\n→ 人を座らせる／席へ案内する\n\nという違いがあります。\n\nPlease sit here.\n→ ここに座ってください。\n\nThe staff seated us by the window.\n→ 店員さんが私たちを窓際の席へ案内してくれました。\n\nsit の中心にあるのは、\n\n「体を支える場所に腰を下ろし、その姿勢でいる」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "sleep",
+        "meanings": [
+          {
+            "meaning": "眠る",
+            "en": "A: Why did Zoe sleep on the sofa last night?\nB: Her larger dog was stretched across the middle of the bed, and she didn’t want to argue with him.",
+            "ja": "A：ゾーイ、なんで昨日ソファで寝たの？\nB：大きい方の犬がベッドのど真ん中に伸びてて、争う気になれなかったんだって。"
+          }
+        ],
+        "wordNote": "sleep は、「眠る」という意味の動詞です。\n\nI slept well last night.\n→ 昨夜はよく眠れました。\n\nsleep は、眠る行為そのものを表します。\n\nZoe slept on the sofa last night.\n→ ゾーイは昨夜ソファで眠りました。\n\nここで混乱しやすいのが、\n\nsleep\nfall asleep\nbe asleep\n\nの違いです。\n\nsleep\n→ 眠る\n\nfall asleep\n→ 眠りに落ちる／寝つく\n\nbe asleep\n→ 眠っている状態である\n\nという違いがあります。\n\nI slept for eight hours.\n→ 8時間眠りました。\n\nI fell asleep on the sofa.\n→ ソファで寝落ちしました。\n\nThe cat is asleep.\n→ 猫は眠っています。\n\nつまり、\n\nfall asleep は「眠り始める瞬間」\n\nbe asleep は「すでに眠っている状態」\n\nsleep は「眠るという行為全体」\n\nに注目しています。\n\ngo to bed との違いも大切です。\n\ngo to bed\n→ 寝るためにベッドへ行く\n\nsleep\n→ 実際に眠る\n\nなので、\n\nI went to bed at ten, but I didn’t fall asleep until midnight.\n→ 10時にベッドに入ったけど、眠れたのは夜中の12時でした。\n\nのようなこともあります。\n\nまた、\n\nsleep well\n→ よく眠る\n\nsleep badly\n→ よく眠れない\n\nsleep through something\n→ 何かが起きている間ずっと眠っていて気づかない\n\nという表現もよく使います。\n\nI slept through the alarm.\n→ アラームに気づかず寝過ごしました。\n\nsleep の中心にあるのは、\n\n「意識を休ませて眠っている」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "walk",
+        "meanings": [
+          {
+            "meaning": "歩く",
+            "en": "A: Evan went back to the restaurant after we got home.\nB: Yeah. He walked all the way back because he’d left his glasses on the table.",
+            "ja": "A：エヴァン、家に着いてからまたレストランに戻ったんだって。\nB：うん。眼鏡をテーブルに忘れて、わざわざ歩いて戻ったらしいよ。"
+          }
+        ],
+        "wordNote": "walk は、「歩く」という意味の動詞です。\n\nwalk\n→ 歩く\n\nが基本です。\n\nEvan walked back to the restaurant.\n→ エヴァンはレストランまで歩いて戻りました。\n\n方向や場所を加えて、\n\nwalk home\n→ 歩いて家へ帰る\n\nwalk to school\n→ 学校まで歩く\n\nwalk along the river\n→ 川沿いを歩く\n\nのようにも使います。\n\nwalk は、人や動物を目的地まで歩かせる意味でも使えます。\n\nwalk the dog\n→ 犬を散歩させる\n\nI walk the dog every morning.\n→ 毎朝犬を散歩させています。\n\nまた、\n\nwalk someone home\n→ 人を歩いて家まで送る\n\nという使い方もあります。\n\nI’ll walk you home.\n→ 家まで歩いて送るよ。\n\nwalk someone to the station\n→ 人を駅まで歩いて送る\n\nのようにも使えます。\n\ngo for a walk\n→ 散歩に行く\n\nも非常によく使います。\n\nLet’s go for a walk after dinner.\n→ 夕食のあと散歩に行こう。\n\nwalk と go on foot は意味が近いですが、日常会話では普通 walk を使うことが多いです。\n\nI walked to the museum.\n→ 博物館まで歩いて行きました。\n\nwalk の中心にあるのは、\n\n「自分の足で一歩ずつ移動する」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "drink",
+        "meanings": [
+          {
+            "meaning": "飲む",
+            "en": "A: Why does Ella carry that enormous water bottle everywhere?\nB: She says she forgets to drink unless it’s sitting right in front of her.",
+            "ja": "A：エラ、なんであのでっかい水筒いつも持ち歩いてるの？\nB：目の前に置いとかないと、水分取るの忘れるんだって。"
+          }
+        ],
+        "wordNote": "drink は、「飲む」という意味の動詞です。\n\ndrink something\n→ 何かを飲む\n\nが基本です。\n\nLucy drinks a lot of water during the day.\n→ ルーシーは日中たくさん水を飲みます。\n\ndrink water\n→ 水を飲む\n\ndrink coffee\n→ コーヒーを飲む\n\ndrink tea\n→ お茶を飲む\n\nのように使います。\n\nまた、\n\nhave a drink\n→ 飲み物を飲む\n\nという表現もよく使います。\n\nLet’s have a drink before we leave.\n→ 出る前に何か飲もう。\n\ndrink は、目的語なしで使うと「お酒を飲む」という意味になることがあります。\n\nDo you drink?\n→ お酒は飲みますか。\n\nI don’t drink.\n→ お酒は飲みません。\n\nこの場合は、水やお茶ではなく飲酒について話しています。\n\n一方、\n\ndrink something\n\nと目的語がある場合は、その飲み物を文字どおり飲む意味です。\n\nI don’t drink coffee.\n→ コーヒーは飲みません。\n\nまた、\n\ndrink up\n→ 飲み切る\n\nという表現もあります。\n\nDrink up. We have to leave soon.\n→ 飲み切って。もうすぐ出ないと。\n\ndrink の中心にあるのは、\n\n「液体を口から体の中へ取り込む」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "rest",
+        "meanings": [
+          {
+            "meaning": "休む",
+            "en": "A: Are we moving the bookcase next?\nB: In ten minutes. Let’s rest for a bit before we attempt the largest one.",
+            "ja": "A：次、本棚動かす？\nB：10分後にしよう。一番大きいのに挑む前にちょっと休もう。"
+          }
+        ],
+        "wordNote": "rest は、「体や頭を使うのをやめて休む」という意味の動詞です。\n\nLet’s rest for a bit.\n→ ちょっと休もう。\n\n仕事や運動などで疲れたあとに、体力や集中力を回復させるために休む場面でよく使います。\n\nYou should rest after the long walk.\n→ 長く歩いたあとは休んだほうがいいよ。\n\nrest for ten minutes\n→ 10分休む\n\nrest your eyes\n→ 目を休ませる\n\nrest your legs\n→ 足を休ませる\n\nのように、体の一部を休ませる意味でも使います。\n\nI need to rest my eyes for a few minutes.\n→ 数分、目を休ませたいです。\n\nrest と relax は似ていますが、中心が少し違います。\n\nrest\n→ 疲れた体や頭を休ませる\n\nrelax\n→ 緊張をゆるめてくつろぐ\n\nという違いがあります。\n\nAfter carrying those boxes, I need to rest.\n→ あの箱を運んだあとだから、休まないと。\n\nAfter the meeting, I just want to relax.\n→ 会議のあとだから、ただゆっくりしたい。\n\nもちろん同じ場面で両方できることもありますが、\n\nrest は「疲労から回復する」\n\nrelax は「力を抜いて緊張をほどく」\n\nという感覚が中心です。\n\nまた、\n\nget some rest\n→ 少し休む／しっかり休む\n\nもよく使います。\n\nYou look exhausted. Get some rest.\n→ かなり疲れてるね。少し休んで。\n\nrest の中心にあるのは、\n\n「使っていた体や頭をいったん止めて回復させる」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "smile",
+        "meanings": [
+          {
+            "meaning": "ほほえむ",
+            "en": "A: I think Hannah liked the little ceramic fox.\nB: Definitely. She smiled as soon as she opened the box.",
+            "ja": "A：ハンナ、あの小さい陶器のキツネ気に入ったみたいだね。\nB：間違いないよ。箱開けた瞬間にほほえんでたもん。"
+          }
+        ],
+        "wordNote": "smile は、「ほほえむ／にっこりする」という意味の動詞です。\n\nHannah smiled when she opened the box.\n→ ハンナは箱を開けたとき、にっこりしました。\n\nsmile は、声を出さずに表情で笑うことを表します。\n\n人に向かってほほえむときは、\n\nsmile at someone\n→ 人にほほえみかける\n\nという形を使います。\n\nShe smiled at me across the table.\n→ 彼女はテーブルの向こうから私にほほえみかけました。\n\nsmile と laugh の違いも大切です。\n\nsmile\n→ 表情で笑う／ほほえむ\n\nlaugh\n→ 声を出して笑う\n\nという違いがあります。\n\nHe smiled when he saw the photo.\n→ 彼はその写真を見てほほえみました。\n\nHe laughed when he saw the photo.\n→ 彼はその写真を見て笑いました。\n\nまた、\n\nsmile back\n→ ほほえみ返す\n\nという表現もあります。\n\nShe smiled at me, so I smiled back.\n→ 彼女が私にほほえんだので、私もほほえみ返しました。\n\nsmile for the camera\n→ カメラに向かって笑顔を作る\n\nもよく使います。\n\nSmile for the camera.\n→ カメラに向かって笑って。\n\nsmile の中心にあるのは、\n\n「口元や表情に、静かな笑いを見せる」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "sing",
+        "meanings": [
+          {
+            "meaning": "歌う",
+            "en": "A: Ella’s been singing the same line for ten minutes.\nB: She only remembers that part of the song.",
+            "ja": "A：エラ、もう10分くらい同じところ歌ってない？\nB：あの曲、そこしか覚えてないんだって。"
+          }
+        ],
+        "wordNote": "sing は、「歌う」という意味の動詞です。\n\nsing a song\n→ 歌を歌う\n\nが基本です。\n\nElla has been singing the same line for ten minutes.\n→ エラはもう10分くらい同じところを歌っています。\n\n歌の一部分だけを歌うときも sing を使えます。\n\nShe sang the chorus twice.\n→ 彼女はサビを2回歌いました。\n\n人に向けて歌うときは、\n\nsing to someone\n→ 人に歌ってあげる／人に向かって歌う\n\nという形を使います。\n\nShe sang to the baby until he fell asleep.\n→ 赤ちゃんが眠るまで、彼女は歌ってあげました。\n\nまた、\n\nsing along\n→ 一緒に歌う\n\nという表現もよく使います。\n\nEveryone started singing along.\n→ みんな一緒に歌い始めました。\n\nsing along with the radio\n→ ラジオに合わせて歌う\n\nのようにも使えます。\n\nsing は、声を使って旋律をつけて歌う動作そのものを表します。\n\nsay\n→ 言葉を言う\n\nspeak\n→ 言葉を話す\n\nsing\n→ 言葉や音を旋律に乗せて歌う\n\nという違いがあります。\n\nsing の中心にあるのは、\n\n「声を旋律に乗せて表す」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "swim",
+        "meanings": [
+          {
+            "meaning": "泳ぐ",
+            "en": "A: Owen said he’d swim out to that little platform.\nB: He changed his mind the moment his feet stopped touching the bottom.",
+            "ja": "A：オーウェン、あの小さい浮き台まで泳ぐって言ってたよね。\nB：足が底につかなくなった瞬間、気が変わったらしいよ。"
+          }
+        ],
+        "wordNote": "swim は、「泳ぐ」という意味の動詞です。\n\nswim\n→ 泳ぐ\n\nが基本です。\n\nOwen was going to swim to the little platform.\n→ オーウェンは小さい浮き台まで泳ぐつもりでした。\n\n場所や方向を加えて、\n\nswim in the pool\n→ プールで泳ぐ\n\nswim across the river\n→ 川を泳いで渡る\n\nswim to the shore\n→ 岸まで泳ぐ\n\nのように使います。\n\nまた、\n\ngo swimming\n→ 泳ぎに行く\n\nという表現も非常によく使います。\n\nWe went swimming after lunch.\n→ 昼食のあと泳ぎに行きました。\n\nswim と go swimming は似ていますが、\n\nswim\n→ 実際に泳ぐ動作に注目する\n\ngo swimming\n→ 「泳ぎに行く」という活動全体を表す\n\nという違いがあります。\n\nI swam for thirty minutes.\n→ 30分泳ぎました。\n\nWe went swimming at the lake.\n→ 湖へ泳ぎに行きました。\n\nswim の中心にあるのは、\n\n「水の中で体を動かして進む」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "dance",
+        "meanings": [
+          {
+            "meaning": "踊る",
+            "en": "A: Why is Lily dancing in the kitchen?\nB: Her cake finally came out of the pan in one piece.",
+            "ja": "A：リリー、なんで台所で踊ってるの？\nB：ケーキがやっと崩れずに型から外れたんだよ。"
+          }
+        ],
+        "wordNote": "dance は、「踊る」という意味の動詞です。\n\ndance\n→ 踊る\n\nが基本です。\n\nLily was dancing in the kitchen.\n→ リリーは台所で踊っていました。\n\n音楽に合わせて踊るときは、\n\ndance to music\n→ 音楽に合わせて踊る\n\nという形を使います。\n\nThey were dancing to an old song.\n→ 彼らは古い曲に合わせて踊っていました。\n\n人と一緒に踊るときは、\n\ndance with someone\n→ 人と踊る\n\nという形です。\n\nShe danced with her father.\n→ 彼女は父親と踊りました。\n\nまた、\n\ngo dancing\n→ 踊りに行く\n\nという表現もあります。\n\nWe went dancing after dinner.\n→ 夕食のあと踊りに行きました。\n\ndance は、必ずしも本格的なダンスだけを表すわけではありません。\n\nうれしくてその場で少し踊るような動きにも使えます。\n\nShe danced around the kitchen when the cake came out perfectly.\n→ ケーキがきれいに焼き上がって、彼女は台所で踊って喜びました。\n\ndance の中心にあるのは、\n\n「リズムや気分に合わせて体を動かす」\n\nという感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "snow",
+        "meanings": [
+          {
+            "meaning": "雪が降る",
+            "en": "A: It started snowing while we were inside the bookstore.\nB: Great. I left my umbrella at home because the sky looked completely clear.",
+            "ja": "A：本屋にいる間に雪降り始めたね。\nB：うわ、最高。空が完全に晴れてたから家に傘置いてきちゃったよ。"
+          }
+        ],
+        "wordNote": "snow は、「雪が降る」という意味の動詞です。\n\n天候を表すときは、\n\nIt snows.\n→ 雪が降ります。\n\nIt’s snowing.\n→ 雪が降っています。\n\nのように、主語に it を使います。\n\nこの it は、特定の「それ」を指しているわけではありません。\n\n英語では天候を表すとき、\n\nIt rains.\n→ 雨が降ります。\n\nIt’s snowing.\n→ 雪が降っています。\n\nIt’s getting cold.\n→ 寒くなってきています。\n\nのように it を主語にするのが基本です。\n\n雪が降り始めるときは、\n\nstart snowing\n→ 雪が降り始める\n\nと言えます。\n\nIt started snowing while we were inside the bookstore.\n→ 本屋にいる間に雪が降り始めました。\n\n雪が激しく降ることは、\n\nsnow heavily\n→ 激しく雪が降る\n\nのように表せます。\n\nIt snowed heavily overnight.\n→ 夜の間に雪が激しく降りました。\n\nまた、\n\nsnow は名詞として、\n\nsnow\n→ 雪\n\nという意味でも使います。\n\nThere’s snow on the roof.\n→ 屋根に雪があります。\n\n例文の、\n\nGreat. I left my umbrella at home because the sky looked completely clear.\n\nの Great. は、本当に「最高だ」と喜んでいるわけではありません。\n\nここでは、\n\n「うわ、最高だよもう」\n「よりによって」\n「げ、最悪」\n\nのように、困った状況に対して反対の言葉を使う皮肉です。\n\n日本語でも、\n\n「最高。こんな日に限って傘忘れたよ。」\n\nのように、わざと良い言葉を使って困った気持ちを表すことがあります。\n\nそのため、\n\nGreat. I left my umbrella at home because the sky looked completely clear.\n→ うわ、最高。空が完全に晴れてたから傘置いてきちゃったよ。\n\nという訳になります。\n\nGreat. は普通なら、\n\nGreat!\n→ 最高！／いいね！\n\nという肯定的な表現ですが、声の調子や前後の状況によっては、逆の意味を込めた皮肉にもなります。\n\nsnow の中心にあるのは、\n\n「空から雪が降る」\n\nという意味です。"
+      },
+      {
+        "pos": "verb",
+        "word": "underline",
+        "meanings": [
+          {
+            "meaning": "下線を引く",
+            "en": "A: Which parts do we need to remember for the test?\nB: Underline the dates in the second paragraph. Those are the ones the teacher mentioned twice.",
+            "ja": "A：テストで覚えないといけないの、どの部分？\nB：2段落目の日付に下線引いといて。先生が2回言ってたのはそこだから。"
+          },
+          {
+            "meaning": "強調する",
+            "en": "A: Why did the report mention the same problem three times?\nB: I think the writer wanted to underline how serious it had become.",
+            "ja": "A：なんでその報告書、同じ問題を3回も書いてるんだろう？\nB：どれだけ深刻になってるか強調したかったんだと思う。"
+          }
+        ],
+        "wordNote": "underline は、「文字や語句の下に線を引く」という意味の動詞です。\n\nunderline something\n→ 何かに下線を引く\n\nが基本です。\n\nUnderline the dates in the second paragraph.\n→ 2段落目の日付に下線を引いてください。\n\n教科書やノートで重要な部分を目立たせるときによく使います。\n\nUnderline the key words.\n→ 重要語に下線を引いてください。\n\nUnderline the sentence you think is most important.\n→ 一番重要だと思う文に下線を引いてください。\n\nunderline には、\n\n「強調する」\n\nという意味もあります。\n\nこれは、\n\n下線を引いて目立たせる\n↓\n重要なこととして目立たせる\n\nという意味の広がりです。\n\nThe report underlined the seriousness of the problem.\n→ その報告書は、問題の深刻さを強調しました。\n\nThe writer wanted to underline how serious it had become.\n→ 書き手は、それがどれほど深刻になっていたかを強調したかったのです。\n\nこの意味では、実際に文字の下に線を引いているわけではありません。\n\n重要性をはっきり示すという意味です。\n\n似た表現に emphasize があります。\n\nunderline\n→ 重要な点をはっきり目立たせる\n\nemphasize\n→ 重要性を強く示す／強調する\n\nという意味で、多くの場面で近い使い方ができます。\n\nThe results underline the need for further research.\n→ その結果は、さらなる研究の必要性を強く示しています。\n\nunderline の中心にあるのは、\n\n「下線を引くように、あるものを目立たせる」\n\nという感覚です。"
+      },
+      
+      
     ]
 
 

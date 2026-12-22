@@ -1289,6 +1289,24 @@ final class HomeworkStore: ObservableObject {
             renamedCount += 1
         }
         
+        if migrateBundledMeaningRename(
+            word: "relax",
+            pos: .verb,
+            from: "動詞 力を抜く／緊張をほぐす",
+            to: "力を抜く／緊張をほぐす"
+        ) {
+            renamedCount += 1
+        }
+        
+        if migrateBundledMeaningRename(
+            word: "warm",
+            pos: .verb,
+            from: "暖める",
+            to: "暖める／温める"
+        ) {
+            renamedCount += 1
+        }
+        
         
         
         // ---------------------------------------------------------

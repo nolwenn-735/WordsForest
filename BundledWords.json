@@ -1883,11 +1883,7 @@
     "meaning": "眠る",
     "pos": "verb"
   },
-  {
-    "word": "sing",
-    "meaning": "歌う",
-    "pos": "verb"
-  },
+
   {
     "word": "listen",
     "meaning": "聞く",
@@ -2641,6 +2637,16 @@
     "pos": "verb"
   },
   {
+    "word": "return",
+    "meaning": "戻る／帰る",
+    "pos": "verb"
+  },
+  {
+    "word": "return",
+    "meaning": "返す／返品する",
+    "pos": "verb"
+  },
+  {
     "word": "share",
     "meaning": "分け合う",
     "pos": "verb"
@@ -2756,6 +2762,11 @@
     "pos": "verb"
   },
   {
+    "word": "start",
+    "meaning": "始まる",
+    "pos": "verb"
+  },
+  {
     "word": "compare",
     "meaning": "比べる",
     "pos": "verb"
@@ -2844,6 +2855,11 @@
   {
     "word": "underline",
     "meaning": "下線を引く",
+    "pos": "verb"
+  },
+  {
+    "word": "underline",
+    "meaning": "強調する",
     "pos": "verb"
   },
   {
@@ -2969,6 +2985,11 @@
   {
     "word": "wake",
     "meaning": "目を覚ます",
+    "pos": "verb"
+  },
+  {
+    "word": "wake",
+    "meaning": "起こす",
     "pos": "verb"
   },
   {
@@ -3168,6 +3189,11 @@
     "pos": "verb"
   },
   {
+    "word": "cheer",
+    "meaning": "応援する／声援を送る",
+    "pos": "verb"
+  },
+  {
     "word": "notice",
     "meaning": "気づく",
     "pos": "verb"
@@ -3228,6 +3254,16 @@
     "pos": "verb"
   },
   {
+    "word": "try",
+    "meaning": "〜しようとする",
+    "pos": "verb"
+  },
+  {
+    "word": "try",
+    "meaning": "試しに〜してみる",
+    "pos": "verb"
+  },
+  {
     "word": "freeze",
     "meaning": "凍る",
     "pos": "verb"
@@ -3269,7 +3305,7 @@
   },
   {
     "word": "warm",
-    "meaning": "暖める",
+    "meaning": "暖める／温める",
     "pos": "verb"
   },
   {
@@ -3750,16 +3786,7 @@
     "meaning": "～することを求める／当然とする",
     "pos": "verb"
   },
-  {
-    "word": "return",
-    "meaning": "戻る／帰る",
-    "pos": "verb"
-  },
-  {
-    "word": "return",
-    "meaning": "返す／返品する",
-    "pos": "verb"
-  },
+
 
   {
     "word": "spend",
@@ -6029,6 +6056,13 @@
     "meaning": "動詞 非難する／〜したと責める",
     "pos": "verb"
   },
+
+
+  
+  
+  
+  
+  
  
  
  
