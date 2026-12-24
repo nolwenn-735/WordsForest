@@ -6056,8 +6056,201 @@
     "meaning": "動詞 非難する／〜したと責める",
     "pos": "verb"
   },
-
-
+  {
+    "word": "sew",
+    "meaning": "縫う／縫い付ける",
+    "pos": "verb"
+  },
+  {
+    "word": "deprive",
+    "meaning": "奪う／失わせる",
+    "pos": "verb"
+  },
+  {
+    "word": "astonish",
+    "meaning": "仰天させる／ひどく驚かせる",
+    "pos": "verb"
+  },
+  {
+    "word": "register",
+    "meaning": "登録する／申し込む",
+    "pos": "verb"
+  },
+  {
+    "word": "register",
+    "meaning": "記録する／数値・反応を示す",
+    "pos": "verb"
+  },
+  {
+    "word": "register",
+    "meaning": "認識する／頭に入る",
+    "pos": "verb"
+  },
+  {
+    "word": "correspond",
+    "meaning": "一致する／対応する",
+    "pos": "verb"
+  },
+  {
+    "word": "correspond",
+    "meaning": "文通する／手紙やメールでやり取りする",
+    "pos": "verb"
+  },
+  {
+    "word": "starve",
+    "meaning": "飢える／餓死する",
+    "pos": "verb"
+  },
+  {
+    "word": "starve",
+    "meaning": "お腹がぺこぺこである",
+    "pos": "verb"
+  },
+  {
+    "word": "imply",
+    "meaning": "ほのめかす／暗に示す",
+    "pos": "verb"
+  },
+  {
+    "word": "imply",
+    "meaning": "意味する／示唆する",
+    "pos": "verb"
+  },
+  {
+    "word": "assign",
+    "meaning": "割り当てる／任せる",
+    "pos": "verb"
+  },
+  {
+    "word": "capture",
+    "meaning": "捕らえる／捕獲する",
+    "pos": "verb"
+  },
+  {
+    "word": "capture",
+    "meaning": "捉える／記録する",
+    "pos": "verb"
+  },
+  {
+    "word": "capture",
+    "meaning": "心・関心をつかむ",
+    "pos": "verb"
+  },
+  {
+    "word": "irritate",
+    "meaning": "いら立たせる／イライラさせる",
+    "pos": "verb"
+  },
+  {
+    "word": "irritate",
+    "meaning": "刺激する／ヒリヒリさせる",
+    "pos": "verb"
+  },
+  {
+    "word": "infer",
+    "meaning": "推論する／読み取る",
+    "pos": "verb"
+  },
+  {
+    "word": "cheat",
+    "meaning": "不正をする／カンニングする",
+    "pos": "verb"
+  },
+  {
+    "word": "cheat",
+    "meaning": "だます／だまし取る",
+    "pos": "verb"
+  },
+  {
+    "word": "cheat",
+    "meaning": "浮気する",
+    "pos": "verb"
+  },
+  {
+    "word": "devote",
+    "meaning": "捧げる／充てる",
+    "pos": "verb"
+  },
+  {
+    "word": "heal",
+    "meaning": "治る／癒える",
+    "pos": "verb"
+  },
+  {
+    "word": "heal",
+    "meaning": "治す／癒やす",
+    "pos": "verb"
+  },
+  {
+    "word": "urge",
+    "meaning": "強く促す／強く勧める",
+    "pos": "verb"
+  },
+  {
+    "word": "yield",
+    "meaning": "産出する／もたらす",
+    "pos": "verb"
+  },
+  {
+    "word": "yield",
+    "meaning": "譲る／道を譲る",
+    "pos": "verb"
+  },
+  {
+    "word": "yield",
+    "meaning": "屈する／折れる",
+    "pos": "verb"
+  },
+  {
+    "word": "withdraw",
+    "meaning": "引き出す",
+    "pos": "verb"
+  },
+  {
+    "word": "withdraw",
+    "meaning": "撤回する／取り下げる",
+    "pos": "verb"
+  },
+  {
+    "word": "withdraw",
+    "meaning": "退く／撤退する",
+    "pos": "verb"
+  },
+  {
+    "word": "detect",
+    "meaning": "検知する／発見する",
+    "pos": "verb"
+  },
+  {
+    "word": "launch",
+    "meaning": "打ち上げる／発射する",
+    "pos": "verb"
+  },
+  {
+    "word": "launch",
+    "meaning": "立ち上げる／開始する",
+    "pos": "verb"
+  },
+  {
+    "word": "launch",
+    "meaning": "発売する／公開する",
+    "pos": "verb"
+  },
+  {
+    "word": "spill",
+    "meaning": "こぼす",
+    "pos": "verb"
+  },
+  {
+    "word": "spill",
+    "meaning": "こぼれる／あふれ出る",
+    "pos": "verb"
+  },
+  {
+    "word": "infect",
+    "meaning": "感染させる／感染する",
+    "pos": "verb"
+  },
   
   
   
