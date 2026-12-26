@@ -6251,10 +6251,191 @@
     "meaning": "感染させる／感染する",
     "pos": "verb"
   },
-  
-  
-  
-  
+  {
+    "word": "embrace",
+    "meaning": "抱きしめる／抱き合う",
+    "pos": "verb"
+  },
+  {
+    "word": "embrace",
+    "meaning": "受け入れる／積極的に取り入れる",
+    "pos": "verb"
+  },
+  {
+    "word": "cope",
+    "meaning": "対処する／何とか乗り切る",
+    "pos": "verb"
+  },
+  {
+    "word": "hesitate",
+    "meaning": "ためらう／躊躇する",
+    "pos": "verb"
+  },
+  {
+    "word": "endure",
+    "meaning": "耐える／辛抱する",
+    "pos": "verb"
+  },
+  {
+    "word": "endure",
+    "meaning": "長く続く／存続する",
+    "pos": "verb"
+  },
+  {
+    "word": "conclude",
+    "meaning": "結論を出す／判断する",
+    "pos": "verb"
+  },
+  {
+    "word": "conclude",
+    "meaning": "終える／締めくくる",
+    "pos": "verb"
+  },
+  {
+    "word": "conclude",
+    "meaning": "締結する",
+    "pos": "verb"
+  },
+  {
+    "word": "calculate",
+    "meaning": "計算する／算出する",
+    "pos": "verb"
+  },
+  {
+    "word": "define",
+    "meaning": "定義する／明確にする",
+    "pos": "verb"
+  },
+  {
+    "word": "define",
+    "meaning": "特徴づける／決定づける",
+    "pos": "verb"
+  },
+  {
+    "word": "sustain",
+    "meaning": "支える／維持する",
+    "pos": "verb"
+  },
+  {
+    "word": "sustain",
+    "meaning": "被る／負う",
+    "pos": "verb"
+  },
+  {
+    "word": "distribute",
+    "meaning": "配る／配布する",
+    "pos": "verb"
+  },
+  {
+    "word": "distribute",
+    "meaning": "分配する／分散させる",
+    "pos": "verb"
+  },
+  {
+    "word": "chat",
+    "meaning": "おしゃべりする／気軽に話す",
+    "pos": "verb"
+  },
+  {
+    "word": "chat",
+    "meaning": "チャットする／メッセージでやり取りする",
+    "pos": "verb"
+  },
+  {
+    "word": "enhance",
+    "meaning": "高める／向上させる",
+    "pos": "verb"
+  },
+  {
+    "word": "enhance",
+    "meaning": "引き立てる",
+    "pos": "verb"
+  },
+  {
+    "word": "inherit",
+    "meaning": "相続する／受け継ぐ",
+    "pos": "verb"
+  },
+  {
+    "word": "inherit",
+    "meaning": "遺伝で受け継ぐ",
+    "pos": "verb"
+  },
+  {
+    "word": "inherit",
+    "meaning": "引き継ぐ",
+    "pos": "verb"
+  },
+  {
+    "word": "modify",
+    "meaning": "変更する／修正する／改造する",
+    "pos": "verb"
+  },
+  {
+    "word": "scatter",
+    "meaning": "まき散らす／散らばらせる",
+    "pos": "verb"
+  },
+  {
+    "word": "scatter",
+    "meaning": "散る／散らばる",
+    "pos": "verb"
+  },
+  {
+    "word": "gaze",
+    "meaning": "じっと見つめる／見入る",
+    "pos": "verb"
+  },
+  {
+    "word": "whisper",
+    "meaning": "ささやく／小声で話す",
+    "pos": "verb"
+  },
+  {
+    "word": "emphasize",
+    "meaning": "強調する／重要性を強く示す",
+    "pos": "verb"
+  },
+  {
+    "word": "stare",
+    "meaning": "じっと見つめる／凝視する",
+    "pos": "verb"
+  },
+  {
+    "word": "thrive",
+    "meaning": "元気に育つ／生き生きと成長する",
+    "pos": "verb"
+  },
+  {
+    "word": "thrive",
+    "meaning": "繁栄する／栄える",
+    "pos": "verb"
+  },
+  {
+    "word": "resist",
+    "meaning": "抵抗する／反発する",
+    "pos": "verb"
+  },
+  {
+    "word": "resist",
+    "meaning": "我慢する／誘惑に負けない",
+    "pos": "verb"
+  },
+  {
+    "word": "resist",
+    "meaning": "耐える／～に強い",
+    "pos": "verb"
+  },
+  {
+    "word": "sow",
+    "meaning": "種をまく",
+    "pos": "verb"
+  },
+  {
+    "word": "sow",
+    "meaning": "生じさせる／不和や疑念の種をまく",
+    "pos": "verb"
+  },
   
  
  
