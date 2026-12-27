@@ -6436,8 +6436,221 @@
     "meaning": "生じさせる／不和や疑念の種をまく",
     "pos": "verb"
   },
-  
- 
+  {
+    "word": "cooperate",
+    "meaning": "協力する",
+    "pos": "verb"
+  },
+  {
+    "word": "enjoy",
+    "meaning": "楽しむ",
+    "pos": "verb"
+  },
+  {
+    "word": "thank",
+    "meaning": "感謝する／お礼を言う",
+    "pos": "verb"
+  },
+  {
+    "word": "live",
+    "meaning": "住む／暮らす",
+    "pos": "verb"
+  },
+  {
+    "word": "live",
+    "meaning": "生きる",
+    "pos": "verb"
+  },
+  {
+    "word": "restore",
+    "meaning": "修復する／復元する",
+    "pos": "verb"
+  },
+  {
+    "word": "restore",
+    "meaning": "元に戻す／回復させる",
+    "pos": "verb"
+  },
+  {
+    "word": "practice",
+    "meaning": "練習する",
+    "pos": "verb"
+  },
+  {
+    "word": "practice",
+    "meaning": "実践する",
+    "pos": "verb"
+  },
+  {
+    "word": "decide",
+    "meaning": "決める／決断する",
+    "pos": "verb"
+  },
+  {
+    "word": "begin",
+    "meaning": "始める",
+    "pos": "verb"
+  },
+  {
+    "word": "begin",
+    "meaning": "始まる",
+    "pos": "verb"
+  },
+  {
+    "word": "experience",
+    "meaning": "経験する／体験する",
+    "pos": "verb"
+  },
+  {
+    "word": "train",
+    "meaning": "訓練する／鍛える",
+    "pos": "verb"
+  },
+  {
+    "word": "train",
+    "meaning": "訓練を受ける／トレーニングする",
+    "pos": "verb"
+  },
+  {
+    "word": "surprise",
+    "meaning": "驚かせる",
+    "pos": "verb"
+  },
+  {
+    "word": "cry",
+    "meaning": "泣く",
+    "pos": "verb"
+  },
+  {
+    "word": "cry",
+    "meaning": "叫ぶ／叫び声を上げる",
+    "pos": "verb"
+  },
+  {
+    "word": "cause",
+    "meaning": "引き起こす／原因となる",
+    "pos": "verb"
+  },
+  {
+    "word": "hit",
+    "meaning": "打つ／叩く",
+    "pos": "verb"
+  },
+  {
+    "word": "hit",
+    "meaning": "ぶつかる／当たる",
+    "pos": "verb"
+  },
+  {
+    "word": "hit",
+    "meaning": "（数値・水準などに）達する",
+    "pos": "verb"
+  },
+  {
+    "word": "kill",
+    "meaning": "殺す／死なせる",
+    "pos": "verb"
+  },
+  {
+    "word": "kill",
+    "meaning": "（時間を）つぶす",
+    "pos": "verb"
+  },
+  {
+    "word": "ring",
+    "meaning": "鳴る／鳴り響く",
+    "pos": "verb"
+  },
+  {
+    "word": "ring",
+    "meaning": "鳴らす",
+    "pos": "verb"
+  },
+  {
+    "word": "ring",
+    "meaning": "電話をかける",
+    "pos": "verb"
+  },
+  {
+    "word": "print",
+    "meaning": "印刷する",
+    "pos": "verb"
+  },
+  {
+    "word": "print",
+    "meaning": "楷書で書く／ブロック体で書く",
+    "pos": "verb"
+  },
+  {
+    "word": "promise",
+    "meaning": "約束する",
+    "pos": "verb"
+  },
+  {
+    "word": "promise",
+    "meaning": "～になりそうである／～を予感させる",
+    "pos": "verb"
+  },
+  {
+    "word": "express",
+    "meaning": "表す／伝える",
+    "pos": "verb"
+  },
+  {
+    "word": "impress",
+    "meaning": "感心させる／好印象を与える",
+    "pos": "verb"
+  },
+  {
+    "word": "roll",
+    "meaning": "転がる",
+    "pos": "verb"
+  },
+  {
+    "word": "roll",
+    "meaning": "転がす",
+    "pos": "verb"
+  },
+  {
+    "word": "roll",
+    "meaning": "巻く／丸める",
+    "pos": "verb"
+  },
+  {
+    "word": "act",
+    "meaning": "行動する",
+    "pos": "verb"
+  },
+  {
+    "word": "act",
+    "meaning": "振る舞う",
+    "pos": "verb"
+  },
+  {
+    "word": "act",
+    "meaning": "演じる",
+    "pos": "verb"
+  },
+  {
+    "word": "act",
+    "meaning": "～として機能する／役割を果たす",
+    "pos": "verb"
+  },
+  {
+    "word": "appreciate",
+    "meaning": "感謝する／ありがたく思う",
+    "pos": "verb"
+  },
+  {
+    "word": "appreciate",
+    "meaning": "価値を理解する／よさを認める",
+    "pos": "verb"
+  },
+  {
+    "word": "appreciate",
+    "meaning": "理解する／認識する",
+    "pos": "verb"
+  },
  
  
   
