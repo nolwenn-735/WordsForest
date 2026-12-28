@@ -6651,8 +6651,301 @@
     "meaning": "理解する／認識する",
     "pos": "verb"
   },
- 
- 
+  {
+    "word": "gather",
+    "meaning": "集める／収集する",
+    "pos": "verb"
+  },
+  {
+    "word": "gather",
+    "meaning": "集まる",
+    "pos": "verb"
+  },
+  {
+    "word": "gather",
+    "meaning": "察する／推察する",
+    "pos": "verb"
+  },
+  {
+    "word": "shoot",
+    "meaning": "撃つ／発射する",
+    "pos": "verb"
+  },
+  {
+    "word": "shoot",
+    "meaning": "撮影する",
+    "pos": "verb"
+  },
+  {
+    "word": "shoot",
+    "meaning": "シュートする",
+    "pos": "verb"
+  },
+  {
+    "word": "shake",
+    "meaning": "振る／揺らす",
+    "pos": "verb"
+  },
+  {
+    "word": "shake",
+    "meaning": "揺れる／震える",
+    "pos": "verb"
+  },
+  {
+    "word": "focus",
+    "meaning": "集中する／重点を置く",
+    "pos": "verb"
+  },
+  {
+    "word": "focus",
+    "meaning": "焦点を合わせる／ピントを合わせる",
+    "pos": "verb"
+  },
+  {
+    "word": "injure",
+    "meaning": "けがをさせる／体を痛める",
+    "pos": "verb"
+  },
+  {
+    "word": "mix",
+    "meaning": "混ぜる／混ぜ合わせる",
+    "pos": "verb"
+  },
+  {
+    "word": "mix",
+    "meaning": "混ざる／交わる",
+    "pos": "verb"
+  },
+  {
+    "word": "bite",
+    "meaning": "かむ／かみつく",
+    "pos": "verb"
+  },
+  {
+    "word": "bite",
+    "meaning": "かじる／かじりつく",
+    "pos": "verb"
+  },
+  {
+    "word": "kick",
+    "meaning": "蹴る",
+    "pos": "verb"
+  },
+  {
+    "word": "kick",
+    "meaning": "やめる／断つ（習慣など）",
+    "pos": "verb"
+  },
+  {
+    "word": "blow",
+    "meaning": "吹く（風などが）",
+    "pos": "verb"
+  },
+  {
+    "word": "blow",
+    "meaning": "息を吹く／吹きかける",
+    "pos": "verb"
+  },
+  {
+    "word": "blow",
+    "meaning": "鼻をかむ",
+    "pos": "verb"
+  },
+  {
+    "word": "blow",
+    "meaning": "台無しにする／しくじる",
+    "pos": "verb"
+  },
+  {
+    "word": "reuse",
+    "meaning": "再利用する／繰り返し使う",
+    "pos": "verb"
+  },
+  {
+    "word": "tempt",
+    "meaning": "誘惑する／～したい気にさせる",
+    "pos": "verb"
+  },
+  {
+    "word": "resign",
+    "meaning": "辞職する／辞任する",
+    "pos": "verb"
+  },
+  {
+    "word": "resign",
+    "meaning": "諦めて受け入れる",
+    "pos": "verb"
+  },
+  {
+    "word": "assemble",
+    "meaning": "組み立てる",
+    "pos": "verb"
+  },
+  {
+    "word": "assemble",
+    "meaning": "集める／集合させる",
+    "pos": "verb"
+  },
+  {
+    "word": "assemble",
+    "meaning": "集まる／集合する",
+    "pos": "verb"
+  },
+  {
+    "word": "dictate",
+    "meaning": "口述する／書き取らせる",
+    "pos": "verb"
+  },
+  {
+    "word": "dictate",
+    "meaning": "命令する／指図する",
+    "pos": "verb"
+  },
+  {
+    "word": "dictate",
+    "meaning": "決定づける／左右する",
+    "pos": "verb"
+  },
+  {
+    "word": "tempt",
+    "meaning": "誘惑する／～したい気にさせる",
+    "pos": "verb"
+  },
+  {
+    "word": "resign",
+    "meaning": "辞職する／辞任する",
+    "pos": "verb"
+  },
+  {
+    "word": "resign",
+    "meaning": "諦めて受け入れる",
+    "pos": "verb"
+  },
+  {
+    "word": "assemble",
+    "meaning": "組み立てる",
+    "pos": "verb"
+  },
+  {
+    "word": "assemble",
+    "meaning": "集める／集合させる",
+    "pos": "verb"
+  },
+  {
+    "word": "assemble",
+    "meaning": "集まる／集合する",
+    "pos": "verb"
+  },
+  {
+    "word": "dictate",
+    "meaning": "口述する／書き取らせる",
+    "pos": "verb"
+  },
+  {
+    "word": "dictate",
+    "meaning": "命令する／指図する",
+    "pos": "verb"
+  },
+  {
+    "word": "dictate",
+    "meaning": "決定づける／左右する",
+    "pos": "verb"
+  },
+  {
+    "word": "exploit",
+    "meaning": "活用する／有効に利用する",
+    "pos": "verb"
+  },
+  {
+    "word": "exploit",
+    "meaning": "搾取する／つけ込む",
+    "pos": "verb"
+  },
+  {
+    "word": "reproduce",
+    "meaning": "複製する／複写する",
+    "pos": "verb"
+  },
+  {
+    "word": "reproduce",
+    "meaning": "再現する",
+    "pos": "verb"
+  },
+  {
+    "word": "reproduce",
+    "meaning": "繁殖する／生殖する",
+    "pos": "verb"
+  },
+  {
+    "word": "acknowledge",
+    "meaning": "認める",
+    "pos": "verb"
+  },
+  {
+    "word": "acknowledge",
+    "meaning": "気づいたことを示す／反応を示す",
+    "pos": "verb"
+  },
+  {
+    "word": "acknowledge",
+    "meaning": "受領を知らせる",
+    "pos": "verb"
+  },
+  {
+    "word": "digest",
+    "meaning": "消化する",
+    "pos": "verb"
+  },
+  {
+    "word": "digest",
+    "meaning": "理解する／消化する（情報など）",
+    "pos": "verb"
+  },
+  {
+    "word": "skip",
+    "meaning": "飛ばす／省略する",
+    "pos": "verb"
+  },
+  {
+    "word": "skip",
+    "meaning": "さぼる／欠席する",
+    "pos": "verb"
+  },
+  {
+    "word": "skip",
+    "meaning": "跳ねる／スキップする",
+    "pos": "verb"
+  },
+  {
+    "word": "implement",
+    "meaning": "実行する／実施する",
+    "pos": "verb"
+  },
+  {
+    "word": "implement",
+    "meaning": "実装する",
+    "pos": "verb"
+  },
+  {
+    "word": "violate",
+    "meaning": "違反する／破る",
+    "pos": "verb"
+  },
+  {
+    "word": "violate",
+    "meaning": "侵害する",
+    "pos": "verb"
+  },
+  {
+    "word": "recruit",
+    "meaning": "募集する／採用する",
+    "pos": "verb"
+  },
+  {
+    "word": "recruit",
+    "meaning": "協力者を募る／仲間に引き入れる",
+    "pos": "verb"
+  },
   
   
   
