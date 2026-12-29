@@ -1307,7 +1307,14 @@ final class HomeworkStore: ObservableObject {
             renamedCount += 1
         }
         
-        
+        if migrateBundledMeaningRename(
+            word: "donate",
+            pos: .verb,
+            from: "提供する（血液・臓器など）",
+            to: "提供する（臓器など）",
+        ) {
+            renamedCount += 1
+        }
         
         // ---------------------------------------------------------
         // 3. 「別meaningではなく言い換え」だった旧meaningを統合

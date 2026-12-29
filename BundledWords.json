@@ -6946,7 +6946,274 @@
     "meaning": "協力者を募る／仲間に引き入れる",
     "pos": "verb"
   },
-  
+  {
+    "word": "enforce",
+    "meaning": "執行する／規則などを守らせる",
+    "pos": "verb"
+  },
+  {
+    "word": "shrink",
+    "meaning": "縮む／縮小する",
+    "pos": "verb"
+  },
+  {
+    "word": "shrink",
+    "meaning": "縮める／縮小させる",
+    "pos": "verb"
+  },
+  {
+    "word": "betray",
+    "meaning": "裏切る",
+    "pos": "verb"
+  },
+  {
+    "word": "betray",
+    "meaning": "露呈する／隠していたことを表してしまう",
+    "pos": "verb"
+  },
+  {
+    "word": "bounce",
+    "meaning": "弾む／跳ね返る",
+    "pos": "verb"
+  },
+  {
+    "word": "bounce",
+    "meaning": "弾ませる／跳ね返らせる",
+    "pos": "verb"
+  },
+  {
+    "word": "bounce",
+    "meaning": "立ち直る／回復する",
+    "pos": "verb"
+  },
+  {
+    "word": "contradict",
+    "meaning": "反論する／否定する",
+    "pos": "verb"
+  },
+  {
+    "word": "contradict",
+    "meaning": "矛盾する／食い違う",
+    "pos": "verb"
+  },
+  {
+    "word": "sting",
+    "meaning": "刺す（ハチなどが）",
+    "pos": "verb"
+  },
+  {
+    "word": "sting",
+    "meaning": "ヒリヒリする／しみる",
+    "pos": "verb"
+  },
+  {
+    "word": "sting",
+    "meaning": "心を傷つける／心に刺さる",
+    "pos": "verb"
+  },
+  {
+    "word": "chew",
+    "meaning": "かむ／そしゃくする",
+    "pos": "verb"
+  },
+  {
+    "word": "chew",
+    "meaning": "かじる／かんで傷つける",
+    "pos": "verb"
+  },
+  {
+    "word": "sniff",
+    "meaning": "匂いを嗅ぐ／嗅ぎ回る",
+    "pos": "verb"
+  },
+  {
+    "word": "sniff",
+    "meaning": "鼻をすする",
+    "pos": "verb"
+  },
+  {
+    "word": "plunge",
+    "meaning": "飛び込む／勢いよく突っ込む",
+    "pos": "verb"
+  },
+  {
+    "word": "plunge",
+    "meaning": "急落する",
+    "pos": "verb"
+  },
+  {
+    "word": "plunge",
+    "meaning": "勢いよく取りかかる／没頭する",
+    "pos": "verb"
+  },
+  {
+    "word": "devastate",
+    "meaning": "壊滅させる／甚大な被害を与える",
+    "pos": "verb"
+  },
+  {
+    "word": "devastate",
+    "meaning": "打ちのめす／深く悲しませる",
+    "pos": "verb"
+  },
+  {
+    "word": "oppress",
+    "meaning": "抑圧する／虐げる",
+    "pos": "verb"
+  },
+  {
+    "word": "cherish",
+    "meaning": "大切にする／愛おしむ",
+    "pos": "verb"
+  },
+  {
+    "word": "trigger",
+    "meaning": "引き起こす／誘発する",
+    "pos": "verb"
+  },
+  {
+    "word": "trigger",
+    "meaning": "作動させる",
+    "pos": "verb"
+  },
+  {
+    "word": "donate",
+    "meaning": "寄付する／寄贈する",
+    "pos": "verb"
+  },
+  {
+    "word": "donate",
+    "meaning": "提供する（臓器など）",
+    "pos": "verb"
+  },
+  {
+    "word": "commute",
+    "meaning": "通勤する／通学する",
+    "pos": "verb"
+  },
+  {
+    "word": "snap",
+    "meaning": "ポキッと折れる／プツンと切れる",
+    "pos": "verb"
+  },
+  {
+    "word": "snap",
+    "meaning": "ポキッと折る／切る",
+    "pos": "verb"
+  },
+  {
+    "word": "snap",
+    "meaning": "パチンと鳴らす",
+    "pos": "verb"
+  },
+  {
+    "word": "snap",
+    "meaning": "きつく言う／ピシャリと言う",
+    "pos": "verb"
+  },
+  {
+    "word": "snap",
+    "meaning": "写真をさっと撮る",
+    "pos": "verb"
+  },
+  {
+    "word": "hatch",
+    "meaning": "孵化する",
+    "pos": "verb"
+  },
+  {
+    "word": "hatch",
+    "meaning": "孵化させる",
+    "pos": "verb"
+  },
+  {
+    "word": "hatch",
+    "meaning": "計画を練る／企てる",
+    "pos": "verb"
+  },
+  {
+    "word": "prevail",
+    "meaning": "勝つ／優勢になる",
+    "pos": "verb"
+  },
+  {
+    "word": "prevail",
+    "meaning": "広く行き渡る／支配的である",
+    "pos": "verb"
+  },
+  {
+    "word": "sigh",
+    "meaning": "ため息をつく",
+    "pos": "verb"
+  },
+  {
+    "word": "leak",
+    "meaning": "漏れる／漏らす",
+    "pos": "verb"
+  },
+  {
+    "word": "leak",
+    "meaning": "漏洩する／情報を流出させる",
+    "pos": "verb"
+  },
+  {
+    "word": "negotiate",
+    "meaning": "交渉する／話し合って取り決める",
+    "pos": "verb"
+  },
+  {
+    "word": "negotiate",
+    "meaning": "難所をうまく通る／切り抜ける",
+    "pos": "verb"
+  },
+  {
+    "word": "compensate",
+    "meaning": "補償する／償う",
+    "pos": "verb"
+  },
+  {
+    "word": "compensate",
+    "meaning": "補う／埋め合わせをする",
+    "pos": "verb"
+  },
+  {
+    "word": "stir",
+    "meaning": "かき混ぜる",
+    "pos": "verb"
+  },
+  {
+    "word": "stir",
+    "meaning": "かき立てる／呼び起こす",
+    "pos": "verb"
+  },
+  {
+    "word": "stir",
+    "meaning": "動く／身じろぎする",
+    "pos": "verb"
+  },
+  {
+    "word": "precede",
+    "meaning": "～に先行する／～の前に来る",
+    "pos": "verb"
+  },
+  {
+    "word": "suspend",
+    "meaning": "一時停止する／中断する",
+    "pos": "verb"
+  },
+  {
+    "word": "suspend",
+    "meaning": "停職・停学・出場停止にする",
+    "pos": "verb"
+  },
+  {
+    "word": "suspend",
+    "meaning": "吊るす／吊り下げる",
+    "pos": "verb"
+  },
+ 
+ 
+ 
   
   
   {
