@@ -7211,6 +7211,256 @@
     "meaning": "吊るす／吊り下げる",
     "pos": "verb"
   },
+  {
+    "word": "anticipate",
+    "meaning": "予期する／予測する",
+    "pos": "verb"
+  },
+  {
+    "word": "anticipate",
+    "meaning": "先を見越す／先回りして対処する",
+    "pos": "verb"
+  },
+  {
+    "word": "dispose",
+    "meaning": "処分する／廃棄する",
+    "pos": "verb"
+  },
+  {
+    "word": "refrain",
+    "meaning": "控える／慎む",
+    "pos": "verb"
+  },
+  {
+    "word": "accumulate",
+    "meaning": "蓄積する／ためる",
+    "pos": "verb"
+  },
+  {
+    "word": "accumulate",
+    "meaning": "たまる／積もる",
+    "pos": "verb"
+  },
+  {
+    "word": "boost",
+    "meaning": "増やす／向上させる",
+    "pos": "verb"
+  },
+  {
+    "word": "boost",
+    "meaning": "自信・士気などを高める",
+    "pos": "verb"
+  },
+  {
+    "word": "drag",
+    "meaning": "引きずる／引っ張る",
+    "pos": "verb"
+  },
+  {
+    "word": "drag",
+    "meaning": "無理に連れていく",
+    "pos": "verb"
+  },
+  {
+    "word": "drag",
+    "meaning": "ドラッグする",
+    "pos": "verb"
+  },
+  {
+    "word": "drag",
+    "meaning": "長引く／だらだら続く",
+    "pos": "verb"
+  },
+  {
+    "word": "quote",
+    "meaning": "引用する",
+    "pos": "verb"
+  },
+  {
+    "word": "quote",
+    "meaning": "見積額を提示する",
+    "pos": "verb"
+  },
+  {
+    "word": "insert",
+    "meaning": "差し込む／挿入する",
+    "pos": "verb"
+  },
+  {
+    "word": "dread",
+    "meaning": "ひどく恐れる／気が重い",
+    "pos": "verb"
+  },
+  {
+    "word": "conceal",
+    "meaning": "隠す／覆い隠す",
+    "pos": "verb"
+  },
+  {
+    "word": "conceal",
+    "meaning": "事実・感情などを隠す",
+    "pos": "verb"
+  },
+  {
+    "word": "enrich",
+    "meaning": "豊かにする／充実させる",
+    "pos": "verb"
+  },
+  {
+    "word": "enrich",
+    "meaning": "栄養分を加える／栄養豊富にする",
+    "pos": "verb"
+  },
+  {
+    "word": "drain",
+    "meaning": "水を抜く／水気を切る",
+    "pos": "verb"
+  },
+  {
+    "word": "drain",
+    "meaning": "水が抜ける／流れ出る",
+    "pos": "verb"
+  },
+  {
+    "word": "drain",
+    "meaning": "消耗させる／使い果たす",
+    "pos": "verb"
+  },
+  {
+    "word": "sob",
+    "meaning": "泣きじゃくる／すすり泣く",
+    "pos": "verb"
+  },
+  {
+    "word": "reassure",
+    "meaning": "安心させる／不安を和らげる",
+    "pos": "verb"
+  },
+  {
+    "word": "inspect",
+    "meaning": "点検する／詳しく調べる",
+    "pos": "verb"
+  },
+  {
+    "word": "inspect",
+    "meaning": "検査する／視察する",
+    "pos": "verb"
+  },
+  {
+    "word": "tackle",
+    "meaning": "取り組む／対処する",
+    "pos": "verb"
+  },
+  {
+    "word": "tackle",
+    "meaning": "タックルする／タックルで止める",
+    "pos": "verb"
+  },
+  {
+    "word": "omit",
+    "meaning": "省く／省略する",
+    "pos": "verb"
+  },
+  {
+    "word": "omit",
+    "meaning": "抜かす／記載し忘れる",
+    "pos": "verb"
+  },
+  {
+    "word": "resume",
+    "meaning": "再開する／再び始める",
+    "pos": "verb"
+  },
+  {
+    "word": "resume",
+    "meaning": "再び始まる／再開される",
+    "pos": "verb"
+  },
+  {
+    "word": "erase",
+    "meaning": "文字・跡などを消す",
+    "pos": "verb"
+  },
+  {
+    "word": "erase",
+    "meaning": "データなどを消去する",
+    "pos": "verb"
+  },
+  {
+    "word": "rotate",
+    "meaning": "回転する／回転させる",
+    "pos": "verb"
+  },
+  {
+    "word": "rotate",
+    "meaning": "交代する／順番に入れ替える",
+    "pos": "verb"
+  },
+  {
+    "word": "navigate",
+    "meaning": "進路を見つける／道案内する",
+    "pos": "verb"
+  },
+  {
+    "word": "navigate",
+    "meaning": "サイトなどを操作して移動する",
+    "pos": "verb"
+  },
+  {
+    "word": "navigate",
+    "meaning": "複雑な状況を切り抜ける",
+    "pos": "verb"
+  },
+  {
+    "word": "overtake",
+    "meaning": "追い越す",
+    "pos": "verb"
+  },
+  {
+    "word": "overtake",
+    "meaning": "追い抜く／上回る",
+    "pos": "verb"
+  },
+  {
+    "word": "nourish",
+    "meaning": "栄養を与える",
+    "pos": "verb"
+  },
+  {
+    "word": "nourish",
+    "meaning": "育む／豊かに育てる",
+    "pos": "verb"
+  },
+  {
+    "word": "squeeze",
+    "meaning": "ぎゅっと握る／圧迫する",
+    "pos": "verb"
+  },
+  {
+    "word": "squeeze",
+    "meaning": "絞る／搾り出す",
+    "pos": "verb"
+  },
+  {
+    "word": "squeeze",
+    "meaning": "押し込む／狭いところに入る",
+    "pos": "verb"
+  },
+  {
+    "word": "squeeze",
+    "meaning": "時間を作る／予定にねじ込む",
+    "pos": "verb"
+  },
+  {
+    "word": "distract",
+    "meaning": "気を散らす／注意をそらす",
+    "pos": "verb"
+  },
+  {
+    "word": "distract",
+    "meaning": "気を紛らわせる",
+    "pos": "verb"
+  },
  
  
  
