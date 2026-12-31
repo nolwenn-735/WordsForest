@@ -7461,6 +7461,269 @@
     "meaning": "気を紛らわせる",
     "pos": "verb"
   },
+  {
+    "word": "enroll",
+    "meaning": "入学する／受講登録する",
+    "pos": "verb"
+  },
+  {
+    "word": "enroll",
+    "meaning": "入学させる／登録する",
+    "pos": "verb"
+  },
+  {
+    "word": "seize",
+    "meaning": "つかむ／奪い取る",
+    "pos": "verb"
+  },
+  {
+    "word": "seize",
+    "meaning": "押収する／没収する",
+    "pos": "verb"
+  },
+  {
+    "word": "seize",
+    "meaning": "機会などをつかむ",
+    "pos": "verb"
+  },
+  {
+    "word": "abolish",
+    "meaning": "廃止する",
+    "pos": "verb"
+  },
+  {
+    "word": "scold",
+    "meaning": "叱る／小言を言う",
+    "pos": "verb"
+  },
+  {
+    "word": "attain",
+    "meaning": "達成する／到達する",
+    "pos": "verb"
+  },
+  {
+    "word": "postpone",
+    "meaning": "延期する／後回しにする",
+    "pos": "verb"
+  },
+  {
+    "word": "drift",
+    "meaning": "漂う／流される",
+    "pos": "verb"
+  },
+  {
+    "word": "drift",
+    "meaning": "徐々に疎遠になる",
+    "pos": "verb"
+  },
+  {
+    "word": "drift",
+    "meaning": "うとうとする／眠りに落ちる",
+    "pos": "verb"
+  },
+  {
+    "word": "weave",
+    "meaning": "織る／編み込む",
+    "pos": "verb"
+  },
+  {
+    "word": "weave",
+    "meaning": "縫うように進む",
+    "pos": "verb"
+  },
+  {
+    "word": "weave",
+    "meaning": "織り込む／組み込む",
+    "pos": "verb"
+  },
+  {
+    "word": "install",
+    "meaning": "取り付ける／設置する",
+    "pos": "verb"
+  },
+  {
+    "word": "install",
+    "meaning": "インストールする",
+    "pos": "verb"
+  },
+  {
+    "word": "extract",
+    "meaning": "取り出す／抜き取る",
+    "pos": "verb"
+  },
+  {
+    "word": "extract",
+    "meaning": "抽出する",
+    "pos": "verb"
+  },
+  {
+    "word": "bump",
+    "meaning": "ぶつかる／ぶつける",
+    "pos": "verb"
+  },
+  {
+    "word": "bump",
+    "meaning": "偶然出会う／ばったり会う",
+    "pos": "verb"
+  },
+  {
+    "word": "bump",
+    "meaning": "引き上げる／増やす",
+    "pos": "verb"
+  },
+  {
+    "word": "tease",
+    "meaning": "からかう／冷やかす",
+    "pos": "verb"
+  },
+  {
+    "word": "tease",
+    "meaning": "少しずつ引き出す／明らかにする",
+    "pos": "verb"
+  },
+  {
+    "word": "yawn",
+    "meaning": "あくびをする",
+    "pos": "verb"
+  },
+  {
+    "word": "summon",
+    "meaning": "呼び出す／召集する",
+    "pos": "verb"
+  },
+  {
+    "word": "summon",
+    "meaning": "勇気・気力などを奮い起こす",
+    "pos": "verb"
+  },
+  {
+    "word": "slap",
+    "meaning": "平手でたたく／ぴしゃりと打つ",
+    "pos": "verb"
+  },
+  {
+    "word": "slap",
+    "meaning": "無造作に貼る／載せる",
+    "pos": "verb"
+  },
+  {
+    "word": "slap",
+    "meaning": "料金などを課す／上乗せする",
+    "pos": "verb"
+  },
+  {
+    "word": "contend",
+    "meaning": "主張する／論じる",
+    "pos": "verb"
+  },
+  {
+    "word": "contend",
+    "meaning": "競う／争う",
+    "pos": "verb"
+  },
+  {
+    "word": "contend",
+    "meaning": "困難に対処する／苦闘する",
+    "pos": "verb"
+  },
+  {
+    "word": "discern",
+    "meaning": "見分ける／識別する",
+    "pos": "verb"
+  },
+  {
+    "word": "discern",
+    "meaning": "見抜く／察知する",
+    "pos": "verb"
+  },
+  {
+    "word": "testify",
+    "meaning": "証言する",
+    "pos": "verb"
+  },
+  {
+    "word": "testify",
+    "meaning": "証明する／物語る",
+    "pos": "verb"
+  },
+  {
+    "word": "soothe",
+    "meaning": "なだめる／落ち着かせる",
+    "pos": "verb"
+  },
+  {
+    "word": "soothe",
+    "meaning": "痛み・刺激などを和らげる",
+    "pos": "verb"
+  },
+  {
+    "word": "stumble",
+    "meaning": "つまずく／よろめく",
+    "pos": "verb"
+  },
+  {
+    "word": "stumble",
+    "meaning": "言葉につまる／つっかえる",
+    "pos": "verb"
+  },
+  {
+    "word": "stumble",
+    "meaning": "偶然見つける／偶然出会う",
+    "pos": "verb"
+  },
+  {
+    "word": "mock",
+    "meaning": "あざ笑う／ばかにする",
+    "pos": "verb"
+  },
+  {
+    "word": "mock",
+    "meaning": "試作品を作る／仮の形を作る",
+    "pos": "verb"
+  },
+  {
+    "word": "stalk",
+    "meaning": "忍び寄る／こっそり近づく",
+    "pos": "verb"
+  },
+  {
+    "word": "stalk",
+    "meaning": "付きまとう／ストーカー行為をする",
+    "pos": "verb"
+  },
+  {
+    "word": "proclaim",
+    "meaning": "宣言する／公言する",
+    "pos": "verb"
+  },
+  {
+    "word": "merge",
+    "meaning": "合併する／統合する",
+    "pos": "verb"
+  },
+  {
+    "word": "merge",
+    "meaning": "合流する",
+    "pos": "verb"
+  },
+  {
+    "word": "merge",
+    "meaning": "結合する／一つにまとめる",
+    "pos": "verb"
+  },
+  {
+    "word": "evacuate",
+    "meaning": "避難する／退避する",
+    "pos": "verb"
+  },
+  {
+    "word": "evacuate",
+    "meaning": "避難させる／退避させる",
+    "pos": "verb"
+  },
+ 
+ 
+ 
  
  
  

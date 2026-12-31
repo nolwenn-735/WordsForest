@@ -24823,8 +24823,443 @@
           }
         ],
         "wordNote": "distract の中心には、「人の注意を、それまで向けられていたものから別のものへそらす」という感覚があります。\n\ndistract a student\n→ 生徒の気を散らす\n\ndistract a driver\n→ 運転者の注意をそらす\n\ndistract someone from their work\n→ 人の注意を仕事からそらす\n\n特に重要な形は、\n\ndistract A from B\n→ Aの注意をBからそらす\n\nです。\n\nThe conversation distracted me from what I was reading.\n→ その会話が気になって、読んでいたものに集中できなくなりました。\n\n注意を向けていた対象から別のものへ意識が移ってしまうということです。\n\n自分の気が散る場合には、\n\nget distracted\n→ 気が散る\n\nget distracted by ～\n→ ～に気を取られる\n\nという形も非常によく使います。\n\nI got distracted by the illustrations and forgot what I was looking for.\n→ 挿絵に気を取られて、何を探していたのか忘れてしまいました。\n\ndistract と disturb を比較してみましょう。\n\ndistract\n→ 注意や集中を別のものへそらす\n\ndisturb\n→ 静けさや休息、正常な状態などを乱す\n\nThe music distracted me while I was reading.\n→ 読書中に音楽に気を取られました。\n\nThe music disturbed my sleep.\n→ 音楽に睡眠を妨げられました。\n\ndistract は、注意や集中の向きが変わることに焦点があります。\n\ndistract は、必ずしも好ましくない行為を表すわけではありません。\n\n不安や痛み、気がかりなことなどから一時的に注意をそらし、気持ちを楽にする場合にも使われます。\n\ndistract someone from their worries\n→ 人の心配事から気をそらす／気を紛らわせる\n\nI tried to distract myself by doing some embroidery.\n→ 刺繍をして気を紛らわせようとしました。\n\nこの場合、注意が別のものへ移ることが、むしろ好ましい結果につながっています。\n\n名詞形は distraction です。\n\na distraction\n→ 気を散らすもの／気晴らし\n\na welcome distraction\n→ ありがたい気晴らし\n\nThe puzzle was a welcome distraction.\n→ そのパズルはちょうどよい気晴らしになりました。\n\n気が散って困る場合も、気が紛れて助かる場合も、起きていること自体は共通しています。\n\ndistract の中心にあるのは、「注意を、今向いているものから別のものへ移す」という感覚です。"
-      }
-   
+      },
+      {
+        "pos": "verb",
+        "word": "enroll",
+        "meanings": [
+          {
+            "meaning": "入学する／受講登録する",
+            "en": "A: I’ve enrolled in an evening sign language class.\nB: Is it for complete beginners? I might join you.",
+            "ja": "A：夜の手話講座に申し込んだんだ。\nB：全くの初心者でも大丈夫なの？ 私も一緒に通おうかな。"
+          },
+          {
+            "meaning": "入学させる／登録する",
+            "en": "A: I’m trying to enroll my son in swimming lessons, but all the weekend classes are full.\nB: Have you tried the pool near the town hall? They have classes on Sundays.",
+            "ja": "A：息子を水泳教室に通わせようと思ってるんだけど、週末のクラスは全部いっぱいなんだよね。\nB：市役所の近くのプールは問い合わせてみた？ 日曜日にも教室やってるよ。"
+          }
+        ],
+        "wordNote": "enroll の中心には、「ある組織や活動に参加する人として、正式に登録する」という感覚があります。\n\nenroll in a course\n→ 講座に受講登録する\n\nenroll in a language programme\n→ 語学プログラムに参加登録する\n\nenroll at a university\n→ 大学に入学する\n\n単に興味を持っているという段階ではなく、正式にその活動に参加するための登録をすることを表します。\n\napply、register と比較してみましょう。\n\napply\n→ 応募する／申請する\n\nenroll\n→ 学校や講座などに正式に登録する\n\nregister\n→ 名前や情報などを登録する\n\napply to a university\n→ 大学に出願する\n\nenroll at a university\n→ 大学に入学する\n\nregister for an examination\n→ 試験の受験登録をする\n\napply は、参加や入学などを希望して申し込む段階です。\n\nenroll は、正式に参加者や学生などとして登録することを表します。\n\nregister は、試験、イベント、会員登録、製品登録など、より幅広い場面で使われます。\n\n講座などについては、register と enroll の意味が重なることもあります。\n\nenroll は、自分自身が登録する場合だけでなく、別の人を登録する場合にも使えます。\n\nenroll someone in ～\n→ 人を～に入学させる／参加登録する\n\nThey enrolled their daughter in a pottery class.\n→ 彼らは娘の陶芸教室への参加登録をしました。\n\nenroll は教育に関する場面でよく使われますが、保険制度や各種プログラムへの加入についても使われます。\n\nなお、綴りには英米差があります。\n\nアメリカ英語：enroll\nイギリス英語：enrol\n\n過去形と進行形は、どちらの綴りでも enrolled、enrolling となります。\n\n名詞形にも綴りの違いがあります。\n\nアメリカ英語：enrollment\nイギリス英語：enrolment\n\nstudent enrollment\n→ 学生の在籍登録／在籍者数\n\nenroll の中心にあるのは、「正式な手続きを経て、ある集団や活動の一員になる／一員として登録する」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "seize",
+        "meanings": [
+          {
+            "meaning": "つかむ／奪い取る",
+            "en": "A: Look! That seagull just seized a sandwich right out of someone’s hand.\nB: I think I’ll eat mine indoors.",
+            "ja": "A：見て！ あのカモメ、人の手からサンドイッチ奪い取ったよ。\nB：僕は中で食べることにしようかな。"
+          },
+          {
+            "meaning": "押収する／没収する",
+            "en": "A: Customs officers seized a shipment of counterfeit football shirts.\nB: I nearly bought one of those online. The photos looked exactly like the official ones.",
+            "ja": "A：税関職員が偽物のサッカーのユニフォームを大量に押収したんだって。\nB：ネットでそれ買うところだったよ。写真だと正規品と全く同じに見えたんだよね。"
+          },
+          {
+            "meaning": "機会などをつかむ",
+            "en": "A: An illustrator I follow is offering one-to-one portfolio reviews this month.\nB: You should seize the opportunity. You’ve wanted her feedback for years.",
+            "ja": "A：フォローしてるイラストレーターさんが、今月個別に作品を講評してくれるんだって。\nB：そのチャンス逃しちゃダメだよ。何年もその人に作品を見てもらいたがってたよね。"
+          }
+        ],
+        "wordNote": "seize の中心には、「何かを力強く、あるいは素早くつかんで、自分のものや支配下に置く」という感覚があります。\n\nseize someone's arm\n→ 人の腕をつかむ\n\nseize the handle\n→ 取っ手をしっかりつかむ\n\nseize its prey\n→ 獲物を捕らえる\n\nseize には、単に何かを手に取るだけでなく、強い力や素早い動きによって確保するというニュアンスがあります。\n\ntake、grab、grasp と比較してみましょう。\n\ntake\n→ 取る／手にする\n\ngrab\n→ さっとつかむ\n\ngrasp\n→ しっかりつかむ\n\nseize\n→ 力強く、あるいは素早くつかんで確保する\n\ngrab は日常会話でよく使われます。\n\nseize は比較的改まった語で、物語や報道などでも見られます。\n\nseize の重要な使い方の一つに、公的な権限による押収があります。\n\nseize illegal goods\n→ 違法な物品を押収する\n\nseize counterfeit products\n→ 偽造品を押収する\n\nseize assets\n→ 資産を差し押さえる\n\nこの場合は、物を物理的につかむ動作そのものではなく、権限を持つ機関などが対象を管理下に置くことを表します。\n\nさらに、seize は目に見えるものだけでなく、機会についても使います。\n\nseize an opportunity\n→ 機会をつかむ\n\nseize a chance\n→ チャンスをつかむ\n\nseize the moment\n→ 今という機会を逃さずに行動する\n\ntake an opportunity と意味が重なることもありますが、seize には、いつまでもそこにあるとは限らない機会を、逃さずにつかむという積極的なニュアンスがあります。\n\nWhen the opportunity arose, she seized it.\n→ チャンスが訪れたとき、彼女はそれを逃しませんでした。\n\n名詞形は seizure です。\n\nthe seizure of counterfeit goods\n→ 偽造品の押収\n\nseize は、\n\n物を力強くつかむ\n→ 物を管理下に置く\n→ 訪れた機会を逃さずにつかむ\n\nと意味が広がっています。\n\n中心にあるのは、「対象をしっかりと確保し、手中に収める」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "abolish",
+        "meanings": [
+          {
+            "meaning": "廃止する",
+            "en": "A: The school has finally abolished the rule that socks have to be white.\nB: Finally! Now I can wear all those striped ones I’ve got.",
+            "ja": "A：学校、ようやく靴下は白じゃなきゃダメっていう校則を廃止したんだって。\nB：やっとかー！ これで持ってる縞々の靴下が履けるよ。"
+          }
+        ],
+        "wordNote": "abolish は、「それまで存在していた制度や規則、社会的な仕組みなどを廃止する」という意味を持つ動詞です。\n\nabolish an outdated rule\n→ 時代に合わなくなった規則を廃止する\n\nabolish a tax\n→ 税を廃止する\n\nabolish a system\n→ 制度を廃止する\n\nabolish は、何かを一時的に止めるのではなく、その制度や仕組み自体をなくす場合によく使われます。\n\n例えば、学校にある規則について考えてみましょう。\n\nThe school suspended the rule for a week.\n→ 学校はその規則の適用を1週間停止しました。\n\nThe school abolished the rule.\n→ 学校はその規則を廃止しました。\n\nsuspend の場合は、規則そのものが残っていて、適用が一時的に停止されていることがあります。\n\nabolish は、その規則自体をなくすことを表します。\n\ncancel、ban、repeal とも比較してみましょう。\n\ncancel\n→ 予定や予約などを取り消す\n\nban\n→ ある行為や物などを禁止する\n\nabolish\n→ 制度や規則などを廃止する\n\nrepeal\n→ 法律などを正式に廃止する\n\ncancel a meeting\n→ 会議を中止する\n\nban the use of mobile phones\n→ 携帯電話の使用を禁止する\n\nabolish a school rule\n→ 校則を廃止する\n\nrepeal a law\n→ 法律を廃止する\n\nban と abolish は、場合によっては逆の方向への働きかけになります。\n\nban something\n→ 何かを禁止する\n\nabolish a ban\n→ 禁止措置を廃止する\n\n禁止することと、禁止という制度をなくすことは異なるからです。\n\nまた、abolish は日常的な予定の取り消しよりも、社会や組織の仕組みの変更についてよく使われます。\n\n名詞形は abolition（廃止）です。\n\nthe abolition of an outdated system\n→ 時代に合わなくなった制度の廃止\n\nabolish の中心にあるのは、「それまで存在していた制度や規則そのものをなくす」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "scold",
+        "meanings": [
+          {
+            "meaning": "叱る／小言を言う",
+            "en": "A: Grandma scolded me for using her fabric scissors to cut paper.\nB: Well, now you know why she keeps them in a separate drawer.",
+            "ja": "A：おばあちゃんの裁ちばさみで紙切ったら怒られちゃったよ。\nB：これで、なんで別の引き出しにしまってるのか分かったでしょ。"
+          }
+        ],
+        "wordNote": "scold は、「相手の行動がよくないと考え、言葉で叱ったり注意したりする」という意味を持つ動詞です。\n\nscold a child\n→ 子どもを叱る\n\nscold someone for being rude\n→ 失礼な態度を取ったことで人を叱る\n\nscold someone for making a mess\n→ 散らかしたことで人を叱る\n\n特に重要な形は、\n\nscold someone for doing\n→ ～したことで人を叱る\n\nです。\n\nMy father scolded me for leaving the tools outside.\n→ 道具を外に出しっぱなしにしたことで、父に叱られました。\n\nscold は、単に怒っているという感情を表す動詞ではありません。\n\n相手に対して、その行動がよくないと伝えることに焦点があります。\n\nbe angry with、blame、criticize と比較してみましょう。\n\nbe angry with someone\n→ 人に腹を立てている\n\nblame someone\n→ 人に責任があると考える／人を責める\n\ncriticize someone\n→ 人の行動や考えなどを批判する\n\nscold someone\n→ 人を叱る\n\nShe was angry with me.\n→ 彼女は私に腹を立てていました。\n\nShe scolded me for what I had done.\n→ 彼女は私がしたことについて叱りました。\n\n腹を立てていても、何も言わない場合はあります。\n\n一方、scold には相手に対して言葉で注意するという働きかけがあります。\n\nscold は、親が子どもを叱ったり、年長者が年少者を注意したりする場面によく使われます。\n\n大人同士でも使えますが、相手を諭したり、上の立場から注意したりするような響きを持つことがあります。\n\n日常会話では、tell someone off という表現もよく使われます。\n\nI got told off for using the wrong scissors.\n→ 違うはさみを使ったことで怒られちゃいました。\n\ntell someone off は特にイギリス英語の日常会話でよく使われる表現です。\n\nscold の中心にあるのは、「相手の行動がよくないと判断し、それについて言葉で叱る」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "attain",
+        "meanings": [
+          {
+            "meaning": "達成する／到達する",
+            "en": "A: What level of French do you need for the exchange programme?\nB: I have to attain at least a B2 level before I can apply.",
+            "ja": "A：その交換留学プログラムって、フランス語はどのくらいのレベルが必要なの？\nB：応募するには少なくともB2レベルに達してないといけないんだ。"
+          }
+        ],
+        "wordNote": "attain の中心には、「ある目標や水準、状態などに到達する」という感覚があります。\n\nattain a goal\n→ 目標を達成する\n\nattain a high level of proficiency\n→ 高い習熟度に達する\n\nattain independence\n→ 自立する／独立を達成する\n\nattain は、努力や時間を重ねた結果、ある目標や水準にたどり着く場面でよく使われます。\n\nShe attained a high level of fluency in Spanish.\n→ 彼女はスペイン語で高い流暢さを身につけました。\n\nachieve、accomplish、reach と比較してみましょう。\n\nachieve\n→ 努力によって目標や成果を達成する\n\naccomplish\n→ ある仕事や目的をやり遂げる\n\nattain\n→ 目標とする水準や状態に到達する\n\nreach\n→ 場所や水準、目標などに達する\n\nachieve good results\n→ よい結果を得る\n\naccomplish a difficult task\n→ 難しい仕事をやり遂げる\n\nattain a high level of skill\n→ 高い技術水準に達する\n\nreach the summit\n→ 山頂に到達する\n\nachieve は、望んでいた成果を得ることに焦点があります。\n\naccomplish は、取り組んでいたことを成し遂げることに焦点があります。\n\nattain は、ある水準や状態にたどり着くことに焦点があります。\n\nreach は、物理的な場所にも抽象的な水準にも使える、より幅広い語です。\n\nattain は、必ずしも努力によって到達する場合だけに使われるわけではありません。\n\nattain the age of eighteen\n→ 18歳に達する\n\nのように、ある年齢に達する場合にも使えます。\n\nattain は reach などと比べるとやや改まった語で、教育、研究、目標設定などに関する文章でもよく見られます。\n\n名詞形は attainment（達成／到達）です。\n\neducational attainment\n→ 教育達成度／学歴\n\nまた、attainable という形容詞もあります。\n\nan attainable goal\n→ 達成可能な目標\n\nattain の中心にあるのは、「目指していた地点や、ある一定の水準にたどり着く」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "postpone",
+        "meanings": [
+          {
+            "meaning": "延期する／後回しにする",
+            "en": "A: Can we postpone the family photo for a few months? The youngest has just lost both front teeth.\nB: That’s exactly why I want to take it now. It’ll be brilliant in twenty years.",
+            "ja": "A：家族写真撮るの、数か月後に延期しない？ 一番下の子、前歯が2本とも抜けちゃったんだよ。\nB：だからこそ今撮りたいんだよ。20年後に見たら最高じゃない。"
+          }
+        ],
+        "wordNote": "postpone は、「予定されていたことを、もともとの予定より後の時期に移す」という意味を持つ動詞です。\n\npostpone a meeting\n→ 会議を延期する\n\npostpone a decision\n→ 決定を先送りする\n\npostpone the opening of a shop\n→ 店の開店を延期する\n\npostpone は、それまで予定されていたことを取りやめるのではなく、実行する時期を後にずらすことを表します。\n\ncancel\n→ 中止する／取り消す\n\npostpone\n→ 延期する\n\nThe exhibition was cancelled.\n→ 展覧会は中止されました。\n\nThe exhibition was postponed.\n→ 展覧会は延期されました。\n\ncancel の場合は、予定されていた催しが取り消されています。\n\npostpone の場合は、後で行うことが想定されています。\n\n延期する時期を示すときには、\n\npostpone A until B\n→ AをBまで延期する\n\nという形が使えます。\n\nWe've postponed the opening until next month.\n→ 開店を来月まで延期しました。\n\nまた、動作を続ける場合には、\n\npostpone doing\n→ ～することを延期する\n\nという形を使います。\n\nI decided to postpone buying a new camera.\n→ 新しいカメラを買うのは先に延ばすことにしました。\n\ndelay、put off と比較してみましょう。\n\ndelay\n→ 遅らせる／遅延させる\n\npostpone\n→ 予定を後の時期に移す\n\nput off\n→ 後回しにする／延期する\n\nThe delivery was delayed.\n→ 配送が遅れました。\n\nWe postponed the delivery until Saturday.\n→ 配送を土曜日まで延期しました。\n\ndelay は、事情や障害によって予定より遅れる場合にも使います。\n\npostpone は、予定そのものを後の時期に変更することに焦点があります。\n\nput off は、日常会話で使いやすい表現です。\n\nI've been putting off sorting out that cupboard for months.\n→ あの戸棚の整理を何か月も後回しにしています。\n\nこのように、面倒なことをついつい先送りしてしまう場合にもよく使います。\n\n名詞形は postponement（延期）です。\n\npostpone の中心にあるのは、「予定されていたことをなくすのではなく、時間的に後ろへ移す」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "drift",
+        "meanings": [
+          {
+            "meaning": "漂う／流される",
+            "en": "A: Look at all those dandelion seeds drifting over the fence from next door.\nB: No wonder I keep finding dandelions in my flower beds.",
+            "ja": "A：見てよ、隣の家からタンポポの綿毛が塀を越えていっぱい飛んできてるよ。\nB：どうりでうちの花壇に次々タンポポが生えてくるわけだ。"
+          },
+          {
+            "meaning": "徐々に疎遠になる",
+            "en": "A: We’ve gradually drifted apart from our old classmates since we left school, haven’t we? Have you seen any of them lately?\nB: No, not at all. Do you think they’d come if we organised a reunion?",
+            "ja": "A：卒業してからクラスのみんなと段々疎遠になっちゃったよね。最近誰かと会ってる？\nB：全然。同窓会を計画したら来てくれるかなー？"
+          },
+          {
+            "meaning": "うとうとする／眠りに落ちる",
+            "en": "A: I drifted off halfway through the film.\nB: Well, shall I tell you how it ended, or do you want to watch the rest?",
+            "ja": "A：映画の途中で寝落ちしちゃった。\nB：じゃあ、結末教えようか？ それとも続きを見る？"
+          }
+        ],
+        "wordNote": "drift の中心には、「外からの流れなどに任せて、はっきりした意志や方向性なしに移動する」という感覚があります。\n\ndrift downstream\n→ 下流へ流される\n\ndrift through the air\n→ 空中を漂う\n\ndrift across the sky\n→ 空を漂っていく\n\ndrift は、水の流れや風などによって、何かがゆっくり移動していく場面でよく使われます。\n\nfloat と比較してみましょう。\n\nfloat\n→ 水や空気などに浮かぶ\n\ndrift\n→ 流れに乗って漂う／移動する\n\nA leaf was floating on the water.\n→ 木の葉が水面に浮かんでいました。\n\nThe leaf drifted towards the far bank.\n→ 木の葉が流れに乗って向こう岸の方へ移動していきました。\n\nfloat は浮かんでいることに、drift は漂いながら位置が変化していくことに焦点があります。\n\ndrift は、匂いや音などについても使います。\n\nThe smell of freshly baked bread drifted into the room.\n→ 焼きたてのパンの匂いが部屋に漂ってきました。\n\nVoices drifted up from the courtyard.\n→ 中庭から人の話し声がかすかに聞こえてきました。\n\nこの「流れに任せて徐々に移動する」という感覚は、会話や人の意識、関係などにも広がります。\n\nA: We started off talking about the school reunion, but somehow the conversation drifted towards old computer games.\nB: And we never did decide on a date, did we?\n\nA：最初は同窓会の話してたのに、いつの間にか昔のゲームの話になっちゃったね。\nB：結局、日程決まらなかったよね。\n\n意識して話題を変えたというよりも、話しているうちに自然と別の話題になったという感覚です。\n\ndrift apart\n→ 徐々に疎遠になる\n\ndrift apart from someone\n→ 人と次第に疎遠になる\n\n何か大きな出来事があって突然関係が終わったというより、時間の経過とともに少しずつ距離ができていくことを表します。\n\n喧嘩をしたわけでも、お互いを嫌いになったわけでもなく、それぞれの生活を送っているうちに自然と関係が薄れていくような場合にも使える表現です。\n\nもう一つ重要な表現が、\n\ndrift off\n→ うとうとする／いつの間にか眠りに落ちる\n\nです。\n\nI drifted off while listening to the audiobook.\n→ オーディオブックを聞いているうちに、いつの間にか眠ってしまいました。\n\nfall asleep は眠りにつくことを広く表します。\n\ndrift off は、意識が徐々に薄れて自然に眠りに入っていくという感覚があります。\n\ndrift の意味は、\n\n風や水の流れに乗って漂う\n→ 話題が自然と移っていく\n→ 人間関係が少しずつ遠ざかる\n→ 意識が徐々に眠りへ移る\n\nとつながっています。\n\n中心にあるのは、「自分で強く方向を決めることなく、流れに任せて少しずつ移っていく」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "weave",
+        "meanings": [
+          {
+            "meaning": "織る／編み込む",
+            "en": "A: You wove that scarf yourself?\nB: Yes, but don’t look too closely at the first few centimetres.",
+            "ja": "A：そのマフラー、自分で織ったの？\nB：うん。でも最初の数センチはあんまりじっくり見ないでね。"
+          },
+          {
+            "meaning": "縫うように進む",
+            "en": "A: I couldn’t keep up with Erin at the flea market.\nB: She was weaving through the crowd like she’d done it a thousand times.",
+            "ja": "A：蚤の市でエリンについていけなかったよ。\nB：何度も来て慣れてるみたいに、人混みの間を縫うように進んでたよね。"
+          },
+          {
+            "meaning": "織り込む／組み込む",
+            "en": "A: I love how the writer weaves little bits of local history into the story.\nB: Me too. It makes me want to look up the places afterwards.",
+            "ja": "A：作者がその土地の歴史を少しずつ物語に織り込んでるところが好きなんだ。\nB：私も。読み終わった後、その場所について調べたくなるよね。"
+          }
+        ],
+        "wordNote": "weave の中心には、「複数のものを交差させながら、一つの形や構造を作る」という感覚があります。\n\nweave cloth\n→ 布を織る\n\nweave a basket\n→ かごを編む\n\nweave a rug\n→ 敷物を織る\n\n織物では、縦糸と横糸を交差させながら布を作ります。\n\nこのように、細い材料などを交互に組み合わせて形を作ることを weave で表します。\n\n日本語では「織る」と「編む」という言葉がありますが、英語でも作り方に応じて動詞を使い分けます。\n\nweave\n→ 糸や細長い材料などを交差させて織る／編む\n\nknit\n→ 糸の輪をつなげて編む\n\ncrochet\n→ かぎ針で編む\n\nbraid\n→ 複数の束を組み合わせて編む\n\nweave a basket\n→ かごを編む\n\nknit a sweater\n→ セーターを編む\n\ncrochet a doily\n→ かぎ針でドイリーを編む\n\nbraid someone's hair\n→ 人の髪を編む\n\n日本語ではどれも「編む」と訳す場合がありますが、作り方が異なっています。\n\nweave の動詞の変化は、\n\nweave ― wove ― woven\n\nです。\n\nwoven fabric\n→ 織物／織られた生地\n\nknitted fabric\n→ 編み地\n\n生地の説明でも見かける表現です。\n\nweave は、物理的な移動についても使います。\n\nweave through a crowd\n→ 人混みの間を縫うように進む\n\nweave between the trees\n→ 木々の間を縫うように進む\n\n一直線に進むのではなく、さまざまな障害物の間を通り抜けながら進んでいくイメージです。\n\n糸が別の糸の上や下を交互に通っていく様子を思い浮かべると理解しやすくなります。\n\nさらに、weave は文章や物語などにも使われます。\n\nweave historical facts into a story\n→ 歴史的な事実を物語に織り込む\n\nweave personal experiences into an essay\n→ 個人的な経験をエッセイに織り込む\n\nweave A into B\n→ AをBに織り込む／組み込む\n\nという形です。\n\n単に情報を付け加えるのではなく、それぞれの要素が全体の中で自然につながるように組み込むという感覚があります。\n\nweave は、織物を作る動作から、物の間を縫うように移動すること、さまざまな要素を一つの作品に組み込むことへと意味が広がっています。\n\n中心にあるのは、「複数のものの間を通したり、組み合わせたりしながら、一つの流れや構造を作る」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "install",
+        "meanings": [
+          {
+            "meaning": "取り付ける／設置する",
+            "en": "A: We installed a cat flap last weekend, and she still sits at the door meowing until someone opens it.\nB: Apparently she’d rather have a personal doorman.",
+            "ja": "A：先週末、猫用の出入り口取り付けたのに、いまだに誰かがドア開けてくれるまでニャーニャー鳴いてるんだよ。\nB：どうやら専属のドア係がいた方がいいみたいだね。"
+          },
+          {
+            "meaning": "インストールする",
+            "en": "A: I’ve installed the app on my tablet. Do I have to make another account?\nB: No, just sign in with the same email address you use on your phone.",
+            "ja": "A：タブレットにアプリ入れたんだけど、もう一つアカウント作らなきゃダメ？\nB：ううん。スマホで使ってるのと同じメールアドレスでログインすればいいよ。"
+          }
+        ],
+        "wordNote": "install の中心には、「あるものを所定の場所や環境に組み込み、使える状態にする」という感覚があります。\n\ninstall a dishwasher\n→ 食器洗い機を設置する\n\ninstall a security camera\n→ 防犯カメラを取り付ける\n\ninstall new lighting\n→ 新しい照明設備を設置する\n\ninstall は、物を単にある場所に置くことではなく、その場所で機能するように取り付けたり、組み込んだりすることを表します。\n\nput、set up と比較してみましょう。\n\nput\n→ 置く／入れる\n\ninstall\n→ 所定の場所に取り付けて使えるようにする\n\nset up\n→ 準備や設定をして使える状態にする\n\ninstall a printer driver\n→ プリンタードライバーをインストールする\n\nset up a printer\n→ プリンターの設定や準備をして使えるようにする\n\ninstall は、設備やソフトウェアなどを環境に組み込むことに焦点があります。\n\nset up は、接続や設定、準備などを含む幅広い表現です。\n\nコンピューターやスマートフォンでも install は非常によく使われます。\n\ninstall an app\n→ アプリをインストールする\n\ninstall new software\n→ 新しいソフトウェアをインストールする\n\ninstall an update\n→ アップデートをインストールする\n\nここで download との違いも覚えておきましょう。\n\ndownload\n→ データを端末へダウンロードする\n\ninstall\n→ ソフトウェアを端末などに組み込み、使える状態にする\n\ndownload しただけでは、まだソフトウェアが使えない場合があります。\n\nスマートフォンでは、この二つの工程が自動的に続けて行われることもありますが、本来は異なる動作です。\n\n反対の意味を持つ動詞に uninstall があります。\n\nuninstall an app\n→ アプリをアンインストールする\n\n名詞形は installation（設置／インストール）です。\n\ninstallation instructions\n→ 設置・インストールの手順\n\ninstall の中心にあるのは、「あるものを必要な環境に組み込み、そこで機能するようにする」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "extract",
+        "meanings": [
+          {
+            "meaning": "取り出す／抜き取る",
+            "en": "A: The key snapped in the lock.\nB: We’ll probably need a locksmith to extract the broken piece.",
+            "ja": "A：鍵穴の中で鍵が折れちゃった。\nB：折れた部分を取り出してもらうのに鍵屋さん呼ばないとダメかもね。"
+          },
+          {
+            "meaning": "抽出する",
+            "en": "A: Can you extract just the audio from this video?\nB: Sure. Do you want it as an MP3 or a WAV file?",
+            "ja": "A：この動画から音声だけ取り出してくれる？\nB：いいよ。MP3とWAV、どっちのファイル形式がいい？"
+          }
+        ],
+        "wordNote": "extract の中心には、「何かの中に含まれている特定のものを、外へ取り出す」という感覚があります。\n\nextract a tooth\n→ 歯を抜く\n\nextract a splinter\n→ とげを抜く\n\nextract a broken piece\n→ 折れた破片を取り出す\n\nextract は、何かに入り込んでいるものや、取り出すのにある程度の作業が必要なものなどを外へ出す場合によく使われます。\n\nremove、take out と比較してみましょう。\n\nremove\n→ 取り除く\n\ntake out\n→ 取り出す\n\nextract\n→ 内部にある特定のものを取り出す／抜き取る\n\ntake out は日常的な幅広い表現です。\n\nremove は、あるものをその場所からなくすことに焦点があります。\n\nextract は、何かの内部にある対象を選び出して取り出すという感覚があります。\n\nこの感覚は、科学や食品、コンピューターなどの分野にも広がっています。\n\nextract oil from seeds\n→ 種子から油を抽出する\n\nextract DNA from a strawberry\n→ イチゴからDNAを抽出する\n\nextract a pigment from a plant\n→ 植物から色素を抽出する\n\n特に重要な形は、\n\nextract A from B\n→ BからAを取り出す／抽出する\n\nです。\n\nこの場合、Bに含まれるすべてのものを取り出すのではなく、その中に含まれる目的の成分などを取り出しています。\n\nコンピューターでも、\n\nextract audio from a video\n→ 動画から音声を抽出する\n\nextract files from a ZIP archive\n→ ZIPアーカイブからファイルを取り出す／展開する\n\nextract information from a document\n→ 文書から情報を抽出する\n\nという表現があります。\n\nこれらも、より大きなまとまりの中から必要なものを取り出すという共通した感覚を持っています。\n\nextract は名詞としても使われます。\n\nvanilla extract\n→ バニラ抽出物\n\nan extract from a novel\n→ 小説からの抜粋\n\nまた、extraction は「取り出すこと／抽出／抜歯」などを意味する名詞です。\n\nextract は、物理的なものを取り出すことから、成分、音声、情報などを抽出することへと意味が広がっています。\n\n中心にあるのは、「全体の中から目的のものを取り出す」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "bump",
+        "meanings": [
+          {
+            "meaning": "ぶつかる／ぶつける",
+            "en": "A: I bumped my head on the top bunk when I got up this morning.\nB: I heard that! I thought you’d dropped your suitcase.",
+            "ja": "A：今朝起きたとき、二段ベッドの上の段に頭ぶつけちゃったんだよね。\nB：音聞こえたよ！ スーツケース落としたのかと思った。"
+          },
+          {
+            "meaning": "偶然出会う／ばったり会う",
+            "en": "A: I bumped into our old maths teacher at the second-hand bookshop.\nB: Did he recognise you? It’s been over ten years.",
+            "ja": "A：古本屋さんで昔の数学の先生にばったり会ったよ。\nB：君だって分かった？ もう10年以上経つよね。"
+          },
+          {
+            "meaning": "引き上げる／増やす",
+            "en": "A: I’ve bumped up the font size on the handouts.\nB: Great. The students won’t have to squint at the footnotes now.",
+            "ja": "A：プリントの文字サイズ大きくしておいたよ。\nB：よかった。これで生徒たちも目を細めて脚注読まなくて済むね。"
+          }
+        ],
+        "wordNote": "bump の中心には、「何かにゴツンとぶつかる、または衝撃によって何かが動く」という感覚があります。\n\nbump one's head\n→ 頭をぶつける\n\nbump one's elbow on the table\n→ テーブルに肘をぶつける\n\nbump into a wall\n→ 壁にぶつかる\n\nbump という語には、日本語の「ゴツン」「ドン」という音に近いイメージがあります。\n\nhit と比較してみましょう。\n\nhit\n→ 打つ／当たる\n\nbump\n→ ゴツンとぶつかる／ぶつける\n\nhit は、何かが別のものに当たることを広く表します。\n\nbump は、移動している途中などで何かにぶつかる場面によく使われ、日常生活での偶発的な衝突にも使いやすい語です。\n\n特に重要なのが、\n\nbump into someone\n→ 人にばったり会う\n\nという表現です。\n\nGuess who I bumped into at the market today.\n→ 今日、市場で誰にばったり会ったと思う？\n\n実際に人と体がぶつかったわけではなく、予定していなかったところで偶然出会ったことを表しています。\n\nrun into someone も、ほぼ同じ意味でよく使われます。\n\nmeet someone\n→ 人に会う\n\nbump into someone\n→ 人にばったり会う\n\nmeet は、約束して会う場合にも偶然会う場合にも使えますが、bump into には偶然出会ったというニュアンスがあります。\n\nbump には、数量や水準などを引き上げる使い方もあります。\n\nbump up ～\n→ ～を引き上げる／増やす\n\nbump up the price\n→ 価格を引き上げる\n\nbump up the font size\n→ 文字サイズを大きくする\n\nbump up the contrast\n→ コントラストを強くする\n\nincrease よりも口語的な表現で、数値や設定などを上の水準へ移すという感覚があります。\n\nまた、名詞の bump は、「衝突」「小さな出っ張り」「こぶ」などを意味します。\n\na bump on one's forehead\n→ 額のたんこぶ\n\na speed bump\n→ 車の速度を落とすために道路に設けられた隆起\n\nbump は、物理的に何かにゴツンとぶつかるというイメージから、偶然人と出会うことや、数値などを引き上げることにも意味が広がっています。"
+      },
+      {
+        "pos": "verb",
+        "word": "tease",
+        "meanings": [
+          {
+            "meaning": "からかう／冷やかす",
+            "en": "A: My brother keeps teasing me because I take a photo of every cake I bake.\nB: He never turns down a slice, though, does he?",
+            "ja": "A：ケーキ焼くたびに写真撮ってるからって、弟がいつもからかってくるんだよ。\nB：でも、一切れどうぞって言われたら絶対断らないんでしょ？"
+          },
+          {
+            "meaning": "少しずつ引き出す／明らかにする",
+            "en": "A: These two accounts of the event are quite different.\nB: Let’s compare them carefully and see if we can tease out what they agree on.",
+            "ja": "A：その出来事についてのこの2つの記述、随分違ってるね。\nB：じっくり比較して、どこが一致してるのか探ってみようよ。"
+          }
+        ],
+        "wordNote": "tease は、「相手の気持ちや反応を引き出すように、ちょっとした働きかけをする」という感覚を持つ動詞です。\n\ntease a friend\n→ 友達をからかう\n\ntease someone about their new haircut\n→ 人の新しい髪型についてからかう\n\n基本的な形は、\n\ntease someone about ～\n→ ～について人をからかう\n\nです。\n\nMy friends tease me about my enormous collection of mugs.\n→ 友達は、私がマグカップを大量に集めていることをからかいます。\n\ntease には、冗談めかして相手の反応を楽しむという使い方があります。\n\nStop teasing me!\n→ もう、からかわないでよ！\n\n親しい人同士の会話でも使える表現です。\n\nただし、tease が必ずしも親しみのある冗談を意味するわけではありません。\n\nからかわれる側が傷ついたり、不快に感じたりする場合にも使います。\n\njoke、make fun of、mock と比較してみましょう。\n\njoke\n→ 冗談を言う\n\ntease\n→ 相手をからかって反応を引き出す\n\nmake fun of\n→ 人や物事を笑いものにする／からかう\n\nmock\n→ あざ笑う／ばかにする\n\njoke は必ずしも特定の人を対象とするわけではありません。\n\ntease は相手に働きかけ、その反応を引き出すという点に焦点があります。\n\nmock には、相手を軽蔑したり、ばかにしたりする否定的な響きが出やすくなります。\n\ntease には、絡まったものなどを少しずつほぐすという使い方もあります。\n\ntease apart tangled fibres\n→ 絡まった繊維を少しずつほぐす\n\nこの感覚から、複雑なものの中から必要な情報や特徴を明らかにする使い方につながります。\n\ntease out ～\n→ ～を少しずつ引き出す／明らかにする\n\ntease out the meaning of a difficult passage\n→ 難解な文章の意味を丁寧に読み解く\n\ntease out subtle differences\n→ 微妙な違いを明らかにする\n\ntease out the causes of a problem\n→ 問題の原因を少しずつ探り出す\n\ntease out は、何かがすぐに分かるのではなく、複雑に絡み合ったものを丁寧にほぐしていくように理解するという表現です。\n\nfind や discover と比べると、発見に至るまでの細かな作業にも焦点があります。\n\ntease には、人に働きかけて反応を引き出す使い方と、複雑なものをほぐして内容を引き出す使い方があります。\n\nどちらも、一度に何かを取り出すというより、小さな働きかけによって反応や結果を引き出していく感覚を持っています。"
+      },
+      {
+        "pos": "verb",
+        "word": "yawn",
+        "meanings": [
+          {
+            "meaning": "あくびをする",
+            "en": "A: Three people yawned while I was explaining the rules of that game.\nB: To be fair, you’d been explaining them for twenty minutes.",
+            "ja": "A：あのゲームのルール説明してる間に、3人もあくびしてたんだよ。\nB：まあ、20分も説明してたからね。"
+          }
+        ],
+        "wordNote": "yawn は、口を大きく開けて息を吸う「あくびをする」という動作を表す動詞です。\n\nyawn loudly\n→ 大きな音を立ててあくびをする\n\nyawn repeatedly\n→ 何度もあくびをする\n\ntry not to yawn\n→ あくびをしないようにする\n\nI couldn't stop yawning.\n→ あくびが止まりませんでした。\n\nyawn は、眠いときや退屈しているときなどのあくびについて使います。\n\nただし、あくびをしたからといって、必ず退屈しているとは限りません。\n\n人があくびをする様子を見て、自分もつられてあくびをしてしまうことがあります。\n\nJust watching you yawn makes me want to yawn.\n→ 君があくびしてるのを見てるだけで、こっちまであくびが出そうだよ。\n\nsigh と比較してみましょう。\n\nyawn\n→ あくびをする\n\nsigh\n→ ため息をつく\n\nyawn は口を大きく開けるあくびを表します。\n\nsigh は、安堵、落胆、疲れなどによって、息を長く吐き出す動作を表します。\n\nまた、yawn は名詞としても使えます。\n\nlet out a yawn\n→ あくびをする\n\nstifle a yawn\n→ あくびをかみ殺す\n\nShe tried to stifle a yawn during the speech.\n→ 彼女はスピーチの間、あくびをかみ殺そうとしました。\n\nyawn の口が大きく開くイメージから、何かが大きく開いている様子を比喩的に表すこともあります。\n\na yawning gap\n→ 大きく開いた隙間／大きな隔たり\n\na yawning gap between theory and practice\n→ 理論と実践の間にある大きな隔たり\n\nこの場合は人があくびをするのではなく、口を大きく開けたように隙間や隔たりが広がっているというイメージです。"
+      },
+      {
+        "pos": "verb",
+        "word": "summon",
+        "meanings": [
+          {
+            "meaning": "呼び出す／召集する",
+            "en": "A: I was summoned to the manager’s office before lunch.\nB: And you came back grinning, so I’m guessing it was good news.",
+            "ja": "A：お昼前に店長の部屋に呼び出されたんだよ。\nB：で、ニコニコして戻ってきたから、いい知らせだったんだろうね。"
+          },
+          {
+            "meaning": "勇気・気力などを奮い起こす",
+            "en": "A: I finally summoned up the courage to sing on my own at the concert.\nB: You sounded great. I had no idea you were nervous.",
+            "ja": "A：ようやく勇気を振り絞って、コンサートで一人で歌ったんだ。\nB：すごくよかったよ。緊張してたなんて全然気づかなかった。"
+          }
+        ],
+        "wordNote": "summon の中心には、「必要な人や力などを呼び寄せる」という感覚があります。\n\nsummon a doctor\n→ 医師を呼ぶ\n\nsummon a witness\n→ 証人を召喚する\n\nsummon someone to the office\n→ 人を事務室に呼び出す\n\nsummon は、何か必要があって人を呼び寄せる場合に使います。\n\ncall、invite と比較してみましょう。\n\ncall\n→ 呼ぶ／電話する\n\ninvite\n→ 招待する／参加を促す\n\nsummon\n→ 必要に応じて呼び出す／召集する\n\nsummon は call よりも改まった語で、権限のある人が誰かを呼び出す場面などによく使われます。\n\ninvite は、相手に来てもらうよう招く表現です。\n\nsummon は、相手にその場所へ来ることを求めるという響きを持ちやすくなります。\n\nsummon されたからといって、必ず何か悪いことをしたとは限りません。\n\n重要な連絡や会議などのために召集される場合もあります。\n\nこの「必要なものを呼び寄せる」という感覚は、自分自身の内側にある勇気や気力などについても使われます。\n\nsummon up the courage to do\n→ 勇気を振り絞って～する\n\nsummon up the energy to do\n→ ～する気力を奮い起こす\n\nsummon all one's strength\n→ ありったけの力を振り絞る\n\nIt took me a while to summon up the courage to show her my poem.\n→ 彼女に自分の詩を見せる勇気を出すまで、少し時間がかかりました。\n\nこの場合は、すぐに行動できるほどの勇気がもともと十分にあるわけではありません。\n\n自分の中から必要な勇気を呼び集めて、なんとか一歩踏み出すという感覚があります。\n\ngather one's courage も、勇気を奮い起こすという意味を持つ表現です。\n\nsummon up は、必要な精神的な力を自分の中から呼び起こすというニュアンスを持っています。\n\nなお、名詞の summons は、呼出状などを意味します。\n\nsummon の中心にあるのは、「必要な人や力を呼び寄せ、今の状況に対応できるようにする」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "slap",
+        "meanings": [
+          {
+            "meaning": "平手でたたく／ぴしゃりと打つ",
+            "en": "A: Grandpa was slapping his knee and laughing all through that comedy sketch.\nB: I’ve never seen him laugh like that.",
+            "ja": "A：おじいちゃん、あのコント見てる間ずっと膝たたいて笑ってたね。\nB：あんなに笑ってるところ初めて見たよ。"
+          },
+          {
+            "meaning": "無造作に貼る／載せる",
+            "en": "A: They’ve slapped an enormous barcode sticker right over the illustration.\nB: Let’s see if we can peel it off without tearing the cover.",
+            "ja": "A：イラストの真上にでっかいバーコードシール貼られちゃってるよ。\nB：表紙を破らずに剥がせるかやってみよう。"
+          },
+          {
+            "meaning": "料金などを課す／上乗せする",
+            "en": "A: They’ve slapped an extra delivery charge on the total at checkout.\nB: For a parcel that small? Let’s see if the other shop has it.",
+            "ja": "A：購入手続きのところで送料が追加されちゃったよ。\nB：そんな小さい荷物なのに？ 別のお店にもあるか見てみようよ。"
+          }
+        ],
+        "wordNote": "slap の中心には、「何かを勢いよく、ぴしゃりと当てる」という感覚があります。\n\nslap the table\n→ テーブルを平手でたたく\n\nslap one's knee\n→ 膝を平手でたたく\n\nslap someone on the back\n→ 人の背中をバシッとたたく\n\nslap という語には、日本語の「パシッ」「バシッ」という音に近いイメージがあります。\n\nhit、pat と比較してみましょう。\n\nhit\n→ 打つ／たたく\n\npat\n→ 軽くポンポンとたたく\n\nslap\n→ 平手などで勢いよくたたく\n\nhit は何かを打つことを広く表します。\n\npat は、軽く優しくたたく場合によく使われます。\n\nslap は、平たく広い面が何かに勢いよく当たるという感覚があります。\n\nslap は怒って誰かをたたく場合だけではなく、笑って自分の膝をたたいたり、何かの表面を勢いよくたたいたりする場合にも使います。\n\nこの感覚から、何かを無造作に貼ったり載せたりするという意味にも広がります。\n\nslap a sticker on a box\n→ 箱にシールをさっと貼る\n\nslap on a coat of paint\n→ ペンキをさっと塗る\n\nslap a label on a jar\n→ 瓶にラベルをさっと貼りつける\n\nput a sticker on a box\n→ 箱にシールを貼る\n\nslap a sticker on a box\n→ 箱にシールを無造作に貼りつける\n\nput は、貼る場所や動作の丁寧さなどについて特にニュアンスを含みません。\n\nslap を使うと、勢いよく、あまり手間や注意をかけずに何かを行ったという感じが出ます。\n\nslap にはさらに、料金や制裁などを課すという使い方もあります。\n\nslap a fine on a company\n→ 会社に罰金を科す\n\nslap an extra charge on a bill\n→ 請求額に追加料金を上乗せする\n\nslap a tax on imported goods\n→ 輸入品に税を課す\n\ncharge や impose と比較してみましょう。\n\ncharge\n→ 料金を請求する\n\nimpose\n→ 税や規則、罰則などを課す\n\nslap on\n→ 料金や罰則などを勢いよく課す／上乗せする\n\nslap は比較的口語的で、話し手がその料金や措置について、突然だ、強引だ、納得がいかないと感じている場合などによく使われます。\n\nただし、slap という語だけで、その料金や措置が実際に不当だったことまで示すわけではありません。\n\nslap は、\n\n平手などでぴしゃりとたたく\n→ 物を無造作に貼りつける\n→ 料金や罰則などを課す\n\nと意味が広がっています。\n\n中心にあるのは、「何かを勢いよく、場合によってはあまり配慮せずに加える」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "contend",
+        "meanings": [
+          {
+            "meaning": "主張する／論じる",
+            "en": "A: The author contends that a building doesn’t have to be beautiful to be worth preserving.\nB: I agree. Even an ugly building can tell us a lot about the period it was built in.",
+            "ja": "A：作者は、保存する価値のある建物が必ずしも美しいとは限らないって論じてるね。\nB：そう思うよ。見た目がよくない建物だって、建てられた時代について多くのことを教えてくれるもんね。"
+          },
+          {
+            "meaning": "競う／争う",
+            "en": "A: Both of our local ice hockey teams are contending for the league title this year.\nB: That’ll be awkward. My two nephews play for different teams.I’d prefer it if they didn’t have a competitive mindset.",
+            "ja": "A：地元のアイスホッケーチーム2つとも、今年はリーグ優勝争いしてるね。\nB：困ったなー。甥っ子2人がそれぞれ別のチームにいるんだよね。競争意識を持たないでほしいよ。"
+          },
+          {
+            "meaning": "困難に対処する／苦闘する",
+            "en": "A: I thought filming in an empty field would be easy.\nB: None of us expected to have a herd of curious cows to contend with.",
+            "ja": "A：何もない原っぱで撮影するなら楽だと思ってたんだよ。\nB：好奇心旺盛な牛の群れに対処することになるなんて、誰も思ってなかったよね。"
+          }
+        ],
+        "wordNote": "contend の中心には、「異なる意見や相手、困難などに対して、自分の立場を保ちながら向き合う」という感覚があります。\n\ncontend には、後ろに続く語によって異なる重要な使い方があります。\n\ncontend that ...\n→ ～だと主張する／論じる\n\nThe researcher contends that the traditional explanation is incomplete.\n→ その研究者は、従来の説明では不十分だと主張しています。\n\ncontend that は、ある問題について異なる考え方がある中で、自分の見解を示す場面によく使われます。\n\nclaim、argue と比較してみましょう。\n\nclaim\n→ ～だと主張する\n\nargue\n→ 理由や根拠などを示して～だと論じる\n\ncontend\n→ 異なる見解などがある中で、自分の立場を主張する\n\nこれらの語は意味が重なることもあります。\n\ncontend は比較的改まった語で、論説や研究、議論などに関する文章で見られます。\n\nまた、contend は競争についても使います。\n\ncontend for ～\n→ ～を求めて競う／争う\n\ncontend for the title\n→ 優勝を争う\n\ncontend for first place\n→ 1位を争う\n\ncontend for a position\n→ ある地位を求めて競う\n\ncompete も競争することを表す動詞です。\n\ncompete は競争することを広く表します。\n\ncontend for は、ある目標や地位を獲得しようと、競争相手と争っているという感覚があります。\n\ncontender は、優勝や地位などを争う「有力候補／競争相手」を表す名詞です。\n\na strong contender for the prize\n→ その賞の有力候補\n\nさらに、重要な形がもう一つあります。\n\ncontend with ～\n→ 困難なものに対処する／～と格闘する\n\ncontend with unexpected delays\n→ 予想外の遅れに対処する\n\ncontend with limited resources\n→ 限られた資源でなんとかやりくりする\n\ncontend with conflicting information\n→ 食い違う情報に対処する\n\ndeal with は、問題や状況に対応するという幅広い意味を持ちます。\n\ncontend with は、簡単には対処できないものに向き合うという、困難さを意識した表現です。\n\ncontend that\n→ 異なる見解がある中で主張する\n\ncontend for\n→ 目標を求めて競う\n\ncontend with\n→ 困難に向き合って対処する\n\n三つの使い方は、日本語ではかなり異なって見えます。\n\nしかし、いずれにも「自分に対立するものや抵抗のあるものに向き合う」という共通した感覚があります。"
+      },
+      {
+        "pos": "verb",
+        "word": "discern",
+        "meanings": [
+          {
+            "meaning": "見分ける／識別する",
+            "en": "A: I can just about discern the date on this old coin.\nB: Let me see. Is that a six or an eight?",
+            "ja": "A：この古い硬貨、かろうじて年号が読み取れるよ。\nB：ちょっと見せて。そこ、6かな？ 8かな？"
+          },
+          {
+            "meaning": "見抜く／察知する",
+            "en": "A: I couldn’t discern whether she was genuinely pleased or just being polite.\nB: Well, she asked to see more of your work. That seems like a good sign.",
+            "ja": "A：彼女が本当に喜んでくれたのか、ただ気を遣ってくれただけなのか分からなかったんだよね。\nB：でも、他の作品も見たいって言ってたじゃない。いい反応だったんじゃないかな。"
+          }
+        ],
+        "wordNote": "discern の中心には、「簡単には分からないものを、注意深く見たり考えたりして識別する」という感覚があります。\n\ndiscern a shape in the distance\n→ 遠くにある形を識別する\n\ndiscern a faint outline\n→ かすかな輪郭を見分ける\n\ndiscern subtle differences\n→ 微妙な違いを見分ける\n\ndiscern は、誰が見てもすぐに分かるものを見るというより、はっきりとは分からないものを読み取る場面によく使われます。\n\nI could just discern a figure in the distance.\n→ 遠くに人影があるのがかろうじて分かりました。\n\nsee と比較してみましょう。\n\nsee\n→ 見える／見る\n\ndiscern\n→ 注意深く見て、分かりにくいものを識別する\n\ndiscern には、単に視界に入ることではなく、そこに何があるのかを認識するという感覚があります。\n\nこの感覚は、物の形や文字などだけでなく、相手の気持ちや意図についても使われます。\n\ndiscern someone's intentions\n→ 人の意図を見抜く\n\ndiscern a pattern\n→ パターンを見いだす\n\ndiscern the meaning behind someone's words\n→ 人の言葉の背後にある意味を読み取る\n\nIt was difficult to discern whether the remark was serious or humorous.\n→ その発言が本気なのか冗談なのか、判断するのが難しかったです。\n\ndiscern には、表面に現れているものから、その背後にある意味や性質を読み取るという使い方もあります。\n\ndistinguish、detect、recognize と比較してみましょう。\n\ndistinguish\n→ 異なるものを区別する\n\ndetect\n→ 気づきにくいものを発見する／検知する\n\nrecognize\n→ 何であるかを認識する／見覚えのあるものだと気づく\n\ndiscern\n→ 分かりにくいものを注意深く読み取って識別する\n\ndetect a change\n→ 変化が生じたことを検知する\n\ndiscern a pattern in the changes\n→ その変化の中にある規則性を読み取る\n\ndistinguish between two species\n→ 二つの種を区別する\n\nこれらは意味が重なる場面もありますが、それぞれ異なる点に焦点があります。\n\n名詞形は discernment（識別力／洞察力）です。\n\ndiscerning という形容詞は、物事の違いや価値を見極める力があることを表します。\n\na discerning reader\n→ 物事を見極める力のある読者\n\ndiscern の中心にあるのは、「表面を眺めるだけでは分からないものを、注意深く読み取る」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "testify",
+        "meanings": [
+          {
+            "meaning": "証言する",
+            "en": "A: One of the gallery staff has agreed to testify in court about the missing painting.\nB: I wonder if she’s the one who noticed it was gone.",
+            "ja": "A：行方不明になった絵について、美術館の職員の一人が法廷で証言することに同意したんだって。\nB：なくなってることに気づいたのがその人なのかな。"
+          },
+          {
+            "meaning": "証明する／物語る",
+            "en": "A: Look at the hundreds of drawings they made for that short animation.\nB: They certainly testify to the patience of the people who worked on it.",
+            "ja": "A：見てよ、あの短いアニメーションのために何百枚も絵を描いてるんだね。\nB：制作した人たちの忍耐強さが伝わってくるね。"
+          }
+        ],
+        "wordNote": "testify は、「自分が知っていることや経験したことを証拠として述べる」という意味を持つ動詞です。\n\ntestify in court\n→ 法廷で証言する\n\ntestify before a committee\n→ 委員会で証言する\n\ntestify that ...\n→ ～だと証言する\n\nShe testified that she had seen the painting earlier that day.\n→ 彼女は、その日のもっと早い時間にその絵を見たと証言しました。\n\ntestify は、単に誰かに何かを話すという意味ではありません。\n\nある事柄について、自分の知識や経験に基づいて、正式な場などで証言することを表します。\n\ntestify for someone\n→ 人のために証言する\n\ntestify against someone\n→ 人に不利な証言をする\n\nという形もあります。\n\nまた、重要な表現に、\n\ntestify to ～\n→ ～を証言する／～を物語る\n\nがあります。\n\nI can personally testify to the quality of her work.\n→ 彼女の仕事の質の高さについては、私自身が証言できます。\n\nこの場合は、法廷で証言するという意味ではなく、自分の経験に基づいて確かだと言えることを表しています。\n\ntestify の主語は、必ずしも人とは限りません。\n\n古い建物、残された資料、完成した作品などが、ある事実や人々の努力を物語るという使い方もあります。\n\nThe surviving letters testify to their close friendship.\n→ 現存する手紙が、彼らの親しい友情を物語っています。\n\n手紙そのものが言葉で証言しているわけではありません。\n\nそこに残された内容が、二人の関係を示す証拠となっているということです。\n\nprove、indicate と比較してみましょう。\n\nprove\n→ 何かが事実であることを証明する\n\nindicate\n→ 何かを示す／示唆する\n\ntestify to\n→ ある事実や性質を裏づける／物語る\n\ntestify to は、何かがある事実を裏づけているという表現ですが、必ずしも疑いの余地のない証明までを意味するわけではありません。\n\n名詞形は testimony（証言／証言となるもの）です。\n\neyewitness testimony\n→ 目撃者の証言\n\ntestify の中心にあるのは、「言葉や残された証拠などを通して、ある事実を裏づける」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "soothe",
+        "meanings": [
+          {
+            "meaning": "なだめる／落ち着かせる",
+            "en": "A: The baby wouldn’t settle until her older brother started reading aloud to her.\nB: I think his voice really soothes her.",
+            "ja": "A：お兄ちゃんが本を読んであげるまで、赤ちゃん全然落ち着かなかったんだよ。\nB：お兄ちゃんの声を聞くと、本当に安心するんだろうね。"
+          },
+          {
+            "meaning": "痛み・刺激などを和らげる",
+            "en": "A: The warm water really soothed my aching feet after that long walk.\nB: A foot bath sounds wonderful right now.",
+            "ja": "A：あんなに長い距離歩いた後だったから、お湯に足つけたら足の痛みがすごく和らいだよ。\nB：今、足湯なんて最高だろうね。"
+          }
+        ],
+        "wordNote": "soothe の中心には、「不安や苦痛、刺激などを穏やかに和らげる」という感覚があります。\n\nsoothe a crying baby\n→ 泣いている赤ちゃんをなだめる\n\nsoothe someone with gentle words\n→ 優しい言葉で人を落ち着かせる\n\nsoothe one's nerves\n→ 緊張を和らげる\n\nsoothe は、騒いでいる人を無理に静かにさせるというより、優しい働きかけなどによってその人の気持ちを落ち着かせる場面と相性のよい動詞です。\n\ncalm、comfort、reassure と比較してみましょう。\n\ncalm\n→ 興奮や動揺などを鎮める\n\ncomfort\n→ 悲しみや苦しみを和らげる／慰める\n\nreassure\n→ 不安を和らげて安心させる\n\nsoothe\n→ 不快感や緊張を穏やかに和らげる\n\nこれらの語は、同じ場面で使えることもあります。\n\ncalm は、興奮や混乱が落ち着いた状態になることを広く表します。\n\ncomfort は、悲しんでいる人や苦しんでいる人を慰めることに焦点があります。\n\nreassure は、相手が心配していることについて安心感を与えることに焦点があります。\n\nsoothe は、心地よい音や優しい声、穏やかな働きかけなどによって、不快な状態が和らぐという感覚があります。\n\nHer gentle voice soothed the frightened child.\n→ 彼女の優しい声が、おびえていた子どもを落ち着かせました。\n\nまた、soothe は身体的な不快感についても使われます。\n\nsoothe irritated skin\n→ 刺激を受けた肌を落ち着かせる\n\nsoothe aching muscles\n→ 筋肉の痛みを和らげる\n\nsoothe a sore throat\n→ 喉の痛みを和らげる\n\nrelieve も痛みや不快感を和らげる意味を持ちます。\n\nrelieve pain\n→ 痛みを軽減する\n\nsoothe irritated skin\n→ 刺激を受けた肌の不快感を和らげる\n\nrelieve は、負担や痛みなどが軽減されることを広く表します。\n\nsoothe は、刺激や苦痛を穏やかに鎮めるという感覚に焦点があります。\n\n関連する形容詞として soothing もよく使います。\n\na soothing voice\n→ 気持ちが落ち着く声\n\nsoothing sounds\n→ 気持ちを落ち着かせる音\n\nsoothing colours\n→ 心が落ち着く色彩\n\n心の緊張を和らげる場合も、身体的な不快感を和らげる場合も、soothe の中心にあるのは、「刺激や不快感を穏やかに鎮め、心地よい状態に近づける」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "stumble",
+        "meanings": [
+          {
+            "meaning": "つまずく／よろめく",
+            "en": "A: I stumbled over the last step on my way out.\nB: You mean the step with the enormous “Mind the step” sign?",
+            "ja": "A：出てくるとき、最後の段差につまずいちゃった。\nB：あのでっかい「段差注意」って書いてあるところ？"
+          },
+          {
+            "meaning": "言葉につまる／つっかえる",
+            "en": "A: I kept stumbling over the name of that Icelandic town during my presentation.\nB: I’d have just pointed to it on the map.",
+            "ja": "A：発表のとき、あのアイスランドの町の名前がうまく言えなくて何度もつっかえちゃったよ。\nB：僕ならもう地図を指さすだけにするね。"
+          },
+          {
+            "meaning": "偶然見つける／偶然出会う",
+            "en": "A: I stumbled across a photo of our street from the 1950s.\nB: Is that little shop on the corner in it? I’ve always wondered what it used to be.",
+            "ja": "A：1950年代のうちの通りの写真、たまたま見つけたよ。\nB：角にある小さいお店も写ってる？ 昔は何のお店だったのかずっと気になってたんだ。"
+          }
+        ],
+        "wordNote": "stumble の中心には、「それまで順調に進んでいた動きが何かに引っかかり、足取りや流れが乱れる」という感覚があります。\n\nstumble over a stone\n→ 石につまずく\n\nstumble on the stairs\n→ 階段でつまずく\n\nstumble forward\n→ よろめきながら前に進む\n\nstumble には、日本語の「おっとっと」という動きのイメージがあります。\n\ntrip、fall と比較してみましょう。\n\ntrip\n→ 足を何かに引っかけてつまずく\n\nstumble\n→ つまずく／足取りが乱れてよろめく\n\nfall\n→ 倒れる／落ちる\n\nI stumbled but managed to stay on my feet.\n→ つまずきましたが、なんとか転ばずに済みました。\n\nstumble は必ずしも転倒することを意味しません。\n\nこの「順調に進んでいたものが途中で引っかかる」という感覚は、話すことについても使われます。\n\nstumble over one's words\n→ 言葉につまる／うまく話せずにつっかえる\n\nstumble over a difficult name\n→ 難しい名前をうまく言えずにつっかえる\n\nShe stumbled over a few words during the presentation.\n→ 彼女は発表中、いくつかの単語でつっかえました。\n\n言葉が実際に足を引っかけているわけではありません。\n\n話す流れが途中で乱れてしまうことを比喩的に表しています。\n\nさらに、stumble には日常会話でも非常に便利な使い方があります。\n\nstumble across ～\nstumble upon ～\n→ ～を偶然見つける\n\nI stumbled upon an interesting article while looking for something else.\n→ 別のものを探しているうちに、たまたま面白い記事を見つけました。\n\nもともとそれを見つけようとして探していたわけではなく、予想しなかったところで出会ったという感覚です。\n\ncome across も、偶然何かを見つけることを表します。\n\nfind\n→ 見つける\n\ncome across\n→ 偶然見つける／出会う\n\nstumble across\n→ 思いがけず偶然見つける\n\nfind は、探していたものを見つけた場合にも、偶然見つけた場合にも使えます。\n\nstumble across は、意図していなかった発見であることに焦点があります。\n\nstumble は、\n\n進んでいる途中で物につまずく\n→ 話す途中で言葉につっかえる\n→ 進んでいる途中で予想外のものに出会う\n\nと意味が広がっています。\n\n中心にあるのは、「進んでいる途中で、意図していなかったものに行き当たる」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "mock",
+        "meanings": [
+          {
+            "meaning": "あざ笑う／ばかにする",
+            "en": "A: Some people in the comments were mocking her accent.\nB: She speaks three languages, and they’re criticising her pronunciation?",
+            "ja": "A：コメント欄で彼女の訛りをばかにしてる人たちがいたよ。\nB：彼女は3か国語も話せるのに、発音にケチつけてるの？"
+          },
+          {
+            "meaning": "試作品を作る／仮の形を作る",
+            "en": "A: Could you mock up two versions of the app’s home screen before we choose a colour scheme?\nB: Sure. I’ll use the same text and icons in both so we can compare them properly.",
+            "ja": "A：配色を決める前に、アプリのホーム画面の見本を2種類作ってくれる？\nB：いいよ。ちゃんと比較できるように、両方とも同じ文章とアイコンを使うね。"
+          }
+        ],
+        "wordNote": "mock は、人の言動や特徴などをばかにしたり、からかうようにまねたりすることを表す動詞です。\n\nmock someone's accent\n→ 人の訛りをばかにする\n\nmock someone's appearance\n→ 人の外見をあざ笑う\n\nmock someone's efforts\n→ 人の努力をばかにする\n\nmock は、単に相手の特徴をまねることではなく、相手を笑いものにしたり、軽く扱ったりするという否定的なニュアンスを持つことがあります。\n\ntease、imitate と比較してみましょう。\n\ntease\n→ からかう／冷やかす\n\nimitate\n→ まねる\n\nmock\n→ あざ笑う／ばかにする\n\nimitate は、人の動作や話し方などをまねること自体を表します。\n\n何かを学ぶために上手な人の動きをまねることも imitate です。\n\ntease は、冗談めかして相手をからかう場合にも使えます。\n\nmock は、相手を見下したり、笑いものにしたりする響きが強くなりやすい語です。\n\nmock には、「本物に似せた」「模擬の」という形容詞の使い方もあります。\n\nmock exam\n→ 模擬試験\n\nmock interview\n→ 模擬面接\n\nここでは誰かをばかにしているわけではありません。\n\n本番に似せて作ったものという意味です。\n\nこの「本物に似せたものを作る」という感覚から、デザインや製品開発でも重要な表現につながります。\n\nmock up ～\n→ ～の試作品や見本を作る\n\nmock up a website\n→ ウェブサイトの見本を作る\n\nmock up a new packaging design\n→ 新しいパッケージデザインの見本を作る\n\nmock up the layout of a magazine\n→ 雑誌のレイアウトの見本を作る\n\n完成品を作る前に、どのような見た目や構成になるかを確認できる仮の形を作るということです。\n\n名詞は mock-up（モックアップ／完成見本）です。\n\na mock-up of the new product\n→ 新製品の完成見本\n\nprototype は試作品という意味を持ち、実際の機能や動作を試す目的で作られることがあります。\n\nmock-up は、完成時の外観や配置などを確認する目的で作られることが多いものです。\n\nただし、分野によっては両者の意味が重なることもあります。\n\nmock には「あざ笑う」という使い方と、「本物に似せる」という使い方があります。\n\n文脈によって、相手をばかにすることなのか、何かの見本を作ることなのかを判断しましょう。"
+      },
+      {
+        "pos": "verb",
+        "word": "stalk",
+        "meanings": [
+          {
+            "meaning": "忍び寄る／こっそり近づく",
+            "en": "A: Look at that heron stalking a fish in the shallows.\nB: It’s been moving so slowly I thought it was standing still.",
+            "ja": "A：見て、あのサギ、浅瀬にいる魚にそーっと近づいていってるよ。\nB：あまりにもゆっくり動くから、じっと立ってるのかと思った。"
+          },
+          {
+            "meaning": "付きまとう／ストーカー行為をする",
+            "en": "A: A friend of mine says someone’s been stalking her ever since she blocked him online.\nB: That sounds serious. I hope she’s getting some support.",
+            "ja": "A：友達がね、ネットでブロックした相手にそれ以来ずっと付きまとわれてるんだって。\nB：それは深刻だね。誰かに相談できてるといいけど。"
+          }
+        ],
+        "wordNote": "stalk の中心には、「相手に気づかれないように、注意深く後を追ったり近づいたりする」という感覚があります。\n\nstalk prey\n→ 獲物に忍び寄る\n\nstalk a bird\n→ 鳥に気づかれないように近づく\n\nA cat was stalking a butterfly in the garden.\n→ 猫が庭でチョウにそっと忍び寄っていました。\n\n動物が獲物に近づく様子などを説明する場面によく使われる動詞です。\n\nfollow、chase と比較してみましょう。\n\nfollow\n→ 後についていく／後を追う\n\nchase\n→ 追いかける\n\nstalk\n→ 気づかれないように後を追う／忍び寄る\n\nfollow は、前を行くものの後についていくことを広く表します。\n\nchase は、逃げたり移動したりする相手を追いかけることに焦点があります。\n\nstalk は、相手に気づかれないように注意深く動くという感覚があります。\n\n人について stalk を使う場合には、相手が望んでいないにもかかわらず、繰り返し後を追ったり、監視したり、接触しようとしたりすることを意味する場合があります。\n\nstalk someone\n→ 人に付きまとう\n\nstalk someone online\n→ インターネット上で人に執拗に付きまとう\n\nこの意味での stalk は、単に誰かの後についていくという意味の follow とは異なり、深刻な問題を表すことがあります。\n\nstalker\n→ ストーカー／付きまといをする人\n\nstalking\n→ ストーカー行為／付きまとい\n\nという関連語もあります。\n\nまた、stalk には、怒った様子などで大股に歩くという使い方もあります。\n\nHe stalked out of the room.\n→ 彼は憤然として大股で部屋を出ていきました。\n\nこの場合は、忍び寄るというよりも、歩き方に強い感情が表れていることを描写しています。\n\nなお、名詞の stalk には植物の「茎」という全く異なる意味があります。\n\na celery stalk\n→ セロリの茎\n\na flower stalk\n→ 花茎\n\n動詞の stalk と植物の茎を表す stalk は、別の意味として覚えておきましょう。"
+      },
+      {
+        "pos": "verb",
+        "word": "proclaim",
+        "meanings": [
+          {
+            "meaning": "宣言する／公言する",
+            "en": "A: The sign proclaims this to be the smallest bookshop in the world.\nB: I can believe it. We’ll have to take turns going inside.",
+            "ja": "A：看板に「世界一小さな本屋」って堂々と書いてあるよ。\nB：確かにそうかもね。交代で中に入らなきゃダメそうだよ。"
+          }
+        ],
+        "wordNote": "proclaim は、「ある事柄をはっきりと公に宣言したり、堂々と表明したりする」という意味を持つ動詞です。\n\nproclaim independence\n→ 独立を宣言する\n\nproclaim a new policy\n→ 新しい方針を表明する\n\nproclaim one's innocence\n→ 自分の無実を公言する\n\nproclaim は、何かを単に伝えるというよりも、それを明確に表明することに焦点があります。\n\nannounce、declare と比較してみましょう。\n\nannounce\n→ 発表する／知らせる\n\ndeclare\n→ はっきりと宣言する／正式に表明する\n\nproclaim\n→ 公に、あるいは堂々と宣言する\n\nannounce the winner\n→ 優勝者を発表する\n\ndeclare the competition open\n→ 大会の開会を宣言する\n\nproclaim someone a national hero\n→ 人を国民的な英雄だと公に宣言する\n\nannounce は、新しい情報を人々に知らせることに焦点があります。\n\ndeclare は、ある状態や判断をはっきり示すという感覚があります。\n\nproclaim は、その内容を広く知らせたり、堂々と表明したりするという強い響きを持つことがあります。\n\nproclaim には、\n\nproclaim that ...\n→ ～だと宣言する\n\nproclaim A to be B\n→ AをBだと宣言する\n\nという形があります。\n\nThe brochure proclaims the island to be an ideal destination for birdwatchers.\n→ そのパンフレットは、その島を野鳥観察愛好家にとって理想的な旅行先だと宣伝しています。\n\nここでは、パンフレットそのものが話しているわけではありません。\n\n書かれた内容によって、ある主張をはっきりと打ち出しているということです。\n\n宣言する内容が必ずしも重要な社会的問題であるとは限りません。\n\nHe proclaimed himself the family's best chess player.\n→ 彼は自分こそが家族で一番チェスが上手だと宣言しました。\n\nこのように、少し大げさな表現として、日常の出来事をユーモラスに語る場合にも使えます。\n\n名詞形は proclamation（宣言／布告）です。\n\nproclaim の中心にあるのは、「自分の判断や主張を、隠さずにはっきりと表へ示す」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "merge",
+        "meanings": [
+          {
+            "meaning": "合併する／統合する",
+            "en": "A: Our two neighbourhood choirs are merging in September.\nB: Does that mean we’ll finally have enough tenors?",
+            "ja": "A：近所の2つの合唱団、9月に合併するんだって。\nB：ってことは、ようやくテノールの人数が足りるようになるのかな？"
+          },
+          {
+            "meaning": "合流する",
+            "en": "A: Look at this map. Those two rivers merge just before they reach the lake.\nB: So the water flowing past Grandpa’s house comes from both valleys.",
+            "ja": "A：この地図見て。あの2本の川、湖に流れ込む直前に合流してるよ。\nB：じゃあ、おじいちゃんの家のそばを流れてる水は、両方の谷から来てるんだね。"
+          },
+          {
+            "meaning": "結合する／一つにまとめる",
+            "en": "A: Can you merge these three PDFs into one file?\nB: Of course. Which one do you want at the front?",
+            "ja": "A：この3つのPDFを1つのファイルにまとめてくれる？\nB：もちろん。どれを一番最初にする？"
+          }
+        ],
+        "wordNote": "merge の中心には、「それまで別々だったものが合わさり、一つのまとまりになる」という感覚があります。\n\nmerge two companies\n→ 二つの会社を合併させる\n\nmerge two departments\n→ 二つの部署を統合する\n\nmerge with another organisation\n→ 別の組織と合併する\n\nmerge は、自動詞としても他動詞としても使われます。\n\nThe two companies merged.\n→ 二つの会社が合併しました。\n\nThey merged the two departments.\n→ 彼らは二つの部署を統合しました。\n\n自分たちが一つになる場合も、別々のものを一つにする場合も表すことができます。\n\n基本的な形には、\n\nmerge with ～\n→ ～と合併する／合流する\n\nmerge A and B\n→ AとBを統合する\n\nmerge A into B\n→ AをBに統合する\n\nがあります。\n\nmerge は、地理的なものや移動するものについても使います。\n\nTwo rivers merge into one.\n→ 二つの川が合流して一つになります。\n\nmerge with the main road\n→ 本線に合流する\n\nmerge into traffic\n→ 車の流れに合流する\n\n日本語では「合併」と「合流」は別の表現ですが、英語の merge には、別々だったものが一つになるという共通した感覚があります。\n\ncombine、join と比較してみましょう。\n\njoin\n→ つなぐ／加わる\n\ncombine\n→ 複数のものを組み合わせる\n\nmerge\n→ 別々のものを一つのまとまりに統合する\n\njoin two pieces of fabric\n→ 二枚の生地をつなぎ合わせる\n\ncombine several colours\n→ 複数の色を組み合わせる\n\nmerge two documents\n→ 二つの文書を一つにまとめる\n\nmerge は、一つのまとまりとして扱えるようになることに焦点があります。\n\nコンピューターでも非常によく使われる動詞です。\n\nmerge files\n→ ファイルを結合する\n\nmerge cells\n→ セルを結合する\n\nmerge layers\n→ レイヤーを統合する\n\nソフトウェア開発では、\n\nmerge branches\n→ ブランチを統合する\n\nという表現も使われます。\n\n別々に進めていた変更を一つにまとめるということです。\n\n名詞の merger は企業などの「合併」を表します。\n\nmerge の中心にあるのは、「別々に存在していたものが合わさって、一つのまとまりになる」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "evacuate",
+        "meanings": [
+          {
+            "meaning": "避難する／退避する",
+            "en": "A: When the fire alarm went off, we had to evacuate the cookery school.\nB: Oh, so that’s why there were twelve people standing outside wearing aprons.",
+            "ja": "A：火災報知器が鳴ったとき、料理教室の建物から避難しなきゃいけなかったんだよ。\nB：ああ、だからエプロン姿の人が12人も外に立ってたのか。"
+          },
+          {
+            "meaning": "避難させる／退避させる",
+            "en": "A: The wildlife rescue centre has evacuated all its animals to higher ground.\nB: That’s a relief. I hope they can move back once the river goes down.",
+            "ja": "A：野生動物の保護施設、動物たちを全部高台に避難させたんだって。\nB：よかった。川の水位が下がったら戻れるといいね。"
+          }
+        ],
+        "wordNote": "evacuate の中心には、「危険のある場所などから人や動物を移動させ、その場所を空にする」という感覚があります。\n\n避難する人自身を主語にする場合にも、人を避難させる場合にも使われます。\n\nevacuate a building\n→ 建物から避難する／建物内の人を避難させる\n\nevacuate from an area\n→ ある地域から避難する\n\nevacuate to a safer place\n→ より安全な場所へ避難する\n\nThe residents evacuated.\n→ 住民たちは避難しました。\n\nThe authorities evacuated the residents.\n→ 当局は住民たちを避難させました。\n\n前者では住民自身が避難しており、後者では当局が住民を避難させています。\n\n日本語では「避難する」と「避難させる」を使い分けますが、英語ではどちらにも evacuate を使うことができます。\n\nevacuate a building のように場所を目的語にする表現にも注意しましょう。\n\nWe had to evacuate the building.\n→ 私たちは建物から避難しなければなりませんでした。\n\nevacuate の目的語が建物だからといって、建物そのものを移動させるわけではありません。\n\n建物から人が出ることによって、その場所を空にするという感覚があります。\n\nescape、flee と比較してみましょう。\n\nescape\n→ 危険や拘束などから逃れる\n\nflee\n→ 危険などから急いで逃げる\n\nevacuate\n→ 危険な場所から避難する／人を避難させる\n\nescape は、危険な状況などから抜け出すことに焦点があります。\n\nflee は、危険を避けるために逃げるという動作に焦点があります。\n\nevacuate は、危険のある場所から人を離れさせるという意味で、災害や緊急事態などに関する案内でもよく使います。\n\n名詞形は evacuation（避難／退避）です。\n\nevacuation drill\n→ 避難訓練\n\nevacuation route\n→ 避難経路\n\nevacuation centre\n→ 避難所\n\nemergency evacuation\n→ 緊急避難\n\nevacuate は日常会話で頻繁に使う語ではないかもしれませんが、公共施設の案内やニュース、緊急時の情報などを理解するうえで重要な語です。\n\n中心にあるのは、「危険のある場所から人や動物を離れさせ、その場所から退避する」という感覚です。"
+      },
+  
     ]
 
 
