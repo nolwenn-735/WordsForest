@@ -25259,6 +25259,252 @@
         ],
         "wordNote": "evacuate の中心には、「危険のある場所などから人や動物を移動させ、その場所を空にする」という感覚があります。\n\n避難する人自身を主語にする場合にも、人を避難させる場合にも使われます。\n\nevacuate a building\n→ 建物から避難する／建物内の人を避難させる\n\nevacuate from an area\n→ ある地域から避難する\n\nevacuate to a safer place\n→ より安全な場所へ避難する\n\nThe residents evacuated.\n→ 住民たちは避難しました。\n\nThe authorities evacuated the residents.\n→ 当局は住民たちを避難させました。\n\n前者では住民自身が避難しており、後者では当局が住民を避難させています。\n\n日本語では「避難する」と「避難させる」を使い分けますが、英語ではどちらにも evacuate を使うことができます。\n\nevacuate a building のように場所を目的語にする表現にも注意しましょう。\n\nWe had to evacuate the building.\n→ 私たちは建物から避難しなければなりませんでした。\n\nevacuate の目的語が建物だからといって、建物そのものを移動させるわけではありません。\n\n建物から人が出ることによって、その場所を空にするという感覚があります。\n\nescape、flee と比較してみましょう。\n\nescape\n→ 危険や拘束などから逃れる\n\nflee\n→ 危険などから急いで逃げる\n\nevacuate\n→ 危険な場所から避難する／人を避難させる\n\nescape は、危険な状況などから抜け出すことに焦点があります。\n\nflee は、危険を避けるために逃げるという動作に焦点があります。\n\nevacuate は、危険のある場所から人を離れさせるという意味で、災害や緊急事態などに関する案内でもよく使います。\n\n名詞形は evacuation（避難／退避）です。\n\nevacuation drill\n→ 避難訓練\n\nevacuation route\n→ 避難経路\n\nevacuation centre\n→ 避難所\n\nemergency evacuation\n→ 緊急避難\n\nevacuate は日常会話で頻繁に使う語ではないかもしれませんが、公共施設の案内やニュース、緊急時の情報などを理解するうえで重要な語です。\n\n中心にあるのは、「危険のある場所から人や動物を離れさせ、その場所から退避する」という感覚です。"
       },
+      {
+        "pos": "verb",
+        "word": "compile",
+        "meanings": [
+          {
+            "meaning": "取りまとめる／編集する",
+            "en": "A: I’m compiling a list of all the plants we’ve spotted along that river.\nB: Let me send you my photos. I’ve got the dates and locations for most of them.",
+            "ja": "A：あの川沿いで見つけた植物のリストをまとめてるんだ。\nB：私の写真も送るね。ほとんどの写真に撮影日と場所の記録があるよ。"
+          },
+          {
+            "meaning": "コンパイルする",
+            "en": "A: The code compiles, but the button doesn’t do anything.\nB: Then let’s check whether the action is connected to the button.",
+            "ja": "A：コードはコンパイルできるんだけど、ボタン押しても何も起きないんだよね。\nB：じゃあ、ボタンに処理が紐づけられてるか確認しよう。"
+          }
+        ],
+        "wordNote": "compile の中心には、「別々に存在している情報や資料などを集め、一つのまとまりにする」という感覚があります。\n\ncompile a list\n→ リストを作成する\n\ncompile a report\n→ 資料をまとめて報告書を作成する\n\ncompile a collection of poems\n→ 詩を集めて詩集にまとめる\n\ncompile は、単に情報を集めるだけでなく、集めたものを整理して利用できる形にまとめる場合によく使われます。\n\ncollect、compile、edit を比較してみましょう。\n\ncollect\n→ 集める\n\ncompile\n→ 集めたものを一つに取りまとめる\n\nedit\n→ 内容や構成などを編集する\n\ncollect information\n→ 情報を集める\n\ncompile a report from the information\n→ その情報をもとに報告書を作成する\n\nedit the report\n→ 報告書を編集する\n\n集めること、まとめること、内容を整えることでは、それぞれ焦点が異なります。\n\ncompile は、辞書や図鑑、統計資料などを作成する場合にもよく使われます。\n\ncompile a dictionary\n→ 辞書を編纂する\n\ncompile statistics\n→ 統計資料を取りまとめる\n\nコンピューターの分野では、compile は「コンパイルする」という専門的な意味を持ちます。\n\ncompile source code\n→ ソースコードをコンパイルする\n\nコンパイルとは、プログラミング言語で書かれたコードを、機械語や中間コードなど、コンピューターが処理できる別の形式に変換することです。\n\nThe code compiles successfully.\n→ コードは正常にコンパイルされます。\n\nThe code won't compile.\n→ コードがコンパイルできません。\n\nなお、コンパイルに成功したからといって、必ずプログラムが意図したとおりに動作するとは限りません。\n\n関連する名詞には、\n\ncompilation\n→ 編集／集成／コンパイル\n\ncompiler\n→ コンパイラ（コードを変換するプログラムなど）\n\nがあります。\n\n情報や作品を整理してまとめることも、ソースコードを処理して別の形式に変換することも、compile の重要な使い方です。"
+      },
+      {
+        "pos": "verb",
+        "word": "choke",
+        "meanings": [
+          {
+            "meaning": "喉を詰まらせる／むせる",
+            "en": "A: I nearly choked on my tea when I heard Grandpa had signed up for drum lessons.\nB: The neighbours are in for a surprise.",
+            "ja": "A：おじいちゃんがドラム教室に申し込んだって聞いて、お茶吹き出しそうになったよ。\nB：ご近所さん、びっくりするだろうね。"
+          },
+          {
+            "meaning": "塞ぐ／詰まらせる",
+            "en": "A: The old path is completely choked with brambles.\nB: We used to be able to walk all the way to the little stone bridge.",
+            "ja": "A：昔の小道、野イチゴの茂みで完全に塞がっちゃってるね。\nB：昔はあの小さな石橋まで歩いて行けたのにね。"
+          },
+          {
+            "meaning": "胸がいっぱいになる／声が詰まる",
+            "en": "A: I got a bit choked up when I heard my grandfather’s voice on that old recording.\nB: I’m glad you found it. I don’t think I’ve ever heard him laugh before.",
+            "ja": "A：あの古い録音でおじいちゃんの声を聞いたら、ちょっと胸がいっぱいになっちゃった。\nB：見つかってよかったね。おじいちゃんの笑い声、初めて聞いた気がするよ。"
+          }
+        ],
+        "wordNote": "choke の中心には、「何かが通るはずのところが塞がれ、正常に通れなくなる」という感覚があります。\n\n特に重要なのが、\n\nchoke on ～\n→ ～を喉に詰まらせる／～でむせる\n\nという形です。\n\nchoke on food\n→ 食べ物を喉に詰まらせる\n\nchoke on a piece of bread\n→ パンの一切れを喉に詰まらせる\n\nchoke on one's drink\n→ 飲み物でむせる\n\nKeep an eye on her while she's eating so she doesn't choke on her food.\n→ 食べ物を喉に詰まらせないように、ご飯を食べている間は見ていてあげてね。\n\nchoke は、深刻な窒息を表すこともあれば、日常会話で飲み物などにむせることを表す場合もあります。\n\nI nearly choked on my coffee when I heard that.\n→ それを聞いて、コーヒーを飲んでいてむせそうになりました。\n\n驚いたり、突然笑いそうになったりしたときにも使える表現です。\n\ncough は「咳をする」という動作そのものを表します。\n\nchoke は、喉に何かが詰まったり、呼吸が妨げられたりすることに焦点があります。\n\nさらに、choke は物理的に何かが塞がれている状態についても使われます。\n\nbe choked with weeds\n→ 雑草が生い茂って塞がれている\n\nbe choked with fallen leaves\n→ 落ち葉で詰まっている\n\nここでは人の喉ではなく、本来何かが通れるはずの空間が塞がれています。\n\nこの感覚は、感情についても使われます。\n\nchoke up\n→ 感情がこみ上げて声が詰まる\n\nget choked up\n→ 胸がいっぱいになる\n\nI got choked up when I read her letter.\n→ 彼女の手紙を読んで、胸がいっぱいになりました。\n\n悲しみだけでなく、感動や喜びによって言葉が出にくくなる場合にも使えます。\n\nchoked with emotion\n→ 感極まって声が詰まった\n\nchoke は、\n\n喉に何かが詰まる\n→ 本来通れる場所が塞がれる\n→ 感情がこみ上げて言葉が出にくくなる\n\nと意味が広がっています。\n\n中心にあるのは、「本来通るはずのものが妨げられる」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "dump",
+        "meanings": [
+          {
+            "meaning": "どさっと放り出す",
+            "en": "A: I asked him to empty his schoolbag, and he just dumped everything onto the table.\nB: Is that a sandwich or a fossil?",
+            "ja": "A：通学カバンの中身を出してって言ったら、テーブルに全部どさっと放り出したんだよ。\nB：それ、サンドイッチ？ それとも化石？"
+          },
+          {
+            "meaning": "捨てる／投棄する",
+            "en": "A: Someone’s dumped an old mattress by the river again.\nB: I’ll report it to the council. It took them ages to remove the last one.",
+            "ja": "A：また誰かが川沿いに古いマットレス捨てていったよ。\nB：市に連絡しておくね。前のも撤去するまで随分時間かかったからね。"
+          },
+          {
+            "meaning": "恋人を振る",
+            "en": "A: I thought they were going on a date.\nB: Apparently she dumped him last week. ",
+            "ja": "A：あの2人、デートに行くんだと思ってたよ。\nB：どうも先週彼女に振られたらしい。"
+          },
+          {
+            "meaning": "データをまとめて出力する",
+            "en": "A: Can you dump the contents of the test database to a file?\nB: Sure. A CSV would be easy to inspect.",
+            "ja": "A：テスト用データベースの中身をファイルに出力してくれる？\nB：いいよ。CSVにすれば確認しやすいね。"
+          }
+        ],
+        "wordNote": "dump の中心には、「中身などを一度に、あまり丁寧に扱わずに外へ出す」という感覚があります。\n\ndump the contents of a bag onto the floor\n→ カバンの中身を床にどさっと出す\n\ndump a pile of clothes on the bed\n→ 衣類の山をベッドにどさっと置く\n\ndump everything into a box\n→ 全部まとめて箱に放り込む\n\nput と比較してみましょう。\n\nput\n→ 置く／入れる\n\ndump\n→ どさっと置く／無造作に放り込む\n\nput は物を置いたり入れたりする動作を広く表します。\n\ndump を使うと、中身を一度に出したり、あまり整理せずに置いたりする様子が伝わります。\n\nこの感覚から、不要なものを捨てるという意味にもつながります。\n\ndump rubbish\n→ ゴミを投棄する\n\ndump waste illegally\n→ 廃棄物を不法投棄する\n\ndump unwanted furniture\n→ 不要になった家具を捨てる\n\nthrow away も「捨てる」という意味を持ちます。\n\ndump は、大きなものや大量のものなどを、無造作に捨てる場合にもよく使われます。\n\nさらに、人間関係について使う口語的な表現があります。\n\ndump someone\n→ 恋人を振る\n\nShe dumped him.\n→ 彼女は彼を振りました。\n\nHe got dumped.\n→ 彼は振られてしまいました。\n\nbreak up with someone\n→ 人と別れる\n\ndump someone\n→ 人を振る\n\nbreak up with は、恋愛関係を終えることを表します。\n\ndump は、一方が相手との関係を終わらせるという感覚が強く、ややぶっきらぼうな響きを持つ口語表現なので注意です。\n\nコンピューターの分野でも、dump は重要な意味を持ちます。\n\ndump data to a file\n→ データをファイルに出力する\n\ndump the contents of a database\n→ データベースの内容をまとめて出力する\n\nexport は、データを外部で利用できる形式などにして書き出すことを表します。\n\ndump は、保存されているデータの内容などをまとめて取り出すことに焦点があります。\n\n両者の意味が重なる場合もあります。\n\n名詞としても dump が使われます。\n\na rubbish dump\n→ ゴミ捨て場\n\na data dump\n→ まとめて出力されたデータ\n\ndump は、物を一度に外へ出すことから、不要なものを捨てること、関係を断つこと、データをまとめて出力することへと意味が広がっています。"
+      },
+      {
+        "pos": "verb",
+        "word": "murmur",
+        "meanings": [
+          {
+            "meaning": "つぶやく／小声で言う",
+            "en": "A: I heard you murmur something when we walked past that painting.\nB: I said it looked like the hills where I grew up.",
+            "ja": "A：あの絵の前を通ったとき、何かつぶやいてたよね。\nB：育った場所の丘に似てるなーって言ったんだ。"
+          },
+          {
+            "meaning": "ざわめく／かすかな音を立てる",
+            "en": "A: You can hear the stream murmuring even from the bedroom.\nB: I think I’ll leave the window open tonight.",
+            "ja": "A：寝室からでも小川のせせらぎが聞こえるね。\nB：今夜は窓を開けて寝ようかな。"
+          }
+        ],
+        "wordNote": "murmur の中心には、「低く、静かで、あまりはっきりとは聞こえない音を立てる」という感覚があります。\n\nmurmur a reply\n→ 小声で返事をする\n\nmurmur a few words\n→ 二言三言、小声でつぶやく\n\nmurmur one's thanks\n→ 小声でお礼を言う\n\nmurmur には、はっきりと大きな声で話すのではなく、静かに言葉を漏らすようなイメージがあります。\n\nwhisper、mutter、mumble と比較してみましょう。\n\nwhisper\n→ ささやく\n\nmurmur\n→ 静かにつぶやく\n\nmutter\n→ ぼそぼそとつぶやく\n\nmumble\n→ もごもごと不明瞭に話す\n\nwhisper は、声をひそめて話すことを表します。\n\n周囲の人に聞こえないように話したり、静かな場所で話したりする場合に使います。\n\nmurmur は、低く静かな声で何かを言うという感覚があります。\n\nmutter は、不満や独り言などをぼそぼそと口にする場合によく使います。\n\nmumble は、発音や話し方が不明瞭で、何と言っているのか聞き取りにくいことに焦点があります。\n\nShe murmured a few words of encouragement.\n→ 彼女は励ましの言葉を静かに口にしました。\n\nHe muttered something about the price.\n→ 彼は値段について何かぶつぶつ言いました。\n\nStop mumbling. I can't hear you.\n→ もごもご言わないで。何て言ってるか聞こえないよ。\n\nmurmur は、人の声だけでなく、自然の中で聞こえる静かな音についても使います。\n\na murmuring stream\n→ 静かにせせらぐ小川\n\nthe murmur of leaves in the breeze\n→ そよ風に揺れる木の葉のざわめき\n\nこのような使い方は、文学的な情景描写にもよく合います。\n\nmurmur は名詞としても使われます。\n\na murmur of conversation\n→ 人々の低い話し声\n\na murmur of approval\n→ 賛同する人々の静かな声\n\nthe murmur of the sea\n→ 海の静かな音\n\n一人のつぶやきも、遠くから聞こえる人々の話し声も、小川のせせらぎも、murmur で表現できます。\n\n中心にあるのは、「低く静かな音が、かすかに聞こえてくる」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "delete",
+        "meanings": [
+          {
+            "meaning": "削除する／消去する",
+            "en": "A: I deleted the post because I realised my address was visible on the parcel label in the photo.\nB: Good catch. Crop the photo before you post it again.",
+            "ja": "A：写真に写ってる荷物の宛名ラベルで自分の住所が見えちゃってることに気づいて、投稿削除したんだよ。\nB：よく気づいたね。もう一度投稿する前に写真をトリミングしておこうね。"
+          }
+        ],
+        "wordNote": "delete は、「文章やデータなどに含まれているものを、その中から削除する」という意味を持つ動詞です。\n\ndelete a file\n→ ファイルを削除する\n\ndelete a message\n→ メッセージを削除する\n\ndelete an unnecessary paragraph\n→ 不要な段落を削除する\n\ndelete a social media post\n→ SNSの投稿を削除する\n\nコンピューターやスマートフォンの操作では、非常によく使われる動詞です。\n\ndelete、erase、remove を比較してみましょう。\n\ndelete\n→ 文章やデータの中から対象を削除する\n\nerase\n→ 文字や跡、記録などを消す\n\nremove\n→ あるものをその場所から取り除く\n\ndelete a sentence from a document\n→ 文書から一文を削除する\n\nerase a pencil mark\n→ 鉛筆の跡を消す\n\nremove a photograph from an album\n→ アルバムから写真を取り除く\n\ndelete は、編集対象やデータの中から特定のものを削除するという感覚を持っています。\n\nremove はより幅広い意味を持ち、物理的なものにもデータにも使えます。\n\n例えば、プレイリストから曲を remove しても、曲のデータそのものを delete したとは限りません。\n\nまた、データについては delete と erase の意味が重なることがあります。\n\n関連する表現として archive もあります。\n\narchive a message\n→ メッセージをアーカイブする\n\ndelete a message\n→ メッセージを削除する\n\narchive は、内容を保存したまま通常の表示や管理対象から移すことを表す場合があります。\n\ndelete は、そのデータなどを削除することを表します。\n\nなお、写真などの一部分を切り取って構図を変えることは crop と表現します。\n\ncrop a photo\n→ 写真をトリミングする\n\ndelete a photo\n→ 写真を削除する\n\n写真全体を削除することと、写真の表示範囲を調整することは異なるため、使う動詞も違います。\n\n名詞形は deletion（削除）です。\n\ndelete の中心にあるのは、「すでに存在している文章やデータなどから、特定のものを取り除く」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "expire",
+        "meanings": [
+          {
+            "meaning": "期限が切れる／失効する",
+            "en": "A: I’ve been saving this voucher for something special.\nB: Well, it expires tomorrow. Time to decide what counts as special.",
+            "ja": "A：何か特別なものを買うときのために、この商品券取っておいたんだよ。\nB：でも明日で期限切れだよ。何を特別なものとするか決めるときが来たね。"
+          }
+        ],
+        "wordNote": "expire の中心には、「あらかじめ定められていた有効期間が終わる」という感覚があります。\n\nA passport expires.\n→ パスポートの有効期限が切れる。\n\nA licence expires.\n→ 免許の有効期限が切れる。\n\nA contract expires.\n→ 契約期間が満了する。\n\nexpire は、自動詞として使われます。\n\nMy membership expires next month.\n→ 私の会員資格は来月で期限が切れます。\n\nThis coupon expires on Friday.\n→ このクーポンは金曜日で期限が切れます。\n\nexpire on ～\n→ ～の日に期限が切れる\n\nexpire in two weeks\n→ 2週間後に期限が切れる\n\nというように、期限を示す表現と組み合わせて使えます。\n\nend、expire、run out と比較してみましょう。\n\nend\n→ 終わる\n\nexpire\n→ 定められた有効期間が終わる\n\nrun out\n→ 残っていたものがなくなる\n\nThe lesson ended at four.\n→ レッスンは4時に終わりました。\n\nMy subscription expired yesterday.\n→ 契約していたサービスの利用期限が昨日切れました。\n\nWe've run out of paper.\n→ 紙を使い切ってしまいました。\n\nexpire は、単に何かが終わることではなく、有効である期間が終了することに焦点があります。\n\nまた、期限が切れたものについては expired を使います。\n\nan expired coupon\n→ 期限切れのクーポン\n\nan expired passport\n→ 有効期限の切れたパスポート\n\n名詞形には、expiration と expiry があります。\n\nexpiration date\n→ 有効期限\n\nexpiry date\n→ 有効期限\n\nexpiration date はアメリカ英語で、expiry date はイギリス英語でよく使われます。\n\n食品などの表示では、次のような表現も見かけます。\n\nbest before\n→ 賞味期限\n\nuse by\n→ 消費期限／使用期限\n\nexpiration date や expiry date が有効期限を表す幅広い表現なのに対して、best before は品質の目安となる期限を示す表現です。\n\nこれらの表示の具体的な意味は、国や製品によって異なる場合があります。\n\nexpire の中心にあるのは、「一定の期間が経過し、それまで有効だったものが有効ではなくなる」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "extinguish",
+        "meanings": [
+          {
+            "meaning": "火を消す／消火する",
+            "en": "A: The firefighters managed to extinguish the fire before it spread to the neighbouring buildings.\nB: What a relief. Aren’t those old buildings all joined together?",
+            "ja": "A：消防士さんたち、隣の建物に燃え広がる前になんとか火を消し止めたんだって。\nB：よかったね。あの古い建物って全部つながってるんじゃなかった？"
+          },
+          {
+            "meaning": "希望・感情などを消し去る",
+            "en": "A: Getting rejected by three galleries hasn’t extinguished her enthusiasm for painting.\nB: Not at all. She’s already working on another series.",
+            "ja": "A：3つのギャラリーに断られても、彼女の絵を描く情熱は消えてないね。\nB：全然。もう新しいシリーズに取りかかってるよ。"
+          }
+        ],
+        "wordNote": "extinguish の中心には、「燃えているものや、存在している勢いなどを消す」という感覚があります。\n\nextinguish a fire\n→ 火を消し止める\n\nextinguish a flame\n→ 炎を消す\n\nextinguish a candle\n→ ろうそくの火を消す\n\nextinguish は、火や炎を消すことを表す比較的改まった動詞です。\n\n日常会話では put out もよく使われます。\n\nput out a fire\n→ 火を消す\n\nextinguish a fire\n→ 火を消し止める／消火する\n\nキャンプなどの日常的な場面では put out が使いやすいことがあります。\n\nextinguish は、報道や注意書き、正式な説明などでも見られる表現です。\n\nblow out、go out とも比較してみましょう。\n\nblow out a candle\n→ ろうそくの火を吹き消す\n\nThe candle went out.\n→ ろうそくの火が消えました。\n\nextinguish a candle\n→ ろうそくの火を消す\n\nblow out は、息や風などで火が消えることを表します。\n\ngo out は、火そのものが消えるという自動詞的な表現です。\n\nextinguish は、何らかの働きかけによって火を消すことを表します。\n\n関連する重要な名詞として、\n\nfire extinguisher\n→ 消火器\n\nがあります。\n\nextinguish（火を消す）という動詞を理解していれば、fire extinguisher が何をするための道具なのかも分かります。\n\nextinguish は、実際に燃えている火だけでなく、希望や意欲、感情などについても使います。\n\nextinguish hope\n→ 希望を消し去る\n\nextinguish enthusiasm\n→ 熱意を消し去る\n\nextinguish someone's desire to do something\n→ 人の～したいという気持ちを消し去る\n\n気持ちや意欲などを、燃えている火にたとえて表現しています。\n\nThe setback did not extinguish her curiosity.\n→ その挫折によっても、彼女の好奇心は消えませんでした。\n\nextinguish は、単に勢いが少し弱まることよりも、火や気持ちなどが消えてしまうことに焦点があります。\n\n火を消し止めることも、人の希望や情熱を消し去ることも、extinguish の「燃えているものを消す」というイメージからつながっています。"
+      },
+      {
+        "pos": "verb",
+        "word": "dip",
+        "meanings": [
+          {
+            "meaning": "浸す／ちょっとつける",
+            "en": "A: Do we dip the whole strawberry in the chocolate or just half of it?\nB: Just half. They look nicer when you can see a bit of the red.",
+            "ja": "A：イチゴ全部チョコレートにつける？ それとも半分だけ？\nB：半分だけ。赤いところがちょっと見えてる方がかわいいよ。"
+          },
+          {
+            "meaning": "下がる／一時的に落ち込む",
+            "en": "A: Sales dipped as soon as they changed the packaging.\nB: I’m not surprised. It looks like a completely different product now.",
+            "ja": "A：パッケージ変えた途端に売上が落ち込んだんだって。\nB：驚かないよ。今じゃ全く違う商品に見えるもん。"
+          },
+          {
+            "meaning": "貯金などを少し使う",
+            "en": "A: Did you pay for the sewing machine with gift vouchers?\nB: Mostly. I had to dip into my savings a little.",
+            "ja": "A：そのミシン、商品券で買ったの？\nB：ほとんどはね。貯金もちょっと使わなきゃいけなかったけど。"
+          },
+          {
+            "meaning": "拾い読みする／必要な部分だけ読む",
+            "en": "A: Have you read that massive book about wildflowers from cover to cover?\nB: No, I just dip into it whenever I find something I can’t identify.",
+            "ja": "A：あの分厚い野草の本、最初から最後まで読んだの？\nB：ううん。何の植物か分からないものを見つけたときに、その都度必要なところだけ読んでるよ。"
+          }
+        ],
+        "wordNote": "dip の中心には、「何かを少し下げたり、中にちょっと入れたりする」という感覚があります。\n\ndip a strawberry in chocolate\n→ イチゴをチョコレートにつける\n\ndip a brush in water\n→ 筆を水にちょっと浸す\n\ndip bread in olive oil\n→ パンをオリーブオイルにつける\n\n特に重要な形は、\n\ndip A in B\n→ AをBにつける／浸す\n\nです。\n\nJust dip the fish side of the sushi lightly in the soy sauce.\n→ お寿司はネタの方に醤油をちょっとつけるといいよ。\n\n海外から来た人に食べ方を説明するときなどにも使える表現です。\n\nsoak と比較してみましょう。\n\ndip\n→ ちょっと浸す／つける\n\nsoak\n→ 液体に浸して十分に染み込ませる\n\ndip a cloth in water\n→ 布をさっと水に浸す\n\nsoak a cloth in water\n→ 布を水に浸して十分に水を含ませる\n\ndip は、短時間だけ液体に入れる場合によく使われます。\n\nsoak は、液体が中まで染み込むことなどに焦点があります。\n\nまた、dip は、数量や水準が下がる場合にも使われます。\n\nSales dipped slightly.\n→ 売上が少し落ち込みました。\n\nThe temperature dipped overnight.\n→ 夜の間に気温が下がりました。\n\ndrop は、数量や水準などが下がることを広く表します。\n\ndip は、グラフの線が少し下へ向かうような、小幅な下落や一時的な落ち込みを表す場合によく使います。\n\nさらに、重要な表現が、\n\ndip into ～\n→ ～の中に少し手をつける\n\nです。\n\ndip into one's savings\n→ 貯金の一部を使う\n\ndip into emergency funds\n→ 緊急時のための資金の一部を使う\n\n貯金などのまとまった資金の中から、必要な分を取り出して使うという感覚です。\n\nrun through one's savings\n→ 貯金を使い果たす\n\ndip into one's savings\n→ 貯金の一部を使う\n\ndip into は、貯金をすべて使い果たすことを意味するわけではありません。\n\nこの感覚は、読書についても使われます。\n\ndip into a book\n→ 本を拾い読みする／必要な部分だけ読む\n\ndip into a collection of essays\n→ エッセイ集をところどころ読む\n\nread a book from cover to cover\n→ 本を最初から最後まで読む\n\ndip into a book\n→ 興味のある部分などを選んで読む\n\n図鑑、辞書、エッセイ集、詩集などを開き、そのときに読みたい部分を読むという場面にもよく合います。\n\ndip は名詞としても使われます。\n\na dip in sales\n→ 売上の落ち込み\n\ntake a dip\n→ ひと泳ぎする\n\na cheese dip\n→ 食べ物をつけて食べるチーズソース\n\n液体にちょっと浸すこと、数値が少し下がること、貯金を一部使うこと、本をところどころ読むこと。\n\nいずれにも、「少しだけ中へ入る／手をつける」という dip の中心的なイメージがあります。"
+      },
+      {
+        "pos": "verb",
+        "word": "thrust",
+        "meanings": [
+          {
+            "meaning": "突き出す／ぐいと押す",
+            "en": "A: I was just about to leave when Grandpa thrust a tin packed with loose change into my hands.\nB: So that's what he meant when he said he wouldn't let you go home empty-handed.",
+            "ja": "A：帰ろうとしたら、おじいちゃんがものすごい量の小銭が入った缶をぐいっと手に押しつけてきたんだよ。\nB：手ぶらでは帰さないって言ってたの、そういうことだったのね。"
+          },
+          {
+            "meaning": "突然ある役割や立場に置く",
+            "en": "A: When the director fell ill, I was suddenly thrust into the role of organising the entire festival.\nB: That's a lot to take on with just a week to go.",
+            "ja": "A：責任者が体調を崩して、突然フェスティバル全体の運営を任されることになっちゃった。\nB：あと1週間しかないのに、それは大変だね。"
+          }
+        ],
+        "wordNote": "thrust の中心には、「力や勢いを加えて、何かをある方向へ押し出す」という感覚があります。\n\n過去形・過去分詞も thrust です。\n\nthrust – thrust – thrust\n\nthrust something into someone's hands\n→ 人の手に何かをぐいっと押しつける\n\nthrust your hands into your pockets\n→ 両手をさっとポケットに突っ込む\n\nA reporter thrust a microphone in my face.\n→ 記者が私の顔の前にマイクをぐいっと突き出しました。\n\npush と比べると違いが分かりやすくなります。\n\npush\n→ 力を加えて押す\n\nthrust\n→ 勢いや力を伴って、何かを押し出す／突き出す\n\npush はゆっくり押す場合にも使いますが、thrust には急な動きや力強さを感じることが多くなります。\n\n今回の例文にある packed with loose change も便利な表現です。\n\nloose change\n→ 小銭\n\npacked with ～\n→ ～がぎっしり詰まった\n\nという意味です。\n\nthrust は、物理的な動きだけでなく、人が突然ある役割や状況に置かれることにも使います。\n\nbe thrust into a position of responsibility\n→ 突然責任のある立場に置かれる\n\nShe was thrust into the spotlight overnight.\n→ 彼女は一夜にして世間の注目を浴びることになりました。\n\nここでは、自分で準備をしてその立場に進んだというより、外からの力や事情によって、そこへ押し出されたという感覚があります。\n\nまた、thrust は名詞としても使われます。\n\n特に航空機やロケットの分野では、「推力」を意味します。\n\nengine thrust\n→ エンジンの推力\n\nmaximum thrust\n→ 最大推力\n\nreverse thrust\n→ 逆推力\n\nThe engines produce thrust.\n→ エンジンは推力を生み出します。\n\n物をある方向へ突き出す動きも、航空機を前進させる推力も、力によって何かをある方向へ動かすという点でつながっています。\n\nthrust の中心にあるのは、「力や勢いを伴って、何かをある方向へ押し出す」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "humiliate",
+        "meanings": [
+          {
+            "meaning": "屈辱を与える／恥をかかせる",
+            "en": "A: He read out my mistake in front of everyone and made a joke about it.\nB: Correcting someone's mistake is one thing. Humiliating them is another.",
+            "ja": "A：みんなの前で私が間違えたところを読み上げて、笑いのネタにしたんだよ。\nB：間違いを直してあげることと、人に恥をかかせることは別だよ。"
+          }
+        ],
+        "wordNote": "humiliate は、「人の自尊心や尊厳を傷つけ、屈辱的な思いをさせる」ことを表します。\n\nhumiliate someone\n→ 人に屈辱を与える／恥をかかせる\n\nhumiliate someone in public\n→ 人前で誰かに恥をかかせる\n\nThere was no need to humiliate him in front of his friends.\n→ 友達の前で彼に恥をかかせる必要はなかったでしょう。\n\nhumiliate は、単に恥ずかしい思いをさせるというよりも、その人の自尊心まで傷つけてしまうような場面で使います。\n\nembarrass と比べてみましょう。\n\nembarrass\n→ 恥ずかしい思いをさせる／気まずくさせる\n\nhumiliate\n→ 自尊心を傷つけ、屈辱を与える\n\nI was embarrassed when my dad showed everyone my baby photos.\n→ 父がみんなに私の赤ちゃんの頃の写真を見せたときは、恥ずかしかったです。\n\nI felt humiliated when my boss made fun of me in front of my colleagues.\n→ 上司が同僚たちの前で私を笑いものにしたとき、屈辱を感じました。\n\nembarrass は、悪意のない行動や、ちょっとした失敗にも使えます。\n\nhumiliate は、それよりもずっと強く、人としての尊厳や自尊心が傷つくような場面に使います。\n\n必ずしも相手に傷つける意図があったとは限りませんが、受ける精神的な打撃は大きくなります。\n\nまた、humiliated と humiliating の違いも押さえておきましょう。\n\nI felt humiliated.\n→ 屈辱を感じました。\n\nIt was a humiliating experience.\n→ 屈辱的な経験でした。\n\nhumiliated は屈辱を感じている人の状態を、humiliating はそのような気持ちを引き起こす出来事や状況を表します。\n\n今回の例文にある、\n\nA is one thing. B is another.\n\nという表現も、日常会話で非常に便利です。\n\nMaking a mistake is one thing. Blaming someone else is another.\n→ 間違えることと、その責任を他人に押しつけることは別です。\n\n二つの行為や事柄を区別し、「同じように扱うべきではない」と伝える表現です。\n\nhumiliate の中心にあるのは、「人の自尊心や尊厳を傷つけ、屈辱的な立場に置く」という感覚です。"
+      },
+      {
+        "pos": "verb",
+        "word": "shrug",
+        "meanings": [
+          {
+            "meaning": "肩をすくめる",
+            "en": "A: I asked my brother why there was a spoon in his pencil case. He just shrugged.\nB: Well, at least now we know where our missing teaspoon went.",
+            "ja": "A：弟に、なんで筆箱にスプーンが入ってるのか聞いたんだけど、肩をすくめるだけだったよ。\nB：まあ、少なくとも行方不明だったティースプーンがどこに行ったかは分かったね。"
+          },
+          {
+            "meaning": "気にせず受け流す（shrug off）",
+            "en": "A: Someone said the pattern on my handmade tote bag looked like wallpaper.\nB: Just shrug it off. I think it's lovely.",
+            "ja": "A：手作りのトートバッグの柄、壁紙みたいだって言われたんだよね。\nB：そんなの気にしなくていいよ。私は素敵だと思うよ。"
+          }
+        ],
+        "wordNote": "shrug は、「肩をすくめる」という動作を表す動詞です。\n\n肩を少し持ち上げて、すぐに下ろす仕草です。\n\nHe shrugged.\n→ 彼は肩をすくめました。\n\nHe shrugged his shoulders.\n→ 彼は肩をすくめました。\n\nshrug だけでも肩をすくめる意味になるので、必ずしも shoulders を付ける必要はありません。\n\n肩をすくめる仕草には、状況によってさまざまな意味があります。\n\nI don't know.\n→ 分からないよ。\n\nIt doesn't matter.\n→ 別にどうでもいいよ。\n\nWhat can I do?\n→ どうしようもないよ。\n\n言葉にせず、このような気持ちを示すことがあります。\n\nShe shrugged without saying a word.\n→ 彼女は何も言わずに肩をすくめました。\n\nまた、shrug off という重要な表現があります。\n\nshrug off ～\n→ ～を振り払う／気にせず受け流す\n\nshrug off criticism\n→ 批判を気にせず受け流す\n\nshrug off a rude comment\n→ 失礼な発言を気にせず受け流す\n\nHe managed to shrug off the disappointment and try again.\n→ 彼はなんとか落胆を振り払い、もう一度挑戦しました。\n\nこの shrug off には、嫌なことをいつまでも引きずらない、必要以上に気にしないという感覚があります。\n\nignore と比べると、\n\nignore a comment\n→ 発言を無視する／取り合わない\n\nshrug off a comment\n→ 発言を気にせず受け流す\n\nという違いがあります。\n\nignore は注意や反応を向けないことに、shrug off は自分がそのことで影響を受け続けないことに焦点があります。\n\n代名詞を使うときは、\n\nJust shrug it off.\n→ そんなの気にしないで。\n\nのように、shrug と off の間に it を置きます。\n\nshrug だけでも仕草を表すことができますが、off が加わることで、何かを自分から振り落とすような感覚が生まれます。\n\n肩をすくめるという身体の動きから、嫌なことを気にせず受け流すという意味へ広がっています。"
+      },
+      {
+        "pos": "verb",
+        "word": "flatter",
+        "meanings": [
+          {
+            "meaning": "お世辞を言う／持ち上げる",
+            "en": "A: The guy at the glasses shop said these frames made me look ten years younger.\nB: He was flattering you. Did you actually like the frames?",
+            "ja": "A：眼鏡屋さんの店員さん、このフレームだと10歳若く見えるって言ってたよ。\nB：お世辞を言ってたんだよ。それで、フレーム自体は気に入ったの？"
+          },
+          {
+            "meaning": "光栄に思わせる／うれしく思わせる",
+            "en": "A: We'd love to use one of your photos for the cover of our birdwatching club's calendar.\nB: I'm flattered! Which one did you have in mind?",
+            "ja": "A：野鳥観察クラブのカレンダーの表紙に、あなたの写真を使わせてもらいたいんです。\nB：光栄です！どの写真をお考えですか？"
+          },
+          {
+            "meaning": "引き立てる／魅力的に見せる",
+            "en": "A: Which colour looks better on me, the grey or the green?\nB: The green really flatters your skin tone.",
+            "ja": "A：グレーとグリーン、どっちが私に似合うかな？\nB：グリーンの方が肌の色をすごくきれいに見せてくれるね。"
+          }
+        ],
+        "wordNote": "flatter の中心には、「相手や物の魅力を引き立て、好ましい気持ちや印象を生み出す」という感覚があります。\n\n人に対して使う場合は、「お世辞を言う／持ち上げる」という意味になります。\n\nYou're just flattering me.\n→ お世辞を言ってるだけでしょ。\n\nHe tried to flatter his boss.\n→ 彼は上司にお世辞を言って機嫌を取ろうとしました。\n\npraise や compliment と比べてみましょう。\n\npraise\n→ 能力・努力・成果などを褒める\n\ncompliment\n→ 相手の外見・持ち物・仕事などを褒める\n\nflatter\n→ 相手が喜ぶように褒める／持ち上げる\n\nflatter には、実際以上に褒めている、相手に気に入られようとしているというニュアンスが生まれることがあります。\n\nただし、必ずしも悪意のあるお世辞を意味するわけではありません。\n\n特に覚えておきたいのが、\n\nI'm flattered.\n→ 光栄です／そう言ってもらえてうれしいです。\n\nという表現です。\n\nI'm flattered that you thought of me.\n→ 私のことを思い浮かべてくれたなんて光栄です。\n\n誰かに特別な役割を頼まれたり、自分の作品を評価されたりしたときに使えます。\n\nここで I'm flattered. と言っても、相手がお世辞を言っていると非難しているわけではありません。\n\n相手からの言葉や評価によって、自分が認められたように感じてうれしい、という意味です。\n\nまた、flatter は人が話すこととは関係のない場面にも使います。\n\nThis colour really flatters you.\n→ この色、あなたの魅力をすごく引き立てますね。\n\nThat dress flatters her figure.\n→ そのワンピースは彼女の体型をきれいに見せています。\n\nsuit と比べると、\n\nThat colour suits you.\n→ その色、あなたに似合っていますね。\n\nThat colour flatters you.\n→ その色、あなたの魅力を引き立てていますね。\n\nsuit は人との相性がよいことを、flatter はその人をより魅力的に見せることを表します。\n\n形容詞 flattering もよく使われます。\n\na flattering colour\n→ 肌や顔立ちをきれいに見せてくれる色\n\na flattering angle\n→ 魅力的に見える角度\n\nThat's not a very flattering photo of me.\n→ その写真、私あんまりいい感じに写ってないね。\n\n人を言葉で持ち上げることも、服や色が人の魅力を引き立てることも、相手について好ましい印象を生み出すという点でつながっています。"
+      },
+      {
+        "pos": "verb",
+        "word": "scan",
+        "meanings": [
+          {
+            "meaning": "スキャンする／読み取る",
+            "en": "A: I've scanned all of Grandma's handwritten recipes, so we can each have a copy.\nB: Even the ones she scribbled on the backs of envelopes?",
+            "ja": "A：おばあちゃんの手書きのレシピ、みんなが持っていられるように全部スキャンしたよ。\nB：封筒の裏に走り書きしてたやつも？"
+          },
+          {
+            "meaning": "ざっと目を通す",
+            "en": "A: I scanned the programme for the piece you said you were playing.\nB: It's listed under its French title, not its English one.",
+            "ja": "A：演奏するって言ってた曲を探してプログラムにざっと目を通したんだけど。\nB：英語じゃなくてフランス語の曲名で載ってるよ。"
+          },
+          {
+            "meaning": "探すように見渡す／目を走らせる",
+            "en": "A: I scanned the room for somewhere to sit, but every chair seemed to have a bag on it.\nB: Let's ask if this seat is taken.",
+            "ja": "A：座れるところがないか部屋を見渡したんだけど、どの椅子にもバッグが置いてあるみたいなんだよね。\nB：ここ、誰か座ってるか聞いてみようよ。"
+          },
+          {
+            "meaning": "画像検査をする",
+            "en": "A: They're going to scan my knee tomorrow.\nB: I hope they can finally find out what's causing the pain.",
+            "ja": "A：明日、膝の画像検査をしてもらうんだ。\nB：ようやく痛みの原因が分かるといいね。"
+          }
+        ],
+        "wordNote": "scan の中心には、「対象に目や機器を向け、全体を見ながら情報を読み取る」という感覚があります。\n\n現代の日常生活では、機器を使って情報を読み取るという意味で非常によく使います。\n\nscan a document\n→ 書類をスキャンする\n\nscan a barcode\n→ バーコードを読み取る\n\nscan a QR code\n→ QRコードを読み取る\n\nPlease scan this QR code with your phone.\n→ スマホでこのQRコードを読み取ってください。\n\nI think I scanned the same item twice.\n→ 同じ商品を2回スキャンしちゃったみたいです。\n\nセルフレジや電子チケットの利用など、日常生活のさまざまな場面で使われる表現です。\n\nscan は、機器を使わず、自分の目で情報を探すときにも使います。\n\nscan the page\n→ ページにざっと目を通す\n\nscan the list for your name\n→ 自分の名前を探してリストに目を通す\n\nI scanned the ingredients list for the word milk.\n→ 牛乳という文字がないか、原材料一覧にざっと目を通しました。\n\nscan と skim は、どちらも日本語では「ざっと読む」と訳されることがあります。\n\nただし、読む目的に違いがあります。\n\nscan\n→ 特定の情報を探すために目を走らせる\n\nskim\n→ 細部まで読まず、全体の内容や要点をつかむ\n\nI scanned the article for the scientist's name.\n→ その科学者の名前を探して記事に目を通しました。\n\nI skimmed the article to get the general idea.\n→ 大まかな内容をつかむために記事をざっと読みました。\n\nscan も単にざっと調べるという意味で使うことがありますが、特定の情報を探す読み方を説明するときには、この区別が役に立ちます。\n\nまた、文章だけでなく、周囲の景色や人々に目を走らせるときにも使います。\n\nscan the crowd\n→ 人混みを見渡す\n\nscan the horizon\n→ 地平線や水平線に目を走らせる\n\nWe scanned the treetops for the bird we'd heard singing.\n→ さえずりが聞こえた鳥を探して、木々の上の方に目を走らせました。\n\n一点をじっと見つめるのではなく、広い範囲を順に見ながら情報を探しているという感覚です。\n\nさらに医療の分野では、機器を使って体の内部の画像を撮ることを表します。\n\nscan someone's brain\n→ 脳の画像検査をする\n\n名詞の scan は、画像検査そのものを意味することがあります。\n\nhave a CT scan\n→ CT検査を受ける\n\nhave an MRI scan\n→ MRI検査を受ける\n\n日本語では検査することを必ずしも「スキャンする」とは言いませんが、英語ではこのように表現できます。\n\n書類を読み取る、文章から情報を探す、周囲を見渡す、体の内部を画像で調べる。\n\nscan の中心にあるのは、「ある範囲を目や機器で調べながら、そこにある情報を読み取る」という感覚です。"
+      }
   
     ]
 

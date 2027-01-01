@@ -7721,9 +7721,161 @@
     "meaning": "避難させる／退避させる",
     "pos": "verb"
   },
- 
- 
- 
+  {
+    "word": "compile",
+    "meaning": "取りまとめる／編集する",
+    "pos": "verb"
+  },
+  {
+    "word": "compile",
+    "meaning": "コンパイルする",
+    "pos": "verb"
+  },
+  {
+    "word": "choke",
+    "meaning": "喉を詰まらせる／むせる",
+    "pos": "verb"
+  },
+  {
+    "word": "choke",
+    "meaning": "塞ぐ／詰まらせる",
+    "pos": "verb"
+  },
+  {
+    "word": "choke",
+    "meaning": "胸がいっぱいになる／声が詰まる",
+    "pos": "verb"
+  },
+  {
+    "word": "dump",
+    "meaning": "どさっと放り出す",
+    "pos": "verb"
+  },
+  {
+    "word": "dump",
+    "meaning": "捨てる／投棄する",
+    "pos": "verb"
+  },
+  {
+    "word": "dump",
+    "meaning": "恋人を振る",
+    "pos": "verb"
+  },
+  {
+    "word": "dump",
+    "meaning": "データをまとめて出力する",
+    "pos": "verb"
+  },
+  {
+    "word": "murmur",
+    "meaning": "つぶやく／小声で言う",
+    "pos": "verb"
+  },
+  {
+    "word": "murmur",
+    "meaning": "ざわめく／かすかな音を立てる",
+    "pos": "verb"
+  },
+  {
+    "word": "delete",
+    "meaning": "削除する／消去する",
+    "pos": "verb"
+  },
+  {
+    "word": "expire",
+    "meaning": "期限が切れる／失効する",
+    "pos": "verb"
+  },
+  {
+    "word": "extinguish",
+    "meaning": "火を消す／消火する",
+    "pos": "verb"
+  },
+  {
+    "word": "extinguish",
+    "meaning": "希望・感情などを消し去る",
+    "pos": "verb"
+  },
+  {
+    "word": "dip",
+    "meaning": "浸す／ちょっとつける",
+    "pos": "verb"
+  },
+  {
+    "word": "dip",
+    "meaning": "下がる／一時的に落ち込む",
+    "pos": "verb"
+  },
+  {
+    "word": "dip",
+    "meaning": "貯金などを少し使う",
+    "pos": "verb"
+  },
+  {
+    "word": "dip",
+    "meaning": "拾い読みする／必要な部分だけ読む",
+    "pos": "verb"
+  },
+  {
+    "word": "thrust",
+    "meaning": "突き出す／ぐいと押す",
+    "pos": "verb"
+  },
+  {
+    "word": "thrust",
+    "meaning": "突然ある役割や立場に置く",
+    "pos": "verb"
+  },
+  {
+    "word": "humiliate",
+    "meaning": "屈辱を与える／恥をかかせる",
+    "pos": "verb"
+  },
+  {
+    "word": "shrug",
+    "meaning": "肩をすくめる",
+    "pos": "verb"
+  },
+  {
+    "word": "shrug",
+    "meaning": "気にせず受け流す（shrug off）",
+    "pos": "verb"
+  },
+  {
+    "word": "flatter",
+    "meaning": "お世辞を言う／持ち上げる",
+    "pos": "verb"
+  },
+  {
+    "word": "flatter",
+    "meaning": "光栄に思わせる／うれしく思わせる",
+    "pos": "verb"
+  },
+  {
+    "word": "flatter",
+    "meaning": "引き立てる／魅力的に見せる",
+    "pos": "verb"
+  },
+  {
+    "word": "scan",
+    "meaning": "スキャンする／読み取る",
+    "pos": "verb"
+  },
+  {
+    "word": "scan",
+    "meaning": "ざっと目を通す",
+    "pos": "verb"
+  },
+  {
+    "word": "scan",
+    "meaning": "探すように見渡す／目を走らせる",
+    "pos": "verb"
+  },
+  {
+    "word": "scan",
+    "meaning": "画像検査をする",
+    "pos": "verb"
+  },
  
  
  
