@@ -559,6 +559,11 @@
     "pos": "noun"
   },
   {
+    "word": "laundry",
+    "meaning": "洗濯",
+    "pos": "noun"
+  },
+  {
     "word": "pillow",
     "meaning": "枕",
     "pos": "noun"
@@ -703,6 +708,21 @@
    "pos":"noun"
   },
   {
+    "word": "stain",
+    "meaning": "しみ／汚れ",
+    "pos": "noun"
+  },
+  {
+    "word": "leak",
+    "meaning": "水漏れ／漏出",
+    "pos": "noun"
+  },
+  {
+    "word": "detergent",
+    "meaning": "洗剤",
+    "pos": "noun"
+  },
+  {
     "word": "cashier",
     "meaning": "レジ係",
     "pos": "noun"
@@ -735,6 +755,11 @@
   {
     "word": "receipt",
     "meaning": "レシート／領収書",
+    "pos": "noun"
+  },
+  {
+    "word": "drain",
+    "meaning": "排水口／排水管",
     "pos": "noun"
   },
   {
@@ -1560,6 +1585,33 @@
     "meaning": "あご（先端）",
     "pos": "noun"
   },
+  
+  {
+    "word": "lip",
+    "meaning": "唇",
+    "pos": "noun"
+  },
+  {
+    "word": "tongue",
+    "meaning": "舌",
+    "pos": "noun"
+  },
+  {
+    "word": "tooth",
+    "meaning": "歯",
+    "pos": "noun"
+  },
+  {
+    "word": "gum",
+    "meaning": "歯茎",
+    "pos": "noun"
+  },
+  {
+    "word": "jaw",
+    "meaning": "あご／顎",
+    "pos": "noun"
+  },
+
   {
     "word": "chest",
     "meaning": "胸／胸部",
@@ -1776,9 +1828,113 @@
    "pos": "noun"
  },
 
+ {
+   "word": "chore",
+   "meaning": "家事／日常の雑用",
+   "pos": "noun"
+ },
+ {
+   "word": "housework",
+   "meaning": "家事",
+   "pos": "noun"
+ },
+ {
+   "word": "laundry",
+   "meaning": "洗濯",
+   "pos": "noun"
+ },
+ {
+   "word": "fabric softener",
+   "meaning": "柔軟剤",
+   "pos": "noun"
+ },
+ {
+   "word": "hanger",
+   "meaning": "ハンガー",
+   "pos": "noun"
+ },
+ {
+   "word": "clothespin",
+   "meaning": "洗濯ばさみ",
+   "pos": "noun"
+ },
+ {
+   "word": "clothesline",
+   "meaning": "物干し綱／物干しロープ",
+   "pos": "noun"
+ },
+ {
+   "word": "laundry basket",
+   "meaning": "洗濯かご",
+   "pos": "noun"
+ },
+ {
+   "word": "stain remover",
+   "meaning": "しみ抜き剤",
+   "pos": "noun"
+ },
+ {
+   "word": "lint",
+   "meaning": "糸くず／繊維くず",
+   "pos": "noun"
+ },
+ {
+   "word": "broom",
+   "meaning": "ほうき",
+   "pos": "noun"
+ },
+ {
+   "word": "dustpan",
+   "meaning": "ちり取り",
+   "pos": "noun"
+ },
+ {
+   "word": "mop",
+   "meaning": "モップ",
+   "pos": "noun"
+ },
+ {
+   "word": "vacuum cleaner",
+   "meaning": "掃除機",
+   "pos": "noun"
+ },
+ {
+   "word": "bucket",
+   "meaning": "バケツ",
+   "pos": "noun"
+ },
+ {
+   "word": "washing machine",
+   "meaning": "洗濯機",
+   "pos": "noun"
+ },
+ {
+   "word": "dryer",
+   "meaning": "乾燥機",
+   "pos": "noun"
+ },
+ {
+   "word": "iron",
+   "meaning": "アイロン",
+   "pos": "noun"
+ },
+ {
+   "word": "iron",
+   "meaning": "鉄",
+   "pos": "noun"
+ },
+ {
+   "word": "ironing board",
+   "meaning": "アイロン台",
+   "pos": "noun"
+ },
+ {
+   "word": "bleach",
+   "meaning": "漂白剤",
+   "pos": "noun"
+ },
 
-
-  
+ 
   
   
   
